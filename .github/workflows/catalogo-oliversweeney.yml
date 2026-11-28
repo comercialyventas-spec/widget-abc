@@ -1,0 +1,46 @@
+name: catalogo-oliversweeney
+
+# Catalogos de Oliver Sweeney separados por tipo (calzado / ropa), para las entradas de tienda
+# del blog de calzado y del blog de ropa. Solo escribe los dos catalogos de esa tienda.
+# Vuelta atras: borrar este archivo y productos/catalogo_oliversweeney_por_tipo.py.
+
+on:
+  schedule:
+    - cron: '41 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogo-oliversweeney
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generar catalogos calzado y ropa
+        run: python3 productos/catalogo_oliversweeney_por_tipo.py
+
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add productos
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git commit -m "productos: Oliver Sweeney calzado y ropa $(date -u +%Y-%m-%dT%H:%MZ)"
+          for intento in 1 2 3 4; do
+            git push origin HEAD:main && exit 0
+            echo "Push rechazado (intento $intento). Trayendo cambios recientes y reintentando..."
+            git pull --rebase -X theirs origin main || { git rebase --abort || true; }
+            sleep $((intento * 5))
+          done
+          echo "::error title=No se pudo guardar catalogo-oliversweeney::El push a GitHub fallo 4 veces seguidas."
+          exit 1
