@@ -1,0 +1,71 @@
+name: Probar catalogos ligero (solo lectura, en tandas)
+
+# Solo se lanza a mano. Como probar-catalogos.yml pero SIN preguntar al NAS (puede estar caido) y repartido
+# en tandas paralelas. Prueba el generador PHP de productos/generar_o_servir.php con cada URL de la lista
+# y guarda solo un informe en migracion/informe_<nombre>_<tanda>.tsv. No toca Blogger ni productos/.
+# Vuelta atras: borrar este archivo y los informes.
+on:
+  workflow_dispatch:
+    inputs:
+      lista:
+        description: 'Archivo con una URL por linea'
+        default: 'migracion/catalogos_super.txt'
+        required: true
+      nombre:
+        description: 'Nombre corto para el informe'
+        default: 'super'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probar-catalogos-ligero-${{ inputs.nombre }}
+  cancel-in-progress: false
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        tanda: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probar cada catalogo de la tanda
+        run: |
+          MOTOR=/tmp/motor
+          mkdir -p "$MOTOR/cache_productos"
+          cp productos/generar_o_servir.php "$MOTOR/"
+          INFORME=/tmp/informe.tsv
+          printf "url\tpaginas\tproductos_p1\tcon_foto\tcon_precio\tprimer_titulo\n" > "$INFORME"
+          awk -v t=${{ matrix.tanda }} 'NR%8==t' "${{ inputs.lista }}" > /tmp/tanda.txt
+          while IFS= read -r url; do
+            case "$url" in http://*|https://*) ;; *) continue ;; esac
+            slug=$(php -r 'echo substr(md5(trim($argv[1])), 0, 16);' -- "$url")
+            rm -f "$MOTOR"/cache_productos/producto-"$slug"-p*.json
+            timeout 90 php -d display_errors=0 -r '$_GET = ["url" => $argv[1], "pagina" => "1", "refrescar" => "1"]; include "/tmp/motor/generar_o_servir.php";' -- "$url" > /dev/null 2>&1 || true
+            n=$(find "$MOTOR/cache_productos" -maxdepth 1 -name "producto-$slug-p*.json" | wc -l)
+            f="$MOTOR/cache_productos/producto-$slug-p1.json"
+            if [ -f "$f" ]; then
+              linea=$(php -r '$d=json_decode(file_get_contents($argv[1]),true); $p=$d["productos"]??[]; $fo=0;$pr=0; foreach($p as $x){ if(!empty($x["imagen"]))$fo++; if(!empty($x["precio"]))$pr++; } $t=isset($p[0]["titulo"])?str_replace(["\t","\n"]," ",$p[0]["titulo"]):""; echo count($p)."\t".$fo."\t".$pr."\t".mb_substr($t,0,60);' -- "$f")
+            else
+              linea="0\t0\t0\t"
+            fi
+            printf "%s\t%s\t%b\n" "$url" "$n" "$linea" | tee -a "$INFORME"
+            sleep 2
+          done < /tmp/tanda.txt
+      - name: Guardar el informe
+        run: |
+          DEST="migracion/informe_${{ inputs.nombre }}_${{ matrix.tanda }}.tsv"
+          cp /tmp/informe.tsv "$DEST"
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add "$DEST"
+          git commit -m "Informe de catalogos ${{ inputs.nombre }} tanda ${{ matrix.tanda }}" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep $((RANDOM % 10 + 5))
+          done
+          exit 1
