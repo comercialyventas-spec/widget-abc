@@ -1,15 +1,14 @@
-<!-- Desplegable de tiendas con buscador (se rellena solo con las entradas de la etiqueta TIENDAS) -->
-<div id="mp-tiendas" style="font-family:'Segoe UI',Roboto,Arial,sans-serif;position:relative">
-  <input id="mp-t-in" type="search" autocomplete="off" placeholder="Elegir tienda…" aria-label="Buscar y elegir una tienda"
-    style="width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #ccc;border-radius:8px;font-size:14px;font-family:inherit">
-  <ul id="mp-t-lista" style="display:none;list-style:none;margin:4px 0 0;padding:0;max-height:320px;overflow:auto;border:1px solid #ddd;border-radius:8px;background:#fff;position:absolute;left:0;right:0;z-index:50;box-shadow:0 4px 14px rgba(0,0,0,.12)"></ul>
-</div>
+<!-- Desplegable de tiendas con buscador (se rellena solo con las entradas de la etiqueta TIENDAS).
+     Versión instalada el 29/11/2026 en el blog calzadoaliazon (columna derecha, gadget HTML/JavaScript "TIENDAS").
+     Solo ASCII: Blogger convierte los caracteres especiales en entidades y rompe el script. -->
+<div id="mp-tiendas" style="font-family:Arial,sans-serif;position:relative"><input id="mp-t-in" type="search" autocomplete="off" placeholder="Elegir tienda..." aria-label="Buscar y elegir una tienda" style="width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #ccc;border-radius:8px;font-size:14px;font-family:inherit"><ul id="mp-t-lista" style="display:none;list-style:none;margin:4px 0 0;padding:0;max-height:320px;overflow:auto;border:1px solid #ddd;border-radius:8px;background:#fff;position:absolute;left:0;right:0;z-index:50;box-shadow:0 4px 14px rgba(0,0,0,.12)"></ul></div>
 <script>
 (function () {
   var cont = document.getElementById("mp-tiendas"); if (!cont) return;
   var inp = document.getElementById("mp-t-in"), ul = document.getElementById("mp-t-lista");
   var tiendas = null, KEY = "mp-tiendas-v1:" + location.hostname;
-  function sa(s) { s = String(s || "").toLowerCase(); try { s = s.normalize("NFD").replace(/[̀-ͯ]/g, ""); } catch (e) {} return s; }
+  var MARCAS = new RegExp("[" + String.fromCharCode(768) + "-" + String.fromCharCode(879) + "]", "g");
+  function sa(s) { s = String(s || "").toLowerCase(); try { s = s.normalize("NFD").replace(MARCAS, ""); } catch (e) {} return s; }
   function leerFeed(ini, acum) {
     return fetch("/feeds/posts/summary/-/TIENDAS?alt=json&max-results=150&start-index=" + ini).then(function (r) { return r.json(); }).then(function (d) {
       var es = (d.feed && d.feed.entry) || [];
@@ -32,12 +31,19 @@
   function pintar() {
     var q = sa(inp.value).trim();
     var l = (tiendas || []).filter(function (x) { return !q || sa(x.t).indexOf(q) !== -1; });
-    ul.innerHTML = l.length ? l.map(function (x) {
-      return '<li><a href="' + x.u.replace(/"/g, "&quot;") + '" style="display:block;padding:8px 12px;color:#111;text-decoration:none;font-size:14px;border-bottom:1px solid #f0f0f0">' + x.t.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</a></li>";
-    }).join("") : '<li style="padding:8px 12px;color:#999;font-size:14px">No hay tiendas con ese nombre</li>';
+    while (ul.firstChild) ul.removeChild(ul.firstChild);
+    if (!l.length) {
+      var v = document.createElement("li"); v.style.cssText = "padding:8px 12px;color:#999;font-size:14px"; v.textContent = "No hay tiendas con ese nombre"; ul.appendChild(v);
+    }
+    l.forEach(function (x) {
+      var li = document.createElement("li"), a = document.createElement("a");
+      a.href = x.u; a.textContent = x.t;
+      a.style.cssText = "display:block;padding:8px 12px;color:#111;text-decoration:none;font-size:14px;border-bottom:1px solid #f0f0f0";
+      li.appendChild(a); ul.appendChild(li);
+    });
     ul.style.display = "block";
   }
-  inp.addEventListener("focus", function () { inp.placeholder = "Cargando tiendas…"; cargar().then(function () { inp.placeholder = "Escribe para buscar…"; pintar(); }, function () { inp.placeholder = "No se han podido cargar las tiendas"; }); });
+  inp.addEventListener("focus", function () { inp.placeholder = "Cargando tiendas..."; cargar().then(function () { inp.placeholder = "Escribe para buscar..."; pintar(); }, function () { inp.placeholder = "No se han podido cargar las tiendas"; }); });
   inp.addEventListener("input", function () { if (tiendas) pintar(); });
   document.addEventListener("click", function (e) { if (!cont.contains(e.target)) ul.style.display = "none"; });
   inp.addEventListener("keydown", function (e) { if (e.key === "Escape") ul.style.display = "none"; });
