@@ -1,0 +1,300 @@
+#!/usr/bin/env python3
+"""Catalogo ALIAZON por TIPO de producto (blog ALIAZON CALZADOS).
+
+Junta los productos de todas las tiendas Shopify del blog de calzado, los clasifica por tipo
+(botines, botas, zapatillas, sandalias...) y escribe un catalogo combinado por tipo, con las
+tiendas mezcladas, en el mismo formato que leen los motores de productos:
+    productos/producto-<16 primeros del md5 de la CLAVE>-p<N>.json
+La CLAVE de cada tipo es una direccion propia (no es una pagina real):
+    https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=<tipo>
+Ademas escribe productos/indice-tipos-calzado.json con el resumen (tipos, tiendas, recuentos).
+
+Cada producto lleva, ademas de titulo/url/imagen/precio, los campos "tienda", "tipo" e "id"
+(los usa motor-productos-v3.js; v1 y v2 los ignoran).
+
+Clasificacion: product_type + titulo de Shopify y, si no basta, sus etiquetas, con palabras en
+espanol, ingles, italiano, frances y portugues. Lo que no es calzado (bolsos, calcetines,
+cordones, cuidado del calzado, ropa...) no entra en ningun tipo.
+
+Seguridad: si una tienda falla en esta pasada se reutilizan sus productos de la pasada anterior;
+si el total sale muy bajo no se toca nada. No modifica ningun otro archivo del repositorio.
+Vuelta atras: borrar este archivo, .github/workflows/indice-tipos-calzado.yml y los archivos
+que escribe (indice-tipos-calzado.json y los producto-<slug> que lista).
+"""
+import glob, hashlib, json, os, re, sys, time, unicodedata, urllib.request
+
+CARPETA = os.path.dirname(os.path.abspath(__file__))
+INDICE = os.path.join(CARPETA, "indice-tipos-calzado.json")
+POR_PAGINA = 24
+CLAVE_BASE = "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo="
+MIN_TOTAL = 500  # si salen menos productos en total, algo ha ido mal: no se escribe nada
+
+# Tiendas del blog de calzado (nombre como en el blog, raiz de la tienda Shopify)
+TIENDAS = [
+    ("Kaples Shoes", "https://kapl.es"),
+    ("Conguitos", "https://conguitos.shop"),
+    ("Pablosky", "https://pablosky.com"),
+    ("Merkal Calzados", "https://www.merkal.com"),
+    ("Alexandre Birman", "https://alexandrebirman.com"),
+    ("Android Homme", "https://androidhomme.com"),
+    ("Australia Luxe Collective", "https://australialuxeco.com"),
+    ("Linzi", "https://www.linzi.com"),
+    ("Mimao", "https://mimao.es"),
+    ("Esska Shoes", "https://esskashoes.com"),
+    ("Heavenly Feet", "https://www.heavenlyfeet.co.uk"),
+    ("Emmy London", "https://www.emmylondon.com"),
+    ("Mariano Shoes", "https://marianoshoes.com"),
+    ("Cristian Zerotre", "https://www.cristianzerotre.com"),
+    ("Faretti", "https://farettishoes.co.uk"),
+    ("Calla Shoes", "https://www.callashoes.co.uk"),
+    ("Xtistore", "https://xtistore.com"),
+    ("Allbirds", "https://www.allbirds.eu"),
+    ("Oliver Sweeney", "https://www.oliversweeney.com"),
+    ("Sorrentino Shop", "https://sorrentinoshop.com"),
+]
+
+# Tipos, en el orden en que se comprueban (el primero que encaja gana)
+TIPOS = [
+    ("zapatillas-de-casa", "Zapatillas de casa",
+     r"slippers?|pantuflas?|zapatillas? de (casa|estar)|ciabatt[ae]|pantofol[ae]|chaussons?|pantoufles?|house shoes?|chinelos?"),
+    ("botines", "Botines",
+     r"botin|botines|botins?|botim|ankle boots?|short boots?|chelsea|booties?|desert boots?|stivalett[io]|tronchett[io]|scarponcin[io]|anfibi|bottines?|polacchin[io]"),
+    ("botas", "Botas",
+     r"botas?|boots?|stival[ei]|bottes?|cowboy|wellingtons?|camperos?"),
+    ("alpargatas", "Alpargatas",
+     r"espadrilles?|alpargatas?|espadrillas?|espadrillos?|esparto"),
+    ("sandalias", "Sandalias",
+     r"sandal[si]?|sandalias?|cunas?|wedges?|zepp[ae]|sandal[oi]|sandales?|flip ?flops?|chanclas?|infradito|slides?|tongs"),
+    ("zuecos-y-mules", "Zuecos y mules",
+     r"mules?|zuecos?|clogs?|sabots?|zoccol[io]|chinelas?"),
+    ("bailarinas", "Bailarinas",
+     r"ballerinas?|ballerin[ae]|bailarinas?|ballet flats?|flats|manoletinas?|merceditas?|mary ?janes?"),
+    ("mocasines", "Mocasines",
+     r"loafers?|mocasin|mocasines|mocassin[io]?s?|moccasins?|drivers?|penny"),
+    ("tacones", "Zapatos de tacon",
+     r"heels?|pumps?|tacon|tacones|salon|salones|decollete|stilettos?|slingbacks?|escarpins?|tacco|tacchi"),
+    ("zapatillas", "Zapatillas",
+     r"sneakers?|trainers?|runners?|deportivas?|zapatillas?|tenis|tennis|running|baskets?|ginnastica|joggers?"),
+    ("zapatos", "Zapatos",
+     r"oxfords?|derby|derbies|francesin[ae]|brogues?|monks?|zapatos?|shoes?|scarpe|scarpa|chaussures?|nauticos?|boat shoes?|bluchers?|stringat[ei]|sapatos?"),
+]
+NO_CALZADO = (r"socks?|calcetin(es)?|calze|calzini|chaussettes|bags?|bolsos?|borsa|borse|handbags?|clutch|"
+              r"belts?|cinturon(es)?|cintur[ae]|laces|cordones|lacci|insoles?|plantillas?|solette|gift ?card|"
+              r"tarjeta regalo|spray|creams?|crema|brush|cepillo|polish|betun|wallets?|cartera|portafoglio|"
+              r"t ?shirts?|camisetas?|hoodies?|sudaderas?|jackets?|chaquetas?|caps?|gorras?|candles?|velas?|"
+              r"bottles?|botellas?|keyrings?|llaveros?|shoe ?horn|calzador|shoe ?trees?|hormas?|umbrella|paraguas|"
+              r"sunglasses|gafas|scarf|bufanda|jumper|sweater|jersey|trousers|pantalon(es)?|jeans|shorts|shirt|camisa")
+# Siempre fuera, aunque nombren un calzado ("cordones para zapatillas", "shoe care kit"...)
+NO_SIEMPRE = (r"shoe ?laces|laces for|lacci per|shoe ?care|care kit|cuidado del calzado|"
+              r"shoe ?horns?|shoe ?trees?|socks?|calcetin(es)?|calzini|chaussettes|gift ?card|tarjeta regalo")
+RE_TIPOS = [(c, n, re.compile(r"\b(" + rx + r")\b")) for c, n, rx in TIPOS]
+RE_NO = re.compile(r"\b(" + NO_CALZADO + r")\b")
+RE_NO_SIEMPRE = re.compile(r"\b(" + NO_SIEMPRE + r")")
+SIMBOLO = {"EUR": "€", "GBP": "£", "USD": "$", "AUD": "A$", "CAD": "C$", "BRL": "R$", "CHF": "CHF"}
+
+
+def plano(s):
+    s = unicodedata.normalize("NFD", str(s or "").lower())
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return re.sub(r"[-_/|,.;:()\[\]+]+", " ", s)
+
+
+def clasificar(p):
+    principal = plano((p.get("product_type") or "") + " " + (p.get("title") or ""))
+    etiquetas = plano(" ".join(p.get("tags") or []) if isinstance(p.get("tags"), list) else p.get("tags") or "")
+    for texto in (principal, etiquetas):
+        if not texto.strip():
+            continue
+        if RE_NO_SIEMPRE.search(texto):
+            return None
+        tipo, pos_tipo = None, None
+        for clave, _, rx in RE_TIPOS:
+            m = rx.search(texto)
+            if m:
+                tipo, pos_tipo = clave, m.start()
+                break
+        if not tipo:
+            continue
+        no = RE_NO.search(texto)
+        # "Bolso de mujer con...", "Cinturon para..." -> fuera; "Mocasines de cordones" -> mocasines
+        if no and no.start() < min(m.start() for _, _, rx in RE_TIPOS for m in [rx.search(texto)] if m):
+            return None
+        return tipo
+    return None
+
+
+def pedir(url, intentos=3, json_=True):
+    for i in range(intentos):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; catalogo-bot)"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                datos = r.read().decode("utf-8", "replace")
+                return json.loads(datos) if json_ else datos
+        except Exception as e:  # noqa: BLE001
+            print("  fallo", url, e, file=sys.stderr)
+            time.sleep(3 * (i + 1))
+    return None
+
+
+def moneda_de(base):
+    for ruta in ("/meta.json", "/cart.js"):
+        d = pedir(base + ruta, intentos=2)
+        if isinstance(d, dict) and d.get("currency"):
+            return str(d["currency"]).upper()
+    if ".co.uk" in base:
+        return "GBP"
+    return "EUR"
+
+
+def formato(v, moneda):
+    try:
+        n = float(v)
+    except (TypeError, ValueError):
+        return ""
+    if n <= 0:
+        return ""
+    txt = ("%.2f" % n).replace(".", ",")
+    if txt.endswith(",00"):
+        txt = txt[:-3]
+    return "%s %s" % (txt, SIMBOLO.get(moneda, moneda))
+
+
+def leer_tienda(nombre, base):
+    todos = []
+    for pag in range(1, 41):
+        d = pedir("%s/products.json?limit=250&page=%d" % (base, pag))
+        if d is None:
+            return None if not todos else todos
+        lote = d.get("products", [])
+        if not lote:
+            break
+        todos += lote
+        time.sleep(0.5)
+    return todos
+
+
+def a_item(p, nombre, base, moneda, tipo):
+    variantes = p.get("variants") or []
+    if variantes and all(v.get("available") is False for v in variantes):
+        return None  # agotado
+    if not p.get("images"):
+        return None
+    img = p["images"][0].get("src", "")
+    if img:
+        img += ("&" if "?" in img else "?") + "width=500"
+    precio = antes = None
+    for v in variantes:
+        if v.get("price"):
+            precio, antes = v.get("price"), v.get("compare_at_price")
+            break
+    url = "%s/products/%s" % (base, p.get("handle", ""))
+    item = {"titulo": (p.get("title") or "").strip(), "url": url, "imagen": img,
+            "precio": formato(precio, moneda), "tienda": nombre, "tipo": tipo,
+            "id": hashlib.md5(url.encode("utf-8")).hexdigest()[:12]}
+    try:
+        if antes and float(antes) > float(precio):
+            item["precio_antes"] = formato(antes, moneda)
+    except (TypeError, ValueError):
+        pass
+    return item
+
+
+def slug_de(clave):
+    return hashlib.md5((CLAVE_BASE + clave).encode("utf-8")).hexdigest()[:16]
+
+
+def leer_anterior(clave):
+    """Productos que ya habia publicados de ese tipo (para reutilizar los de una tienda que falle)."""
+    out = []
+    for f in sorted(glob.glob(os.path.join(CARPETA, "producto-%s-p*.json" % slug_de(clave)))):
+        try:
+            with open(f, encoding="utf-8") as fh:
+                out += json.load(fh).get("productos", [])
+        except Exception:  # noqa: BLE001
+            pass
+    return out
+
+
+def mezclar(por_tienda):
+    """Intercala las tiendas (una de cada) para que ninguna acapare las primeras paginas."""
+    colas = [list(v) for v in por_tienda.values() if v]
+    out = []
+    while colas:
+        for c in list(colas):
+            out.append(c.pop(0))
+            if not c:
+                colas.remove(c)
+    return out
+
+
+def escribir(clave, items, tiendas):
+    slug = slug_de(clave)
+    paginas = [items[i:i + POR_PAGINA] for i in range(0, len(items), POR_PAGINA)]
+    nuevos = set()
+    for n, lote in enumerate(paginas, 1):
+        nombre = "producto-%s-p%d.json" % (slug, n)
+        nuevos.add(nombre)
+        d = {"productos": lote, "pagina": n, "totalPaginas": len(paginas), "hayMas": n < len(paginas)}
+        if n == 1:
+            d["tiendas"] = tiendas
+        with open(os.path.join(CARPETA, nombre), "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
+    for viejo in glob.glob(os.path.join(CARPETA, "producto-%s-p*.json" % slug)):
+        if os.path.basename(viejo) not in nuevos:
+            os.remove(viejo)
+    return slug, len(paginas)
+
+
+def main():
+    grupos = {c: {} for c, _, _ in TIPOS}
+    fallidas, resumen_tiendas = [], {}
+    for nombre, base in TIENDAS:
+        print("Tienda:", nombre, base)
+        productos = leer_tienda(nombre, base)
+        if not productos:
+            print("  sin datos: se reutiliza lo anterior")
+            fallidas.append(nombre)
+            continue
+        moneda = moneda_de(base)
+        cuenta = {}
+        for p in productos:
+            tipo = clasificar(p)
+            if not tipo:
+                continue
+            it = a_item(p, nombre, base, moneda, tipo)
+            if not it:
+                continue
+            grupos[tipo].setdefault(nombre, []).append(it)
+            cuenta[tipo] = cuenta.get(tipo, 0) + 1
+        resumen_tiendas[nombre] = {"base": base, "moneda": moneda, "leidos": len(productos), "por_tipo": cuenta}
+        print("  %d leidos, moneda %s, %s" % (len(productos), moneda, cuenta))
+    for clave in grupos:
+        if not fallidas:
+            break
+        for it in leer_anterior(clave):
+            if it.get("tienda") in fallidas:
+                grupos[clave].setdefault(it["tienda"], []).append(it)
+    total = sum(len(v) for g in grupos.values() for v in g.values())
+    print("Total clasificados:", total)
+    if total < MIN_TOTAL:
+        print("Demasiado pocos: no se escribe nada.")
+        return 0
+    indice = {"generado": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "blog": "calzadoaliazon",
+              "clave_base": CLAVE_BASE, "fallidas": fallidas, "tiendas": resumen_tiendas, "tipos": []}
+    for clave, nombre_tipo, _ in TIPOS:
+        por_tienda = grupos[clave]
+        items = mezclar(por_tienda)
+        tiendas = sorted(({"nombre": t, "n": len(v)} for t, v in por_tienda.items() if v), key=lambda x: x["nombre"].lower())
+        if not items:
+            continue
+        slug, n = escribir(clave, items, tiendas)
+        indice["tipos"].append({"tipo": clave, "nombre": nombre_tipo, "clave": CLAVE_BASE + clave, "slug": slug,
+                                "productos": len(items), "paginas": n, "tiendas": tiendas})
+        print("%s: %d productos, %d paginas, slug %s" % (clave, len(items), n, slug))
+    with open(INDICE, "w", encoding="utf-8") as f:
+        json.dump(indice, f, ensure_ascii=False, indent=1)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
