@@ -1,0 +1,37 @@
+name: awin-libros
+on:
+  workflow_dispatch:
+    inputs:
+      solo:
+        description: 'Prefijo de categoria (p. ej. Libros>Cocina); vacio = todo'
+        required: false
+        default: ''
+      max_paginas:
+        description: 'Tope de paginas por categoria (0 = sin tope)'
+        required: false
+        default: '0'
+permissions:
+  contents: write
+concurrency:
+  group: awin-libros
+  cancel-in-progress: false
+jobs:
+  libros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Catalogos de Casa del Libro
+        env:
+          AWIN_API_KEY: ${{ secrets.AWIN_API_KEY }}
+          SOLO: ${{ github.event.inputs.solo }}
+          MAX_PAGINAS: ${{ github.event.inputs.max_paginas }}
+        run: python3 productos/awin_libros_a_catalogo.py
+      - name: Guardar catalogos
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A productos
+          git diff --cached --quiet && exit 0
+          git commit -m "productos: catalogos Casa del Libro"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 10; done
