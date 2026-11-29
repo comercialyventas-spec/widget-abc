@@ -10,7 +10,7 @@ on:
     - cron: '23 4 * * *'
   push:
     branches: [main]
-    paths: ['productos/indice_tipos_calzado.py', 'migracion/indice_tipos_calzado.txt']
+    paths: ['productos/indice_tipos_calzado.py', 'migracion/indice_tipos_calzado.txt', 'motor/motor-productos-v3.js']
   workflow_dispatch:
 
 permissions:
@@ -48,3 +48,8 @@ jobs:
           done
           echo "::error title=No se pudo guardar indice-tipos-calzado::El push a GitHub fallo 4 veces seguidas."
           exit 1
+
+      - name: Refrescar la copia de jsDelivr del motor v3
+        if: always()
+        run: |
+          curl -s -m 30 "https://purge.jsdelivr.net/gh/comercialyventas-spec/widget-abc@main/motor/motor-productos-v3.js" || true
