@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "No todos son iguales",
+      "link": "https://www.lavanguardia.com/opinion/20261129/11695990/todos-son-iguales.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Som-hi, a votar!",
       "link": "https://www.lavanguardia.com/opinion/20261129/11695882/som-hi-votar.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0abe6693152.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Fuego en la entrepierna y en el bolsillo",
       "link": "https://www.lavanguardia.com/opinion/20261129/11695758/fuego-entrepierna-bolsillo.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/24/6b058b8f71f27.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mañana será otro día",
-      "link": "https://www.lavanguardia.com/opinion/20261129/11695757/manana-sera-dia.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0ad76a952e2.jpeg",
       "tipo": "imagen"
     }
   ]

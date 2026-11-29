@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La noche temática - Nicole Kidman en primera persona",
+      "link": "https://www.rtve.es/play/videos/la-noche-tematica/nicole-kidman-primera-persona/17331756/",
+      "imagen": "https://img.rtve.es/imagenes/noche-tematica-nicole-kidman-primera-persona/01795686408808.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La noche temática - Los Kennedy: historia de una dinastía americana",
       "link": "https://www.rtve.es/play/videos/la-noche-tematica/kennedy-historia-dinastia-americana/7018786/",
       "imagen": "https://img.rtve.es/imagenes/noche-tematica-kennedy-historia-dinastia-americana/01795090347680.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La noche temática - No hagas clic",
       "link": "https://www.rtve.es/play/videos/la-noche-tematica/no-hagas-clic/17300892/",
       "imagen": "https://img.rtve.es/imagenes/noche-tematica-no-hagas-clic/01793872280381.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La noche temática - La sombra roja sobre la Casa Blanca",
-      "link": "https://www.rtve.es/play/videos/la-noche-tematica/sombra-roja-sobre-casa-blanca/17300845/",
-      "imagen": "https://img.rtve.es/imagenes/noche-tematica-sombra-roja-sobre-casa-blanca/01793871262843.jpg",
       "tipo": "imagen"
     }
   ]

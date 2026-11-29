@@ -1,12 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "El Cinema de la 2 - Fargo",
-      "link": "https://www.rtve.es/play/videos/cinema-en-catala/fargo/17326082/",
-      "imagen": "https://img.rtve.es/imagenes/cinema-2-fargo/1795425911088.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "El Cinema de la 2 - Un blanc fàcil",
       "link": "https://www.rtve.es/play/videos/cinema-en-catala/blanc-facil/17315648/",
       "imagen": "https://img.rtve.es/imagenes/cinema-2-blanc-facil/01794823588205.jpg",
@@ -31,9 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "El Cinema de la 2 - Llevadores",
-      "link": "https://www.rtve.es/play/videos/cinema-en-catala/llevadores/17272502/",
-      "imagen": "https://img.rtve.es/imagenes/cinema-2-llevadores/01792400267965.jpg",
+      "titulo": "El Cinema de la 2 - Scrapper",
+      "link": "https://www.rtve.es/play/videos/cinema-en-catala/scrapper/17253338/",
+      "imagen": "https://img.rtve.es/imagenes/cinema-2-scrapper/01791190008187.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Cinema de la 2 - Res a perdre",
+      "link": "https://www.rtve.es/play/videos/cinema-en-catala/res-perdre/17243509/",
+      "imagen": "https://img.rtve.es/imagenes/cinema-2-res-perdre/01790585428261.png",
       "tipo": "imagen"
     }
   ]

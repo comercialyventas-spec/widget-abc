@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "SpaceX obtiene permiso para lanzar un millón de satélites al espacio",
+      "link": "https://www.lavanguardia.com/ciencia/20261129/11695823/spacex-obtiene-permiso-lanzar-millon-satelites-espacio.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0b04a549030.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La sonda BepiColombo supera un fallo técnico y consigue entrar en órbita de Mercurio",
       "link": "https://www.lavanguardia.com/ciencia/20261127/11694969/sonda-bepicolombo-supera-fallo-tecnico-consigue-entrar-orbita-mercurio.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/27/6b0969bfa7351.jpeg",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b0969bfa7351.r_d.4544-1704-0.jpeg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Las células de las arterias resisten a una mutación genética causante de cáncer",
       "link": "https://www.lavanguardia.com/ciencia/20261125/11693091/celulas-arterias-resisten-mutacion-genetica-causante-cancer.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06d3d984c2c.r_d.3308-1681-690.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Investigadores del ICIQ desarrollan una estrategia para crear estructuras moleculares complejas",
-      "link": "https://www.lavanguardia.com/vida/20261123/11691561/investigadores-iciq-desarrollan-estrategia-crear-estructuras-moleculares-complejas.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/23/6b048f6c683c7.jpeg",
       "tipo": "imagen"
     }
   ]
