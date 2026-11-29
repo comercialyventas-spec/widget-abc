@@ -1,21 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "El Papa pide preparar la Navidad «dando espacio a las preguntas profundas» y no al consumo",
-      "link": "https://www.abc.es/sociedad/papa-pide-preparar-navidad-dando-espacio-preguntas-20261129180642-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/11/29/1520978716-Rx0TJj2RovvgBPDLytRUNMK-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "El Barça ya puede contar con la Liga",
-      "link": "https://www.abc.es/deportes/futbol/cronica-deportivo-barcelona-liga-20261129114715-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/raphinha-RYwBbsBsqP2pQy9jX1sMzQI-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Jódar se apaga ante Musetti y obliga a Alcaraz a un doble esfuerzo",
-      "link": "https://www.abc.es/deportes/tenis/cronica-final-copa-davis-italiaespana-20261129171206-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/jodar-afp-derrota-italia-RzCqeJiIQBs9ITEbdgIUpDJ-1200x840@diario_abc.JPG"
-    },
-    {
       "titulo": "Récord histórico de participación: se sitúa en un 68%, 15 puntos más que en 2023",
       "link": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/ABC-DIRECTO-1200x840-kZ6F-U40576169595vS-1200x840@diario_abc.jpg"
@@ -23,12 +8,32 @@
     {
       "titulo": "Los ceutíes abarrotan los colegios electorales: «Tengo la esperanza de que todo mejorará»",
       "link": "https://www.abc.es/espana/colegios-electorales-abarrotados-ceuta-esperanza-mejorara-20261129155214-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/vecino-vota-ceuta-R1UJzWwOcR0YCEZ7fBYHM8K-1200x840@diario_abc.jpeg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/vecino-vota-ceuta-R1UJzWwOcR0YCEZ7fBYHM8K-1200x840@diario_abc.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Musetti remonta a Jódar y da a Italia el primer punto de la final",
+      "link": "https://www.abc.es/deportes/tenis/directo-partido-final-copa-davis-italia-espana-20261129170224-di.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/jodar-reuters-directo-Rn12nA9eRzW0D9EUEjVwoRK-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
     },
     {
       "titulo": "Javier Medina, propietario de 11 viviendas en España: «Si Frente Amplio se lleva el ministerio de Vivienda, el lunes pongo a la venta todos mis pisos»",
       "link": "https://www.abc.es/play/television/noticias/javier-medina-propietario-viviendas-espana-frente-amplio-20261129173908-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/11/29/newspaint-1795967765748-1200x840-RDCInypNmjY6CwSj412FO5K-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/11/29/newspaint-1795967765748-1200x840-RDCInypNmjY6CwSj412FO5K-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Preguntan a Felipe González si ha votado finalmente al PSOE en las elecciones y esta es su respuesta: «Que se vayan con Bildu»",
+      "link": "https://www.abc.es/espana/preguntan-felipe-gonzalez-votado-finalmente-psoe-elecciones-20261129175035-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/newspaint-1795971188932-1200x840-R3fBbKCvD4hr5Tq0voJ4sZM-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Goleada autoritaria en Riazor del Barcelona, que es más líder (1-5)",
+      "link": "https://www.abc.es/deportes/futbol/deportivo-barcelona-directo-partido-resultado-goles-partido-20261129114334-di.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/liga-j14-deportivo-barcelona_20261123114345-RldI3OZmSmfByCFYwTqINpN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

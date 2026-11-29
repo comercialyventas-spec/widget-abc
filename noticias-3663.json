@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Shalom - El amor duradero según la tradición judía",
+      "link": "https://www.rtve.es/play/videos/shalom/amor-duradero-tradicion-judia/17335853/",
+      "imagen": "https://img.rtve.es/imagenes/shalom-amor-duradero-segun-tradicion-judia/1795941079355.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Shalom - Historia de la literatura hebrea y judía",
       "link": "https://www.rtve.es/play/videos/shalom/historia-literatura-hebrea-judia/17325290/",
       "imagen": "https://img.rtve.es/imagenes/shalom-historia-literatura-hebrea-judia/01795337789399.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Shalom - Teshuvá y segundas oportunidades",
       "link": "https://www.rtve.es/play/videos/shalom/teshuva-segundas-oportunidades/17282319/",
       "imagen": "https://img.rtve.es/imagenes/shalom-teshuva-segundas-oportunidades/1792917147953.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Shalom - La enfermería: una vocación de servicio",
-      "link": "https://www.rtve.es/play/videos/shalom/enfermeria-vocacion-servicio/17271682/",
-      "imagen": "https://img.rtve.es/imagenes/shalom-enfermeria-vocacion-servicio/01792310090081.jpg",
       "tipo": "imagen"
     }
   ]

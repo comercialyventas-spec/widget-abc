@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Extremadura - 29/11/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-29-11-26/17336052/",
+      "imagen": "https://img2.rtve.es/a/17336052/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Extremadura Mañana - 29/11/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-29-11-26/17335876/",
       "imagen": "https://img2.rtve.es/a/17335876/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de Extremadura 27/11/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-27-11-2026/17334181/",
       "imagen": "https://img2.rtve.es/a/17334181/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Extremadura 26/11/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-26-11-2026/17334166/",
-      "imagen": "https://img2.rtve.es/a/17334166/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

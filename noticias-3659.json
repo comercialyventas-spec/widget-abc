@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Día del Señor - Parroquia Nuestra Señora del Espino, Madrid",
+      "link": "https://www.rtve.es/play/videos/el-dia-del-senor/parroquia-nuestra-senora-espino-madrid/17335918/",
+      "imagen": "https://img.rtve.es/imagenes/dia-del-senor-parroquia-nuestra-senora-del-espino-madrid/1795948197063.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Día del Señor - Colegio Jesús Maestro, Madrid",
       "link": "https://www.rtve.es/play/videos/el-dia-del-senor/colegio-jesus-maestro-madrid/17325393/",
       "imagen": "https://img.rtve.es/imagenes/dia-del-senor-colegio-jesus-maestro-madrid/01795344904149.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Día del Señor - Parroquia de Nuestra Señora del Pilar, Madrid",
       "link": "https://www.rtve.es/play/videos/el-dia-del-senor/parroquia-nuestra-senora-del-pilar-madrid/17282421/",
       "imagen": "https://img.rtve.es/imagenes/dia-del-senor-parroquia-nuestra-senora-del-pilar-madrid/1792925663779.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Día del Señor - Catedral de María Inmaculada, Vitoria",
-      "link": "https://www.rtve.es/play/videos/el-dia-del-senor/catedral-maria-inmaculada-vitoria/17271751/",
-      "imagen": "https://img.rtve.es/imagenes/dia-del-senor-catedral-maria-inmaculada-vitoria/01792317072484.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Castilla- La Mancha - 29/11/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-castilla-mancha-29-11-26/17336073/",
+      "imagen": "https://img2.rtve.es/a/17336073/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Fin de semana de Castilla-La Mancha 28/11/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-fin-semana-castilla-mancha-28-11-26/17335425/",
       "imagen": "https://img2.rtve.es/a/17335425/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mediodía Castilla- La Mancha - 27/11/2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/mediodia-castilla-mancha-27-11-2026/17334026/",
       "imagen": "https://img2.rtve.es/a/17334026/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Toledo Mediodía - 27/11/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-toledo-mediodia-27-11-2026/17333999/",
-      "imagen": "https://img2.rtve.es/a/17333999/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

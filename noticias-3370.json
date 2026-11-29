@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Galicia 13:30 - 29/11/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/cronica-galicia-13-30-29-11-26/17336062/",
+      "imagen": "https://img2.rtve.es/a/17336062/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Galicia 13:30 - 28/11/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/cronica-galicia-13-30-28-11-26/17335842/",
       "imagen": "https://img2.rtve.es/a/17335842/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mediodía en Rne Galicia 13:40 - 27/11/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-galicia-13-40-27-11-26/17334029/",
       "imagen": "https://img2.rtve.es/a/17334029/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo OUrense 13.35 - 27.11.2026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-1335-27112026/17333985/",
-      "imagen": "https://img2.rtve.es/a/17333985/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
