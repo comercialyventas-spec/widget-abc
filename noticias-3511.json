@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Telecanarias - 29/11/2026",
+      "link": "https://www.rtve.es/play/videos/telecanarias/telecanarias-29-11-2026/17336081/",
+      "imagen": "https://img.rtve.es/imagenes/telecanarias-29112026/1795959088637.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Canarias en 2' - 28/11/2026",
       "link": "https://www.rtve.es/play/videos/telecanarias/canarias-2-28-11-2026/17335413/",
       "imagen": "https://img.rtve.es/imagenes/canarias-2-28112026/1795872237059.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Entrevistas Electorales 29N - PP Sergio Ramos",
       "link": "https://www.rtve.es/play/videos/telecanarias/entrevistas-electorales-29n-pp-sergio-ramos/17334861/",
       "imagen": "https://img.rtve.es/imagenes/entrevistas-electorales-29n-pp-sergio-ramos/01795801501638.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Entrevistas Electorales 29N - PSOE José Antonio Valbuena",
-      "link": "https://www.rtve.es/play/videos/telecanarias/entrevistas-electorales-29n-psoe-jose-antonio-valbuena/17334704/",
-      "imagen": "https://img.rtve.es/imagenes/entrevistas-electorales-29n-psoe-jose-antonio-valbuena/01795800576405.jpg",
       "tipo": "imagen"
     }
   ]
