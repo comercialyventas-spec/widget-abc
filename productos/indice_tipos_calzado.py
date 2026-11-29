@@ -93,9 +93,9 @@ RE_TIPOS = [(c, n, re.compile(r"\b(" + rx + r")\b")) for c, n, rx in TIPOS]
 RE_NO = re.compile(r"\b(" + NO_CALZADO + r")\b")
 RE_NO_SIEMPRE = re.compile(r"\b(" + NO_SIEMPRE + r")")
 # Publico al que va el producto (mujer / hombre / nino / unisex); se mira en titulo, product_type y etiquetas
-P_NINO = re.compile(r"\b(nino|ninos|nina|ninas|kids?|junior|infantil(es)?|bebe|bebes|baby|babies|toddlers?|boys?|girls?|bambin[oiae]|enfants?|garcons?|filles?|ninos y ninas|youth)\b")
-P_MUJER = re.compile(r"\b(mujer|mujeres|women'?s?|woman|womens|ladies|lady|donna|donne|femme|femmes|senora|senoras|feminin[oa]s?)\b")
-P_HOMBRE = re.compile(r"\b(hombre|hombres|men'?s?|man|mens|uomo|uomini|homme|hommes|caballero|caballeros|masculin[oa]s?|senor)\b")
+P_NINO = re.compile(r"\b(nino|ninos|nina|ninas|kids?|junior|infantil(es)?|bebe|bebes|baby|babies|toddlers?|boys?|girls?|bambin[oiae]|enfants?|garcons?|filles?|ninos y ninas|youth|kinder|jungen|madchen)\b")
+P_MUJER = re.compile(r"\b(mujer|mujeres|women'?s?|woman|womens|ladies|lady|donna|donne|femme|femmes|senora|senoras|feminin[oa]s?|damen)\b")
+P_HOMBRE = re.compile(r"\b(hombre|hombres|men'?s?|man|mens|uomo|uomini|homme|hommes|caballero|caballeros|masculin[oa]s?|senor|herren)\b")
 SIMBOLO = {"EUR": "€", "GBP": "£", "USD": "$", "AUD": "A$", "CAD": "C$", "BRL": "R$", "CHF": "CHF"}
 
 
@@ -133,11 +133,36 @@ def clasificar(p):
     return None
 
 
-def publico_de(p):
-    """mujer / hombre / nino / unisex segun el texto del producto, o None si no lo dice."""
+# Publico por tienda cuando el producto no lo dice (comprobado en la web de cada tienda el 29/11/2026):
+# Faretti "zapatos con alzas hombre", Oliver Sweeney "Men's Footwear", Heavenly Feet "Ladies Comfort Shoes",
+# Esska/Linzi/Emmy London/Calla/Alexandre Birman/Mimao calzado de mujer (tacones, bailarinas...),
+# Android Homme y Cristian Zerotre unisex, Conguitos y Pablosky infantil. El resto: unisex (sale en mujer y hombre).
+PUBLICO_TIENDA = {"Linzi": "mujer", "Emmy London": "mujer", "Calla Shoes": "mujer", "Alexandre Birman": "mujer",
+                  "Heavenly Feet": "mujer", "Esska Shoes": "mujer", "Mimao": "mujer",
+                  "Oliver Sweeney": "hombre", "Faretti": "hombre",
+                  "Android Homme": "unisex", "Cristian Zerotre": "unisex",
+                  "Conguitos": "nino", "Pablosky": "nino"}
+# Colecciones por publico (Merkal no lo pone en el producto, pero su web tiene colecciones mujer/hombre/nina/nino)
+COLECCIONES_PUBLICO = {"Merkal Calzados": (("nino", "/collections/nino"), ("nino", "/collections/nina"),
+                                           ("hombre", "/collections/hombre"), ("mujer", "/collections/mujer"))}
+RE_TAG_MUJER = re.compile(r"^(women|woman|damen|ladies|mujer|femme)")
+RE_TAG_HOMBRE = re.compile(r"^(mens|men|herren|hombre|homme)\b|^(mens|men)$")
+RE_TAG_NINO = re.compile(r"^(kids?|kinder|jungen|madchen|nino|nina|ninos|ninas|junior|boys?|girls?)")
+RE_PREFIJO_AB = re.compile(r"^([wmu]) ")
+
+
+def publico_de(p, tienda="", mapa=None):
+    """mujer / hombre / nino / unisex. Orden: colecciones de la tienda, texto del producto (titulo, tipo, etiquetas),
+    prefijo W/M/U (Allbirds) y, si nada lo dice, el publico de la tienda; si tampoco, unisex."""
+    if mapa:
+        pub = mapa.get(p.get("handle"))
+        if pub:
+            return pub
     tags = p.get("tags")
-    tags = " ".join(tags) if isinstance(tags, list) else (tags or "")
-    for texto in (plano(p.get("title") or ""), plano(p.get("product_type") or ""), plano(tags)):
+    lista = tags if isinstance(tags, list) else [t.strip() for t in str(tags or "").split(",")]
+    lista = [plano(t).strip() for t in lista if t]
+    textos = (plano(p.get("title") or ""), plano(p.get("product_type") or ""), plano(" ".join(lista)))
+    for texto in textos:
         if not texto.strip():
             continue
         if P_NINO.search(texto):
@@ -149,7 +174,39 @@ def publico_de(p):
             return "mujer"
         if h:
             return "hombre"
-    return None
+    if any(RE_TAG_NINO.match(t) for t in lista):
+        return "nino"
+    m = any(RE_TAG_MUJER.match(t) for t in lista)
+    h = any(RE_TAG_HOMBRE.match(t) for t in lista)
+    if m and h:
+        return "unisex"
+    if m:
+        return "mujer"
+    if h:
+        return "hombre"
+    ab = RE_PREFIJO_AB.match(textos[0])
+    if ab and tienda == "Allbirds":
+        return {"w": "mujer", "m": "hombre", "u": "unisex"}[ab.group(1)]
+    return PUBLICO_TIENDA.get(tienda, "unisex")
+
+
+def mapa_colecciones(nombre, base):
+    """handle -> publico segun las colecciones de la tienda (solo si esta tienda las tiene configuradas)."""
+    cfg = COLECCIONES_PUBLICO.get(nombre)
+    if not cfg:
+        return None
+    mapa = {}
+    for pub, ruta in cfg:
+        for pag in range(1, 41):
+            d = pedir("%s%s/products.json?limit=250&page=%d" % (base, ruta, pag), intentos=2)
+            lote = d.get("products", []) if isinstance(d, dict) else []
+            if not lote:
+                break
+            for q in lote:
+                mapa.setdefault(q.get("handle"), pub)
+            time.sleep(0.5)
+    print("  colecciones de publico: %d productos" % len(mapa))
+    return mapa
 
 
 def pedir(url, intentos=3, json_=True):
@@ -331,12 +388,13 @@ def main():
             fallidas.append(nombre)
             continue
         moneda = moneda_de(base)
+        mapa = mapa_colecciones(nombre, base)
         cuenta, cuenta_pub = {}, {}
         for p in productos:
             tipo = clasificar(p)
             if not tipo:
                 continue
-            pub = publico_de(p)
+            pub = publico_de(p, nombre, mapa)
             it = a_item(p, nombre, base, moneda, tipo, pub)
             if not it:
                 continue
@@ -385,6 +443,21 @@ def main():
         indice["tipos"].append({"tipo": clave, "nombre": nombre_tipo, "clave": CLAVE_BASE + clave, "slug": slug,
                                 "productos": len(items), "paginas": n, "tiendas": tiendas})
         print("%s: %d productos, %d paginas, slug %s" % (clave, len(items), n, slug))
+        # Catalogos por publico: <tipo>-mujer, <tipo>-hombre, <tipo>-nino (los unisex salen en mujer y en hombre)
+        for pub in ("mujer", "hombre", "nino"):
+            sub = {t: [i for i in v if i.get("publico") == pub or (i.get("publico") == "unisex" and pub != "nino")]
+                   for t, v in por_tienda.items()}
+            sub = {t: v for t, v in sub.items() if v}
+            sub_items = mezclar(sub)
+            if not sub_items:
+                continue
+            sub_tiendas = sorted(({"nombre": t, "n": len(v)} for t, v in sub.items()),
+                                 key=lambda x: x["nombre"].lower())
+            clave_p = "%s-%s" % (clave, pub)
+            slug_p, n_p = escribir(clave_p, sub_items, sub_tiendas)
+            indice["tipos"].append({"tipo": clave_p, "nombre": "%s (%s)" % (nombre_tipo, pub), "clave": CLAVE_BASE + clave_p,
+                                    "slug": slug_p, "productos": len(sub_items), "paginas": n_p, "tiendas": sub_tiendas})
+            print("  %s: %d productos, %d paginas" % (clave_p, len(sub_items), n_p))
     with open(INDICE, "w", encoding="utf-8") as f:
         json.dump(indice, f, ensure_ascii=False, indent=1)
     return 0
