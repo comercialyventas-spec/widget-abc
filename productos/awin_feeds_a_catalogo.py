@@ -29,6 +29,9 @@ csv.field_size_limit(10**8)
 CARPETA = "productos"
 LISTA = os.path.join(CARPETA, "awin_feeds.txt")
 POR_PAGINA = 24
+PUBLISHER = "347757"
+IDIOMAS = {"es": "spanish", "en": "english", "de": "german", "fr": "french", "pt": "portuguese",
+           "it": "italian", "nl": "dutch", "pl": "polish", "sv": "swedish"}
 COLUMNAS = ("aw_deep_link,product_name,merchant_deep_link,merchant_image_url,aw_image_url,"
             "large_image,search_price,store_price,rrp_price,product_price_old,currency,"
             "merchant_category,in_stock,data_feed_id")
@@ -74,8 +77,12 @@ def feeds_del_anunciante(lista_feeds, mid, idioma):
     for f in lista_feeds:
         if str(f.get("Advertiser ID", "")).strip() != mid:
             continue
-        if idioma and str(f.get("Language", "")).strip().lower()[:2] != idioma.lower()[:2]:
-            continue
+        if idioma:
+            url = str(f.get("URL", ""))
+            nombre = str(f.get("Language", "")).strip().lower()
+            if ("/language/%s/" % idioma.lower()) not in url and nombre[:2] != idioma.lower()[:2] \
+                    and nombre != IDIOMAS.get(idioma.lower(), ""):
+                continue
         elegidos.append(f)
     return elegidos
 
@@ -101,7 +108,8 @@ def productos_de_feed(texto):
         if not url.startswith("http") or not titulo:
             continue
         stock = (f.get("in_stock") or "").strip()
-        if stock == "0":
+        estado = (f.get("stock_status") or "").strip().lower()
+        if stock == "0" or "out" in estado or "agotado" in estado:
             continue
         imagen = (f.get("merchant_image_url") or f.get("large_image") or f.get("aw_image_url") or "").strip()
         precio = num(f.get("search_price") or f.get("store_price"))
@@ -156,7 +164,10 @@ def main():
         aviso("No hay anunciantes en " + LISTA)
         return 0
 
-    lista_txt = descargar("https://productdata.awin.com/datafeed/list/apikey/" + clave)
+    try:
+        lista_txt = descargar("https://ui.awin.com/productdata-darwin-download/publisher/%s/%s/1/feedList" % (PUBLISHER, clave))
+    except Exception:
+        lista_txt = descargar("https://productdata.awin.com/datafeed/list/apikey/" + clave)
     lista_feeds = list(csv.DictReader(io.StringIO(lista_txt)))
     aviso("Feeds disponibles en la cuenta: %d" % len(lista_feeds))
 
@@ -170,9 +181,11 @@ def main():
         productos, vistos = [], set()
         for f in feeds:
             fid = str(f.get("Feed ID", "")).strip()
-            idioma = str(f.get("Language", "") or "any").strip() or "any"
-            url = ("https://productdata.awin.com/datafeed/download/apikey/%s/language/%s/fid/%s/columns/%s"
-                   "/format/csv/delimiter/%%2C/compression/gzip/adultcontent/1/" % (clave, idioma, fid, COLUMNAS))
+            # Se usa la URL que da la propia lista de Awin (lleva idioma y columnas correctos)
+            url = str(f.get("URL", "")).strip()
+            if not url.startswith("http"):
+                url = ("https://productdata.awin.com/datafeed/download/apikey/%s/fid/%s/format/csv/delimiter/%%2C"
+                       "/compression/gzip/columns/%s/" % (clave, fid, COLUMNAS))
             try:
                 texto = descargar(url)
             except Exception as e:
