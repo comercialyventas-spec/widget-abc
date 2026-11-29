@@ -7,7 +7,9 @@ tiendas mezcladas, en el mismo formato que leen los motores de productos:
     productos/producto-<16 primeros del md5 de la CLAVE>-p<N>.json
 La CLAVE de cada tipo es una direccion propia (no es una pagina real):
     https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=<tipo>
-Ademas escribe productos/indice-tipos-calzado.json con el resumen (tipos, tiendas, recuentos).
+Ademas escribe productos/indice-tipos-calzado.json con el resumen (tipos, tiendas, recuentos) y las
+fichas de producto en productos/ficha-calzado-<2 primeros caracteres del id>.json (fotos y descripcion
+breve), que usa el motor v3 para la ficha de cada producto y para "Mi lista ALIAZON".
 
 Cada producto lleva, ademas de titulo/url/imagen/precio, los campos "tienda", "tipo" e "id"
 (los usa motor-productos-v3.js; v1 y v2 los ignoran).
@@ -19,7 +21,7 @@ cordones, cuidado del calzado, ropa...) no entra en ningun tipo.
 Seguridad: si una tienda falla en esta pasada se reutilizan sus productos de la pasada anterior;
 si el total sale muy bajo no se toca nada. No modifica ningun otro archivo del repositorio.
 Vuelta atras: borrar este archivo, .github/workflows/indice-tipos-calzado.yml y los archivos
-que escribe (indice-tipos-calzado.json y los producto-<slug> que lista).
+que escribe (indice-tipos-calzado.json, ficha-calzado-*.json y los producto-<slug> que lista).
 """
 import glob, hashlib, json, os, re, sys, time, unicodedata, urllib.request
 
@@ -200,7 +202,51 @@ def a_item(p, nombre, base, moneda, tipo):
             item["precio_antes"] = formato(antes, moneda)
     except (TypeError, ValueError):
         pass
+    # Datos extra solo para la ficha de producto (no van en los catalogos)
+    imgs = []
+    for im in p["images"][:4]:
+        src = im.get("src", "")
+        if src:
+            imgs.append(src + ("&" if "?" in src else "?") + "width=800")
+    desc = re.sub(r"<[^>]+>", " ", p.get("body_html") or "")
+    desc = re.sub(r"&nbsp;|&#160;", " ", desc)
+    desc = re.sub(r"\s+", " ", desc).strip()
+    if len(desc) > 400:
+        desc = desc[:400].rsplit(" ", 1)[0] + "…"
+    item["_extra"] = {"imagenes": imgs, "desc": desc}
     return item
+
+
+FICHAS_PREFIJO = "ficha-calzado-"
+
+
+def leer_fichas_anteriores():
+    out = {}
+    for f in glob.glob(os.path.join(CARPETA, FICHAS_PREFIJO + "*.json")):
+        try:
+            with open(f, encoding="utf-8") as fh:
+                out.update(json.load(fh))
+        except Exception:  # noqa: BLE001
+            pass
+    return out
+
+
+def escribir_fichas(fichas):
+    """Fichas de producto repartidas en archivos pequenos por los 2 primeros caracteres del id
+    (ficha-calzado-<xx>.json = {id: producto}); las usa el motor v3 para la ficha y Mi lista."""
+    trozos = {}
+    for pid, f in fichas.items():
+        trozos.setdefault(pid[:2], {})[pid] = f
+    nuevos = set()
+    for pre, contenido in trozos.items():
+        nombre = "%s%s.json" % (FICHAS_PREFIJO, pre)
+        nuevos.add(nombre)
+        with open(os.path.join(CARPETA, nombre), "w", encoding="utf-8") as fh:
+            json.dump(contenido, fh, ensure_ascii=False, separators=(",", ":"))
+    for viejo in glob.glob(os.path.join(CARPETA, FICHAS_PREFIJO + "*.json")):
+        if os.path.basename(viejo) not in nuevos:
+            os.remove(viejo)
+    return len(trozos)
 
 
 def slug_de(clave):
@@ -283,8 +329,24 @@ def main():
     if total < MIN_TOTAL:
         print("Demasiado pocos: no se escribe nada.")
         return 0
+    # Fichas: cada producto clasificado con sus datos extra; las tiendas que fallen, de la pasada anterior
+    fichas = {}
+    for g in grupos.values():
+        for lista in g.values():
+            for it in lista:
+                extra = it.pop("_extra", None)
+                if extra is not None:
+                    f = dict(it)
+                    f.update(extra)
+                    fichas[it["id"]] = f
+    if fallidas:
+        for pid, f in leer_fichas_anteriores().items():
+            if f.get("tienda") in fallidas and pid not in fichas:
+                fichas[pid] = f
+    n_trozos = escribir_fichas(fichas)
+    print("Fichas: %d productos en %d archivos" % (len(fichas), n_trozos))
     indice = {"generado": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "blog": "calzadoaliazon",
-              "clave_base": CLAVE_BASE, "fallidas": fallidas, "tiendas": resumen_tiendas, "tipos": []}
+              "clave_base": CLAVE_BASE, "fichas": FICHAS_PREFIJO + "<2 primeros del id>.json", "fallidas": fallidas, "tiendas": resumen_tiendas, "tipos": []}
     for clave, nombre_tipo, _ in TIPOS:
         por_tienda = grupos[clave]
         items = mezclar(por_tienda)
