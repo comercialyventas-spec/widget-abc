@@ -1,0 +1,38 @@
+name: Crear borradores desde lote con HTML
+
+# Solo se lanza a mano. Crea BORRADORES (nunca publica) con el HTML que trae el lote.
+# Modo "simular" no cambia nada. Si Blogger corta por cupo, se para; al relanzarlo
+# se salta los que ya existen (mismo título) y sigue donde lo dejó.
+on:
+  workflow_dispatch:
+    inputs:
+      lote:
+        description: 'Archivo del lote'
+        default: 'migracion/lote_casadellibro_libros.json'
+        required: true
+      modo:
+        description: 'simular (no cambia nada) / aplicar'
+        type: choice
+        options: [simular, aplicar]
+        default: simular
+
+permissions:
+  contents: read
+
+jobs:
+  crear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Crear borradores
+        env:
+          CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: node migracion/crear_borradores_html.js "${{ inputs.lote }}" "${{ inputs.modo }}"
