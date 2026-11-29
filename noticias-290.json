@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "La protección de los tiburones se queda a medio camino en el Atlántico",
+      "link": "https://www.abc.es/natural/proteccion-tiburones-queda-medio-camino-atlantico-20261126232305-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/26/unnamed%20(26)-RvhMK2Y5mdckWr6av3iPF4O-1200x600@diario_abc.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un santuario de cetáceos y tiburones, bajo la amenaza del vertido frente a Ibiza",
+      "link": "https://www.abc.es/natural/santuario-cetaceos-tiburones-bajo-amenaza-vertido-frente-20261126212548-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/26/unnamed%20(25)-RSJG3vWZNkptykq884wKmcK-1200x840@diario_abc.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Europa pone en riesgo las garantías ambientales en nombre de la simplificación",
+      "link": "https://www.abc.es/natural/europa-pone-riesgo-garantias-ambientales-nombre-simplificacion-20261126201801-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/26/unnamed%20-%202026-11-26T201716.493-Rib1gI09VaY4t8bJb50nJCJ-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El secreto amoroso de los estorninos",
+      "link": "https://www.abc.es/natural/secreto-amoroso-estorninos-20261126194142-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/26/Estorninos%20brillantes%20sobre%20una%20rama%20vetusta-RNca3vAKeJlNMQ1K1mqNWKM-1200x840@diario_abc.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El precio de alzar la voz por la Tierra",
       "link": "https://www.abc.es/natural/precio-alzar-voz-tierra-20261122010320-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/22/Francisco%20Javier%20Vera%20Manzanares-Rq8zlIZiljaN1HNUtg9A3BM-1200x840@diario_abc.jpg",
@@ -10,30 +34,6 @@
       "titulo": "Los secretos de una mirada adaptada al océano",
       "link": "https://www.abc.es/natural/secretos-mirada-adaptada-oceano-20261115151341-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/15/retina%20ballena-RtjqwywFskSn3CXkpoDb37J-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La química oculta de la lluvia",
-      "link": "https://www.abc.es/natural/quimica-oculta-lluvia-20261115141728-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/15/Bosque%20lluvioso%20entre%20hojas%20brillantes-Rl3Q5NFybek5v1K1WCWFYEJ-1200x840@diario_abc.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El calor pone a prueba al gigante de los lagartos ibéricos",
-      "link": "https://www.abc.es/natural/calor-pone-prueba-gigante-lagartos-ibericos-20261111211648-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/11/LAGARTO-RsK72H0WiPA0sVHruY0FkaO-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sin naturaleza no hay solución climática: la advertencia que llega a la COP31",
-      "link": "https://www.abc.es/natural/naturaleza-solucion-climatica-advertencia-llega-cop31-20261109233147-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/09/unnamed%20-%202026-11-09T232736.682-RWssIT7qGexBECuEdhrIAzL-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La memoria viva de Doñana",
-      "link": "https://www.abc.es/natural/memoria-viva-donana-20261109231750-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/natural/2026/11/09/18_EL%20CIENT%c3%8dFICO-R0IxTEJzow4CmDWE6lOiyiL-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

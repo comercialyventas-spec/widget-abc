@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Todes a votar",
+      "link": "https://www.eldiario.es/opinion/todes-votar_131_13701785.html",
+      "imagen": "https://static.eldiario.es/clip/8e61f06d-1dd4-436b-86f6-2845733eb7d2_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Pucherazo",
+      "link": "https://www.eldiario.es/opinion/pucherazo_131_13697481.html",
+      "imagen": "https://static.eldiario.es/clip/2f85de3c-bb65-462f-84da-4b1cb9a4d0cb_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Limpieza",
       "link": "https://www.eldiario.es/opinion/limpieza_131_13690698.html",
       "imagen": "https://static.eldiario.es/clip/52f712f6-f786-4701-a6ee-224242a4178c_16-9-discover-aspect-ratio_default_0.jpg",
@@ -22,18 +34,6 @@
       "titulo": "El cara a cara",
       "link": "https://www.eldiario.es/opinion/cara-cara_131_13682049.html",
       "imagen": "https://static.eldiario.es/clip/eb70e9a3-e3f1-4a9d-9080-36640abc29ef_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dos velas",
-      "link": "https://www.eldiario.es/opinion/velas_131_13678775.html",
-      "imagen": "https://static.eldiario.es/clip/8e8baa2e-dcdd-4590-844f-99e0d6ed47a3_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hasta aquí",
-      "link": "https://www.eldiario.es/opinion/hasta-aqui_131_13675423.html",
-      "imagen": "https://static.eldiario.es/clip/8f8d7327-0a35-4ccf-b864-d6ad1c1b1aca_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

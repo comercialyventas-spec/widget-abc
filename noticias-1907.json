@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La burbuja de la vejez",
+      "link": "https://www.eldiario.es/opinion/zona-critica/burbuja-vejez_129_13693862.html",
+      "imagen": "https://static.eldiario.es/clip/4c791708-1afe-4006-a692-c4779d804c26_16-9-discover-aspect-ratio_default_0_x799y317.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Pérgamo, Pigmalión y el viejo cuento de los malos hijos",
       "link": "https://www.eldiario.es/opinion/zona-critica/pergamo-pigmalion-viejo-cuento-malos-hijos_129_13675173.html",
       "imagen": "https://static.eldiario.es/clip/327a5441-b829-450a-9aa6-d84c62cd640f_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El potaje de la izquierda y las listas comunes",
       "link": "https://www.eldiario.es/opinion/zona-critica/potaje-izquierda-listas-comunes_129_13604602.html",
       "imagen": "https://static.eldiario.es/clip/e397018b-a36b-47de-ba1f-3d684faa7c11_16-9-discover-aspect-ratio_default_0_x1065y383.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Finanzas para propietarios",
-      "link": "https://www.eldiario.es/opinion/zona-critica/finanzas-propietarios_129_13586308.html",
-      "imagen": "https://static.eldiario.es/clip/18437894-8c2c-46a3-a2f4-95079652d9d9_16-9-discover-aspect-ratio_default_0_x690y164.jpg",
       "tipo": "imagen"
     }
   ]

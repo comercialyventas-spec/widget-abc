@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tres debates en uno",
+      "link": "https://www.eldiario.es/opinion/zona-critica/tres-debates_129_13697674.html",
+      "imagen": "https://static.eldiario.es/clip/04730fb0-676b-4247-ab2e-f5f49ce0bc36_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La gente es muy rara",
       "link": "https://www.eldiario.es/opinion/zona-critica/gente-rara_129_13684003.html",
       "imagen": "https://static.eldiario.es/clip/0ba17933-5cf2-4cf4-b993-1d67980768d7_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Impecable decisión de Óscar Puente",
       "link": "https://www.eldiario.es/opinion/zona-critica/impecable-decision-oscar-puente_129_13635813.html",
       "imagen": "https://static.eldiario.es/clip/12f7e9b5-724a-435c-bac5-748af55836de_16-9-discover-aspect-ratio_default_0_x957y512.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Es su trabajo, presidente",
-      "link": "https://www.eldiario.es/opinion/zona-critica/trabajo-presidente_129_13630706.html",
-      "imagen": "https://static.eldiario.es/clip/d88bd5d9-08e2-4eef-97e3-8d2b8d1298ba_16-9-discover-aspect-ratio_default_0_x771y415.jpg",
       "tipo": "imagen"
     }
   ]

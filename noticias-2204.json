@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El videojuego GTA VI, demasiado políticamente correcto para unos y demasiado peligroso para otros",
+      "link": "https://www.elperiodico.com/es/videos/videojuegos/gta-vi-politicamente-correcto-peligroso/136877699.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/46b1d4ca-e66e-4a2a-a101-373fe420bbb0_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Microsoft sigue sin solucionar su caída global: Teams, Outlook y Copilot aún no funcionan",
       "link": "https://www.elperiodico.com/es/videos/tecnologia/microsoft-sigue-sin-solucionar-caida-global-teams-outlook-copilot-video/136398946.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/eedd0c73-d12c-4c14-b8ea-20058ea995d4_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "John Ternus, nuevo CEO de Apple en sustitución de Tim Cook",
       "link": "https://www.elperiodico.com/es/videos/tecnologia/john-ternus-nuevo-ceo-apple/129341364.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/f2a0e651-eda3-4569-b47a-e5db89900875_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Un robot bailando ballet? Así avanza China en inteligencia artificial",
-      "link": "https://www.elperiodico.com/es/videos/tecnologia/robot-bailando-ballet-avanza-china-inteligencia-artificial/128376510.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/38f328c6-cc8c-4f12-b2c4-a378eb16e445_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
