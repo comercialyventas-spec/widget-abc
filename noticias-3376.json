@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "BESAIDE 27/11/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-27-11-2026/17336012/",
+      "imagen": "https://img2.rtve.es/a/17336012/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "MEDIODIA EUSKADI 27/11/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-27-11-2026/17336010/",
+      "imagen": "https://img2.rtve.es/a/17336010/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "BESAIDE 26/11/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-26-11-2026/17333318/",
       "imagen": "https://img2.rtve.es/a/17333318/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "MEDIODIA EUSKADI 25/11/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-25-11-2026/17333306/",
       "imagen": "https://img2.rtve.es/a/17333306/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Bizkaia 8:45 - 27/11/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-27-11-2026/17333584/",
-      "imagen": "https://img2.rtve.es/a/17333584/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Gipuzkoa 8:45 - 27/11/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-gipuzkoa-8-45-27-11-2026/17333574/",
-      "imagen": "https://img2.rtve.es/a/17333574/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

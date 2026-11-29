@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Elecciones generales",
+      "link": "https://www.elconfidencialdigital.com/seguridad/elecciones-generales/202611291059001506785.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/29/2026112910192662467.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Afganos",
       "link": "https://www.elconfidencialdigital.com/seguridad/afganos/202611252033271505809.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/25/2026112520294975251.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Radicalización",
       "link": "https://www.elconfidencialdigital.com/seguridad/radicalizacion/202611161426141502699.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/16/2026111614235638977.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Policía Nacional y la Policía Municipal cortan la calle de Preciados, en Madrid",
-      "link": "https://www.elconfidencialdigital.com/seguridad/policia-nacional-policia-municipal-cortan-calle-preciados-madrid/202611141505291502399.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/14/2026111415040076202.jpg",
       "tipo": "imagen"
     }
   ]

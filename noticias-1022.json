@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "De romper calentadores en los boxes a tocar el cielo: Manu González, campeón del mundo de Moto2",
-      "link": "https://www.abc.es/deportes/motos/romper-calentadores-boxes-tocar-cielo-manu-gonzalez-20261122125906-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/22/manu-R4v75C58JGDALTqfAemDeNL-1200x840@diario_abc.jpg"
-    },
-    {
       "titulo": "Los candidatos ejercen su derecho al voto en una jornada sin sobresaltos",
       "link": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/ABC-DIRECTO-1200x840-kZ6F-U40576169595vS-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/ABC-DIRECTO-1200x840-kZ6F-U40576169595vS-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Colau pide que las mujeres no estén calladas y llama a los catalanes a parar los pies al fascismo",
       "link": "https://www.abc.es/espana/cataluna/colau-pide-mujeres-calladas-llama-catalanes-parar-20261129113901-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/PHOTO-2026-11-29-11-37-11-RNgvMylmVSDt4JEUH2hq6jI-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/PHOTO-2026-11-29-11-37-11-RNgvMylmVSDt4JEUH2hq6jI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "De romper calentadores en los boxes a tocar el cielo: Manu González, campeón del mundo de Moto2",
+      "link": "https://www.abc.es/deportes/motos/romper-calentadores-boxes-tocar-cielo-manu-gonzalez-20261122125906-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/22/manu-R4v75C58JGDALTqfAemDeNL-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Las diez tendencias a tener en cuenta en 2027, según Tom Standage",
       "link": "https://www.abc.es/internacional/diez-tendencias-tener-cuenta-2027-segun-tom-20261129122702-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/29/economist_1200x840-kdLB-U40557800680gyE-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/29/economist_1200x840-kdLB-U40557800680gyE-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Abascal pide una participación «masiva» en las elecciones: «Para no arrepentirse mañana»",
       "link": "https://www.abc.es/espana/abascal-20261129112520-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/WhatsApp%20Image%202026-11-29%20at%2011.41.39-RDyNR2aA2AaHEjZjv57sPeI-1200x840@diario_abc.jpeg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/WhatsApp%20Image%202026-11-29%20at%2011.41.39-RDyNR2aA2AaHEjZjv57sPeI-1200x840@diario_abc.jpeg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Vivas vota en Ceuta: «Estamos en una encrucijada y los ciudadanos deciden nuestro camino»",
       "link": "https://www.abc.es/espana/juan-jesus-vivas-vota-ceuta-encrucijada-ciudadanos-20261129111346-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/vivas-vota-ceuta-RZFxGNAvRnXxsOmv68EEXzL-1200x840@diario_abc.jpeg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/vivas-vota-ceuta-RZFxGNAvRnXxsOmv68EEXzL-1200x840@diario_abc.jpeg",
+      "tipo": "imagen"
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Elecciones generales",
+      "link": "https://www.elconfidencialdigital.com/politica/elecciones-generales/202611291020251506780.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/29/2026112910192512026.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Pedro Sánchez",
       "link": "https://www.elconfidencialdigital.com/politica/pedro-sanchez/202611200003001504233.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/20/2026112000014882519.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Pasquines contra el PNV",
       "link": "https://www.elconfidencialdigital.com/politica/pasquines-pnv/202611070243071500276.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/07/2026110702412260232.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La candidata a la presidencia por el Frente Amplio, Ada Colau, en un acto en Móstoles, Madrid",
-      "link": "https://www.elconfidencialdigital.com/politica/candidata-presidencia-frente-amplio-ada-colau-acto-mostoles-madrid/202611051819211499823.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/05/2026110518174623958.jpg",
       "tipo": "imagen"
     }
   ]
