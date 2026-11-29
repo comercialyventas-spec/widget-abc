@@ -1,9 +1,14 @@
 name: Crear borradores desde lote con HTML
 
-# Solo se lanza a mano. Crea BORRADORES (nunca publica) con el HTML que trae el lote.
-# Modo "simular" no cambia nada. Si Blogger corta por cupo, se para; al relanzarlo
-# se salta los que ya existen (mismo título) y sigue donde lo dejó.
+# Crea BORRADORES (nunca publica) con el HTML que trae el lote.
+# - A mano: se elige el lote y el modo ("simular" no cambia nada).
+# - Automático: cada día a las 08:30 UTC (09:30 en España en invierno) en modo "aplicar"
+#   con los lotes de LOTES_AUTOMATICOS, uno detrás de otro. Si Blogger corta por cupo, se para;
+#   al día siguiente se salta los que ya existen (mismo título) y sigue donde lo dejó.
+#   Cuando estén todos creados, se quita el bloque "schedule".
 on:
+  schedule:
+    - cron: '30 8 * * *'
   workflow_dispatch:
     inputs:
       lote:
@@ -18,6 +23,13 @@ on:
 
 permissions:
   contents: read
+
+concurrency:
+  group: crear-borradores-html
+  cancel-in-progress: false
+
+env:
+  LOTES_AUTOMATICOS: 'migracion/lote_douglas.json migracion/lote_casadellibro_libros.json'
 
 jobs:
   crear:
@@ -35,4 +47,15 @@ jobs:
           CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
           CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
           REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
-        run: node migracion/crear_borradores_html.js "${{ inputs.lote }}" "${{ inputs.modo }}"
+          EVENTO: ${{ github.event_name }}
+          LOTE: ${{ inputs.lote }}
+          MODO: ${{ inputs.modo }}
+        run: |
+          if [ "$EVENTO" = "schedule" ]; then
+            for l in $LOTES_AUTOMATICOS; do
+              echo "=============== LOTE $l (aplicar, automático) ==============="
+              node migracion/crear_borradores_html.js "$l" aplicar
+            done
+          else
+            node migracion/crear_borradores_html.js "$LOTE" "$MODO"
+          fi
