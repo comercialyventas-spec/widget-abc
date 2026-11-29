@@ -12,7 +12,7 @@ Ademas escribe productos/indice-tipos-calzado.json con el resumen (tipos, tienda
 Cada producto lleva, ademas de titulo/url/imagen/precio, los campos "tienda", "tipo" e "id"
 (los usa motor-productos-v3.js; v1 y v2 los ignoran).
 
-Clasificacion: product_type + titulo de Shopify y, si no basta, sus etiquetas, con palabras en
+Clasificacion: titulo y, si no basta, product_type de Shopify y sus etiquetas, con palabras en
 espanol, ingles, italiano, frances y portugues. Lo que no es calzado (bolsos, calcetines,
 cordones, cuidado del calzado, ropa...) no entra en ningun tipo.
 
@@ -100,9 +100,11 @@ def plano(s):
 
 
 def clasificar(p):
-    principal = plano((p.get("product_type") or "") + " " + (p.get("title") or ""))
+    # Primero el titulo (lo mas concreto), luego el product_type de Shopify y por ultimo las etiquetas
+    titulo = plano(p.get("title") or "")
+    tipo_shopify = plano(p.get("product_type") or "")
     etiquetas = plano(" ".join(p.get("tags") or []) if isinstance(p.get("tags"), list) else p.get("tags") or "")
-    for texto in (principal, etiquetas):
+    for texto in (titulo, tipo_shopify, etiquetas):
         if not texto.strip():
             continue
         if RE_NO_SIEMPRE.search(texto):
@@ -114,6 +116,8 @@ def clasificar(p):
                 tipo, pos_tipo = clave, m.start()
                 break
         if not tipo:
+            if RE_NO.search(texto):
+                return None  # dice expresamente que es otra cosa (bolso, cinturon...)
             continue
         no = RE_NO.search(texto)
         # "Bolso de mujer con...", "Cinturon para..." -> fuera; "Mocasines de cordones" -> mocasines
