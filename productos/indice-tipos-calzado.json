@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T08:38:04Z",
+ "generado": "2026-11-29T08:43:07Z",
  "blog": "calzadoaliazon",
  "clave_base": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=",
  "fichas": "ficha-calzado-<2 primeros del id>.json",
@@ -238,9 +238,9 @@
    "moneda": "EUR",
    "leidos": 10000,
    "por_tipo": {
-    "zapatos": 554,
+    "zapatos": 553,
     "zapatillas": 966,
-    "botas": 174,
+    "botas": 173,
     "botines": 738,
     "zapatillas-de-casa": 17,
     "sandalias": 93,
@@ -404,7 +404,7 @@
    "nombre": "Botas",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=botas",
    "slug": "9877acbb15e30dfb",
-   "productos": 1084,
+   "productos": 1083,
    "paginas": 46,
    "tiendas": [
     {
@@ -469,7 +469,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 174
+     "n": 173
     }
    ]
   },
@@ -904,7 +904,7 @@
    "nombre": "Zapatos",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatos",
    "slug": "2f07d7cf909a4c51",
-   "productos": 1754,
+   "productos": 1753,
    "paginas": 74,
    "tiendas": [
     {
@@ -973,7 +973,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 554
+     "n": 553
     }
    ]
   }
