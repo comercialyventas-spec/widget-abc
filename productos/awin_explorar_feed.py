@@ -4,7 +4,7 @@ csv.field_size_limit(10**8)
 K = os.environ["AWIN_API_KEY"].strip()
 MID = os.environ["MID"].strip()
 print("::add-mask::" + K)
-COL = "aw_product_id,product_name,in_stock,merchant_category,category_name,merchant_product_category_path,merchant_product_second_category,product_type,brand_name,isbn,ean,language"
+COL = "aw_product_id,product_name,in_stock,merchant_category,brand_name,ean"
 def get(u):
     for i in range(3):
         try:
@@ -22,12 +22,11 @@ for f in csv.DictReader(io.StringIO(L)):
         continue
     u = re.sub("/columns/[^/]*/", "/columns/" + COL.replace(",", "%2C") + "/", f["URL"])
     rows = list(csv.DictReader(io.StringIO(get(u))))
-    print("== feed %s %s: %d filas, agotados %d, con isbn/ean %d" % (f["Feed ID"], f["Feed Name"], len(rows), sum(1 for r in rows if r.get("in_stock") == "0"), sum(1 for r in rows if r.get("isbn") or r.get("ean"))))
-    if rows:
-        print("columnas: " + ",".join(rows[0].keys()))
-        print("muestra: " + str({k: v[:60] for k, v in rows[0].items()}))
-    for c in COL.split(",")[3:9]:
-        cnt = Counter((r.get(c) or "").strip() for r in rows)
-        print("-- %s: %d distintos" % (c, len(cnt)))
-        for n, v in cnt.most_common(45):
-            print("   %7d  %s" % (v, n[:90]))
+    print("== feed %s %s: %d filas" % (f["Feed ID"], f["Feed Name"], len(rows)))
+    for nivel in (1, 2, 3):
+        cnt = Counter(">".join((r.get("merchant_category") or "").split(">")[:nivel]) for r in rows)
+        print("-- nivel %d: %d distintos" % (nivel, len(cnt)))
+        for n, v in cnt.most_common(70 if nivel < 3 else 40):
+            print("   %7d  %s" % (v, n[:80]))
+    print("-- productos con 2 o mas categorias: no aplica (una por fila)")
+    print("-- ean repetidos: %d" % (len(rows) - len(set(r.get("ean") for r in rows))))
