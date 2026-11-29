@@ -1,7 +1,8 @@
 {
- "generado": "2026-11-29T07:39:00Z",
+ "generado": "2026-11-29T08:38:04Z",
  "blog": "calzadoaliazon",
  "clave_base": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=",
+ "fichas": "ficha-calzado-<2 primeros del id>.json",
  "fallidas": [],
  "tiendas": {
   "Kaples Shoes": {
@@ -23,11 +24,11 @@
   "Conguitos": {
    "base": "https://conguitos.shop",
    "moneda": "EUR",
-   "leidos": 619,
+   "leidos": 618,
    "por_tipo": {
-    "zapatillas": 175,
     "botas": 117,
     "bailarinas": 57,
+    "zapatillas": 174,
     "zuecos-y-mules": 8,
     "sandalias": 129,
     "botines": 18,
@@ -134,7 +135,7 @@
    "leidos": 2883,
    "por_tipo": {
     "zapatillas-de-casa": 36,
-    "tacones": 425,
+    "tacones": 424,
     "botines": 294,
     "sandalias": 656,
     "bailarinas": 264,
@@ -243,7 +244,7 @@
     "botines": 738,
     "zapatillas-de-casa": 17,
     "sandalias": 93,
-    "tacones": 140,
+    "tacones": 139,
     "zuecos-y-mules": 49
    }
   },
@@ -262,7 +263,7 @@
    "moneda": "GBP",
    "leidos": 2428,
    "por_tipo": {
-    "zapatillas": 76,
+    "zapatillas": 77,
     "zapatos": 72,
     "zapatillas-de-casa": 5,
     "botas": 60,
@@ -771,7 +772,7 @@
    "nombre": "Zapatos de tacon",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=tacones",
    "slug": "845286131b66f7ee",
-   "productos": 1195,
+   "productos": 1193,
    "paginas": 50,
    "tiendas": [
     {
@@ -808,7 +809,7 @@
     },
     {
      "nombre": "Mimao",
-     "n": 425
+     "n": 424
     },
     {
      "nombre": "Sorrentino Shop",
@@ -816,7 +817,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 140
+     "n": 139
     }
    ]
   },
@@ -846,7 +847,7 @@
     },
     {
      "nombre": "Conguitos",
-     "n": 175
+     "n": 174
     },
     {
      "nombre": "Cristian Zerotre",
@@ -882,7 +883,7 @@
     },
     {
      "nombre": "Oliver Sweeney",
-     "n": 76
+     "n": 77
     },
     {
      "nombre": "Pablosky",
