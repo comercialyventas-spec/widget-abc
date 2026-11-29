@@ -92,6 +92,10 @@ NO_SIEMPRE = (r"shoe ?laces|laces for|lacci per|shoe ?care|care kit|cuidado del 
 RE_TIPOS = [(c, n, re.compile(r"\b(" + rx + r")\b")) for c, n, rx in TIPOS]
 RE_NO = re.compile(r"\b(" + NO_CALZADO + r")\b")
 RE_NO_SIEMPRE = re.compile(r"\b(" + NO_SIEMPRE + r")")
+# Publico al que va el producto (mujer / hombre / nino / unisex); se mira en titulo, product_type y etiquetas
+P_NINO = re.compile(r"\b(nino|ninos|nina|ninas|kids?|junior|infantil(es)?|bebe|bebes|baby|babies|toddlers?|boys?|girls?|bambin[oiae]|enfants?|garcons?|filles?|ninos y ninas|youth)\b")
+P_MUJER = re.compile(r"\b(mujer|mujeres|women'?s?|woman|womens|ladies|lady|donna|donne|femme|femmes|senora|senoras|feminin[oa]s?)\b")
+P_HOMBRE = re.compile(r"\b(hombre|hombres|men'?s?|man|mens|uomo|uomini|homme|hommes|caballero|caballeros|masculin[oa]s?|senor)\b")
 SIMBOLO = {"EUR": "€", "GBP": "£", "USD": "$", "AUD": "A$", "CAD": "C$", "BRL": "R$", "CHF": "CHF"}
 
 
@@ -126,6 +130,25 @@ def clasificar(p):
         if no and no.start() < min(m.start() for _, _, rx in RE_TIPOS for m in [rx.search(texto)] if m):
             return None
         return tipo
+    return None
+
+
+def publico_de(p):
+    """mujer / hombre / nino / unisex segun el texto del producto, o None si no lo dice."""
+    tags = p.get("tags")
+    tags = " ".join(tags) if isinstance(tags, list) else (tags or "")
+    for texto in (plano(p.get("title") or ""), plano(p.get("product_type") or ""), plano(tags)):
+        if not texto.strip():
+            continue
+        if P_NINO.search(texto):
+            return "nino"
+        m, h = bool(P_MUJER.search(texto)), bool(P_HOMBRE.search(texto))
+        if m and h:
+            return "unisex"
+        if m:
+            return "mujer"
+        if h:
+            return "hombre"
     return None
 
 
@@ -179,7 +202,7 @@ def leer_tienda(nombre, base):
     return todos
 
 
-def a_item(p, nombre, base, moneda, tipo):
+def a_item(p, nombre, base, moneda, tipo, publico=None):
     variantes = p.get("variants") or []
     if variantes and all(v.get("available") is False for v in variantes):
         return None  # agotado
@@ -197,6 +220,8 @@ def a_item(p, nombre, base, moneda, tipo):
     item = {"titulo": (p.get("title") or "").strip(), "url": url, "imagen": img,
             "precio": formato(precio, moneda), "tienda": nombre, "tipo": tipo,
             "id": hashlib.md5(url.encode("utf-8")).hexdigest()[:12]}
+    if publico:
+        item["publico"] = publico
     try:
         if antes and float(antes) > float(precio):
             item["precio_antes"] = formato(antes, moneda)
@@ -306,17 +331,20 @@ def main():
             fallidas.append(nombre)
             continue
         moneda = moneda_de(base)
-        cuenta = {}
+        cuenta, cuenta_pub = {}, {}
         for p in productos:
             tipo = clasificar(p)
             if not tipo:
                 continue
-            it = a_item(p, nombre, base, moneda, tipo)
+            pub = publico_de(p)
+            it = a_item(p, nombre, base, moneda, tipo, pub)
             if not it:
                 continue
             grupos[tipo].setdefault(nombre, []).append(it)
             cuenta[tipo] = cuenta.get(tipo, 0) + 1
-        resumen_tiendas[nombre] = {"base": base, "moneda": moneda, "leidos": len(productos), "por_tipo": cuenta}
+            cuenta_pub[pub or "sin_decir"] = cuenta_pub.get(pub or "sin_decir", 0) + 1
+        resumen_tiendas[nombre] = {"base": base, "moneda": moneda, "leidos": len(productos), "por_tipo": cuenta,
+                                   "por_publico": cuenta_pub}
         print("  %d leidos, moneda %s, %s" % (len(productos), moneda, cuenta))
     for clave in grupos:
         if not fallidas:
