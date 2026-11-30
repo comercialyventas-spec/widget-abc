@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Beatus Ille - Trasmoz",
+      "link": "https://www.rtve.es/play/videos/beatus-ille/trasmoz/17336341/",
+      "imagen": "https://img.rtve.es/imagenes/beatus-ille-trasmoz/01795976136873.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Beatus Ille - Salinas",
       "link": "https://www.rtve.es/play/videos/beatus-ille/salinas/17325697/",
       "imagen": "https://img.rtve.es/imagenes/beatus-ille-salinas/01795371960611.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Beatus Ille - Pimiango",
       "link": "https://www.rtve.es/play/videos/beatus-ille/pipiango/17282779/",
       "imagen": "https://img.rtve.es/imagenes/beatus-ille-pimiango/01792955727779.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Beatus Ille - Luzaide",
-      "link": "https://www.rtve.es/play/videos/beatus-ille/luzaide/17272094/",
-      "imagen": "https://img.rtve.es/imagenes/beatus-ille-luzaide/01792343575961.jpg",
       "tipo": "imagen"
     }
   ]

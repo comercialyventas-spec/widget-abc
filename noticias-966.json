@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nine to Six",
+      "link": "https://elpais.com/television/series/nine-to-six/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/AQ3CDH7RIZAWDPMFEG3BQICCDQ.jpg?auth=3d15365edb82f8f8ee83786fc607c8107d7d14af240a8420facb4b00d24cecee",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las noticias de Antena 3 son lo más visto de la jornada de reflexión",
       "link": "https://elpais.com/television/2026-11-29/las-noticias-de-antena-3-son-lo-mas-visto-de-la-jornada-de-reflexion.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/3BRI6RNCQBEEBEEKS5RHL6EBQA.jpg?auth=f7e0f8c71e25955d08389a6154d2960eda343433812f33f49eae638be500819b",
@@ -28,12 +34,6 @@
       "titulo": "Se acabó la brasa, cuánto alivio",
       "link": "https://elpais.com/television/2026-11-28/se-acabo-la-brasa-cuanto-alivio.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/OKU4PAIN4FK33JCWZPQYYWCITA.jpg?auth=1c2a6f5f3c8b88688064efce043ff10cb6becee28db3a5e3d14c5f5e6d5f0509",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "De Broncano con Abascal a los zapatos de María Casado en el atril: los 13 momentos televisivos que han marcado esta campaña electoral",
-      "link": "https://elpais.com/television/2026-11-28/de-broncano-con-abascal-a-los-zapatos-de-maria-casado-en-el-atril-los-13-momentos-televisivos-que-han-marcado-esta-campana-electoral.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/GQM6ZMXWTBCFVG5OQ5R4525F74.jpg?auth=f4ad59254ab93c33fa6360d4d91c8af56eb23a10bc7dc0af45c6505790532f50",
       "tipo": "imagen"
     }
   ]

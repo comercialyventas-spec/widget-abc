@@ -1,12 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Europa inventa, Estados Unidos apuesta",
-      "link": "https://elpais.com/economia/negocios/2026-11-29/europa-inventa-estados-unidos-apuesta.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/HXLSGW4HKZN2VNFOSSWD7TXM7I.jpg?auth=88b51afad9dc2166f207e1fcea7312d9dfbe20f4b80d268c1071fe82d544cab4",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "La IA, sus agentes y los mandos intermedios",
       "link": "https://elpais.com/economia/negocios/2026-11-29/la-ia-sus-agentes-y-los-mandos-intermedios.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/XYFBUCMJ5NAH3LYW2CGKRHEMIA.jpg?auth=ce4bb6a5b7ca6b8711f23a3b6b505e414c7306f99de2de8f02dc92f848443a65",
@@ -34,6 +28,12 @@
       "titulo": "Visita guiada al fondo de la ciberseguridad",
       "link": "https://elpais.com/economia/negocios/2026-11-29/visita-guiada-al-fondo-de-la-ciberseguridad.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261127/1243223_123512_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Nike, la crónica de una crisis a cámara lenta: así es su plan para recuperar la leyenda de la victoria",
+      "link": "https://elpais.com/economia/negocios/2026-11-28/nike-la-cronica-de-una-crisis-a-camara-lenta-asi-es-su-plan-para-recuperar-la-leyenda-de-la-victoria.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/RFVTLXA24BB7TFDI5P5HOY32GQ.jpg?auth=5be457351ff47a1bc8a025b75e3f130d6a8d4994fed3771305a400abedafb7d8",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "La reacción de Trump y más líderes internacionales a la derrota del PSOE y Sánchez en las elecciones: \"Ha hecho un trabajo terrible\"",
+      "link": "https://www.elconfidencial.com/mundo/2026-11-29/1qrt-reaccion-trump-derrota-psoe-sanchez-elecciones-bueno_4475302/",
+      "imagen": "https://images.ecestaticos.com/ehcbwhnkT65ESDNeSUupqq8M7h0=/0x152:2272x1430/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3b3%2Fb4d%2Fd59%2F3b3b4dd59be15c24ae7f7315fcdbe8ab.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Kremlin lanza una purga de dirigentes regionales acusados de corrupción",
+      "link": "https://www.elconfidencial.com/mundo/2026-11-29/el-kremlin-lanza-una-purga-de-dirigentes-regionales-acusados-de-corrupcion_4475214/",
+      "imagen": "https://images.ecestaticos.com/aj94j_DmD7worV-_-NYLyN2xHUc=/0x0:2272x1542/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffb6%2Fe94%2F812%2Ffb6e9481264568512ca420cee0c533d3.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Israel cede ante Trump y aprueba la entrada de una Fuerza de Estabilización en Gaza",
+      "link": "https://www.elconfidencial.com/mundo/2026-11-29/israel-cede-ante-trump-y-aprueba-la-entrada-de-una-fuerza-de-estabilizacion-en-gaza_4475256/",
+      "imagen": "https://images.ecestaticos.com/irnp2ar_H069nh2Ag9TdqTlkN5U=/0x0:2272x1377/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F062%2F4b9%2Ff61%2F0624b9f61498fee7e321efd563038660.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La policía de Israel investigará la agresión de un colono contra una periodista española",
       "link": "https://www.elconfidencial.com/mundo/2026-11-29/la-policia-de-israel-investigara-la-agresion-de-un-colono-contra-una-periodista-espanola_4475072/",
       "imagen": "https://images.ecestaticos.com/Afs6gEwhRJ3Uyrv7PIyPg32yfSY=/0x0:1916x999/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa51%2Fb9f%2F4c6%2Fa51b9f4c64b88c4ca1bcb0e24304ab70.jpg",
@@ -16,24 +34,6 @@
       "titulo": "El hombre que dirige los atentados proiraníes en Europa desde una cárcel de Brooklyn",
       "link": "https://www.elconfidencial.com/mundo/2026-11-29/el-hombre-que-dirige-los-atentados-proiranies-en-europa_4474608/",
       "imagen": "https://images.ecestaticos.com/WMcWLb-GQeBoGDGxJ99-ceuKUqE=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F642%2F8bc%2F580%2F6428bc580689f426a0ebe274576b9370.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Taiwán desafía la presión de China: el partido gobernante logra su mejor resultado en una década",
-      "link": "https://www.elconfidencial.com/mundo/2026-11-28/taiwan-desafia-la-presion-de-china-el-partido-gobernante-logra-su-mejor-resultado-en-una-decada_4474816/",
-      "imagen": "https://images.ecestaticos.com/KYCy8zExpmhIMpOzmqMCklTgC-k=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F47a%2F5b0%2F430%2F47a5b04308725983f3f333c6affa3cb9.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Revés para Milei: la justicia internacional rechaza frenar la explotación petrolera en las Malvinas",
-      "link": "https://www.elconfidencial.com/mundo/2026-11-28/reves-para-milei-la-justicia-internacional-rechaza-frenar-la-explotacion-petrolera-en-las-malvinas_4474761/",
-      "imagen": "https://images.ecestaticos.com/IQIp2ZL-KX-eIrMJZUYAX-4nnMs=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa3f%2F49c%2F878%2Fa3f49c87802c512a7ecd853842774aa4.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Israel mata a dos trabajadores de Médicos Sin Fronteras en un ataque en ciudad de Gaza",
-      "link": "https://www.elconfidencial.com/mundo/2026-11-28/israel-mata-a-dos-trabajadores-de-medicos-sin-fronteras-en-un-ataque-en-ciudad-de-gaza_4474697/",
-      "imagen": "https://images.ecestaticos.com/qT9e51oaNNs8TO0UUlawTDgS8a8=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0b3%2F52f%2F2ce%2F0b352f2ceafb958fcab3fc1f1195e606.jpg",
       "tipo": "imagen"
     }
   ]
