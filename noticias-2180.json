@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tiempo en Catalunya mañana martes: bajan las temperaturas y persisten las nieblas en el territorio",
+      "link": "https://www.elperiodico.com/es/tiempo/20261130/tiempo-cataluna-hoy-martes-1-diciembre-niebla-lluvia-dv-loc-137029663",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/def2cc67-f4b4-45b9-bf02-2e3e2d247c57_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tiempo en Catalunya hoy lunes: lluvia en el Pirineo y repunte de las temperaturas en el litoral",
       "link": "https://www.elperiodico.com/es/tiempo/20261129/tiempo-cataluna-hoy-lunes-30-noviembre-lunes-lluvia-dv-loc-136987365",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/1f8afa49-2de4-4719-858c-dcb0f84d1662_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Tiempo en Catalunya hoy viernes: ambiente soleado y descenso de las temperaturas",
       "link": "https://www.elperiodico.com/es/tiempo/20261126/tiempo-catalunya-hoy-viernes-sol-meteocat-dv-136887561",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/c0dd91b0-194c-473d-a5d1-7932ab237919_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tiempo en Catalunya hoy jueves: el Meteocat alerta de fuertes rachas de viento y nevadas en el Pirineo",
-      "link": "https://www.elperiodico.com/es/tiempo/20261125/tiempo-catalunya-hoy-jueves-meteocat-viento-nevadas-pirineo-dv-136840866",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/6ef88542-62d2-4bcb-8943-f5087d930d54_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "TVyMAS; \"La que se avecina\"",
+      "link": "https://www.elperiodico.com/es/videos/tele/tvymas-avecina/137028770.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/76157df5-a162-4f63-b44a-6644c38a1738_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El discurso de Juliana Canet en los Ondas",
       "link": "https://www.elperiodico.com/es/videos/ocio-y-cultura/discurso-juliana-canet-ondas/137013020.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/c582613a-372c-4ba4-9546-6221cdac5998_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Concierto de Estopa",
       "link": "https://www.elperiodico.com/es/videos/ocio-y-cultura/concierto-estopa-video/136979711.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/bd647f70-ca64-4c8a-ac6e-3cf1c580a204_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Moll de la Fusta presenta la octava edición de Nadal al Port",
-      "link": "https://www.elperiodico.com/es/videos/ocio-y-cultura/moll-fusta-presenta-octava-edicion/136941510.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/4acf8e1a-5b81-41e3-bee6-dbd037ae3ce9_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

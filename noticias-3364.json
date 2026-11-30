@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Castilla y León 19:50 - 30/11/2026",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-castilla-leon-19-50-30-11-2026/17338168/",
+      "imagen": "https://img2.rtve.es/a/17338168/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica de Castilla y León 14:10 - 30/11/2026",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/cronica-castilla-leon-14-10-30-11-2026/17337676/",
+      "imagen": "https://img2.rtve.es/a/17337676/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía Castilla y León 13.40 (deportes) 30/11/2026",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/mediodia-castilla-leon-1340-deportes-30-11-2026/17337482/",
       "imagen": "https://img2.rtve.es/a/17337482/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo Segovia 13:35 - 30/11/26",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-segovia-13-35-30-11-26/17337381/",
       "imagen": "https://img2.rtve.es/a/17337381/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Salamanca 13:35 - 30/11/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-salamanca-13-35-30-11-2026/17337373/",
-      "imagen": "https://img2.rtve.es/a/17337373/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Valladolid 13:35 - 30/11/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-valladolid-13-35-30-11-2026/17337360/",
-      "imagen": "https://img2.rtve.es/a/17337360/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

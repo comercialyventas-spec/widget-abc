@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Manifestación en distrito Centro. Afectadas 8 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261130-M-Lavapies-General-Vara-Rey.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Manifestación en zona Palomeras Bajas. Afectadas 10 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261201-M-Avd-Albufera-Plaza-Asamblea.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Obras: Paseo de la Castellana. Afectada línea N24 de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261202-O-Lateral-Castellana.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -21,18 +33,6 @@
     {
       "titulo": "Evento: Palacio de los Deportes. Afectadas 4 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261201-PD-Evento.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Obras: Calle del Galeón. Afectada línea 114 de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261201-O-Galeon.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Obras: Palma. Afectada línea 002 de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261130-O-Palma.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }

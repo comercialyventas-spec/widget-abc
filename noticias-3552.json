@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "El tiempo en Asturias - 30/11/26",
+      "link": "https://www.rtve.es/play/videos/panorama-regional/tiempo-asturias-30-11-26/17337483/",
+      "imagen": "https://img.rtve.es/imagenes/tiempo-asturias-301126/01796045543325.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Panorama Regional - 30/11/26",
+      "link": "https://www.rtve.es/play/videos/panorama-regional/panorama-regional-30-11-26/17337466/",
+      "imagen": "https://img.rtve.es/imagenes/panorama-regional-301126/1796045084650.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Elecciones 29-N: de la experiencia de los veteranos a las primeras veces de los más jóvenes",
       "link": "https://www.rtve.es/play/videos/panorama-regional/elecciones-29-experiencia-veteranos-primeras-veces-mas-jovenes/17336369/",
       "imagen": "https://img.rtve.es/imagenes/elecciones-29-experiencia-veteranos-primeras-veces-mas-jovenes/01795978700711.jpg",
@@ -22,18 +34,6 @@
       "titulo": "El tiempo en Asturias - 27/11/26",
       "link": "https://www.rtve.es/play/videos/panorama-regional/tiempo-asturias-27-11-26/17334525/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-asturias-271126/01795791646441.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Panorama Regional - 27/11/26",
-      "link": "https://www.rtve.es/play/videos/panorama-regional/panorama-regional-27-11-26/17334508/",
-      "imagen": "https://img.rtve.es/imagenes/panorama-regional-271126/1795791322409.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Panorama Regional 2 - 26/11/26",
-      "link": "https://www.rtve.es/play/videos/panorama-regional/panorama-regional-2-26-11-26/17332533/",
-      "imagen": "https://img.rtve.es/imagenes/panorama-regional-2-261126/01795705150372.jpg",
       "tipo": "imagen"
     }
   ]

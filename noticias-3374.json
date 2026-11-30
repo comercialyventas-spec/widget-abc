@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Región de Murcia tarde - 30/11/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-tarde-30-11-2026/17338199/",
+      "imagen": "https://img2.rtve.es/a/17338199/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica Región de Murcia - 30/11/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-30-11-2026/17337652/",
+      "imagen": "https://img2.rtve.es/a/17337652/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía RNE Región de Murcia - 30/11/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-30-11-2026/17337393/",
       "imagen": "https://img2.rtve.es/a/17337393/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo Murcia - 30/11/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-30-11-2026/17336655/",
       "imagen": "https://img2.rtve.es/a/17336655/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica Región de Murcia - 29/11/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-29-11-2026/17337331/",
-      "imagen": "https://img2.rtve.es/a/17337331/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de la Región de Murcia - 28/11/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-28-11-2026/17335446/",
-      "imagen": "https://img2.rtve.es/a/17335446/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

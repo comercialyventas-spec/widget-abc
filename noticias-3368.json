@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "19.50 Comunidad Valenciana - 30/11/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1950-comunidad-valenciana-30-11-26/17338173/",
+      "imagen": "https://img2.rtve.es/a/17338173/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "14.10 Comunidad Valenciana - 30/11/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-30-11-26/17337546/",
+      "imagen": "https://img2.rtve.es/a/17337546/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía RNE Comunidad Valenciana - 30/11/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/mediodia-rne-comunidad-valenciana-30-11-26/17337394/",
       "imagen": "https://img2.rtve.es/a/17337394/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "8.45 Informativo Valencia - 30/11/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-30-11-26/17336676/",
       "imagen": "https://img2.rtve.es/a/17336676/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "7.45 Comunidad Valenciana - 30/11/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-30-11-26/17336570/",
-      "imagen": "https://img2.rtve.es/a/17336570/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "13:30 Comunidad Valenciana - 29/11/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/13-30-comunidad-valenciana-29-11-26/17336455/",
-      "imagen": "https://img2.rtve.es/a/17336455/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

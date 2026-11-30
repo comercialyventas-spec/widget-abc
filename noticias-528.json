@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Policía Nacional",
+      "link": "https://www.elconfidencialdigital.com/seguridad/policia-nacional/202611302016251507183.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/06/04/2026060423333119730.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mossos d'Esquadra",
+      "link": "https://www.elconfidencialdigital.com/seguridad/mossos-desquadra/202611301755281507107.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/30/2026113017571236185.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Elecciones generales",
       "link": "https://www.elconfidencialdigital.com/seguridad/elecciones-generales/202611291059001506785.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/29/2026112910192662467.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Policía Nacional",
       "link": "https://www.elconfidencialdigital.com/seguridad/policia-nacional/202611201404171504488.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/02/18/2026021823034281678.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fuerzas de Seguridad",
-      "link": "https://www.elconfidencialdigital.com/seguridad/fuerzas-seguridad/202611201248591504469.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/05/13/2026051320303190835.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Radicalización",
-      "link": "https://www.elconfidencialdigital.com/seguridad/radicalizacion/202611161426141502699.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/16/2026111614235638977.jpg",
       "tipo": "imagen"
     }
   ]
