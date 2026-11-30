@@ -1,30 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Las tres claves para invertir en 2027: inteligencia artificial, beneficios y crecimiento económico",
-      "link": "https://www.elconfidencial.com/mercados/2026-11-28/inversiones-2027-inteligencia-artificial-bra_4474238/",
-      "imagen": "https://images.ecestaticos.com/3NjSmK5rNY-Tj8kD5rTZcN2Kgbk=/0x0:1216x832/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F940%2Fc14%2F978%2F940c14978953af5e299e352fd36d6712.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mizuho ve riesgos en los bonos españoles tras las elecciones: \"Hay muy poca prima política descontada\"",
-      "link": "https://www.elconfidencial.com/mercados/2026-11-27/elecciones-espanolas-29n-pp-psoe-riesgos-bonos-prima-riesgo-1hms_4474056/",
-      "imagen": "https://images.ecestaticos.com/uW9vdB-7xMOgZuWufgCcce136ys=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe1b%2F7b1%2F830%2Fe1b7b183002c1c4257a0690dba36887f.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Por qué planificar la jubilación va más allá de preguntarle a la IA cuánto ahorrar",
-      "link": "https://www.elconfidencial.com/mercados/finanzas-personales/2026-11-27/planificar-jubilacion-mas-alla-de-ia-bra_4472067/",
-      "imagen": "https://images.ecestaticos.com/DMmg2GYXV2ggpWKkujxB2AhlR6Q=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fbbf%2F8ab%2F13e%2Fbbf8ab13ea303d64e2248262b712a900.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Indexa ficha para su consejo a la directora de Inversiones de Fides Capital a días de saltar al Continuo",
-      "link": "https://www.elconfidencial.com/mercados/2026-11-26/indexa-capital-paloma-canete-salto-mercado-continuo-fides-1hms_4472919/",
-      "imagen": "https://images.ecestaticos.com/PjH1oNJ2sbUlVxcf0CSQo3aElV4=/0x0:1300x1210/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5d5%2F08a%2F516%2F5d508a51679b25482b679cc69fee6d80.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "IX edición del foro 'Activos digitales', en imágenes",
       "link": "https://www.elconfidencial.com/mercados/2026-09-16/activos-digitales-sistema-financiero-tokenizacion-bra_4423491/",
       "imagen": "https://images.ecestaticos.com/13kzCuXGCusRqUvDuoVm3lXsSDg=/0x0:1920x1080/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff4f%2Fcf8%2Fbcf%2Ff4fcf8bcf8b47ae2e745426d67c84226.jpg",
@@ -34,6 +10,24 @@
       "titulo": "El foro 'Emerging Markets Summit', en imágenes",
       "link": "https://www.elconfidencial.com/mercados/2026-03-02/inversion-mercados-emergentes-economia-bra_4308895/",
       "imagen": "https://images.ecestaticos.com/nVZmk2woaHlK0o3xCHwCAesAJlo=/0x0:1920x1078/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F573%2F0c9%2F332%2F5730c93327e4d07544d74cae8ea3628c.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Foro 'Ideas con Valor', en imágenes",
+      "link": "https://www.elconfidencial.com/mercados/2025-11-20/ideas-valor-accion-social-sostenibilidad-finanzas-bra_4250496/",
+      "imagen": "https://images.ecestaticos.com/ifWKkeuW-3Z6Bvgt7iPHBhTMrkI=/0x0:1920x1080/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa27%2F00c%2Fb80%2Fa2700cb80d720b8829642fca49554af1.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "VIII edición del foro 'Activos Digitales', en imágenes",
+      "link": "https://www.elconfidencial.com/mercados/2025-09-17/galeria-activos-digitales-bra_4209402/",
+      "imagen": "https://images.ecestaticos.com/FxfJH-WTXOgoRVUO4rG0BIV_K_o=/0x0:1920x1080/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F2c5%2F429%2Fc68%2F2c5429c68edb6d4c9afd7481df1d3e7b.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Foro “Pautas para navegar un 2025 de incertidumbres y desafíos”, en imágenes",
+      "link": "https://www.elconfidencial.com/mercados/2025-06-26/foro-pautas-navegar-incertidumbres-desafios-imagenes-bra_4158990/",
+      "imagen": "https://images.ecestaticos.com/hrbXGFl5BS92OQsu--Q_fiNcpEI=/0x0:2000x1125/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F21a%2Ff80%2F713%2F21af807136e1e0c2c180b80e9f454a3d.jpg",
       "tipo": "imagen"
     }
   ]

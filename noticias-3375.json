@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Navarra 07:45 horas - 30/11/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-07-45-horas-30-11-2026/17336564/",
+      "imagen": "https://img2.rtve.es/a/17336564/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica Navarra 13:30 horas - 29/11/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-13-30-horas-29-11-2026/17336130/",
       "imagen": "https://img2.rtve.es/a/17336130/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Navarra 19:50 horas - 27/11/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-27-11-2026/17335164/",
       "imagen": "https://img2.rtve.es/a/17335164/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica Navarra 14:10 horas - 27/11/2026",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-27-11-2026/17334572/",
-      "imagen": "https://img2.rtve.es/a/17334572/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Cáceres Mañana - 30/11/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-caceres-manana-30-11-2026/17336640/",
+      "imagen": "https://img2.rtve.es/a/17336640/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Extremadura Mañana - 30/11/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-30-11-26/17336576/",
+      "imagen": "https://img2.rtve.es/a/17336576/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Extremadura - 29/11/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-29-11-26/17336052/",
       "imagen": "https://img2.rtve.es/a/17336052/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo Extremadura Mañana - 28/11/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-28-11-26/17335286/",
       "imagen": "https://img2.rtve.es/a/17335286/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Extremadura Tarde - 27/11/26",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-tarde-27-11-26/17334951/",
-      "imagen": "https://img2.rtve.es/a/17334951/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Extremadura 27/11/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-27-11-2026/17334181/",
-      "imagen": "https://img2.rtve.es/a/17334181/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "De un año a otro, de pesadilla en pesadilla: así es Italia, mucha Italia en la Copa Davis",
+      "titulo": "De un año a otro, de negativa en negativa: así es Italia, mucha Italia en la Copa Davis",
       "link": "https://elpais.com/deportes/tenis/2026-11-29/de-un-ano-a-otro-una-espana-de-pesadilla-en-pesadilla-asi-es-italia-mucha-italia.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/EYA3SATAVZIKJHDE7HL5BROLFA.jpg?auth=223eb8234eae1a0d1ea15993125a7d9e25a019a1599ba64b2bf4012431cf9d70",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Alcaraz: “A los españoles nos tiran piedras y nos caemos, pero nosotros siempre volvemos”",
+      "link": "https://elpais.com/deportes/tenis/2026-11-30/alcaraz-acaba-sin-el-lazo-sonado-la-ensaladera-a-los-espanoles-nos-tiran-piedras-y-nos-caemos-pero-nosotros-siempre-volvemos.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/E6IR426DPBMUFC5VHG4Y4KLKSU.jpg?auth=9e5938aa222cd7e9e71675af3479299c5411fa5c17df482f4c6d70d5b7194d06",
       "tipo": "imagen"
     },
     {
@@ -13,27 +19,21 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Flick, sobre Raphinha: “Le pregunté por qué siempre corre. Tiene hambre de marcar”",
-      "link": "https://elpais.com/deportes/futbol/2026-11-29/flick-raphinha-siempre-corre-y-presiona-es-como-quiere-jugar.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/HDWJN3VPE5PQPAO35ZHRM3YV7Y.jpg?auth=bb69a67d4d5f4d86123f225437e272bc76af6e58d7743d1336f23e1056d2f860",
+      "titulo": "La España que te espera",
+      "link": "https://elpais.com/deportes/futbol/2026-11-30/la-espana-que-te-espera.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/BSDKYCCXZNPVLKWC66ZDHTKPWE.jpg?auth=e1018b93dd5b4c0a09b6850d09f491f9e601a01bb8dee72607542dfbfcb18a8d",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Instantes de gloria",
+      "link": "https://elpais.com/deportes/futbol/2026-11-30/instantes-de-gloria.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ZJZKRSSBQZBQVFOLLVO5L7LSJA.jpg?auth=6c996950264610c7c381b7dc7240418f4e3361ddf53b49c48dcf96fba342b76b",
       "tipo": "imagen"
     },
     {
       "titulo": "Cesc, el hijo pródigo y la Oreja de Van Gogh",
       "link": "https://elpais.com/deportes/futbol/2026-11-29/cesc-el-hijo-prodigo-y-la-oreja-de-van-gogh.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/66S5Y45QHBL5RM5RTFOX4T3PMA.jpg?auth=b10a9f7d75f9ae51af43b5b67a280be29fcbf57fbcaee0555d04b4d0c2080625",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Senegal - Marruecos y la magia negra de los despachos",
-      "link": "https://elpais.com/deportes/futbol/2026-11-26/senegal-marruecos-y-la-magia-negra-de-los-despachos.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/Z4QY6YA7UVLNRHTWJIULAR3GDY.jpg?auth=90630dea3852ef6121121eef977784bc95f611230650d34050e06c838fcbcc5a",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Una ciudad, dos equipos, dos libros",
-      "link": "https://elpais.com/deportes/futbol/2026-11-23/una-ciudad-dos-equipos-dos-libros.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/UQG4S6YCKZG2DMLX5222MXV3GU.jpg?auth=4cc78e3d4883dda3f48c4ed2761e5a23eb2719a3ff7278f4db36ec2e6f2686f1",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sin discusión",
+      "link": "https://www.eldiario.es/opinion/zona-critica/discusion_129_13704000.html",
+      "imagen": "https://static.eldiario.es/clip/51bd272f-93b2-4316-b4d5-82fd6e68fa13_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tres debates en uno",
       "link": "https://www.eldiario.es/opinion/zona-critica/tres-debates_129_13697674.html",
       "imagen": "https://static.eldiario.es/clip/04730fb0-676b-4247-ab2e-f5f49ce0bc36_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Una campaña sin dueño",
       "link": "https://www.eldiario.es/opinion/zona-critica/campana-dueno_129_13647834.html",
       "imagen": "https://static.eldiario.es/clip/27f601b7-5c9e-46ff-bc8d-78815c07030a_16-9-discover-aspect-ratio_default_0_x833y191.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Impecable decisión de Óscar Puente",
-      "link": "https://www.eldiario.es/opinion/zona-critica/impecable-decision-oscar-puente_129_13635813.html",
-      "imagen": "https://static.eldiario.es/clip/12f7e9b5-724a-435c-bac5-748af55836de_16-9-discover-aspect-ratio_default_0_x957y512.jpg",
       "tipo": "imagen"
     }
   ]

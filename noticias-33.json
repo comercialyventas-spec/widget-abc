@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "El gran otoño del bosque del pantano de Santa Fe",
+      "link": "https://www.lavanguardia.com/opinion/20261130/11696578/gran-otono-bosque-pantano-santa-fe.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/30/6b0ccb2c4e79c.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cambio climático y salud",
+      "link": "https://www.lavanguardia.com/opinion/20261130/11696503/cambio-climatico-salud.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cambio de ciclo político",
       "link": "https://www.lavanguardia.com/opinion/20261130/11696489/cambio-ciclo-politico.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Educación, educación, educación",
       "link": "https://www.lavanguardia.com/opinion/20261130/11696402/educacion-educacion-educacion.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/09/25/6ab653a9b431d.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mi abuelo y la inteligencia artificial",
-      "link": "https://www.lavanguardia.com/opinion/20261130/11696399/mi-abuelo-inteligencia-artificial.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/11/27/69286bd20f0f5.r_d.2477-2411-0.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Balada triste de legislatura",
-      "link": "https://www.lavanguardia.com/opinion/20261130/11696398/balada-triste-legislatura.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/29/6b0c7b30d55ba.jpeg",
       "tipo": "imagen"
     }
   ]

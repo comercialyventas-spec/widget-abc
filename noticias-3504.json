@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mil mundos - Mirando al norte - 30/11/26",
+      "link": "https://www.rtve.es/play/audios/mil-mundos/mirando-norte-30-11-26/17336528/",
+      "imagen": "https://img2.rtve.es/a/17336528/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mil mundos - Fantasías latinoamericanas - 23/11/26",
       "link": "https://www.rtve.es/play/audios/mil-mundos/fantasias-latinoamericanas-23-11-26/17325885/",
       "imagen": "https://img2.rtve.es/a/17325885/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mil mundos - Rutas de seda y música - 26/10/26",
       "link": "https://www.rtve.es/play/audios/mil-mundos/rutas-seda-musica-26-10-26/17283016/",
       "imagen": "https://img2.rtve.es/a/17283016/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mil mundos - Resonancias europeas - 19/10/26",
-      "link": "https://www.rtve.es/play/audios/mil-mundos/resonancias-europeas-19-10-26/17272276/",
-      "imagen": "https://img2.rtve.es/a/17272276/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
