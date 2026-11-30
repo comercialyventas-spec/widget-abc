@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cambio de ciclo político",
+      "link": "https://www.lavanguardia.com/opinion/20261130/11696489/cambio-ciclo-politico.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "España gira a la derecha",
       "link": "https://www.lavanguardia.com/opinion/20261130/11696481/espana-gira-derecha.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Balada triste de legislatura",
       "link": "https://www.lavanguardia.com/opinion/20261130/11696398/balada-triste-legislatura.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/29/6b0c7b30d55ba.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pedagogía de los impuestos",
-      "link": "https://www.lavanguardia.com/opinion/20261130/11696394/pedagogia-impuestos.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/04/07/69d532dda8d54.r_d.2637-1440-0.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "ASETRA ante los nuevos desafíos",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/asetra-ante-nuevos-desafios/17336507/",
+      "imagen": "https://img2.rtve.es/a/17336507/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Asturias 28/11/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-28-11-26/17335385/",
       "imagen": "https://img2.rtve.es/a/17335385/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de Asturias 26/11/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-26-11-26/17332330/",
       "imagen": "https://img2.rtve.es/a/17332330/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Llar de Cultura 26/11/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/llar-cultura-26-11-26/17332296/",
-      "imagen": "https://img2.rtve.es/a/17332296/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
