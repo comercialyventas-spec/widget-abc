@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tres fallecidos en dos accidentes por inhalación de gas y humo en Lleida",
+      "link": "https://www.rtve.es/noticias/20261130/tres-fallecidos-dos-accidentes-por-inhalacion-gas-humo-lleida/17336931.shtml",
+      "imagen": "https://img.rtve.es/imagenes/tres-fallecidos-dos-accidentes-por-inhalacion-gas-humo-lleida/01796035192643.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mueren una mujer y su hija en el incendio de una vivienda en la localidad valenciana de Torrent",
       "link": "https://www.rtve.es/noticias/20261129/mueren-mujer-su-hija-incendio-vivienda-localidad-valenciana-torrent/17336440.shtml",
       "imagen": "https://img.rtve.es/imagenes/mueren-mujer-su-hija-incendio-vivienda-localidad-valenciana-torrent/01795988513973.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Un detenido en Alemania como sospechoso del incendio del 'Nido del Águila' de Hitler",
       "link": "https://www.rtve.es/noticias/20261024/detenido-alemania-incendio-nido-aguila-refugio-hitler/17281725.shtml",
       "imagen": "https://img.rtve.es/imagenes/detenido-alemania-incendio-nido-aguila-refugio-hitler/01792836174066.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Al menos cuatro soldados muertos y decenas de heridos en un incendio en una base militar en Canadá",
-      "link": "https://www.rtve.es/noticias/20261018/muertos-heridos-explosion-incendio-base-militar-canada/17272061.shtml",
-      "imagen": "https://img.rtve.es/imagenes/muertos-heridos-explosion-incendio-base-militar-canada/01792337942394.jpg",
       "tipo": "imagen"
     }
   ]

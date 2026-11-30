@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Pedro Sánchez dimite como secretario general del PSOE",
+      "link": "https://www.rtve.es/play/videos/diario-24/pedro-sanchez-dimite-secretario-general-psoe/17337158/",
+      "imagen": "https://img.rtve.es/imagenes/pedro-sanchez-dimite-como-secretario-general-del-psoe/01796038932998.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Diario 24 - 27/11/26",
       "link": "https://www.rtve.es/play/videos/diario-24/27-11-26/17334044/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-271126/01795784917924.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Diario 24 - 23/11/26",
       "link": "https://www.rtve.es/play/videos/diario-24/23-11-26/17326764/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-231126/01795440807645.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Caos y tiroteos en Sinaloa tras la detención de 'El Chapo Isidro'",
-      "link": "https://www.rtve.es/play/videos/diario-24/caos-tiroteos-sinaloa-tras-detencion-chapo-isidro/17325281/",
-      "imagen": "https://img.rtve.es/imagenes/caos-tiroteos-sinaloa-tras-detencion-chapo-isidro/01795336632259.jpg",
       "tipo": "imagen"
     }
   ]

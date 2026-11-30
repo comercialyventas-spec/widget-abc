@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "La Audiencia Nacional condena a 16 años de prisión a Jordi Pujol Ferrusola por cinco delitos fiscales y descarta la corrupción del clan",
-      "link": "https://www.abc.es/espana/cataluna/audiencia-nacional-condena-anos-prision-jordi-pujol-20261130141351-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/juicio-pujol--R4pZotzs9YTuVbEpxr0o2mM-1200x840@diario_abc.jpeg"
-    },
-    {
-      "titulo": "EH Bildu supera al PNV en País Vasco fagocitando el voto de Sumar",
-      "link": "https://www.abc.es/espana/bildu-supera-pnv-lidera-voto-vasco-tras-20261130143509-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/pnv-bildu-1200x840-RVgf1hdqTVEAsAdTv9rZ96O-1200x672@diario_abc.jpg"
-    },
-    {
       "titulo": "Los conservadores reeditan el gobierno en Suecia tras el fracaso socialdemócrata",
       "link": "https://www.abc.es/internacional/conservadores-reeditan-gobierno-suecia-tras-fracaso-socialdemocrata-20261130142806-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/1520894510-R3JOG05qKJvGHbgeGrVwnHN-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/1520894510-R3JOG05qKJvGHbgeGrVwnHN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Una de las hijas de Zapatero defiende sus trabajos para la empresa de Julio Martínez y niega que su padre cobrase por ello",
       "link": "https://www.abc.es/espana/hijas-zapatero-defiende-trabajos-empresa-julio-martinez-20261130113418-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/1521024863-RKSNN4vLgKZQXsuFp2MDqzI-1200x840@diario_abc.JPG"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/1521024863-RKSNN4vLgKZQXsuFp2MDqzI-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Audiencia Nacional condena a 16 años de prisión a Jordi Pujol Ferrusola por cinco delitos fiscales y descarta la corrupción del clan",
+      "link": "https://www.abc.es/espana/cataluna/audiencia-nacional-condena-anos-prision-jordi-pujol-20261130141351-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/juicio-pujol--R4pZotzs9YTuVbEpxr0o2mM-1200x840@diario_abc.jpeg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El Tribunal de Apelación de París declara culpable de conspiración criminal al expresidente Nicolas Sarkozy",
       "link": "https://www.abc.es/internacional/tribunal-apelacion-paris-declara-culpable-conspiracion-criminal-20261130140937-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/1521031338-RVCifPQLiBQeICQfgMezbNK-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/1521031338-RVCifPQLiBQeICQfgMezbNK-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Illa se queda solo como gran baluarte del sanchismo",
       "link": "https://www.abc.es/espana/cataluna/illa-queda-solo-gran-baluarte-sanchismo-20261130122515-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/image_20261130121927-RYJDBeaMe808yjzvp3Y49qO-1200x840@diario_abc.png"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/image_20261130121927-RYJDBeaMe808yjzvp3Y49qO-1200x840@diario_abc.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Los 350 diputados del nuevo Congreso",
+      "link": "https://www.abc.es/espana/elecciones-29n-nuevos-diputados-entra-queda-congreso-20261129210319-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/entrantes-salientes-1920x1080-U40515432269okD-1200x672@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

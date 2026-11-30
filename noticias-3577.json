@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Temps - Sol, boires, núvols baixos i fred típic de l'època",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-sol-boires-nuvols-baixos-fred-tipic-lepoca/17336647/",
+      "imagen": "https://img.rtve.es/imagenes/temps-sol-boires-nuvols-baixos-fred-tipic-lepoca/01796026718491.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Temps - Dissabte, boira i sol. Diumenge, molts núvols. Nits hivernals i migdies freds",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-dissabte-boira-sol-diumenge-molts-nuvols-nits-hivernals-migdies-freds/17334092/",
       "imagen": "https://img.rtve.es/imagenes/temps-dissabte-boira-sol-diumenge-molts-nuvols-nits-hivernals-migdies-freds/01795786229038.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Temps - Dimecres de neu, pluja, vent i fred amb regust d'hivern",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-dimecres-neu-pluja-vent-fred-amb-regust-dhivern/17330534/",
       "imagen": "https://img.rtve.es/imagenes/temps-dimecres-neu-pluja-vent-fred-amb-regust-dhivern/01795613933367.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - Dimecres semihivernal: neu, vent, ruixats i fred",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-dimecres-semihivernal-neu-vent-ruixats-fred/17329741/",
-      "imagen": "https://img.rtve.es/imagenes/temps-dimecres-semihivernal-neu-vent-ruixats-fred/01795593991283.png",
       "tipo": "imagen"
     }
   ]

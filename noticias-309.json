@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "David Ferrer, el adiós del líder silencioso",
+      "link": "https://www.abc.es/deportes/tenis/david-ferrer-lider-silencioso-20261130132724-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/ferrer-afp-RcYNkA9bCW51RWAZ6yIGwuK-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ni Alcaraz puede con esta Italia de diez",
       "link": "https://www.abc.es/deportes/tenis/cronica-final-copa-davis-italiaespana-20261129171206-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/espana-afp-RzCqeJiIQBs9ITEbdgIUpDJ-1200x840@diario_abc.JPG",
@@ -28,12 +34,6 @@
       "titulo": "España - Italia | Sigue en directo el dobles, el punto definitivo de la final de la Copa Davis",
       "link": "https://www.abc.es/deportes/tenis/directo-dobles-final-copa-davis-italia-espana-20261129171344-di.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/alcaraz-dobles-RgmYUKxUHr1QGNUe4KCTZjP-1200x840@diario_abc.JPG",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Alcaraz - Cobolli | Sigue en directo el segundo punto de la final entre España e Italia de la Copa Davis",
-      "link": "https://www.abc.es/deportes/tenis/directo-partido-final-copa-davis-italia-espana-20261129170509-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/alcaraz-directo-italia-RW2cjIPRb8v51vb8NBvJ3YL-1200x840@diario_abc.JPG",
       "tipo": "imagen"
     }
   ]
