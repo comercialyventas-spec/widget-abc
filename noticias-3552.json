@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Panorama Regional 2 - 30/11/26",
+      "link": "https://www.rtve.es/play/videos/panorama-regional/panorama-regional-2-30-11-26/17337838/",
+      "imagen": "https://img.rtve.es/imagenes/panorama-regional-2-301126/01796051042095.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El tiempo en Asturias - 30/11/26",
       "link": "https://www.rtve.es/play/videos/panorama-regional/tiempo-asturias-30-11-26/17337483/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-asturias-301126/01796045543325.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Panorama Regional 2 - 27/11/26",
       "link": "https://www.rtve.es/play/videos/panorama-regional/panorama-regional-2-27-11-26/17334561/",
       "imagen": "https://img.rtve.es/imagenes/panorama-regional-2-271126/1795791868469.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El tiempo en Asturias - 27/11/26",
-      "link": "https://www.rtve.es/play/videos/panorama-regional/tiempo-asturias-27-11-26/17334525/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-asturias-271126/01795791646441.jpg",
       "tipo": "imagen"
     }
   ]

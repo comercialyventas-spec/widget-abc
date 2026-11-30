@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Pedro Sánchez",
+      "link": "https://www.elconfidencialdigital.com/politica/pedro-sanchez/202611302319581507205.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/30/2026113015252853008.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Elecciones generales",
       "link": "https://www.elconfidencialdigital.com/politica/elecciones-generales/202611291020251506780.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/29/2026112910192512026.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Pedro Sánchez",
       "link": "https://www.elconfidencialdigital.com/politica/pedro-sanchez/202611161039021502563.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/10/26/2026102617104769966.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pasquines contra el PNV",
-      "link": "https://www.elconfidencialdigital.com/politica/pasquines-pnv/202611070243071500276.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/07/2026110702412260232.jpg",
       "tipo": "imagen"
     }
   ]

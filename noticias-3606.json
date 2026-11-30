@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "LA AVENTURA DEL SABER. Lorenzo Silva. ‘Erguido hacia las estrellas’",
+      "titulo": "Lorenzo Silva. ‘Erguido hacia las estrellas’",
       "link": "https://www.rtve.es/play/videos/la-aventura-del-saber/aventura-del-saber-lorenzo-silva-erguido-hacia-estrellas/17337067/",
-      "imagen": "https://img.rtve.es/imagenes/aventura-del-saber-lorenzo-silva-erguido-hacia-estrellas/1796035805989.jpg",
+      "imagen": "https://img.rtve.es/imagenes/lorenzo-silva-erguido-hacia-estrellas/1796035805989.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Prerrafaelismo. Itinerarios femeninos",
+      "link": "https://www.rtve.es/play/videos/la-aventura-del-saber/aventura-del-saber-prerrafaelismo-itinerarios-femeninos/17336984/",
+      "imagen": "https://img.rtve.es/imagenes/prerrafaelismo-itinerarios-femeninos/1796033974948.jpg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "María José Rubio. La exploradora Alexandrine Tinne",
       "link": "https://www.rtve.es/play/videos/la-aventura-del-saber/maria-jose-rubio-exploradora-alexandrine-tinne/17331924/",
       "imagen": "https://img.rtve.es/imagenes/maria-jose-rubio-exploradora-alexandrine-tinne/1795688637751.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MOBHU, la integración hecha mueble",
-      "link": "https://www.rtve.es/play/videos/la-aventura-del-saber/mobhu-integracion-hecha-mueble/17331917/",
-      "imagen": "https://img.rtve.es/imagenes/mobhu-integracion-hecha-mueble/1795687490376.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La inseguridad es el primer problema para los vecinos de Barcelona, seguido muy de cerca por la vivienda",
+      "link": "https://www.elmundo.es/cataluna/2026/11/30/6b0db4a6e9cf4afb4b8b45a2.html",
+      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960607814021.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Euríbor hoy, viernes 27 de noviembre: la tasa diaria cierra la semana con una subida para empañar las bajadas previas",
       "link": "https://www.elmundo.es/economia/vivienda/2026/11/27/6b0966e6e9cf4a6f1c8b45ad.html",
       "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957782986101.png",
@@ -28,12 +34,6 @@
       "titulo": "Euríbor hoy, jueves 26 de noviembre: nueva bajada de la tasa diaria para aliviar la tendencia",
       "link": "https://www.elmundo.es/economia/vivienda/2026/11/26/6b0828c4fdddffa13c8b4575.html",
       "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/07/22/17847160978398.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La oferta de habitaciones en alquiler se triplica en Málaga desde 2018, pero los precios suben un 60%",
-      "link": "https://www.elmundo.es/andalucia/2026/11/26/6b0803ade4d4d8aa488b45ab.html",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/26/17956935275994.png",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Qué dictador más raro",
+      "link": "https://www.eldiario.es/opinion/zona-critica/dictador-raro_129_13706052.html",
+      "imagen": "https://static.eldiario.es/clip/8643bdf5-69b0-4b39-90ea-eb222e62f271_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sin discusión",
       "link": "https://www.eldiario.es/opinion/zona-critica/discusion_129_13704000.html",
       "imagen": "https://static.eldiario.es/clip/51bd272f-93b2-4316-b4d5-82fd6e68fa13_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Esto se anima",
       "link": "https://www.eldiario.es/opinion/zona-critica/anima_129_13665945.html",
       "imagen": "https://static.eldiario.es/clip/8008c6af-9ac4-47ac-830e-675017c40a2a_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Una campaña sin dueño",
-      "link": "https://www.eldiario.es/opinion/zona-critica/campana-dueno_129_13647834.html",
-      "imagen": "https://static.eldiario.es/clip/27f601b7-5c9e-46ff-bc8d-78815c07030a_16-9-discover-aspect-ratio_default_0_x833y191.jpg",
       "tipo": "imagen"
     }
   ]
