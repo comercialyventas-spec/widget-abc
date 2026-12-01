@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "De cerca - Pedro Fernández Arias",
+      "link": "https://www.rtve.es/play/videos/de-cerca/pedro-fernandez-arias/17286671/",
+      "imagen": "https://img.rtve.es/imagenes/cerca-pedro-fernandez-arias/01793185927233.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "De cerca - Miguel Ríos",
       "link": "https://www.rtve.es/play/videos/de-cerca/miguel-rios/17283389/",
       "imagen": "https://img.rtve.es/imagenes/cerca-miguel-rios/01793012618513.jpg",
@@ -28,12 +34,6 @@
       "titulo": "De cerca - Plácido Domingo",
       "link": "https://www.rtve.es/play/videos/de-cerca/placido-domingo/17226711/",
       "imagen": "https://img.rtve.es/imagenes/cerca-placido-domingo/01789548448299.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "De cerca - Peridis",
-      "link": "https://www.rtve.es/play/videos/de-cerca/peridis/17223735/",
-      "imagen": "https://img.rtve.es/imagenes/cerca-peridis/01789380751381.jpg",
       "tipo": "imagen"
     }
   ]

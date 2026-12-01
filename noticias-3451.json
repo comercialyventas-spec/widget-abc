@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El palabrero - De la vid, el vino - 01/12/26",
+      "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-vid-vino/17336841/",
+      "imagen": "https://img2.rtve.es/a/17336841/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El palabrero - La raíz de la vid - 26/11/26",
       "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-raiz-vid/17328058/",
       "imagen": "https://img2.rtve.es/a/17328058/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El palabrero - Abrimos el buzón - 12/11/26",
       "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-abrimos-buzon/17309084/",
       "imagen": "https://img2.rtve.es/a/17309084/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El palabrero - Denantes muerta que sencilla - 10/11/26",
-      "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-denantes-muerta-sencilla/17305891/",
-      "imagen": "https://img2.rtve.es/a/17305891/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

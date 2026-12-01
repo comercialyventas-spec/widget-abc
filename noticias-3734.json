@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La noche abierta - Carmen Rigalt, José María García y Esther Arroyo",
+      "link": "https://www.rtve.es/play/videos/la-noche-abierta/carmen-rigalt-jose-maria-garcia-esther-arroyo/17288023/",
+      "imagen": "https://img.rtve.es/imagenes/noche-abierta-carmen-rigalt-jose-maria-garcia-esther-arroyo/01793268619799.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La noche abierta - Paula Vázquez, Carlos Ferrer Salat y Mercedes Milá",
       "link": "https://www.rtve.es/play/videos/la-noche-abierta/paula-vazquez-carlos-ferrer-salat-mercedes-mila/17284638/",
       "imagen": "https://img.rtve.es/imagenes/noche-abierta-paula-vazquez-carlos-ferrer-salat-mercedes-mila/01793086287608.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La noche abierta - Juan Mari Atutxa, José Luis Garci y Lina Morgan",
       "link": "https://www.rtve.es/play/videos/la-noche-abierta/27-1-1998/17230090/",
       "imagen": "https://img.rtve.es/imagenes/noche-abierta-juan-mari-atutxa-jose-luis-garci-lina-morgan/01789722956208.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La noche abierta - Ainhoa Arteta, Antonio Gutiérrez Vegara y Maribel Verdú",
-      "link": "https://www.rtve.es/play/videos/la-noche-abierta/20-1-1998/17223861/",
-      "imagen": "https://img.rtve.es/imagenes/noche-abierta-ainhoa-arteta-antonio-gutierrez-vegara-maribel-verdu/01789381957886.jpg",
       "tipo": "imagen"
     }
   ]

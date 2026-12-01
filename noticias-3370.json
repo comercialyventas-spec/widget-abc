@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo OUrense 8.45 - 01.12.2026",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-845-01122026/17338858/",
+      "imagen": "https://img2.rtve.es/a/17338858/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo A Coruña 8:45 - 01/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-coruna-8-45-01-12-26/17338668/",
+      "imagen": "https://img2.rtve.es/a/17338668/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Galicia 7:45 - 01/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-7-45-01-12-26/17338584/",
+      "imagen": "https://img2.rtve.es/a/17338584/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Lugo 8:45 - 01/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-lugo-8-45-01-12-26/17338575/",
+      "imagen": "https://img2.rtve.es/a/17338575/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Galicia 19:50 - 30/11/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-19-50-30-11-26/17338166/",
       "imagen": "https://img2.rtve.es/a/17338166/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "Mediodía en Rne Crónica de Galicia 14:10 - 30/11/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-cronica-galicia-14-10-30-11-26/17337591/",
       "imagen": "https://img2.rtve.es/a/17337591/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía en Rne Galicia 13:40 - 30/11/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-galicia-13-40-30-11-26/17337579/",
-      "imagen": "https://img2.rtve.es/a/17337579/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo OUrense 13.35 - 30.11.2026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-1335-30112026/17337357/",
-      "imagen": "https://img2.rtve.es/a/17337357/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo A Coruña 8:45 - 30/11/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-coruna-8-45-30-11-26/17336846/",
-      "imagen": "https://img2.rtve.es/a/17336846/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo OUrense 8.45 - 30.11.2026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-845-30112026/17336706/",
-      "imagen": "https://img2.rtve.es/a/17336706/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Somos cine - Voces",
+      "link": "https://www.rtve.es/play/videos/somos-cine/voces/17334109/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-voces/01795786042581.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Somos Cine - Por tus muertos",
+      "link": "https://www.rtve.es/play/videos/somos-cine/tus-muertos/17334725/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-tus-muertos/01795796524859.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Somos cine - Sica",
       "link": "https://www.rtve.es/play/videos/somos-cine/sica/17329135/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-sica/01795536551413.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Somos cine - El sueño de la sultana",
       "link": "https://www.rtve.es/play/videos/somos-cine/sueno-sultana/17330591/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-sueno-sultana/01795615017759.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos cine - Cuerpo abierto",
-      "link": "https://www.rtve.es/play/videos/somos-cine/cuerpo-abierto/17327398/",
-      "imagen": "https://img.rtve.es/imagenes/somos-cine-cuerpo-abierto/01795459075864.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "RTVE asiste al rodaje de 'Ana no', la segunda película de paz Vega",
-      "link": "https://www.rtve.es/play/videos/somos-cine/rtve-asiste-rodaje-ana-no-segunda-pelicula-paz-vega/17332031/",
-      "imagen": "https://img.rtve.es/imagenes/rtve-asiste-rodaje-ana-no-segunda-pelicula-paz-vega/01795691517354.jpg",
       "tipo": "imagen"
     }
   ]

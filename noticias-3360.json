@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Asturias Mañana 01/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-01-12-26/17338446/",
+      "imagen": "https://img2.rtve.es/a/17338446/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Asturias Tarde 30/11/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-tarde-30-11-26/17338171/",
       "imagen": "https://img2.rtve.es/a/17338171/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "ASETRA ante los nuevos desafíos",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/asetra-ante-nuevos-desafios/17336507/",
       "imagen": "https://img2.rtve.es/a/17336507/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Asturias 29/11/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-29-11-26/17337506/",
-      "imagen": "https://img2.rtve.es/a/17337506/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
