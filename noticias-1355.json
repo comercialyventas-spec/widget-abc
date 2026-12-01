@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "La victoria electoral de la derecha cambia alianzas de España en Latinoamérica",
+      "titulo": "La victoria electoral de la derecha cambia las alianzas de España en Latinoamérica",
       "link": "https://elpais.com/america/2026-12-01/la-victoria-electoral-de-la-derecha-cambia-alianzas-de-espana-en-latinoamerica.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/GK6675H2UFIXFMNDDMJW2AAB4I.jpg?auth=1a2b1bb6c27b7f25b3aa96cd196cb2338c17a29a0b3535ec41c007250472bcf7",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Procuraduría ordena una inspección en Presidencia por un supuesto interrogatorio a Deicy Jiménez",
+      "link": "https://elpais.com/america-colombia/2026-12-01/la-procuraduria-ordena-una-inspeccion-en-presidencia-por-un-supuesto-interrogatorio-a-deicy-jimenez.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/XL5O56LGNFHZBEWSAC6WPF4DFI.webp?auth=e6479d857fa32d34126d1c8138354f8c9fc14cecc050a5cd1c608f696917eb23",
       "tipo": "imagen"
     },
     {
@@ -19,21 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Sobre periodistas, activistas, miedo y autoritarismo",
-      "link": "https://elpais.com/america-colombia/2026-12-01/sobre-periodistas-activistas-miedo-y-autoritarismo.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/NX2WHAIQPJFPJPEHAUZ275WRFE.jpg?auth=d89d75737e548b05ae8589c0dc9e63235ae2d6360524d8aa053cf6d5fd6050c3",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "En Kutunsama, la comunidad arhuaca protege las tortugas en la costa de la Sierra Nevada de Santa Marta",
       "link": "https://elpais.com/america-futura/2026-12-01/en-kutunsama-la-comunidad-arhuaca-protege-las-tortugas-en-la-costa-de-la-sierra-nevada-de-santa-marta.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261117/1238924_212047_video_1800.mp4",
       "tipo": "imagen"
     },
     {
-      "titulo": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261130/1244149_110006_video_1800.mp4",
+      "titulo": "Sobre periodistas, activistas, miedo y autoritarismo",
+      "link": "https://elpais.com/america-colombia/2026-12-01/sobre-periodistas-activistas-miedo-y-autoritarismo.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/NX2WHAIQPJFPJPEHAUZ275WRFE.jpg?auth=d89d75737e548b05ae8589c0dc9e63235ae2d6360524d8aa053cf6d5fd6050c3",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Escapadas - La Alcazaba de Badajoz - 01/12/26",
+      "link": "https://www.rtve.es/play/audios/escapadas/escapadas-alcazaba-badajoz/17338619/",
+      "imagen": "https://img2.rtve.es/a/17338619/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Escapadas - Los Hervideros de Campo de Calatrava - 19/11/26",
       "link": "https://www.rtve.es/play/audios/escapadas/escapadas-hervideros-campo-calatrava/17317558/",
       "imagen": "https://img2.rtve.es/a/17317558/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Escapadas - Museo Gregorio Prieto - 11/11/26",
       "link": "https://www.rtve.es/play/audios/escapadas/escapadas-museo-gregorio-prieto/17308390/",
       "imagen": "https://img2.rtve.es/a/17308390/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Escapadas - Noche canaria - 07/11/26",
-      "link": "https://www.rtve.es/play/audios/escapadas/escapadas-noche-canaria/17299517/",
-      "imagen": "https://img2.rtve.es/a/17299517/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

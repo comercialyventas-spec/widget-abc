@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mañanas de cine - Pistoleros de Arizona",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/pistoleros-arizona/5906583/",
+      "imagen": "https://img.rtve.es/imagenes/mananas-cine-pistoleros-arizona/1621276064298.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine clásico - Cinema Paradiso",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/cinema-paradiso/17333932/",
       "imagen": "https://img.rtve.es/imagenes/cine-clasico-cinema-paradiso/01795783147633.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine de barrio - Me has hecho perder el juicio",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/has-hecho-perder-juicio/17329032/",
       "imagen": "https://img.rtve.es/imagenes/cine-barrio-has-hecho-perder-juicio/01795532970499.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mañanas de cine - Un tren para Durango",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/tren-para-durango/5891364/",
-      "imagen": "https://img.rtve.es/imagenes/mananas-cine-tren-para-durango/1689013593945.jpg",
       "tipo": "imagen"
     }
   ]

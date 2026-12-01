@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+      "link": "https://www.rtve.es/noticias/20261201/inflacion-eurozona-modera-noviembre/17338870.shtml",
+      "imagen": "https://img.rtve.es/imagenes/inflacion-eurozona-modera-noviembre/01796122596589.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Bruselas aprueba el séptimo y último pago de los fondos europeos a España, por valor de casi 25.900 millones",
       "link": "https://www.rtve.es/noticias/20261130/ue-aprueba-ultimo-pago-fondos-europeos-espana/17338101.shtml",
       "imagen": "https://img.rtve.es/imagenes/ue-aprueba-ultimo-pago-fondos-europeos-espana/01796066946702.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Consejo Europeo se divide sobre si la ayuda a Ucrania debe estar incluida en el presupuesto",
       "link": "https://www.rtve.es/noticias/20261126/guerra-ucrania-rusia-ue-ayuda-financiacion-consejo-europeo/17331864.shtml",
       "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-ue-ayuda-financiacion-consejo-europeo/01795691071820.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Trump plantea nuevos aranceles de hasta el 15% a la UE y Japón y eleva al 20% los de China",
-      "link": "https://www.rtve.es/noticias/20261125/trump-impone-nuevos-aranceles-20-14-economias-china-japon-union-europea/17330710.shtml",
-      "imagen": "https://img.rtve.es/imagenes/trump-impone-nuevos-aranceles-20-14-economias-china-japon-union-europea/01795618020226.jpg",
       "tipo": "imagen"
     }
   ]

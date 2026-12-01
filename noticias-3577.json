@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Temps - L'hivern meteorològic comença amb fred, boires i molts núvols",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-lhivern-meteorologic-comenca-fred-boires-molts-nuvols/17338457/",
+      "imagen": "https://img.rtve.es/imagenes/temps-lhivern-meteorologic-comenca-amb-fred-boires-molts-nuvols/01796111288881.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Temps - Darrer dia novembre: la tardor meteorològica s'acaba amb regust d'hivern",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-darrer-dia-novembre-tardor-meteorologica-sacaba-amb-regust-dhivern/17337438/",
       "imagen": "https://img.rtve.es/imagenes/temps-darrer-dia-novembre-tardor-meteorologica-sacaba-amb-regust-dhivern/01796045532285.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Temps - Seguim amb vent al sud, neu al Pirineu i fred arreu",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-seguim-amb-vent-sud-neu-pirineu-fred-arreu/17332230/",
       "imagen": "https://img.rtve.es/imagenes/temps-seguim-amb-vent-sud-neu-pirineu-fred-arreu/01795699670139.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - Fort vent de mestral, neu al Pirineu i ambient fresc o fred",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-fort-vent-mestral-neu-pirineu-ambient-fresc-fred/17331691/",
-      "imagen": "https://img.rtve.es/imagenes/temps-fort-vent-mestral-neu-pirineu-ambient-fresc-fred/01795684359577.jpg",
       "tipo": "imagen"
     }
   ]

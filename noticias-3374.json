@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Cartagena Mediodía - 01/12/26",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-mediodia-01-12-26/17339369/",
+      "imagen": "https://img2.rtve.es/a/17339369/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica Región de Murcia - 01/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-01-12-2026/17339453/",
+      "imagen": "https://img2.rtve.es/a/17339453/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía RNE Región de Murcia - 01/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-01-12-2026/17339250/",
+      "imagen": "https://img2.rtve.es/a/17339250/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Murcia - 01/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-01-12-2026/17338557/",
       "imagen": "https://img2.rtve.es/a/17338557/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Informativo Región de Murcia tarde - 30/11/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-tarde-30-11-2026/17338199/",
       "imagen": "https://img2.rtve.es/a/17338199/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica Región de Murcia - 30/11/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-30-11-2026/17337652/",
-      "imagen": "https://img2.rtve.es/a/17337652/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Región de Murcia - 30/11/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-30-11-2026/17337393/",
-      "imagen": "https://img2.rtve.es/a/17337393/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Región de Murcia - 30/11/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-30-11-2026/17337333/",
-      "imagen": "https://img2.rtve.es/a/17337333/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

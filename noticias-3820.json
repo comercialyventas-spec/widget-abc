@@ -1,7 +1,31 @@
 {
   "noticias": [
     {
-      "titulo": "Hasta ahora tenías que elegir entre perder tu historial de Google o dejar que entrenara su IA con tus datos. Eso acaba de cambiar",
+      "titulo": "La guerra de precios contra Digi suma un nuevo rival con una tarifa de 5 euros",
+      "link": "https://www.xatakamovil.com/omvs/guerra-precios-digi-suma-nuevo-rival-tarifa-5-euros",
+      "imagen": "https://i.blogs.es/d0a506/tarifas-5-euros-adamo/1024_2000.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Los vetos de EEUU obligaron a Huawei a desprenderse de una de sus submarcas. Seis años después, vuelve a casa con chips Kirin 5G",
+      "link": "https://www.xatakamovil.com/mercado/vetos-eeuu-obligaron-a-huawei-a-desprenderse-sus-submarcas-seis-anos-despues-vuelve-a-casa-chips-kirin-5g",
+      "imagen": "https://i.blogs.es/26cc39/huawei-submarca-china/1024_2000.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La IA está acelerando tanto los hackeos que un país acaba de avisar de que puede desconectar sus propias webs para protegerse",
+      "link": "https://www.xatakamovil.com/seguridad/ia-esta-acelerando-hackeos-que-pais-acaba-avisar-que-puede-desconectar-sus-propias-webs-para-protegerse",
+      "imagen": "https://i.blogs.es/8c77c8/canada-apagon-web-hackers/1024_2000.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Nuevo éxito en Netflix: la historia de una figura literaria legendaria que está ambientada en París",
+      "link": "https://www.xatakamovil.com/multimedia/nuevo-exito-netflix-historia-figura-literaria-legendaria-que-esta-ambientada-paris",
+      "imagen": "https://i.blogs.es/f52372/quasimodo-netflix-destacada/1024_2000.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Google separa tu historial del entrenamiento de su IA por un motivo claro: sin tus datos, su futuro buscador agéntico no funciona",
       "link": "https://www.xatakamovil.com/movil-y-sociedad/ahora-tenias-que-elegir-perder-tu-historial-google-dejar-que-entrenara-su-ia-tus-datos-eso-acaba-cambiar",
       "imagen": "https://i.blogs.es/c4846c/gemini-1-/1024_2000.jpeg",
       "tipo": "imagen"
@@ -10,30 +34,6 @@
       "titulo": "Los clientes de Movistar pagarán 3,90 euros más de media a partir del próximo mes",
       "link": "https://www.xatakamovil.com/movistar/clientes-movistar-pagaran-3-90-euros-media-a-partir-proximo-mes",
       "imagen": "https://i.blogs.es/1718fb/movistar-subida-precios-2027/1024_2000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Puedes probar Android 17 en un portátil viejo con solo 4 GB de RAM: así funciona el proyecto que lleva LineageOS 24 al PC",
-      "link": "https://www.xatakamovil.com/sistemas-operativos/puedes-probar-android-17-portatil-viejo-solo-4-gb-ram-asi-funciona-proyecto-que-lleva-lineageos-24-al-pc",
-      "imagen": "https://i.blogs.es/44549e/lineageos-26-pc/1024_2000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "GrapheneOS rompió con los Google Pixel para aliarse con Motorola. Su primer móvil ya se vende, pero con un aviso",
-      "link": "https://www.xatakamovil.com/sistemas-operativos/uno-reclamos-nuevo-motorola-signature-27-era-su-compatibilidad-grapheneos-tiene-pega",
-      "imagen": "https://i.blogs.es/882c5f/motorola-signature/1024_2000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Quedarse sin cobertura en el metro es cosa del pasado: Movistar 5G+ ya funciona en 18 estaciones de Madrid",
-      "link": "https://www.xatakamovil.com/movistar/quedarse-cobertura-metro-cosa-pasado-movistar-5g-funciona-18-estaciones-madrid",
-      "imagen": "https://i.blogs.es/b25776/metro-madrid-cobertura-telefonica-5g/1024_2000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Telegram nunca suele usar sus notificaciones para esto. Si tienes un iPhone y te ha saltado su aviso, revisa tu versión de iOS",
-      "link": "https://www.xatakamovil.com/seguridad/telegram-esta-enviando-alerta-al-iphone-pidiendo-actualizar-ios-inmediato-que-hay-cierto-aviso-pavel-durov",
-      "imagen": "https://i.blogs.es/c1d6a5/telegram-ios-1-/1024_2000.jpeg",
       "tipo": "imagen"
     }
   ]

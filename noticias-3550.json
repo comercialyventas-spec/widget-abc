@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Expo Archivo Mazo",
+      "link": "https://www.rtve.es/play/videos/telecantabria/expo-archivo-mazo/17338769/",
+      "imagen": "https://img.rtve.es/imagenes/expo-archivo-mazo/01796120231204.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "TeleCantabria2 - 30/1126",
       "link": "https://www.rtve.es/play/videos/telecantabria/telecantabria2-30-1126/17337810/",
       "imagen": "https://img.rtve.es/imagenes/telecantabria2-301126/1796050495707.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cada voto tiene una historia",
       "link": "https://www.rtve.es/play/videos/telecantabria/cada-voto-tiene-historia/17336131/",
       "imagen": "https://img.rtve.es/imagenes/cada-voto-tiene-historia/01795960895890.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "TeleCantabria - 29/11/26 (Especial Elecciones)",
-      "link": "https://www.rtve.es/play/videos/telecantabria/telecantabria-29-11-26-especial-elecciones/17336097/",
-      "imagen": "https://img.rtve.es/imagenes/telecantabria-291126-especial-elecciones/1795959399744.jpg",
       "tipo": "imagen"
     }
   ]

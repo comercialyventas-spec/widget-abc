@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Estabilidad generalizada y nieblas matinales en el interior",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-01-12-2026/17338398/",
+      "imagen": "https://img.rtve.es/imagenes/estabilidad-generalizada-nieblas-matinales-interior/01796044845604.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las temperaturas máximas aumentarán en el Cantábrico, en general pocos cambios en el resto del país",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-301126/17338281/",
       "imagen": "https://img.rtve.es/imagenes/temperaturas-maximas-aumentaran-cantabrico-general-pocos-cambios-resto-del-pais/01796071538337.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Lluvias al norte del país y temperaturas frescas",
       "link": "https://www.rtve.es/play/videos/el-tiempo/lluvias-norte-del-pais-temperaturas-frescas/17335802/",
       "imagen": "https://img.rtve.es/imagenes/lluvias-norte-del-pais-temperaturas-frescas/01795934482271.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El tiempo del domingo 29 de noviembre: nieblas matinales densas",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-del-domingo-29-noviembre-nieblas-matinales-densas/17335794/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-del-domingo-29-noviembre-nieblas-matinales-densas/01795925798908.jpg",
       "tipo": "imagen"
     }
   ]

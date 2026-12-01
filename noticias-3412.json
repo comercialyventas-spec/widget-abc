@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Salamanca - Navidad hispanolusa - 01/12/26",
+      "link": "https://www.rtve.es/play/audios/reportajes-emisoras/salamanca-navidad-hispanolusa/17339116/",
+      "imagen": "https://img2.rtve.es/a/17339116/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tarragona - Quema de contenedores - 30/11/26",
       "link": "https://www.rtve.es/play/audios/reportajes-emisoras/tarragona-quema-contenedores/17336615/",
       "imagen": "https://img2.rtve.es/a/17336615/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Reportajes Emisoras - Ponferrada - 20 años cuidando el paisaje - 26/11/26",
       "link": "https://www.rtve.es/play/audios/reportajes-emisoras/reportajes-emisoras-ponferrada-20-anos-cuidando-paisaje-26-11-26/17330307/",
       "imagen": "https://img2.rtve.es/a/17330307/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Reportajes Emisoras - Almería - Micromachismos - 26/11/26",
-      "link": "https://www.rtve.es/play/audios/reportajes-emisoras/reportajes-emisoras-almeria-micromachismos-26-11-26/17328158/",
-      "imagen": "https://img2.rtve.es/a/17328158/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

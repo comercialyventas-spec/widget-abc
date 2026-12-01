@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Fin de mes - Vox y su relación con el voto obrero",
+      "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-vox-voto-obrero/17339996/",
+      "imagen": "https://img2.rtve.es/a/17339996/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Fin de mes - Los programas económicos de PP y Vox",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-programas-economicos-pp-vox/17338092/",
       "imagen": "https://img2.rtve.es/a/17338092/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Fin de mes - Pablo Hernández de Cos presidirá el Banco Central Europeo",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-pablo-hernandez-cos-presidira-banco-central-europeo/17332802/",
       "imagen": "https://img2.rtve.es/a/17332802/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fin de mes - Un bache sin revisar",
-      "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-bache-sin-revisar/17331171/",
-      "imagen": "https://img2.rtve.es/a/17331171/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
