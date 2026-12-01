@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine clásico - Cinema Paradiso",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/cinema-paradiso/17333932/",
+      "imagen": "https://img.rtve.es/imagenes/cine-clasico-cinema-paradiso/01795783147633.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mañanas de cine - El tigre del río Kwai",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/tigre-del-rio-kwai/5927501/",
       "imagen": "https://img.rtve.es/v/tigre-del-rio-kwai_5927501.png",
@@ -28,12 +34,6 @@
       "titulo": "Mañanas de cine - Un tren para Durango",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/tren-para-durango/5891364/",
       "imagen": "https://img.rtve.es/imagenes/mananas-cine-tren-para-durango/1689013593945.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El western de La 2 - Shango, la pistola infalible",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/shango-pistola-infalible/6902013/",
-      "imagen": "https://img.rtve.es/imagenes/western-2-shango-pistola-infalible/1685611464088.jpg",
       "tipo": "imagen"
     }
   ]

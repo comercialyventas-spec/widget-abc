@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Güler, un actor secundario del 'affaire Vinícius' que se le atraganta a Mourinho",
+      "link": "https://www.elconfidencial.com/deportes/futbol/2026-12-01/guler-vinicius-real-madrid-mourinho_4475642/",
+      "imagen": "https://images.ecestaticos.com/otadQBvp6bVHtGlivVjc-YY7Yxk=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4eb%2Fb16%2F9a8%2F4ebb169a8862c5a8a93416540a338476.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Los grises que arrastra este formato de Copa Davis: unos dobles \"sobrevalorados\" y el cansancio de los jugadores",
+      "link": "https://www.elconfidencial.com/deportes/tenis/2026-12-01/copa-davis-grises-formato-dobles-cansancio-cambios_4475655/",
+      "imagen": "https://images.ecestaticos.com/TlVruYnBvn2deSh-brFkmWI61F0=/0x54:2272x1332/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F614%2F8a4%2Ffd9%2F6148a4fd976149fb878971d98e7a3108.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El volcán de Ferrari se acerca a la erupción: Vasseur camina por la lava de Hamilton y Leclerc",
+      "link": "https://www.elconfidencial.com/deportes/formula-1/2026-12-01/gp-qatar-ferrari-hamilton-leclerc-vasseur_4475986/",
+      "imagen": "https://images.ecestaticos.com/fNyss6r88iaFL0ldCFEClIbshtw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F996%2F76c%2F58c%2F99676c58c717eccc4183d25ab27a252f.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Pepe Reina celebra la victoria de la derecha con PP y Vox en las elecciones: \"Que España vuelva a ser España\"",
       "link": "https://www.elconfidencial.com/deportes/futbol/2026-11-30/1qrt-pepe-reina-celebra-victoria-derechas-pp-vox-elecciones-espana_4476056/",
       "imagen": "https://images.ecestaticos.com/q3M9DRyilLrIDeZjQl4wGpdwrB0=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe03%2F701%2Fd88%2Fe03701d88c8e78557498fe600d3c6a45.jpg",
@@ -16,24 +34,6 @@
       "titulo": "\"Un día lo conseguiremos\": los tres golpes de Alcaraz en la Davis y el sueño que se le volvió a escapar por poco",
       "link": "https://www.elconfidencial.com/deportes/tenis/2026-11-30/copa-davis-espana-italia-carlos-alcaraz-golpes-sueno_4475468/",
       "imagen": "https://images.ecestaticos.com/VUwpVi60ince9N9JKysdWZ5J2PE=/0x255:2272x1533/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1f3%2F057%2Fb98%2F1f3057b989aebfa484aaf4746b981fe6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Carlos Alcaraz, tenista español, tras perder la Copa Davis: \"Nos dan batacazos, pero siempre volveremos\"",
-      "link": "https://www.elconfidencial.com/deportes/tenis/2026-11-30/carlos-alcaraz-tras-perder-copa-davis-nos-dan-batacazos-volveremos-1qrt_4475448/",
-      "imagen": "https://images.ecestaticos.com/FZjaUG_umEvYNO1oAkaZ_1dBjbE=/0x118:2272x1396/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F729%2F2f7%2Fa97%2F7292f7a97c70a3ead30082ac96438239.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Desde Marcos Llorente hasta Borja Iglesias, los futbolistas que se han pronunciado tras las elecciones del 29-N",
-      "link": "https://www.elconfidencial.com/deportes/2026-11-30/de-marcos-llorente-a-borja-iglesias-futbolistas-tras-elecciones-29-n-1qrt_4475385/",
-      "imagen": "https://images.ecestaticos.com/CPillVX7cGUYdcYNkbxoZoxq_PA=/0x0:1000x562/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8c0%2F599%2Fe67%2F8c0599e67cd6becf55add6edbd61ad29.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El sentido común, el freno de Marc Márquez: diez títulos, un vacío irreemplazable y el adiós del imán de MotoGP",
-      "link": "https://www.elconfidencial.com/deportes/motociclismo/2026-11-30/marc-marquez-retirada-rossi-agostini-motogp_4474446/",
-      "imagen": "https://images.ecestaticos.com/3ZhUVxO7bnSQkhd6N6jQY4oXwVc=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F31c%2F200%2F0c0%2F31c2000c08f4f2794ab5e6957d956724.jpg",
       "tipo": "imagen"
     }
   ]

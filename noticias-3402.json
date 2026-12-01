@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los conciertos de Radio 3 - Nuevos Vicios - 01/12/26",
+      "link": "https://www.rtve.es/play/audios/los-conciertos-de-radio-3/nuevos-vicios-01-12-26/17338213/",
+      "imagen": "https://img2.rtve.es/a/17338213/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los conciertos de Radio 3 - Alejo - 27/11/26",
       "link": "https://www.rtve.es/play/audios/los-conciertos-de-radio-3/alejo-27-11-26/17332955/",
       "imagen": "https://img2.rtve.es/a/17332955/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Los conciertos de Radio 3 - El Último Vecino - 20/11/26",
       "link": "https://www.rtve.es/play/audios/los-conciertos-de-radio-3/ultimo-vecino-20-11-26/17322772/",
       "imagen": "https://img2.rtve.es/a/17322772/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los conciertos de Radio 3 - JUVENTUDE - 19/11/26",
-      "link": "https://www.rtve.es/play/audios/los-conciertos-de-radio-3/juventude-19-11-26/17320671/",
-      "imagen": "https://img2.rtve.es/a/17320671/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
