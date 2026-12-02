@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las pinturas profanas llegan a Sijena desde Cataluña en un día histórico",
+      "link": "https://www.rtve.es/noticias/20261202/pinturas-sijena-salen-museo-cataluna-hacia-aragon/17340299.shtml",
+      "imagen": "https://img.rtve.es/imagenes/pinturas-sijena-salen-museo-cataluna-hacia-aragon/01796184827643.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "De un cuadro devocional de Carlos V al retrato de María Cristina de Habsburgo, cinco siglos de arte en miniatura",
       "link": "https://www.rtve.es/noticias/20261201/carlos-v-maria-cristina-habsburgo-cinco-siglos-arte-miniatura/17338499.shtml",
       "imagen": "https://img.rtve.es/imagenes/carlos-v-maria-cristina-habsburgo-cinco-siglos-arte-miniatura/01796131706008.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Hallan arte paleolítico de 20.000 años de antigüedad en el Palmeral de Elche en el descanso de un examen",
       "link": "https://www.rtve.es/noticias/20261126/arte-paleolitico-palmeral-elche-descanso-examen/17331913.shtml",
       "imagen": "https://img.rtve.es/imagenes/arte-paleolitico-palmeral-elche-descanso-examen/01795691173761.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Así se hizo la nueva cabecera de 'Metrópolis' realizada por Chino Moya",
-      "link": "https://www.rtve.es/play/noticias/20261126/metropolis-cabecera-chino-moya/17328315.shtml",
-      "imagen": "https://img.rtve.es/imagenes/metropolis-cabecera-chino-moya/01795521303682.jpg",
       "tipo": "imagen"
     }
   ]

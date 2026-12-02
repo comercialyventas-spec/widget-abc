@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Vespre - 01/12/2026",
+      "link": "https://www.rtve.es/play/videos/el-vespre/vespre-01-12-2026/17340149/",
+      "imagen": "https://img.rtve.es/imagenes/vespre-01122026/1796154974526.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El perill invisible de les estufes: com evitar una intoxicació per monòxid de carboni",
       "link": "https://www.rtve.es/play/videos/el-vespre/perill-invisible-estufes-com-evitar-intoxicacio-monoxid-carboni/17338244/",
       "imagen": "https://img.rtve.es/imagenes/perill-invisible-les-estufes-com-evitar-intoxicacio-per-monoxid-carboni/1796068472719.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Els partits apuren la campanya amb crides al vot útil",
       "link": "https://www.rtve.es/play/videos/el-vespre/els-partits-apuren-campanya-amb-crides-vot-util/17332960/",
       "imagen": "https://img.rtve.es/imagenes/els-partits-apuren-campanya-amb-crides-vot-util/1795722444326.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Vespre - 26/11/2026",
-      "link": "https://www.rtve.es/play/videos/el-vespre/vespre-26-11-2026/17332951/",
-      "imagen": "https://img.rtve.es/imagenes/vespre-26112026/1795722996142.jpg",
       "tipo": "imagen"
     }
   ]

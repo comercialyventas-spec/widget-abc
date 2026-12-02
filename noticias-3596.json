@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Telediario - 7 horas - 02/12/26",
+      "link": "https://www.rtve.es/play/videos/telediario-matinal/02-12-26/17340360/",
+      "imagen": "https://img.rtve.es/imagenes/telediario-7-horas-021226/01796197688629.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Telediario - 7 horas - 01/12/26",
       "link": "https://www.rtve.es/play/videos/telediario-matinal/01-12-26/17338449/",
       "imagen": "https://img.rtve.es/imagenes/telediario-7-horas-011226/01796110969015.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Telediario matinal en cuatro minutos - 29/11/26",
       "link": "https://www.rtve.es/play/videos/telediario-matinal/telediario-matinal-cuatro-minutos-29-11-26/17335797/",
       "imagen": "https://img.rtve.es/imagenes/telediario-matinal-cuatro-minutos-291126/01795933492803.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Telediario matinal en cuatro minutos - 28/11/26",
-      "link": "https://www.rtve.es/play/videos/telediario-matinal/telediario-matinal-cuatro-minutos-28-11-26/17335139/",
-      "imagen": "https://img.rtve.es/imagenes/telediario-matinal-cuatro-minutos-281126/01795847243192.jpg",
       "tipo": "imagen"
     }
   ]

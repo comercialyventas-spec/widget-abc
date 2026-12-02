@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Cartagena - 02/12/26",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-02-12-26/17340436/",
+      "imagen": "https://img2.rtve.es/a/17340436/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Murcia - 02/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-02-12-2026/17340424/",
+      "imagen": "https://img2.rtve.es/a/17340424/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Región de Murcia tarde - 01/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-tarde-01-12-2026/17340106/",
       "imagen": "https://img2.rtve.es/a/17340106/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Mediodía RNE Región de Murcia - 01/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-01-12-2026/17339250/",
       "imagen": "https://img2.rtve.es/a/17339250/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Murcia - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-01-12-2026/17338557/",
-      "imagen": "https://img2.rtve.es/a/17338557/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cartagena - 01/12/26",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-01-12-26/17338553/",
-      "imagen": "https://img2.rtve.es/a/17338553/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

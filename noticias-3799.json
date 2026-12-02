@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Gulliver, el gran viaje de Jonathan Swift",
+      "link": "https://www.rtve.es/play/noticias/20261202/gulliver-gran-viaje-swift/17338065.shtml",
+      "imagen": "https://img.rtve.es/imagenes/gulliver-gran-viaje-swift/01796061205952.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "'200 de PSA': ¿Por qué no decimos más a nuestros padres que los queremos?",
       "link": "https://www.rtve.es/noticias/20261201/200-psa-por-no-decimos-mas-a-nuestros-padres-queremos/17332107.shtml",
       "imagen": "https://img.rtve.es/imagenes/200-psa-por-no-decimos-mas-a-nuestros-padres-queremos/01796042522486.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Les vivències de Vázquez Montalbán a la presó de Lleida: \"Va ser la meva segona universitat\"",
       "link": "https://www.rtve.es/play/noticies/20261129/vivencies-vazquez-montalban-preso-lleida-segona-universitat/17318648.shtml",
       "imagen": "https://img.rtve.es/imagenes/vivencies-vazquez-montalban-preso-lleida-segona-universitat/01794931973180.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fernando de Córdoba: \"El mítico logo de TVE es algo que forma parte de nuestra vida\"",
-      "link": "https://www.rtve.es/noticias/20261128/fernando-cordoba-mitico-logo-tve-algo-forma-parte-nuestra-vida/17335592.shtml",
-      "imagen": "https://img.rtve.es/imagenes/fernando-cordoba-mitico-logo-tve-algo-forma-parte-nuestra-vida/01795889226509.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La aventura del saber - 02/12/26",
+      "link": "https://www.rtve.es/play/videos/la-aventura-del-saber/02-12-26/17340715/",
+      "imagen": "https://img.rtve.es/imagenes/aventura-del-saber-021226/01796208788984.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "TONI GARCÍA ARIAS. LA VIOLENCIA",
       "link": "https://www.rtve.es/play/videos/la-aventura-del-saber/toni-garcia-arias-violencia/17338847/",
       "imagen": "https://img.rtve.es/imagenes/toni-garcia-arias-violencia/1796121101875.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Prerrafaelismo. Itinerarios femeninos",
       "link": "https://www.rtve.es/play/videos/la-aventura-del-saber/aventura-del-saber-prerrafaelismo-itinerarios-femeninos/17336984/",
       "imagen": "https://img.rtve.es/imagenes/prerrafaelismo-itinerarios-femeninos/1796033974948.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "LA AVENTURA DEL SABER",
-      "link": "https://www.rtve.es/play/videos/la-aventura-del-saber/aventura-del-saber/17336848/",
-      "imagen": "https://img.rtve.es/imagenes/aventura-del-saber/1796031311468.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las temperaturas máximas descenderán en el este de Cataluña, Ebro y zonas de la meseta Norte",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-011226/17340188/",
+      "imagen": "https://img.rtve.es/imagenes/temperaturas-maximas-descenderan-este-cataluna-ebro-zonas-meseta-norte/01796157834420.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nieblas matinales densas y extensas en ambas mesetas y regiones de interior del este peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-011226/17339703/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-matinales-densas-extensas-ambas-mesetas-regiones-interior-del-este-peninsular/01796136380906.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Estabilidad y cielo soleado, salvo densas nieblas en el interior",
       "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-30-11-2026/17336538/",
       "imagen": "https://img.rtve.es/imagenes/estabilidad-cielo-soleado-salvo-densas-nieblas-interior/01796014639056.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Chubascos localmente fuertes a primeras horas en el oeste de Galicia",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-291126/17336189/",
-      "imagen": "https://img.rtve.es/imagenes/chubascos-localmente-fuertes-primeras-horas-oeste-galicia/1795963058980.jpg",
       "tipo": "imagen"
     }
   ]

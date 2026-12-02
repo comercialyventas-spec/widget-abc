@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un incendio en un bloque de viviendas en Sant Boi de Llobregat, Barcelona, deja cuatro muertos y 13 heridos",
+      "link": "https://www.rtve.es/noticias/20261202/incendio-bloque-viviendas-sant-boi-llobregat-barcelona/17340307.shtml",
+      "imagen": "https://img.rtve.es/imagenes/incendio-bloque-viviendas-sant-boi-llobregat-barcelona/01796198291951.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tres fallecidos en dos accidentes por inhalación de gas y humo en Lleida",
       "link": "https://www.rtve.es/noticias/20261130/tres-fallecidos-dos-accidentes-por-inhalacion-gas-humo-lleida/17336931.shtml",
       "imagen": "https://img.rtve.es/imagenes/tres-fallecidos-dos-accidentes-por-inhalacion-gas-humo-lleida/01796035192643.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Valle de Iruelas retira los pinos quemados en Burgohondo para frenar plagas y recuperar el suelo",
       "link": "https://www.rtve.es/noticias/20261105/valle-iruelas-retira-pinos-quemados-frenar-plagas/17301756.shtml",
       "imagen": "https://img.rtve.es/imagenes/valle-iruelas-retira-pinos-quemados-frenar-plagas/01793891526456.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un detenido en Alemania como sospechoso del incendio del 'Nido del Águila' de Hitler",
-      "link": "https://www.rtve.es/noticias/20261024/detenido-alemania-incendio-nido-aguila-refugio-hitler/17281725.shtml",
-      "imagen": "https://img.rtve.es/imagenes/detenido-alemania-incendio-nido-aguila-refugio-hitler/01792836174066.jpg",
       "tipo": "imagen"
     }
   ]
