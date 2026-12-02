@@ -1,21 +1,27 @@
 {
   "noticias": [
     {
+      "titulo": "El mapa de la ruta atlántica migratoria a Canarias",
+      "link": "https://elordenmundial.com/mapas-y-graficos/mapa-ruta-atlantica-migracion-canarias/",
+      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/11/mapa-ruta-migratoria-atlantica-africa-640x608.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El mapa de España en cuatro siglos: de los reinos de Felipe II a las autonomías",
+      "link": "https://elordenmundial.com/mapas-y-graficos/mapa-espana-politico-evolucion-cuatro-siglos/",
+      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/11/mapa-espana-javier-de-burgos-provincias-640x493.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El mapa bancario de España: el imperio de las cajas frente al oligopolio de Santander y BBVA",
       "link": "https://elordenmundial.com/mapa-bancos-espana-cajas-oligopolio/",
       "imagen": "https://elordenmundial.com/wp-content/uploads/2026/11/mapa_dominio-bancos-espana-640x587.png",
       "tipo": "imagen"
     },
     {
-      "titulo": "El mapa de los virreinatos españoles en América",
-      "link": "https://elordenmundial.com/mapas-y-graficos/mapa-virreinatos-espanoles-america/",
-      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/11/2026-11_mapa_organizacion-colonias-espana-america-640x689.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El mapa de los accidentes de tren en Europa",
-      "link": "https://elordenmundial.com/mapas-y-graficos/accidentes-tren-europa/",
-      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/10/2026-10_mapa_accidentes-tren-europa-640x616.png",
+      "titulo": "El mapa de la geopolítica de Ceuta",
+      "link": "https://elordenmundial.com/mapas-y-graficos/mapa-geopolitica-ceuta/",
+      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/07/mapa-ceuta-640x452.png",
       "tipo": "imagen"
     },
     {
@@ -25,15 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "El mapa del Gran Israel",
-      "link": "https://elordenmundial.com/mapas-y-graficos/mapa-gran-israel/",
-      "imagen": "https://elordenmundial.com/wp-content/uploads/2024/10/mapa-teoria-gran-israel-640x640.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El mapa del antiguo Egipto",
-      "link": "https://elordenmundial.com/mapas-y-graficos/antiguo-egipto-imperio/",
-      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/10/mapa-antiguo-egipto-reino-nuevo-640x640.png",
+      "titulo": "El mapa de los virreinatos españoles en América",
+      "link": "https://elordenmundial.com/mapas-y-graficos/mapa-virreinatos-espanoles-america/",
+      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/11/2026-11_mapa_organizacion-colonias-espana-america-640x689.png",
       "tipo": "imagen"
     }
   ]

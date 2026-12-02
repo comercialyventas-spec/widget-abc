@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Región de Murcia tarde - 02/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-tarde-02-12-2026/17341884/",
+      "imagen": "https://img2.rtve.es/a/17341884/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica de la Región de Murcia - 02/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-02-12-2026/17341336/",
+      "imagen": "https://img2.rtve.es/a/17341336/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Cartagena Mediodía - 02/12/26",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-mediodia-02-12-26/17341053/",
+      "imagen": "https://img2.rtve.es/a/17341053/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía RNE Región de Murcia - 02/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-02-12-2026/17340983/",
+      "imagen": "https://img2.rtve.es/a/17340983/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Cartagena - 02/12/26",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-02-12-26/17340436/",
       "imagen": "https://img2.rtve.es/a/17340436/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "Informativo Murcia - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-02-12-2026/17340424/",
       "imagen": "https://img2.rtve.es/a/17340424/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Región de Murcia tarde - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-tarde-01-12-2026/17340106/",
-      "imagen": "https://img2.rtve.es/a/17340106/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cartagena Mediodía - 01/12/26",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-mediodia-01-12-26/17339369/",
-      "imagen": "https://img2.rtve.es/a/17339369/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica Región de Murcia - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-01-12-2026/17339453/",
-      "imagen": "https://img2.rtve.es/a/17339453/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Región de Murcia - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-01-12-2026/17339250/",
-      "imagen": "https://img2.rtve.es/a/17339250/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

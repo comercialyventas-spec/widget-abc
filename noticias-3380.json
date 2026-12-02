@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía en RNE - 02/12/26",
+      "link": "https://www.rtve.es/play/audios/mediodia-en-rne/02-12-26/17341358/",
+      "imagen": "https://img2.rtve.es/a/17341358/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Martínez (PSOE): \"No es momento de hablar tanto de personas como de proyectos\"",
       "link": "https://www.rtve.es/play/audios/mediodia-en-rne/martinez-psoe-no-momento-hablar-tanto-personas-como-proyectos/17339072/",
       "imagen": "https://img2.rtve.es/a/17339072/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Las mañanas de RNE - Juan Ramón Lucas - Pedro Sánchez dimite - 30/11/26",
       "link": "https://www.rtve.es/play/audios/mediodia-en-rne/pedro-sanchez-dimite-30-11-26/17337198/",
       "imagen": "https://img2.rtve.es/a/17337198/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía en RNE - 27/11/26",
-      "link": "https://www.rtve.es/play/audios/mediodia-en-rne/27-11-26/17334260/",
-      "imagen": "https://img2.rtve.es/a/17334260/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

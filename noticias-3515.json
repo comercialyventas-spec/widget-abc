@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Somos cine - Sin fin",
+      "link": "https://www.rtve.es/play/videos/somos-cine/sin-fin/5787381/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-sin-fin/1613046417758.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Somos cine - La maldición del guapo",
+      "link": "https://www.rtve.es/play/videos/somos-cine/maldicion-guapo/6463977/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-maldicion-del-guapo/1685011370553.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Somos cine - Espejo, espejo",
       "link": "https://www.rtve.es/play/videos/somos-cine/espejo-espejo/17338864/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-espejo-espejo/01796122325960.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Somos cine - Sica",
       "link": "https://www.rtve.es/play/videos/somos-cine/sica/17329135/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-sica/01795536551413.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos Cine - +Cuñados",
-      "link": "https://www.rtve.es/play/videos/somos-cine/cunados/17330389/",
-      "imagen": "https://img.rtve.es/imagenes/somos-cine-cunados/01795612080906.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos Cine - Los aitas",
-      "link": "https://www.rtve.es/play/videos/somos-cine/aitas/17330008/",
-      "imagen": "https://img.rtve.es/imagenes/somos-cine-aitas/01795605043539.jpg",
       "tipo": "imagen"
     }
   ]

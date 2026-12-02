@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "BESAIDE 02/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-02-12-2026/17341267/",
+      "imagen": "https://img2.rtve.es/a/17341267/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "MEDIODIA EUSKADI 02/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-02-12-2026/17341228/",
+      "imagen": "https://img2.rtve.es/a/17341228/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "MEDIODIA EUSKADI 30/11/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-30-11-2026/17341148/",
+      "imagen": "https://img2.rtve.es/a/17341148/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Bizkaia 8:45 - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-02-12-2026/17340547/",
       "imagen": "https://img2.rtve.es/a/17340547/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Informativo de Álava 8:45 - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-alava-8-45-02-12-2026/17340515/",
       "imagen": "https://img2.rtve.es/a/17340515/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo territorial País Vasco 7:45 - 02/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-7-45-02-12-2026/17340551/",
-      "imagen": "https://img2.rtve.es/a/17340551/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "BESAIDE 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-01-12-2026/17339469/",
-      "imagen": "https://img2.rtve.es/a/17339469/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODIA EUSKADI 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-01-12-2026/17339463/",
-      "imagen": "https://img2.rtve.es/a/17339463/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

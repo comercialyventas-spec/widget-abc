@@ -1,13 +1,19 @@
 {
   "noticias": [
     {
+      "titulo": "Jose Coronado visita 'Historia de nuestro cine'",
+      "link": "https://www.rtve.es/rtve/20261202/jose-coronado-visita-historia-nuestro-cine/17340611.shtml",
+      "imagen": "https://img.rtve.es/imagenes/jose-coronado-visita-historia-nuestro-cine/01796205834296.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "'Muyeres', el necesario retrato de cinco mujeres que están consideradas las últimas guardianas del legado asturiano",
       "link": "https://www.rtve.es/play/noticias/20261202/noticia-muyeres-pelicula-raul-refree-marta-lallana-donde-ver/17339477.shtml",
       "imagen": "https://img.rtve.es/imagenes/noticia-muyeres-pelicula-raul-refree-marta-lallana-donde-ver/1687179518354.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "'Desposados': Una comedia que nos invita a preguntarnos si seguimos casados por amor o por rutina",
+      "titulo": "'Desposados': una comedia que nos invita a preguntarnos si seguimos casados por amor o por rutina",
       "link": "https://www.rtve.es/noticias/20261202/desposados-comedia-invita-a-preguntarnos-si-seguimos-casados-por-amor-por-rutina/17338931.shtml",
       "imagen": "https://img.rtve.es/imagenes/desposados-comedia-invita-a-preguntarnos-si-seguimos-casados-por-amor-por-rutina/01796128628684.jpg",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "Cine gratis en RTVE Play: todos los estrenos que llegan la semana del 30 de noviembre al 6 de diciembre",
       "link": "https://www.rtve.es/play/noticias/20261129/cine-gratis-estrenos-semana-30-noviembre-6-diciembre/17333654.shtml",
       "imagen": "https://img.rtve.es/imagenes/cine-gratis-estrenos-semana-30-noviembre-6-diciembre/01794907794041.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Una 'Odisea' a la española: la película 'Sica' habla del dolor de una joven que solo desea que el mar le devuelva a su padre",
-      "link": "https://www.rtve.es/play/noticias/20261129/sica-pelicula-subirana-costa-morte-odisea-homero-ver/17331951.shtml",
-      "imagen": "https://img.rtve.es/imagenes/sica-pelicula-subirana-costa-morte-odisea-homero-ver/01795695290521.jpg",
       "tipo": "imagen"
     }
   ]

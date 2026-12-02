@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "El mayor mapa de la Vía Láctea desvela una veintena de agujeros negros ocultos y miles de posibles exoplanetas",
+      "titulo": "El mayor mapa de la Vía Láctea desvela una veintena de agujeros negros ocultos y 550 exoplanetas",
       "link": "https://www.abc.es/ciencia/mayor-mapa-via-lactea-desvela-veintena-agujeros-20261202100945-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/02/gaia-estrellas-R0fwArB9SMONWOe4ybYKFwI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "De Francia a Siberia, pasando por Italia: el ADN revela los 'viajes secretos' de los europeos durante la Edad del Hielo",
+      "link": "https://www.abc.es/ciencia/francia-siberia-pasando-italia-adn-revela-viajes-20261202171812-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/02/Artist%27s%20depiction-RZOWp0WEA8ccq6cYLaphiMP-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Richard Dawkins, el ateo más influyente: «Los humanos tenemos una capacidad única para rebelarnos contra nuestros genes»",
       "link": "https://www.abc.es/ciencia/richard-dawkins-humanos-capacidad-unica-revelarnos-genes-20261129020206-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/11/23/Dawkins-Reyf4cN2Bjkm6S2EboPiPEO-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un agujero de gusano para viajar entre las estrellas en solo seis días",
-      "link": "https://www.abc.es/ciencia/agujero-gusano-viajar-estrellas-solo-seis-dias-20261130105147-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/11/30/Agujero%20de%20gusano-RM7Sfb89wK32CI2i2rxd1tN-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

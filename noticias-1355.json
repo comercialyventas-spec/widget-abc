@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un atentado con explosivos afecta al edificio de Caracol Radio en Cali",
+      "link": "https://elpais.com/america-colombia/2026-12-02/una-granada-explota-en-el-edificio-de-caracol-radio-en-cali.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261202/1245185_151821_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "De la Espriella revoluciona la Unidad Nacional de Protección de la mano de veteranos y reservistas",
       "link": "https://elpais.com/america-colombia/2026-12-02/de-la-espriella-revoluciona-la-unidad-nacional-de-proteccion-de-la-mano-de-veteranos-y-reservistas.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/4PF6IPS3DVCEBPVZFAK73FRN2Q.jpg?auth=77d3354fff89dfccaac3069b9b0590aaa78b7c1e3189f28c2d8bd7d18e60bbf0",
@@ -25,15 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Los alcaldes y gobernadores deben liderar el ahorro de energía en las fiestas de fin de año",
-      "link": "https://elpais.com/america-colombia/2026-12-02/los-alcaldes-y-gobernadores-deben-liderar-el-ahorro-de-energia-en-las-fiestas-de-fin-de-ano.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/BEBV2AHZTNNBLBUOKGAHGW2J3U.jpg?auth=9f91eeabe113cdca94b6f3d971dfcb95386defc5b47bac4bc0262c247e9685cc",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años",
-      "link": "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261201/1244874_235100_video_1800.mp4",
+      "titulo": "Chilenos deportados por Estados Unidos viven 33 horas de llanto y terror en un avión varado en Bogotá: esposados, sin agua y con calor extremo",
+      "link": "https://elpais.com/chile/2026-12-02/chilenos-deportados-por-estados-unidos-viven-33-horas-de-llanto-y-terror-en-un-avion-varado-en-bogota-esposados-sin-agua-y-con-calor-extremo.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/IQXO2DO5RFA5ZG6NJWWBMJVEWA.jpg?auth=4fcfa7ecd42f6a0f14a1a00e387cbf5acc76b5bb635903948835d515f0333f9d",
       "tipo": "imagen"
     }
   ]

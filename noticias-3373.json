@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Melilla - 02/12/2026",
+      "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-02-12-2026/17341193/",
+      "imagen": "https://img2.rtve.es/a/17341193/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía en Melilla - El Puzle - 02/12/2026",
+      "link": "https://www.rtve.es/play/audios/melilla-informativos/mediodia-melilla-puzle-02-12-2026/17340988/",
+      "imagen": "https://img2.rtve.es/a/17340988/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Melilla 07:45H - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-07-45h-02-12-2026/17340430/",
       "imagen": "https://img2.rtve.es/a/17340430/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Mediodía en Melilla - Apuntes de Economía - 01/12/2026",
       "link": "https://www.rtve.es/play/audios/melilla-informativos/mediodia-melilla-apuntes-economia-01-12-2026/17339121/",
       "imagen": "https://img2.rtve.es/a/17339121/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Melilla 07:45H - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-07-45h-01-12-2026/17338511/",
-      "imagen": "https://img2.rtve.es/a/17338511/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Melilla - 30/11/2026",
-      "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-30-11-2026/17337515/",
-      "imagen": "https://img2.rtve.es/a/17337515/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

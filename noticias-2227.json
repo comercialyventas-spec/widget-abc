@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Recuperación de Parada: avenida Entrevías. Afectada línea 24 de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261203-RP-2200-Av-Entrevias.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Concentración en Alcalá. Afectadas 11 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261202-C-Alcala-32.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -27,12 +33,6 @@
     {
       "titulo": "Obras: Avenida del Partenón. Afectadas 2 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261205-Grua-Av-Partenon.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Obras: Paseo de la Castellana. Afectadas 3 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261204-Grua-Paseo-Castellana.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }
