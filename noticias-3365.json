@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Castilla-La Mancha Tarde _01_12_2026",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-castilla-mancha-tarde-01-12-2026/17340112/",
+      "imagen": "https://img2.rtve.es/a/17340112/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Local Toledo 01/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-local-toledo-01-12-26/17339568/",
       "imagen": "https://img2.rtve.es/a/17339568/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Local Albacete Mediodía - 01/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-albacete-mediodia-01-12-26/17339292/",
       "imagen": "https://img2.rtve.es/a/17339292/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Guadalajara Mediodía - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-guadalajara-mediodia-01-12-2026/17339286/",
-      "imagen": "https://img2.rtve.es/a/17339286/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

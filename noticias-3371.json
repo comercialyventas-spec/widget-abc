@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de La Rioja 19:50 - 01/12/2026",
+      "link": "https://www.rtve.es/play/audios/la-rioja-informativos/informativo-rioja-19-50-01-12-2026/17340069/",
+      "imagen": "https://img2.rtve.es/a/17340069/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Noticias de La Rioja - Mediodía - 01/12/2026",
       "link": "https://www.rtve.es/play/audios/la-rioja-informativos/noticias-rioja-mediodia-01-12-2026/17339706/",
       "imagen": "https://img2.rtve.es/a/17339706/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Noticias de La Rioja - Mediodía - 30/11/2026",
       "link": "https://www.rtve.es/play/audios/la-rioja-informativos/noticias-rioja-mediodia-30-11-2026/17337556/",
       "imagen": "https://img2.rtve.es/a/17337556/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Magacín - Mediodía en La Rioja - 30/11/2026",
-      "link": "https://www.rtve.es/play/audios/la-rioja-informativos/magacin-mediodia-rioja-30-11-2026/17337551/",
-      "imagen": "https://img2.rtve.es/a/17337551/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

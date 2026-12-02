@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Madrid 1 – 01/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-1-01-12-26/17339756/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-1-011226/1796137697945.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Madrid 2 –01/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-2-01-12-26/17339753/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-2-011226/1796137802929.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El tiempo en la Comunidad de Madrid – 01/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/tiempo-comunidad-madrid-01-12-26/17339750/",
+      "imagen": "https://img.rtve.es/imagenes/tiempo-comunidad-madrid-011226/1796137750199.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Madrid 1 – 30/11/26",
       "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-1-30-11-26/17337832/",
       "imagen": "https://img.rtve.es/imagenes/informativo-madrid-1-301126/1796050646358.jpg",
@@ -16,24 +34,6 @@
       "titulo": "El tiempo en la Comunidad de Madrid – 30/11/26",
       "link": "https://www.rtve.es/play/videos/informativo-de-madrid/tiempo-comunidad-madrid-30-11-26/17337826/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-comunidad-madrid-301126/1796050682942.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Madrid 1 – 27/11/26",
-      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-1-27-11-26/17334621/",
-      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-1-271126/1795792582027.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Madrid 2 –27/11/26",
-      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-2-27-11-26/17334615/",
-      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-2-271126/1795792702898.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El tiempo en la Comunidad de Madrid – 27/11/26",
-      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/tiempo-comunidad-madrid-27-11-26/17334610/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-comunidad-madrid-271126/1795792633570.jpg",
       "tipo": "imagen"
     }
   ]

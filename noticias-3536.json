@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo 24 horas - 14h - 01/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-24h/14h-01-12-26/17339500/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-011226/01796133858235.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo 24 horas - 20h - 30/11/26",
       "link": "https://www.rtve.es/play/videos/informativo-24h/20h-30-11-26/17338211/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-20h-301126/1796067537611.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Pedro Sánchez dimite y el PSOE estará dirigido por una gestora",
       "link": "https://www.rtve.es/play/videos/informativo-24h/pedro-sanchez-dimite-psoe-estara-dirigido-gestora/17337043/",
       "imagen": "https://img.rtve.es/imagenes/pedro-sanchez-dimite-psoe-estara-dirigido-gestora/01796038240532.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las elecciones generales en España, bajo la mirada de la prensa internacional",
-      "link": "https://www.rtve.es/play/videos/informativo-24h/elecciones-generales-espana-bajo-mirada-prensa-internacional/17336268/",
-      "imagen": "https://img.rtve.es/imagenes/elecciones-generales-espana-bajo-mirada-prensa-internacional/01795970986770.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Navarra 19:50 horas - 01/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-01-12-2026/17340081/",
+      "imagen": "https://img2.rtve.es/a/17340081/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica Navarra 14:10 horas - 01/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-01-12-2026/17339481/",
       "imagen": "https://img2.rtve.es/a/17339481/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Una perspectiva en clave de humor al Convenio Económico Navarra/Estado según César Oroz",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/perspectiva-clave-humor-convenio-economico-navarra-estado-segun-cesar-oroz/17339036/",
       "imagen": "https://img2.rtve.es/a/17339036/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "\"Familias que duelen (sin querer)\", una aproximación a la estructura según Marta Martínez Novoa",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/familias-duelen-sin-querer-aproximacion-estructura-segun-marta-martinez-novoa/17338547/",
-      "imagen": "https://img2.rtve.es/a/17338547/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

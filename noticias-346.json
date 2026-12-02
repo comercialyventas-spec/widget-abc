@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Apple firma acuerdos con grandes medios para que Siri responda con noticias actualizadas y enlace las fuentes de cada respuesta",
+      "link": "https://www.abc.es/tecnologia/apple-firma-acuerdos-grandes-medios-siri-responda-20261201203222-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/01/siri-apple-RwIOkW1ngeyIQ48GeF9LmZM-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cate Blanchett, Judi Dench y más actores se unen contra los 'deepfakes': «Cualquiera puede generar réplicas digitales realistas que hagan lo que se le antoje»",
+      "link": "https://www.abc.es/tecnologia/cate-blanchett-judi-dench-actores-unen-deepfakes-20261201193742-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/01/cate-blanchett-RPRfnNOtzZ1I0dZ2ODkrmdP-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El éxito de 'GTA VI' rompe récords: millones de copias vendidas y cientos de millones de horas de juego",
       "link": "https://www.abc.es/tecnologia/videojuegos/exito-gta-rompe-records-millones-copias-vendidas-20261201184332-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/01/Jason_and_Lucia_17-Rz17Q4n7iNLsAh7OgxkUzDP-1200x840@diario_abc.jpg",
@@ -22,18 +34,6 @@
       "titulo": "El senador Bernie Sanders, sobre los peligros de la IA: «Es la mayor amenaza para nuestro sistema financiero, debemos frenarla antes de que sea demasiado tarde»",
       "link": "https://www.abc.es/tecnologia/senador-bernie-sanders-sobre-peligros-ia-mayor-20261130214104-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/11/30/bernie-sanders-efe-RtjDT1vkFWj5KGINtThosYL-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Google bloquea por error la cuenta de un desarrollador: ahora facilitará recuperar cuentas suspendidas de Gmail mediante verificación por SMS",
-      "link": "https://www.abc.es/tecnologia/redes/google-bloquea-error-cuenta-desarrollador-facilitara-recuperar-20261130202806-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/11/30/pexels-silverkblack-36713137-R0JG9rCLczRvOI2rWjzJq2O-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Jensen Huang reorganiza Nvidia y crea nuevos puestos de seguridad para vigilar el destino de sus potentes chips de IA",
-      "link": "https://www.abc.es/tecnologia/jensen-huang-reorganiza-nvidia-crea-nuevos-puestos-20261130192235-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/11/30/huang-RvA4Fh1GxLV5Smxbe8MLEBK-1200x840@diario_abc.JPG",
       "tipo": "imagen"
     }
   ]

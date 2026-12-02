@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mañanas de cine - Cazador de recompensas",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/cazador-recompensas/6232625/",
+      "imagen": "https://img.rtve.es/imagenes/mananas-cine-cazador-recompensas/1638367921366.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mañanas de cine - Pistoleros de Arizona",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/pistoleros-arizona/5906583/",
       "imagen": "https://img.rtve.es/imagenes/mananas-cine-pistoleros-arizona/1621276064298.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine de siempre - Sabrina (y sus amores)",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/sabrina-amores/6671557/",
       "imagen": "https://img.rtve.es/imagenes/cine-siempre-sabrina-amores/1660894520702.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine de barrio - Me has hecho perder el juicio",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/has-hecho-perder-juicio/17329032/",
-      "imagen": "https://img.rtve.es/imagenes/cine-barrio-has-hecho-perder-juicio/01795532970499.jpg",
       "tipo": "imagen"
     }
   ]
