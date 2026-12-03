@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Western de la 2 - Veinte pasos para la muerte",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/veinte-pasos-muerte/5886711/",
+      "imagen": "https://img.rtve.es/imagenes/western-2-veinte-pasos-para-muerte/1697185857898.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mañanas de cine - Cazador de recompensas",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/cazador-recompensas/6232625/",
       "imagen": "https://img.rtve.es/imagenes/mananas-cine-cazador-recompensas/1638367921366.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine - Mentes peligrosas",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/mentes-peligrosas/17333352/",
       "imagen": "https://img.rtve.es/imagenes/cine-mentes-peligrosas/01795768787654.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine de siempre - Sabrina (y sus amores)",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/sabrina-amores/6671557/",
-      "imagen": "https://img.rtve.es/imagenes/cine-siempre-sabrina-amores/1660894520702.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Cartagena Mediodía - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-mediodia-03-12-26/17343004/",
+      "imagen": "https://img2.rtve.es/a/17343004/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Murcia - 03/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-03-12-2026/17342198/",
       "imagen": "https://img2.rtve.es/a/17342198/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de la Región de Murcia - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-02-12-2026/17341336/",
       "imagen": "https://img2.rtve.es/a/17341336/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cartagena Mediodía - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-mediodia-02-12-26/17341053/",
-      "imagen": "https://img2.rtve.es/a/17341053/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

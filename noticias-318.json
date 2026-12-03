@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "'La caída del Mayo'",
+      "link": "https://www.abc.es/play/series/noticias/caida-mayo-20261203143731-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/03/caida-mayo-Rzntiw4h75R9W42BBYUoMaP-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Llega hoy a Netflix la serie basada en una aclamada novela de Jane Austen: tiene solo 6 episodios y promete ser un éxito en la plataforma",
       "link": "https://www.abc.es/play/series/noticias/llega-hoy-netflix-serie-basada-aclamada-novela-20261203070000-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/11/09/orgulloprejuicio-RDNniyn58aojdakFmqxdCYM-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "'Blade Runner', el remake inagotable que nos devuelve al futuro",
       "link": "https://www.abc.es/play/series/noticias/blade-runner-remake-inagotable-20261129010723-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/11/29/blade-runner-RrUQ9N6t1aLqSk0HxeyMymI-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "'La Ruta' y el retrato de una generación que no quería parecerse a sus padres",
-      "link": "https://www.abc.es/play/series/noticias/ruta-retrato-generacion-queria-parecerse-padres-20261127031002-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/11/27/dfdfdfdfdfd-RW7cjjgRnXaq2wI0X8iP6TJ-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "14.10 Comunidad Valenciana - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-03-12-26/17343075/",
+      "imagen": "https://img2.rtve.es/a/17343075/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Luis Urios presenta \"La belleza del asfalto\"",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/luis-urios-presenta-belleza-del-asfalto/17342954/",
+      "imagen": "https://img2.rtve.es/a/17342954/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "José María Pou llega al Teatro Olympia de València",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/jose-maria-pou-llega-teatro-olympia-valencia/17342934/",
+      "imagen": "https://img2.rtve.es/a/17342934/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía RNE Comunidad Valenciana - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/mediodia-rne-comunidad-valenciana-03-12-26/17343065/",
+      "imagen": "https://img2.rtve.es/a/17343065/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "08:45 Informatiu Castelló - 03/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/08-45-informatiu-castello-03-12-26/17342366/",
       "imagen": "https://img2.rtve.es/a/17342366/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "8.45 Informativo Valencia - 03/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-03-12-26/17342251/",
       "imagen": "https://img2.rtve.es/a/17342251/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "8.45 Informativo Alicante - 03/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-alicante-03-12-26/17342233/",
-      "imagen": "https://img2.rtve.es/a/17342233/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "7.45 Comunidad Valenciana - 03/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-03-12-26/17342165/",
-      "imagen": "https://img2.rtve.es/a/17342165/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "19.50 Comunidad Valenciana - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1950-comunidad-valenciana-02-12-26/17341861/",
-      "imagen": "https://img2.rtve.es/a/17341861/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "14.10 Comunidad Valenciana - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-02-12-26/17341222/",
-      "imagen": "https://img2.rtve.es/a/17341222/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
