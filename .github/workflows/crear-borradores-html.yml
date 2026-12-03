@@ -5,10 +5,9 @@ name: Crear borradores desde lote con HTML
 # - Automático: cada día a las 08:30 UTC (09:30 en España en invierno) en modo "aplicar"
 #   con los lotes de LOTES_AUTOMATICOS, uno detrás de otro. Si Blogger corta por cupo, se para;
 #   al día siguiente se salta los que ya existen (mismo título) y sigue donde lo dejó.
-#   Cuando estén todos creados, se quita el bloque "schedule".
+#   Ejecución automática diaria QUITADA el 03/12/2026: los 27 borradores (DOUGLAS + 26 de Casa del Libro)
+#   ya estaban creados. Para volver a activarla, añadir en "on:" un bloque schedule con cron '30 8 * * *'.
 on:
-  schedule:
-    - cron: '30 8 * * *'
   workflow_dispatch:
     inputs:
       lote:
