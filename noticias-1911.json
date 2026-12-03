@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La negociación",
+      "link": "https://www.eldiario.es/opinion/negociacion_131_13715749.html",
+      "imagen": "https://static.eldiario.es/clip/c9d93626-2ad1-4d2e-9e39-f037e2735ada_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El informe",
       "link": "https://www.eldiario.es/opinion/informe_131_13712624.html",
       "imagen": "https://static.eldiario.es/clip/71cffd81-2934-43c7-a36d-966b3b66736c_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Limpieza",
       "link": "https://www.eldiario.es/opinion/limpieza_131_13690698.html",
       "imagen": "https://static.eldiario.es/clip/52f712f6-f786-4701-a6ee-224242a4178c_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Traductor de neolengua",
-      "link": "https://www.eldiario.es/opinion/traductor-neolengua_131_13684763.html",
-      "imagen": "https://static.eldiario.es/clip/8d38f6b6-09bb-4bbf-b36b-4c69e33b6c03_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

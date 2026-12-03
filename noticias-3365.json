@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativos Castilla-La Mancha - 03_12_2026",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativos-castilla-mancha-03-12-2026/17343809/",
+      "imagen": "https://img2.rtve.es/a/17343809/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ciudad Real se hace más accesible con la introducción de las signoguías",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/ciudad-real-se-hace-mas-accesible-introduccion-signoguias/17343119/",
       "imagen": "https://img2.rtve.es/a/17343119/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Local Ciudad Real Mediodía - 03/11/2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-ciudad-real-mediodia-03-11-2026/17342983/",
       "imagen": "https://img2.rtve.es/a/17342983/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Cuenca Mediodía 03/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-cuenca-mediodia-03-12-2026/17342886/",
-      "imagen": "https://img2.rtve.es/a/17342886/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informatiu Vespre Balears - 03/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/informatiu-vespre-balears-03-12-2026/17343768/",
+      "imagen": "https://img2.rtve.es/a/17343768/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Radiodiari Migdia Balears - 03/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-03-12-2026/17343310/",
       "imagen": "https://img2.rtve.es/a/17343310/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informatiu Vespre Balears - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/informatiu-vespre-balears-02-12-2026/17341859/",
       "imagen": "https://img2.rtve.es/a/17341859/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Radiodiari Migdia Balears - 02/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-02-12-2026/17341375/",
-      "imagen": "https://img2.rtve.es/a/17341375/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

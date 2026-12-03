@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Andalucía de Tarde (3/12/26)",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/cronica-andalucia-tarde-3-12-26/17343816/",
+      "imagen": "https://img2.rtve.es/a/17343816/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía Andalucía - 03/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/mediodia-andalucia-03-12-2026/17343248/",
       "imagen": "https://img2.rtve.es/a/17343248/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Cádiz 02/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cadiz-02-12-2026/17342463/",
       "imagen": "https://img2.rtve.es/a/17342463/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cádiz 03/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cadiz-03-12-2026/17342427/",
-      "imagen": "https://img2.rtve.es/a/17342427/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

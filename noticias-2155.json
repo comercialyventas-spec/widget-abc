@@ -1,7 +1,19 @@
 {
   "noticias": [
     {
-      "titulo": "Internacional 17 de noviembre de 2026 - 06:01 h",
+      "titulo": "Política 30 de noviembre de 2026 - 00:48 h",
+      "link": "https://www.infolibre.es/politica/",
+      "imagen": "https://static.infolibre.es/clip/44eec3ae-e01c-4baf-b959-a33ca3292b13_source-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Premios infoLibre",
+      "link": "https://www.infolibre.es/club-infolibre/eventos/premios-infolibre/",
+      "imagen": "https://www.infolibre.es/assets/img/logos/infolibre-logo-square.png?id=f9423636ca6a2fda65b6",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Internacional 22 de noviembre de 2026 - 06:01 h",
       "link": "https://www.infolibre.es/internacional/",
       "imagen": "https://static.infolibre.es/clip/c2f0ee60-12ad-4cc7-83c1-128d86a4b08a_source-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
@@ -16,12 +28,6 @@
       "titulo": "Medioambiente 10 de noviembre de 2026 - 21:30 h",
       "link": "https://www.infolibre.es/medioambiente/",
       "imagen": "https://static.infolibre.es/clip/d59ba7ad-bcee-47e4-b507-a0f8b9ec7025_source-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Política 9 de noviembre de 2026 - 06:01 h",
-      "link": "https://www.infolibre.es/politica/",
-      "imagen": "https://static.infolibre.es/clip/44eec3ae-e01c-4baf-b959-a33ca3292b13_source-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

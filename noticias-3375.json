@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Navarra 19:50 horas - 03/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-03-12-2026/17343767/",
+      "imagen": "https://img2.rtve.es/a/17343767/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica Navarra 14:10 horas - 03/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-03-12-2026/17343234/",
       "imagen": "https://img2.rtve.es/a/17343234/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica Navarra 14:10 horas - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-02-12-2026/17343157/",
       "imagen": "https://img2.rtve.es/a/17343157/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica Navarra 14:10 horas - 02/12/2026",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-02-12-2026/17341227/",
-      "imagen": "https://img2.rtve.es/a/17341227/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
