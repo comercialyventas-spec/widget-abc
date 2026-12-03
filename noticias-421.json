@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Seminario menor",
+      "link": "https://www.elconfidencialdigital.com/religion/seminario-menor/202612030642021507914.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/03/2026120304573534527.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Álbum Polestar 2",
       "link": "https://www.elconfidencialdigital.com/motor/album-polestar-2/202612022237031507894.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/02/2026120222350134587.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El cava español triunfa en Asia",
       "link": "https://www.elconfidencialdigital.com/vivir/cava/202612021221001507664.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/02/2026120212182999283.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Álbum Galloper Gredos",
-      "link": "https://www.elconfidencialdigital.com/motor/album/202612021206011507651.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/02/2026120212025311840.png",
       "tipo": "imagen"
     }
   ]

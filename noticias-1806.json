@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El tenor fracasado",
+      "link": "https://www.20minutos.es/cataluna/barcelona/tenor-fracasado_7068661_3.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/24/6b055765453379-66893220.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La R4 recupera la circulación entre Sabadell y Terrassa tras un atropello, pero con retrasos de hasta 30 minutos",
       "link": "https://www.20minutos.es/cataluna/barcelona/interrumpida-r4-rodalies-entre-sabadell-terrassa-por-un-atropello_7068898_0.html",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/06/11/renfe.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "La Audiencia de Barcelona deja en libertad a los tres manifestantes en prisión provisional tras la huelga general del 11-N",
       "link": "https://www.20minutos.es/cataluna/barcelona/audiencia-barcelona-deja-libertad-los-tres-manifestantes-prision-provisional-tras-huelga-general-11-n_7068687_0.html",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/11/6af4b3053db651-83261218.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Barcelona construirá un nuevo CDIAP en Ciutat Vella que permitirá ampliar la atención infantil hasta los 1.100 niños al año",
-      "link": "https://www.20minutos.es/cataluna/barcelona/barcelona-construira-un-nuevo-cdiap-ciutat-vella-que-permitira-ampliar-atencion-infantil-hasta-los-1-100-ninos-ano_7068652_0.html",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b0ffa6e3ddaf4-69676573.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los ataques rusos en Ucrania dejan al menos 21 muertos en Kiev, Járkov y Poltava",
+      "link": "https://www.rtve.es/noticias/20261202/guerra-ucrania-rusia-ataque-jarkov-autobus-civiles/17340497.shtml",
+      "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-ataque-jarkov-autobus-civiles/01796211230339.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rutte promete a Ucrania que la OTAN hará todo lo posible para reforzar sus defensas contra los misiles rusos",
       "link": "https://www.rtve.es/noticias/20261201/guerra-ucrania-rusia-otan-rutte-defensas-aereas-misiles-zelenski/17339023.shtml",
       "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-otan-rutte-defensas-aereas-misiles-zelenski/01796126433720.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Un exguerrillero de las FARC, diez años después del desarme: \"Si abordamos un conflicto con violencia, habrá más violencia\"",
       "link": "https://www.rtve.es/noticias/20261128/exguerrillero-farc-desarme-entrevista/17333587.shtml",
       "imagen": "https://img.rtve.es/imagenes/exguerrillero-farc-desarme-entrevista/01795796923311.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Trump afirma que pidió a Putin \"retirar\" la agresión militar en toda Europa y le autoriza a asistir al G20 en Florida",
-      "link": "https://www.rtve.es/noticias/20261127/trump-putin-guerra-ucrania-europa-g20/17333178.shtml",
-      "imagen": "https://img.rtve.es/imagenes/trump-putin-guerra-ucrania-europa-g20/01795754031823.jpg",
       "tipo": "imagen"
     }
   ]

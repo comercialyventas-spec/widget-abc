@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cervells mínims - Sopars de Nadal i fires medievals",
+      "link": "https://www.rtve.es/play/videos/cervells-minims/sopars-empresa-fires-medievals/17340100/",
+      "imagen": "https://img.rtve.es/imagenes/cervells-minims-sopars-nadal-fires-medievals/01796213831251.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cervells mínims - Estrelles Michelin i llums de Nadal",
       "link": "https://www.rtve.es/play/videos/cervells-minims/estrelles-michelin-llums-nadal/17329894/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-estrelles-michelin-llums-nadal/01795603017774.png",
@@ -28,12 +34,6 @@
       "titulo": "Cervells mínims - La Castanyada",
       "link": "https://www.rtve.es/play/videos/cervells-minims/castanyada/17287253/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-castanyada/01793195939714.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cervells mínims - El clàssic",
-      "link": "https://www.rtve.es/play/videos/cervells-minims/classic/17276102/",
-      "imagen": "https://img.rtve.es/imagenes/cervells-minims-classic/01792659813806.png",
       "tipo": "imagen"
     }
   ]

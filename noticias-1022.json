@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Beatriz Corredor deja Red Eléctrica y vuelve al Registro de la propiedad",
-      "link": "https://www.abc.es/economia/beatriz-corredor-deja-red-electrica-vuelve-registro-20261203094609-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/03/beatriz-corredor-RJM5j3ZM3LJPtuOWy7AhcgI-1200x840@diario_abc.jpg"
-    },
-    {
       "titulo": "«El autocuidado no es un lujo para las madres de niños con discapacidad: si no se priorizan, el hogar desaparece»",
       "link": "https://www.abc.es/familia/padres-hijos/autocuidado-lujo-madres-ninos-discapacidad-priorizan-hogar-20261203012413-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/familia/2026/12/03/discapacidad-RwCld7cina0KdQ7ezuHHPWO-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/familia/2026/12/03/discapacidad-RwCld7cina0KdQ7ezuHHPWO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El Madrid gira a la derecha",
       "link": "https://www.abc.es/deportes/real-madrid/juan-casillas-bayo-madrid-gira-derecha-20261203092256-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/03/diomande-R5c8nVgDR2q39WzP290MaJM-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/03/diomande-R5c8nVgDR2q39WzP290MaJM-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "«La fragilidad que aumenta con la edad no sólo es física y se puede prevenir»",
       "link": "https://www.abc.es/bienestar/fragilidad-aumenta-edad-solo-fisica-puede-prevenir-20261203011206-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/bienestar/2026/12/03/caixafragilidadapertura-RLAu43WxoBdlddGaXXpIQSO-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/bienestar/2026/12/03/caixafragilidadapertura-RLAu43WxoBdlddGaXXpIQSO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "La OTAN empieza a planificar la reducción de las tropas de EE.UU. en Europa y sus consecuencias",
       "link": "https://www.abc.es/internacional/otan-alerta-sobre-expansion-guerra-ucrania-resto-20261202181432-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/02/1521119028-R7UXOkowYgrRtLmwYP7f0oM-1200x840@diario_abc.JPG"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/02/1521119028-R7UXOkowYgrRtLmwYP7f0oM-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
     },
     {
       "titulo": "La honda fractura con Washington que deja Sánchez",
       "link": "https://www.abc.es/internacional/honda-fractura-washington-deja-pedro-sanchez-20261203013908-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/Horizontal%201.00_00_00_00.Imagen%20fija001-RpDKm1ZEDogVhZObNeaifBJ-1200x672@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/Horizontal%201.00_00_00_00.Imagen%20fija001-RpDKm1ZEDogVhZObNeaifBJ-1200x672@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Vicente Vallés: «Feijóo ha enviado a Vox un mensaje implícito al decir que quiere conformar un gobierno estable»",
+      "link": "https://www.abc.es/play/television/noticias/vicente-valles-feijoo-enviado-vox-mensaje-implicito-20261203082936-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/03/feijoo-valles-kyZD-U406741472611RE-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

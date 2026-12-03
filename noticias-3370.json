@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo A Coruña 8:45 - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-coruna-8-45-03-12-26/17342285/",
+      "imagen": "https://img2.rtve.es/a/17342285/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo OUrense 8.45 - 03.12.2026",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-845-03122026/17342280/",
+      "imagen": "https://img2.rtve.es/a/17342280/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Galicia 7:45 - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-7-45-03-12-26/17342209/",
+      "imagen": "https://img2.rtve.es/a/17342209/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Galicia 19:50 - 02/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-19-50-02-12-26/17341849/",
       "imagen": "https://img2.rtve.es/a/17341849/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Mediodía en Rne Galicia 13:40 - 02/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-galicia-13-40-02-12-26/17341170/",
       "imagen": "https://img2.rtve.es/a/17341170/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "20261202111516874_INFORMATIVO_PONTEVEDRA_845_02122026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/20261202111516874-informativo-pontevedra-845-02122026/17341002/",
-      "imagen": "https://img2.rtve.es/a/17341002/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo OUrense 13.35 - 02.12.2026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-1335-02122026/17340995/",
-      "imagen": "https://img2.rtve.es/a/17340995/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo OUrense 8.45 - 02.12.2026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-845-02122026/17340490/",
-      "imagen": "https://img2.rtve.es/a/17340490/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

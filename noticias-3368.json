@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "8.45 Informativo Valencia - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-03-12-26/17342251/",
+      "imagen": "https://img2.rtve.es/a/17342251/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "8.45 Informativo Alicante - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-alicante-03-12-26/17342233/",
+      "imagen": "https://img2.rtve.es/a/17342233/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "7.45 Comunidad Valenciana - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-03-12-26/17342165/",
+      "imagen": "https://img2.rtve.es/a/17342165/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "19.50 Comunidad Valenciana - 02/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1950-comunidad-valenciana-02-12-26/17341861/",
       "imagen": "https://img2.rtve.es/a/17341861/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Mediodía RNE Comunidad Valenciana - 02/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/mediodia-rne-comunidad-valenciana-02-12-26/17341103/",
       "imagen": "https://img2.rtve.es/a/17341103/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Diez voces valencianas que conquistaron España: la historia detrás de 'Voces míticas'",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/diez-voces-valencianas-conquistaron-espana-historia-detras-voces-miticas/17340867/",
-      "imagen": "https://img2.rtve.es/a/17340867/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "08:45 Informatiu Castelló - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/08-45-informatiu-castello-02-12-26/17340533/",
-      "imagen": "https://img2.rtve.es/a/17340533/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "8.45 Informativo Alicante - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-alicante-02-12-26/17340437/",
-      "imagen": "https://img2.rtve.es/a/17340437/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

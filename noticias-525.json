@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Seminario menor",
+      "link": "https://www.elconfidencialdigital.com/religion/seminario-menor/202612030642021507914.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/03/2026120304573534527.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Encuentro Nacional de Sacerdotes",
       "link": "https://www.elconfidencialdigital.com/religion/encuentro-nacional-sacerdotes/202612020715531507586.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/02/2026120206481093949.png",
@@ -28,12 +34,6 @@
       "titulo": "El Papa en Uruguay.",
       "link": "https://www.elconfidencialdigital.com/religion/el-papa-en-uruguay/202611090500041500648.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/09/2026110904321637439.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Exposición de mártires",
-      "link": "https://www.elconfidencialdigital.com/religion/exposicion-martires/202611060454131499908.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/06/2026110604400986238.jpg",
       "tipo": "imagen"
     }
   ]
