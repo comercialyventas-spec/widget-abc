@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El informe",
+      "link": "https://www.eldiario.es/opinion/informe_131_13712624.html",
+      "imagen": "https://static.eldiario.es/clip/71cffd81-2934-43c7-a36d-966b3b66736c_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ya tenemos ganador",
       "link": "https://www.eldiario.es/opinion/ganador_131_13704326.html",
       "imagen": "https://static.eldiario.es/clip/81d7d7bf-211e-4fbc-951b-045451d5e5c7_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Traductor de neolengua",
       "link": "https://www.eldiario.es/opinion/traductor-neolengua_131_13684763.html",
       "imagen": "https://static.eldiario.es/clip/8d38f6b6-09bb-4bbf-b36b-4c69e33b6c03_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Activo electoral",
-      "link": "https://www.eldiario.es/opinion/activo-electoral_131_13683436.html",
-      "imagen": "https://static.eldiario.es/clip/e1217c2f-af1d-4d80-bdf6-28db20bf14df_16-9-discover-aspect-ratio_default_1156216.jpg",
       "tipo": "imagen"
     }
   ]

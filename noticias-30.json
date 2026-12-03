@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Una mujer muere apuñalada en el portal de su casa en Getxo",
+      "link": "https://www.lavanguardia.com/vida/20261203/11699403/mujer-muere-apunalada-portal-casa-getxo.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/02/12/698df5f223f93.r_d.2732-1940-0.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El TSJC reconoce el derecho a la rotulación en catalán y castellano en un instituto",
       "link": "https://www.lavanguardia.com/vida/20261202/11699334/tsjc-reconoce-derecho-rotulacion-catalan-castellano-instituto.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2016/12/09/5fa3017d620b3.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Moléculas halladas en el asteroide Bennu aclaran cómo surgió la vida en la Tierra",
       "link": "https://www.lavanguardia.com/ciencia/20261202/11698287/halladas-moleculas-esenciales-vida-asteroide-bennu.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2018/12/12/5fa449896623c.r_d.550-421-3774.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La OCDE alerta del aumento de las bajas por enfermedad y recomienda tomar medidas",
-      "link": "https://www.lavanguardia.com/vida/20261202/11699157/ocde-alerta-aumento-bajas-enfermedad-recomienda-tomar-medidas.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/01/6b0e83b44c2fa.jpeg",
       "tipo": "imagen"
     }
   ]

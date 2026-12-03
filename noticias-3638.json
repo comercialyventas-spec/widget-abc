@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Somos cine - Historias lamentables",
+      "link": "https://www.rtve.es/play/videos/somos-cine/historias-lamentables/16046682/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-historias-lamentables/01712313543208.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Somos cine - Fatum",
+      "link": "https://www.rtve.es/play/videos/somos-cine/fatum/16540791/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-fatum/01744644234633.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Versión española - Segundo premio (Coloquio)",
       "link": "https://www.rtve.es/play/videos/version-espanola/segundo-premio-coloquio/16981057/",
       "imagen": "https://img.rtve.es/imagenes/version-espanola-segundo-premio-coloquio/01773530986859.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Versión española - Espejo, espejo (Presentación)",
       "link": "https://www.rtve.es/play/videos/version-espanola/espejo-espejo-presentacion/17340256/",
       "imagen": "https://img.rtve.es/imagenes/version-espanola-espejo-espejo-presentacion/01796164717697.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos cine - Historias lamentables",
-      "link": "https://www.rtve.es/play/videos/somos-cine/historias-lamentables/16046682/",
-      "imagen": "https://img.rtve.es/imagenes/somos-cine-historias-lamentables/01712313543208.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Versión española - En los márgenes (Coloquio)",
-      "link": "https://www.rtve.es/play/videos/version-espanola/margenes-coloquio/17319056/",
-      "imagen": "https://img.rtve.es/imagenes/version-espanola-margenes-coloquio/01794961130506.jpg",
       "tipo": "imagen"
     }
   ]

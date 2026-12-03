@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Warren Buffet y sus 10 lecciones más allá del mercado",
-      "link": "https://www.abc.es/economia/warren-buffet-lecciones-alla-mercado-20261202005715-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/02/1521090327-RLhzORca0tLZumnrQ3Y80BP-1200x840@diario_abc.JPG"
-    },
-    {
       "titulo": "Lamine Yamal lidera la victoria del Barcelona ante el Atlético y acaba lesionado",
       "link": "https://www.abc.es/deportes/atletico-madrid/barcelona-atletico-madrid-directo-partido-resultado-goles-20261202205620-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/liga-j23-barcelona-atletico_20261130110504-Roj6sKgTRB0igmuIovZ5rcL-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/liga-j23-barcelona-atletico_20261130110504-Roj6sKgTRB0igmuIovZ5rcL-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Ayuso, sobre si sería ministra: «Por España doy mi vida, pero rogaría a Feijóo que no me pidiera nada»",
       "link": "https://www.abc.es/espana/madrid/ayuso-sobre-ministra-espana-doy-vida-rogaria-20261202230155-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/Captura%20de%20pantalla%202026-12-02%20231605-U20673829497MG-RIcTSJ6XWbASNBJgVVz5u5I-1200x840@diario_abc.png"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/Captura%20de%20pantalla%202026-12-02%20231605-U20673829497MG-RIcTSJ6XWbASNBJgVVz5u5I-1200x840@diario_abc.png",
+      "tipo": "imagen"
     },
     {
       "titulo": "Armengol presidirá la gestora del PSOE, con Torró como coordinadora",
       "link": "https://www.abc.es/espana/via-armengol-impone-gestora-psoe-torro-coordinadora-20261202191134-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/03/1451998086-R08alNgrwrUUvFIad6guyiK-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/03/1451998086-R08alNgrwrUUvFIad6guyiK-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Tezanos dimite como presidente del CIS",
       "link": "https://www.abc.es/espana/tezanos-presenta-dimision-presidente-cis-20261202122447-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/1467510183-k1FF-U406726418814-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/1467510183-k1FF-U406726418814-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El Madrid despeja las dudas con una goleada en Anoeta",
       "link": "https://www.abc.es/deportes/real-madrid/madrid-despeja-dudas-goleada-anoeta-20261202205605-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/eduardo-RCWHlSuYHfvvEuY8CZsbtPN-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/eduardo-RCWHlSuYHfvvEuY8CZsbtPN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Muere Palhinha, exjugador del Mallorca, en un accidente de tráfico, a los 58 años",
+      "link": "https://www.abc.es/deportes/futbol/muere-palhinha-exjugador-mallorca-accidente-trafico-anos-20261202211612-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/palhinha-R5QoHUUMlpoBz6aLnVNLE2L-1200x840@diario_abc.PNG",
+      "tipo": "imagen"
     }
   ]
 }

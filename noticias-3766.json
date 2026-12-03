@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Una fragata española aborda un petrolero de la flota fantasma rusa en el mar Arábigo",
+      "link": "https://www.rtve.es/noticias/20261202/fragata-espanola-aborda-petrolero-flota-fantasma-rusa-mar-arabigo/17341833.shtml",
+      "imagen": "https://img.rtve.es/imagenes/fragata-espanola-aborda-petrolero-flota-fantasma-rusa-mar-arabigo/01796239530673.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los aliados de la OTAN no alcanzan un consenso sobre la posibilidad de derribar misiles rusos en territorio ucraniano",
       "link": "https://www.rtve.es/noticias/20261202/aliados-otan-no-alcanzan-consenso-posibilidad-derribar-misiles-rusos-ucrania/17341342.shtml",
       "imagen": "https://img.rtve.es/imagenes/aliados-otan-no-alcanzan-consenso-posibilidad-derribar-misiles-rusos-ucrania/01796226064366.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Gulliver, el gran viaje de Jonathan Swift",
       "link": "https://www.rtve.es/play/noticias/20261202/gulliver-gran-viaje-swift/17338065.shtml",
       "imagen": "https://img.rtve.es/imagenes/gulliver-gran-viaje-swift/01796061205952.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Al menos 224 muertos por el naufragio de un cayuco cerca de Mauritania",
-      "link": "https://www.rtve.es/noticias/20261201/naufragio-cayuco-cerca-mauritania-muertos/17339945.shtml",
-      "imagen": "https://img.rtve.es/imagenes/naufragio-cayuco-cerca-mauritania-muertos/01796145947434.jpg",
       "tipo": "imagen"
     }
   ]

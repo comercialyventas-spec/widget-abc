@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Diario 24 - 02/12/26",
+      "link": "https://www.rtve.es/play/videos/diario-24/02-12-26/17341032/",
+      "imagen": "https://img.rtve.es/imagenes/diario-24-021226/01796216794831.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El PSOE abre el proceso de transición para elegir nuevo líder",
       "link": "https://www.rtve.es/play/videos/diario-24/psoe-proceso-transicion-elegir-nuevo-lider/17339383/",
       "imagen": "https://img.rtve.es/imagenes/psoe-abre-proceso-transicion-para-elegir-nuevo-lider/01796129936144.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Diario 24 - 27/11/26",
       "link": "https://www.rtve.es/play/videos/diario-24/27-11-26/17334044/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-271126/01795784917924.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Diario 24 - 26/11/26",
-      "link": "https://www.rtve.es/play/videos/diario-24/26-11-26/17332225/",
-      "imagen": "https://img.rtve.es/imagenes/diario-24-261126/01795699160364.jpg",
       "tipo": "imagen"
     }
   ]

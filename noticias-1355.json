@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Las remesas, las grandes empresas y los asalariados pagan la reforma tributaria del Gobierno de De la Espriella",
+      "link": "https://elpais.com/america-colombia/2026-12-02/las-remesas-las-grandes-empresas-y-los-asalariados-pagan-la-reforma-tributaria.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YVOFUDCBD5EBBCIPQRIEPJBX64.jpeg?auth=d19108dd2c61fdbd54f0bfc11f790569246e794c033d1b10456aa7e3bed8a206",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Carlos Alonso Lucio es el nuevo presidente de Asocajas",
+      "link": "https://elpais.com/america-colombia/2026-12-02/carlos-alonso-lucio-es-el-nuevo-presidente-de-asocajas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/OJGHPO45VBBADDSZPWQUYLHS6U.jpg?auth=0907d248eddc2c619b0b051de935a54716859a72dc9e46b682ce774912a430da",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Un atentado con explosivos afecta al edificio de Caracol Radio en Cali",
       "link": "https://elpais.com/america-colombia/2026-12-02/una-granada-explota-en-el-edificio-de-caracol-radio-en-cali.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261202/1245185_151821_video_1800.mp4",
@@ -13,27 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "La Fiscalía sostiene que el exembajador de Colombia en Ghana, imputado por violencia doméstica, manipuló a sus hijos frente a la justicia",
-      "link": "https://elpais.com/america-colombia/2026-12-02/la-fiscalia-sostiene-que-el-exembajador-de-colombia-en-ghana-imputado-por-violencia-domestica-manipulo-a-sus-hijos-frente-a-la-justicia.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/FZJUZ6LZ4NGHHDFQGZXYCAKNUU.jpeg?auth=c220a9ca3e73922a42af3cd1b1a08aa9acd7c7bbabca5672d69900c6c67b68ca",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Orquídeas: el programa para impulsar científicas colombianas que atrasó sus desembolsos con el empalme entre Gobiernos",
-      "link": "https://elpais.com/america-colombia/2026-12-02/orquideas-el-programa-para-impulsar-cientificas-colombianas-que-atraso-sus-desembolsos-con-el-empalme-entre-gobiernos.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/TK6A64XK5NFUJLPNGTPU3MKGGU.jpg?auth=00578df9efc8863da7663abf1631525ca253945ee0e18031d023864964aa9db9",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Video | Colombia prende las alarmas por el uso de pólvora en Navidad",
-      "link": "https://elpais.com/america-colombia/2026-12-02/video-colombia-prende-las-alarmas-por-el-uso-de-polvora-en-navidad.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261202/1244883_002043_video_1800.mp4",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Chilenos deportados por Estados Unidos viven 33 horas de llanto y terror en un avión varado en Bogotá: esposados, sin agua y con calor extremo",
       "link": "https://elpais.com/chile/2026-12-02/chilenos-deportados-por-estados-unidos-viven-33-horas-de-llanto-y-terror-en-un-avion-varado-en-bogota-esposados-sin-agua-y-con-calor-extremo.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/IQXO2DO5RFA5ZG6NJWWBMJVEWA.jpg?auth=4fcfa7ecd42f6a0f14a1a00e387cbf5acc76b5bb635903948835d515f0333f9d",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Sánchez niega su participación en la trama del ‘caso Leire’ y lamenta haber sufrido “una investigación policial sin garantía ni control”",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/sanchez-niega-su-participacion-en-la-trama-del-caso-leire-y-lamenta-haber-sufrido-una-investigacion-policial-sin-garantia-ni-control.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/UZHTVCVXXVGH5CD7JPOTOTI54Y.jpg?auth=aa46478c6e7b88b2d883aa44a786c779808d97483ac7b3ddd348f46e3e9e80b0",
       "tipo": "imagen"
     }
   ]

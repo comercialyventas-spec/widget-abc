@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Resucitar a Sánchez",
+      "link": "https://www.eldiario.es/opinion/zona-critica/resucitar-sanchez_129_13712516.html",
+      "imagen": "https://static.eldiario.es/clip/76bdbbd3-7512-4113-9d5a-f86a427e5d36_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Qué dictador más raro",
       "link": "https://www.eldiario.es/opinion/zona-critica/dictador-raro_129_13706052.html",
       "imagen": "https://static.eldiario.es/clip/8643bdf5-69b0-4b39-90ea-eb222e62f271_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Pedro Sánchez se ha aficionado al ajedrez",
       "link": "https://www.eldiario.es/opinion/zona-critica/pedro-sanchez-aficionado-ajedrez_129_13679056.html",
       "imagen": "https://static.eldiario.es/clip/ce91a468-2784-4dc6-9355-c93842fc6802_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Esto se anima",
-      "link": "https://www.eldiario.es/opinion/zona-critica/anima_129_13665945.html",
-      "imagen": "https://static.eldiario.es/clip/8008c6af-9ac4-47ac-830e-675017c40a2a_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sukha - La jota e Igor Yebra",
+      "link": "https://www.rtve.es/play/videos/sukha/jota-igor-yebra/17341935/",
+      "imagen": "https://img.rtve.es/imagenes/sukha-jota-igor-yebra/01796241600360.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sukha - Javi Hoyos y recuerdo a Michael Caine",
       "link": "https://www.rtve.es/play/videos/sukha/programa-136/17340138/",
       "imagen": "https://img.rtve.es/imagenes/sukha-javi-hoyos-recuerdo-michael-caine/01796154399631.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Sukha - Juanjo Bona y Martín Caparrós",
       "link": "https://www.rtve.es/play/videos/sukha/juanjo-bona-martin-caparros/17324465/",
       "imagen": "https://img.rtve.es/imagenes/sukha-juanjo-bona-martin-caparros/01795205952524.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sukha - Miguel Ríos y el videojuego GTA",
-      "link": "https://www.rtve.es/play/videos/sukha/miguel-rios-videojuego-gta/17320700/",
-      "imagen": "https://img.rtve.es/imagenes/sukha-miguel-rios-videojuego-gta/01795031804395.jpg",
       "tipo": "imagen"
     }
   ]
