@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Literatro - Magda - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/literatro/magda/17342627/",
+      "imagen": "https://img2.rtve.es/a/17342627/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Literatro - Festival de Otoño - 19/11/26",
       "link": "https://www.rtve.es/play/audios/literatro/literatro-festival-otono/17321461/",
       "imagen": "https://img2.rtve.es/a/17321461/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Literatro - 'No mires' - 22/10/26",
       "link": "https://www.rtve.es/play/audios/literatro/literatro-no-mires-22-10-26/17278197/",
       "imagen": "https://img2.rtve.es/a/17278197/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Literatro - Verborrea - 15/10/26",
-      "link": "https://www.rtve.es/play/audios/literatro/literatro-verborrea/17267627/",
-      "imagen": "https://img2.rtve.es/a/17267627/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

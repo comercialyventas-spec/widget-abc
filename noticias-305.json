@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Llámame Juan",
+      "link": "https://www.abc.es/deportes/vela/opinion/juan-merediz-puente-llamame-juan-20261203115950-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/03/Ballena-R0PgMHYUmJI8qEZi6Vb1TkO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La brisa mediterránea pierde fuerza",
+      "link": "https://www.abc.es/deportes/vela/otros-derroteros/brisa-mediterranea-pierde-fuerza-20261203103031-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/03/52SS%20Lanzarote-R2C6WW2vEDDXUjRrbSa45OO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Trofeo Abanca Ciutat de Palma celebra sus 75 años con 300 regatistas de 25 países",
       "link": "https://www.abc.es/deportes/vela/vela-ligera/trofeo-abanca-ciutat-palma-celebra-anos-300-20261202142457-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/02/Presentacion%20Ciutat%20Palma-RfZrrWSW1qAqx2NFg0a7FlL-1200x840@diario_abc.jpg",
@@ -22,18 +34,6 @@
       "titulo": "La Ruta de la Sal saldrá desde Valencia",
       "link": "https://www.abc.es/deportes/vela/vela-crucero/ruta-sal-saldra-valencia-20261130150243-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/30/Modul%20LRS-RSYretWFADjXcw9VCgF8NdL-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Alejandro Alonso conquista el Ciudad de La Coruña de Optimist",
-      "link": "https://www.abc.es/deportes/vela/vela-ligera/aejandro-alonso-conquista-ciudad-coruna-optimist-20261130111611-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/30/Foto%20familia%20Moebius-RMYOOGUld3IltexvfIVa1ZL-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Miguel Ángel Tobías: «El mar nos recuerda que las personas nos parecemos mucho más de lo que creemos»",
-      "link": "https://www.abc.es/deportes/vela/entrevistas/miguel-angel-tobias-mar-recuerda-personas-parecemos-20261130104315-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/30/Miguel%20Angel%20Tobias-RScS0wmPibcmoBEL9tqXaSL-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

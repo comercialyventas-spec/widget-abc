@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las Mañanas de RNE, Canarias - 03/12/2026",
+      "link": "https://www.rtve.es/play/audios/canarias-informativos/mananas-rne-canarias-03-12-2026/17342355/",
+      "imagen": "https://img2.rtve.es/a/17342355/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Canarias Mañana - 03/12/26",
       "link": "https://www.rtve.es/play/audios/canarias-informativos/informativo-canarias-manana-03-12-26/17342282/",
       "imagen": "https://img2.rtve.es/a/17342282/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Las Palmas - 03/12/26",
       "link": "https://www.rtve.es/play/audios/canarias-informativos/informativo-palmas-03-12-26/17342279/",
       "imagen": "https://img2.rtve.es/a/17342279/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Reflex Guía Michelín en Canarias",
-      "link": "https://www.rtve.es/play/audios/canarias-informativos/reflex-guia-michelin-canarias/17341616/",
-      "imagen": "https://img2.rtve.es/a/17341616/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

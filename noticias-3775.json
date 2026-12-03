@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mueren al menos cuatro personas en un nuevo ataque ruso contra Kiev",
+      "link": "https://www.rtve.es/noticias/20261203/guerra-ucrania-rusia-ataques-kiev/17342367.shtml",
+      "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-ataques-kiev/01796292045487.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los ataques rusos en Ucrania dejan al menos 21 muertos en Kiev, Járkov y Poltava",
       "link": "https://www.rtve.es/noticias/20261202/guerra-ucrania-rusia-ataque-jarkov-autobus-civiles/17340497.shtml",
       "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-ataque-jarkov-autobus-civiles/01796211230339.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Rusia lamenta la decisión de Estonia de cerrar la frontera común: \"La gente sufrirá las consecuencias\"",
       "link": "https://www.rtve.es/noticias/20261130/rusia-lamenta-decision-estonia-cerrar-frontera-comun-gente-sufrira-consecuencias/17337173.shtml",
       "imagen": "https://img.rtve.es/imagenes/rusia-lamenta-decision-estonia-cerrar-frontera-comun-gente-sufrira-consecuencias/01796039707724.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un exguerrillero de las FARC, diez años después del desarme: \"Si abordamos un conflicto con violencia, habrá más violencia\"",
-      "link": "https://www.rtve.es/noticias/20261128/exguerrillero-farc-desarme-entrevista/17333587.shtml",
-      "imagen": "https://img.rtve.es/imagenes/exguerrillero-farc-desarme-entrevista/01795796923311.jpg",
       "tipo": "imagen"
     }
   ]

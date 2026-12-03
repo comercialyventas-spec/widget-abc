@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Cupertino",
+      "link": "https://elpais.com/television/series/cupertino/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/2I7AGWDC6ZFX7LZJWOIAO7PNOE.jpg?auth=b9927b827672c3536225b8c954567118f8904320656a750358ff65510c642c0b",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Orgullo y Prejuicio",
+      "link": "https://elpais.com/television/series/orgullo-y-prejuicio/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/P52LQBG7YZCXZBNLNRHT2HPFOM.jpg?auth=b85e6cc0238242c72f47a85b16ddf184aa97caef8ef1a228f92601b1658a8585",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Muere a los 65 años el actor Chi McBride, famoso por series como ‘Hawai 5.0′, ‘House’ y ‘Pushing Daisies’",
+      "link": "https://elpais.com/television/series/2026-12-03/muere-a-los-65-anos-el-actor-chi-mcbride-famoso-por-series-como-hawai-50-house-y-pushing-daisies.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YCAU7QC2JVCS3L6SZI5YIQV4TI.jpg?auth=a69792cb989cc615896177f558978a97a3830c1422f7d4764349b4a1a4d228c6",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La visita de Ayuso a ‘El hormiguero’ supera los dos millones y lidera la noche del miércoles",
       "link": "https://elpais.com/television/2026-12-03/la-visita-de-ayuso-a-el-hormiguero-supera-los-dos-millones-y-lidera-la-noche-del-miercoles.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/2AO6DE5ZH5F7HIVRQNU6IFELEY.jpg?auth=44e1589b4b7c9cdd02dd0f29ac529cebf45f22ebc92dc2741b0fcdd7495e5805",
@@ -16,24 +34,6 @@
       "titulo": "‘Marusía. Vientos de honor’, una serie del montón con envoltorio militar en horario imposible",
       "link": "https://elpais.com/television/series/2026-12-03/marusia-vientos-de-honor-una-serie-del-monton-con-envoltorio-militar-en-horario-imposible.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261203/1245501_010122_video_1800.mp4",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Últimas mañanas con Silvia",
-      "link": "https://elpais.com/television/2026-12-03/ultimas-mananas-con-silvia.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/ZV4DU55QEJGE7H4HG3KMDT3L64.jpg?auth=99370708a0f337b4c2d255abd7be37b417fce3306b21f853bea0d10201d173f9",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las tortitas de Tamara Falcó, ‘Gulería’ de David Bisbal y el fenómeno de los anuncios de Navidad",
-      "link": "https://elpais.com/television/2026-12-03/las-tortitas-de-tamara-falco-guleria-guleria-de-david-bisbal-y-otros-anuncios-que-han-arrasado-esta-navidad.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/CYAEK4KDDZC65JKTKHFIBTZVLM.png?auth=8e5d85ffe90de1c463b2186b36c1456233db20506be7a4531126f5c0ed584941",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "‘Caldas’, una serie de corte clásico en un mundo de ‘thrillers’ vacíos que recupera lo mejor de Domingo Villar",
-      "link": "https://elpais.com/television/series/2026-12-03/caldas-una-serie-de-corte-clasico-en-un-mundo-de-thrillers-vacios-que-recupera-lo-mejor-de-domingo-villar.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/Z2GB454QNBF4TA5AHU6VGUNQGI.jpg?auth=10d99ec86d5674871ed6090011713aedba4c6b23bf6b2c08a4124e65871e1e0b",
       "tipo": "imagen"
     }
   ]

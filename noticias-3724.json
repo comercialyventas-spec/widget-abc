@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Luz verde - Don Juan",
+      "link": "https://www.rtve.es/play/videos/luz-verde/don-juan/16991830/",
+      "imagen": "https://img.rtve.es/imagenes/luz-verde-don-juan/01793278926680.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Luz verde - Los anticuarios",
       "link": "https://www.rtve.es/play/videos/luz-verde/anticuarios/16991773/",
       "imagen": "https://img.rtve.es/imagenes/luz-verde-anticuarios/01793093478727.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Luz verde - El pueblo español de Barcelona",
       "link": "https://www.rtve.es/play/videos/luz-verde/pueblo-espanol-barcelona/16989909/",
       "imagen": "https://img.rtve.es/imagenes/luz-verde-pueblo-espanol-barcelona/01790319620111.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Luz verde - Menorca",
-      "link": "https://www.rtve.es/play/videos/luz-verde/menorca/16989687/",
-      "imagen": "https://img.rtve.es/imagenes/luz-verde-menorca/01789723107495.jpg",
       "tipo": "imagen"
     }
   ]

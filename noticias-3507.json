@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Una tarde en la ópera - Las bodas de Fígaro desde Barcelona - 28/11/26",
+      "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/bodas-figaro-barcelona-28-11-26/17335767/",
+      "imagen": "https://img2.rtve.es/a/17335767/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Una tarde en la Ópera - El caso Makropulos, desde Viena - 21/11/26",
       "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/caso-makropulos-desde-viena-21-11-26/17325203/",
       "imagen": "https://img2.rtve.es/a/17325203/?imgProgApi=imgBackground&w=800",
@@ -13,27 +19,21 @@
       "tipo": "imagen"
     },
     {
+      "titulo": "Una tarde en la ópera - Conversación con Jose Maria García: El secreto de Madama Butterfly - 24/10/26",
+      "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/conversacion-jose-maria-garcia-secreto-madama-butterfly-24-10-26/17342459/",
+      "imagen": "https://img2.rtve.es/a/17342459/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Una tarde en la ópera - Manon Lescaut en 10 palabras - 24/10/26",
+      "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/manon-lescaut-10-palabras-24-10-26/17342323/",
+      "imagen": "https://img2.rtve.es/a/17342323/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Una tarde en la ópera - Alcina en 10 palabras - 17/10/26",
       "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/alcina-10-palabras-17-11-26/17320000/",
       "imagen": "https://img2.rtve.es/a/17320000/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Una tarde en la ópera - Tarde de hechizos con Alcina de Handel desde el Regentenprinzetheater de Múnich -17/10/26",
-      "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/tarde-hechizos-alcina-handel-desde-regentenprinzetheater-munich-17-10-26/17271601/",
-      "imagen": "https://img2.rtve.es/a/17271601/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Una tarde en la ópera - Jenufa en perspectiva, junto a E. Suarez y J.M Pérez-Sierra - 10/10/26",
-      "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/jenufa-perspectiva-junto-suarez-jm-perez-sierra-10-10-26/17311058/",
-      "imagen": "https://img2.rtve.es/a/17311058/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Una tarde en la ópera - La flauta mágica en 10 palabras - 10/10/26",
-      "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/flauta-magica-10-palabras-10-10-26/17311069/",
-      "imagen": "https://img2.rtve.es/a/17311069/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

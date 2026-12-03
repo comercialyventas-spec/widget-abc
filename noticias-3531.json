@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nieblas densas por la mañana y algunas lluvias sueltas",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-03-12-2026/17342136/",
+      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-manana-algunas-lluvias-sueltas/01796229439068.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Temperaturas sin grandes cambios, ascensos en mínimas de Andalucía, Pirineos y litorales de fachada oriental",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-021226/17341982/",
       "imagen": "https://img.rtve.es/imagenes/temperaturas-sin-grandes-cambios-ascensos-minimas-andalucia-pirineos-litorales-fachada-oriental/01796244294705.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nieblas matinales densas y extensas en ambas mesetas y regiones de interior del este peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-011226/17339703/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-matinales-densas-extensas-ambas-mesetas-regiones-interior-del-este-peninsular/01796136380906.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Estabilidad generalizada y nieblas matinales en el interior",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-01-12-2026/17338398/",
-      "imagen": "https://img.rtve.es/imagenes/estabilidad-generalizada-nieblas-matinales-interior/01796044845604.jpg",
       "tipo": "imagen"
     }
   ]

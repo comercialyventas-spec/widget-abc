@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sinfonía de la mañana - Los ocho segundos de Michael Caine - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/ocho-segundos-michael-caine-03-12-26/17342849/",
+      "imagen": "https://img2.rtve.es/a/17342849/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sinfonía de la mañana - Maitines en el cielo, con José María Muñoz Quirós - 02/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/maitines-cielo-jose-maria-munoz-quiros-02-12-26/17340480/",
       "imagen": "https://img2.rtve.es/a/17340480/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Sinfonía de la mañana - Concierto para oboe y orquesta - 26/11/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/concierto-para-oboe-orquesta-26-11-26/17331702/",
       "imagen": "https://img2.rtve.es/a/17331702/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sinfonía de la mañana - El joven Casals - 25/11/26",
-      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/joven-casals-25-11-26/17330269/",
-      "imagen": "https://img2.rtve.es/a/17330269/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
