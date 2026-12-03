@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Paseo sonoro sobre las vías",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/paseo-sonoro-sobre-vias/17343173/",
+      "imagen": "https://img2.rtve.es/a/17343173/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Asturias 03/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-03-12-26/17343089/",
       "imagen": "https://img2.rtve.es/a/17343089/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Asturias Tarde 02/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-tarde-02-12-26/17341891/",
       "imagen": "https://img2.rtve.es/a/17341891/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Asturias 02/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-02-12-26/17341043/",
-      "imagen": "https://img2.rtve.es/a/17341043/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Cantabria - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-03-12-26/17343154/",
+      "imagen": "https://img2.rtve.es/a/17343154/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Al Natural - 03/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/natural-03-12-26/17343151/",
+      "imagen": "https://img2.rtve.es/a/17343151/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Buenos Días Cantabria - 03/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-03-12-26/17342166/",
       "imagen": "https://img2.rtve.es/a/17342166/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Aula Magna - 02/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/aula-magna-02-12-26/17340986/",
       "imagen": "https://img2.rtve.es/a/17340986/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Buenos Días Cantabria - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-02-12-26/17340981/",
-      "imagen": "https://img2.rtve.es/a/17340981/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Tarde - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/informativo-tarde-02-12-26/17340075/",
-      "imagen": "https://img2.rtve.es/a/17340075/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

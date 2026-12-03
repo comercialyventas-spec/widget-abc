@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Obras: Calle Pez. Afectada línea 002 de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261204-O-Calle-Pez.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Finalización de obras: Marianistas con camino de las Cruces. Afectadas 3 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261203-FO-Marianistas.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Evento: Palacio de los Deportes. Afectadas 4 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261206-PD-Baloncesto.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -21,18 +33,6 @@
     {
       "titulo": "Acto religioso en Atocha. Afectadas 3 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261206-PR-San-Nicolas-Centro.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Servicio Especial línea 6 de Metro entre Laguna y Méndez Álvaro.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261205-SE6-Laguna-Mendez-Alvaro.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Recuperación de Parada: avenida Entrevías. Afectada línea 24 de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261203-RP-2200-Av-Entrevias.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }

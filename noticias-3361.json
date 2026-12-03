@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Radiodiari Migdia Balears - 03/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-03-12-2026/17343310/",
+      "imagen": "https://img2.rtve.es/a/17343310/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía Rne Baleares - 03/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/mediodia-rne-baleares-03-12-2026/17343305/",
+      "imagen": "https://img2.rtve.es/a/17343305/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Notícies 8:45 Balears - 03/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-8-45-balears-03-12-2026/17342792/",
       "imagen": "https://img2.rtve.es/a/17342792/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Radiodiari Migdia Balears - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-02-12-2026/17341375/",
       "imagen": "https://img2.rtve.es/a/17341375/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía Rne Balears - 02/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/mediodia-rne-balears-02-12-2026/17341367/",
-      "imagen": "https://img2.rtve.es/a/17341367/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Notícies 8:45 Balears - 02/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-8-45-balears-02-12-2026/17340848/",
-      "imagen": "https://img2.rtve.es/a/17340848/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

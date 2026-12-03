@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Huang niega haber dado a Trump información sobre la rentabilidad de Nvidia y reconoce el contrabando de sus chips a China",
+      "link": "https://www.elconfidencial.com/tecnologia/2026-12-03/huang-trump-nvidia-china-senado-congreso-chips_4478411/",
+      "imagen": "https://images.ecestaticos.com/lb8FNLPWEVTzKfmRgqeaDIba5z4=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F168%2F3e9%2F91d%2F1683e991d1c4e3919e0df9e9483f767e.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Neurocientíficos inventan un sistema eléctrico que acelera el aprendizaje un 10%",
+      "link": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-03/cientificos-crean-un_4478341/",
+      "imagen": "https://images.ecestaticos.com/XJJjbENwShXh9AyPVn1aHir-two=/0x0:1195x896/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4fa%2Fc52%2Fe0f%2F4fac52e0f6eab810bf7e09c03f28f6d0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El clon chino del Black Hawk tiene alas y hélices de avión para volar más rápido que un helicóptero",
+      "link": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-03/china-z20-black-hawk-helicoptero-alas-helices-zhuhai_4478278/",
+      "imagen": "https://images.ecestaticos.com/gnQyyczH0a3JmQTYOK6p6gn-kj8=/0x0:2000x1506/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb64%2F59e%2Fcb5%2Fb6459ecb5f4efa89078264af43a6f0a9.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "De Einstein a Hedy Lamarr, las mentes que descubrieron las bases científicas para la transición energética",
       "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-03/transicion-energetica-ciencia-energias-renovables-1hms-1svm_4478154/",
       "imagen": "https://images.ecestaticos.com/f3Ri5Yil8iOhZDgcpXxerX43bnY=/0x0:1200x685/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1e8%2F14b%2Fe56%2F1e814be566e5ff64cbd7b1a4b2c9ba7a.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Las grandes tecnológicas piden medidas de seguridad avanzadas ante el desarrollo de la IA",
       "link": "https://www.elconfidencial.com/tecnologia/2026-12-03/criptografia-postcuantica-ciberseguridad-1tps_4478051/",
       "imagen": "https://images.ecestaticos.com/FFlQ69E48Ol67tETOUBvCyienNc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F862%2Fa89%2F2b2%2F862a892b22954e3d7268dd50ad2f4888.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle coinciden: hay que acelerar el salto a la criptografía postcuántica",
-      "link": "https://www.elconfidencial.com/tecnologia/2026-12-03/industria-tecnologica-urge-criptografia-postcuantica_4477942/",
-      "imagen": "https://images.ecestaticos.com/KcdeiHVcuoAMio2HBJ1OKWjesF0=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffe2%2Fad9%2F9b7%2Ffe2ad99b709f060a42c331251c53bb77.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Matthew Prince, CEO de Cloudflare, sobre la transición a la criptografía poscuántica: \"No lo ignores, no lo subestimes; es urgente migrar los sistemas cifrados a estándares poscuánticos\"",
-      "link": "https://www.elconfidencial.com/tecnologia/2026-12-03/matthew-prince-cloudflare-transicion-criptografia-poscuantica-1qrt_4477992/",
-      "imagen": "https://images.ecestaticos.com/HvgXeJY_GmVTfHrd0XWv9EYXJkA=/0x0:2272x1516/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F82c%2F088%2F3a5%2F82c0883a538af01968f7623d6e62f2b0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Terence Tao, medallista Fields y el mejor matemático del mundo: \"La IA puede tomar atajos peligrosos cuando se utiliza a ciegas\"",
-      "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-03/terence-tao-medalla-fields-matematico-inteligencia-artificial-peligrosa_4477886/",
-      "imagen": "https://images.ecestaticos.com/Iob51bdA9gQglIWDxWRGHmAGDpc=/0x0:960x482/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb83%2F020%2F987%2Fb830209873b1a409368384cb200fd232.jpg",
       "tipo": "imagen"
     }
   ]

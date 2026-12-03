@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía Andalucía - 03/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mediodia-andalucia-03-12-2026/17343248/",
+      "imagen": "https://img2.rtve.es/a/17343248/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Pasión y gloria x 13: Una cortaita solidaria para regalos de reyes de los niños de las 3000",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/pasion-gloria-13-cortaita-solidaria-para-regalos-reyes-ninos-3000/17343127/",
+      "imagen": "https://img2.rtve.es/a/17343127/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Córdoba - 03/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cordoba-03-12-26/17342773/",
       "imagen": "https://img2.rtve.es/a/17342773/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo Cádiz 03/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cadiz-03-12-2026/17342427/",
       "imagen": "https://img2.rtve.es/a/17342427/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Granada - 03/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-granada-03-12-2026/17342340/",
-      "imagen": "https://img2.rtve.es/a/17342340/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Almería - 03/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-almeria-03-12-26/17342297/",
-      "imagen": "https://img2.rtve.es/a/17342297/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
