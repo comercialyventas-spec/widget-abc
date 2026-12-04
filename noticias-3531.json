@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nieblas matinales en la Península y calima en Canarias",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-04-12-2026/17344045/",
+      "imagen": "https://img.rtve.es/imagenes/nieblas-matinales-peninsula-calima-canarias/01796302674169.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las temperaturas se mantendrán con pocos cambios en general",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-031226/17343875/",
       "imagen": "https://img.rtve.es/imagenes/temperaturas-se-mantendran-pocos-cambios-general/01796330591235.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nieblas matinales densas y extensas en ambas mesetas y regiones de interior del este peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-021226/17341378/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-matinales-densas-extensas-ambas-mesetas-regiones-interior-del-este-peninsular/01796222808846.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Espesas nieblas matinales en el centro y oeste y estabilidad en el resto",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-02-12-2026/17340305/",
-      "imagen": "https://img.rtve.es/imagenes/espesas-nieblas-matinales-centro-oeste-estabilidad-resto/01796140689029.jpg",
       "tipo": "imagen"
     }
   ]

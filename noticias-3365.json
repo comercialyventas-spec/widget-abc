@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Local Toledo Matinal - 04/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-toledo-matinal-04-12-26/17344263/",
+      "imagen": "https://img2.rtve.es/a/17344263/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Guadalajara Matinal - 04/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-guadalajara-matinal-04-12-26/17344155/",
+      "imagen": "https://img2.rtve.es/a/17344155/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativos Castilla-La Mancha - 03_12_2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativos-castilla-mancha-03-12-2026/17343809/",
       "imagen": "https://img2.rtve.es/a/17343809/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Crónica de Castilla-La Mancha 03/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cronica-castilla-mancha-03-12-26/17342993/",
       "imagen": "https://img2.rtve.es/a/17342993/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía de Castilla-La Mancha 3/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/mediodia-castilla-mancha-3-12-26/17343013/",
-      "imagen": "https://img2.rtve.es/a/17343013/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Ciudad Real Mediodía - 03/11/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-ciudad-real-mediodia-03-11-2026/17342983/",
-      "imagen": "https://img2.rtve.es/a/17342983/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
