@@ -26,6 +26,8 @@
  *   data-form        URL del formulario del Club (termina en entry.X=)
  *   data-filtro      (opcional) deja solo los productos cuya URL o título contienen ese texto
  *   data-moneda      símbolo para precios numéricos (por defecto "€")
+ *   data-caduca      (opcional) horas que vale la copia de GitHub de este catalogo: "no" = no caduca nunca.
+ *                    Sin este atributo, 72 h como hasta ahora
  *   data-lote        productos que se añaden en cada tanda (por defecto 12)
  *   data-modo        (v2) "continuo" para el comportamiento antiguo (cargar más al bajar). Por defecto "paginas":
  *                    páginas numeradas + buscador cuando el catálogo está en GitHub; si el catálogo no trae
@@ -157,14 +159,26 @@
     } catch (e) { return true; }
   }
 
+  // data-caduca: cuanto vale la copia de GitHub de ESTE catalogo. "no"/"nunca"/"0" = no caduca nunca;
+  // un numero = horas. Sin el atributo se mantiene el limite general GH_CADUCA_HORAS (72 h).
+  function horasCaduca(v) {
+    if (v == null) return null;
+    v = String(v).trim().toLowerCase();
+    if (!v) return null;
+    if (v === "no" || v === "nunca" || v === "0") return 0;
+    var n = parseFloat(v);
+    return isFinite(n) && n > 0 ? n : 0;
+  }
+
   /* ---------- capa 1: GitHub ---------- */
   function capaGitHub(w, url, pagina) {
     var archivo = "producto-" + md5(url).slice(0, 16) + "-p" + pagina + ".json";
     return primeraQueFunciona(GH_BASES, function (base) { return conTiempo(base + archivo, 7000); }).then(function (d) {
       if (!d || !d.productos || !d.productos.length) throw new Error("GitHub vacío");
-      if (pagina === 1 && d.generado) {
+      var caduca = w.caduca != null ? w.caduca : GH_CADUCA_HORAS;
+      if (pagina === 1 && d.generado && caduca > 0) {
         var edad = (Date.now() - new Date(d.generado).getTime()) / 3600000;
-        if (edad > GH_CADUCA_HORAS) { w.ghViejo = w.ghViejo || d.productos; throw new Error("GitHub antiguo"); }
+        if (edad > caduca) { w.ghViejo = w.ghViejo || d.productos; throw new Error("GitHub antiguo"); }
       }
       // Copia que la tienda sirvio en otro idioma/moneda: vale tal cual para un visitante
       // de fuera; para uno de aqui se guarda como reserva y se intenta antes el NAS.
@@ -695,7 +709,8 @@
       moneda: el.getAttribute("data-moneda") || "€",
       awin: (el.getAttribute("data-awin") || "").trim(),
       awinaff: (el.getAttribute("data-awinaff") || "347757").trim(),
-      fichas: (el.getAttribute("data-fichas") || "").trim()
+      fichas: (el.getAttribute("data-fichas") || "").trim(),
+      caduca: horasCaduca(el.getAttribute("data-caduca"))
     };
     // modo: "paginas" por defecto; continuo si se pide, si hay varias URLs o si hay data-filtro
     w.paginado = (el.getAttribute("data-modo") || "paginas").toLowerCase() !== "continuo" && urls.length === 1 && !w.filtro;

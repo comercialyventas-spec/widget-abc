@@ -2,6 +2,8 @@
  * Uso en el post: <div class="selector-categorias" data-indice="libros-indice-libros-cocina.json"
  *   data-awin="21491" data-blog="culturaaliazon" data-campana="casadellibro"
  *   data-tienda="https://www.casadellibro.com/" data-boton="CASADELLIBRO.COM"></div>
+ * data-caduca (opcional): horas que vale la copia de GitHub del catalogo; "no" = no caduca.
+ *   Si el post no lo trae, el selector pone "no".
  * Lee productos/<indice> de GitHub (jsDelivr, con raw como respaldo), pinta un desplegable con las
  * subcategorias y carga el motor de productos con el catalogo de la elegida. */
 (function () {
@@ -44,9 +46,13 @@
         var d = document.createElement("div");
         d.className = "motor-productos";
         d.setAttribute("data-url", s.url);
-        ["data-tienda", "data-boton", "data-blog", "data-awin", "data-awinaff", "data-comprar", "data-club"].forEach(function (a) {
+        ["data-tienda", "data-boton", "data-blog", "data-awin", "data-awinaff", "data-comprar", "data-club", "data-caduca"].forEach(function (a) {
           if (el.getAttribute(a)) d.setAttribute(a, el.getAttribute(a));
         });
+        // Estos catalogos se generan por tandas y cambian poco: la copia de GitHub no caduca, asi
+        // carga rapido y con numeros de pagina en vez de irse al NAS. Con data-caduca en el post
+        // (horas, o "no") se puede fijar otro plazo.
+        if (!el.getAttribute("data-caduca")) d.setAttribute("data-caduca", "no");
         d.setAttribute("data-campana", (el.getAttribute("data-campana") || "catalogo") + "_" + s.slug);
         caja.innerHTML = "";
         caja.appendChild(d);
