@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las temperaturas se mantendrán con pocos cambios en general",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-031226/17343875/",
+      "imagen": "https://img.rtve.es/imagenes/temperaturas-se-mantendran-pocos-cambios-general/01796330591235.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nieblas matinales en amplias zonas de la Península, densas en ambas mesetas y depresiones del nordeste",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-031226/17343403/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-matinales-amplias-zonas-peninsula-densas-ambas-mesetas-depresiones-del-nordeste/01796310763294.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Espesas nieblas matinales en el centro y oeste y estabilidad en el resto",
       "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-02-12-2026/17340305/",
       "imagen": "https://img.rtve.es/imagenes/espesas-nieblas-matinales-centro-oeste-estabilidad-resto/01796140689029.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las temperaturas máximas descenderán en el este de Cataluña, Ebro y zonas de la meseta Norte",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-011226/17340188/",
-      "imagen": "https://img.rtve.es/imagenes/temperaturas-maximas-descenderan-este-cataluna-ebro-zonas-meseta-norte/01796157834420.jpg",
       "tipo": "imagen"
     }
   ]

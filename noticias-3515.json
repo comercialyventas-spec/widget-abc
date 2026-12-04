@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Somos cine - Tu hijo",
+      "link": "https://www.rtve.es/play/videos/somos-cine/tu-hijo/17317539/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-tu-hijo/01794907794041.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Somos cine - Urubú",
       "link": "https://www.rtve.es/play/videos/somos-cine/urubu/16130829/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-urubu/01717420183430.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Somos cine - Sin fin",
       "link": "https://www.rtve.es/play/videos/somos-cine/sin-fin/5787381/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-sin-fin/1613046417758.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos cine - La maldición del guapo",
-      "link": "https://www.rtve.es/play/videos/somos-cine/maldicion-guapo/6463977/",
-      "imagen": "https://img.rtve.es/imagenes/somos-cine-maldicion-del-guapo/1685011370553.jpg",
       "tipo": "imagen"
     }
   ]

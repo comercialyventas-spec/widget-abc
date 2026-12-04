@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Edmundo González aterriza en Caracas tras más de dos años de exilio en España",
+      "link": "https://www.rtve.es/noticias/20261204/edmundo-gonzalez-regresa-caracas-mas-dos-anos-exilio-espana/17342502.shtml",
+      "imagen": "https://img.rtve.es/imagenes/edmundo-gonzalez-regresa-caracas-mas-dos-anos-exilio-espana/01757721109795.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Jensen Huang reconoce que se han desviado chips de Nvidia a China en su comparecencia ante el Senado de EE. UU.",
       "link": "https://www.rtve.es/noticias/20261203/jensen-huang-reconoce-se-han-introducido-chips-nvidia-china/17343642.shtml",
       "imagen": "https://img.rtve.es/imagenes/jensen-huang-reconoce-se-han-introducido-chips-nvidia-china/01796317804379.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Pedro Lasch desafía la ilusión de la simetría en el Museo de América",
       "link": "https://www.rtve.es/noticias/20261203/pedro-lasch-desafia-ilusion-simetria-museo-america/17342286.shtml",
       "imagen": "https://img.rtve.es/imagenes/pedro-lasch-desafia-ilusion-simetria-museo-america/01796302229470.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Vaticano exige acabar con el encubrimiento de los abusos y alerta sobre la vulnerabilidad de las religiosas",
-      "link": "https://www.rtve.es/noticias/20261203/vaticano-exige-acabar-encubrimiento-abusos-alerta-vulnerabilidad-religiosas/17342714.shtml",
-      "imagen": "https://img.rtve.es/imagenes/vaticano-exige-acabar-encubrimiento-abusos-alerta-vulnerabilidad-religiosas/01796298897424.jpg",
       "tipo": "imagen"
     }
   ]
