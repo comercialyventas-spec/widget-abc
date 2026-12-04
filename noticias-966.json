@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Un ‘Orgullo y prejuicio’ para la generación ‘streaming’",
+      "link": "https://elpais.com/television/series/2026-12-04/un-orgullo-y-prejuicio-para-la-generacion-streaming.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261130/1244189_120809_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Blanca Romero y Karla Sofía Gascón: sobre sofás y mujeres incómodas",
+      "link": "https://elpais.com/television/2026-12-04/blanca-romero-y-karla-sofia-gascon-sobre-sofas-y-mujeres-incomodas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/52HJLTMO6BA6FMRVMZ6MXIMQPQ.jpg?auth=197b10b116eae3ed09a6329a63e37dd19832a8986169c1fde49d2002d8287a76",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Series para disfrutar este puente de diciembre: ‘Solo asesinatos en el edificio’ y otros estrenos",
+      "link": "https://elpais.com/television/series/2026-12-04/series-para-disfrutar-este-puente-de-diciembre-solo-asesinatos-en-el-edificio-y-otros-estrenos.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/J3BP6LIVRZDYBL4AIVPQSMOADE.jpg?auth=c398e4881c10718313a24ca894501130de0cfefd3b28c334075cb47cb268a781",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las llamas del poder",
       "link": "https://elpais.com/television/series/las-llamas-del-poder/",
       "imagen": "https://imagenes.elpais.com/resizer/v2/2WXFAWQIJBHYZFVKGZXY465DLA.jpg?auth=34c996d5bbbea2f54eeea7f7d9932810b28b0612ac95a08d88c1a1210649abba",
@@ -16,24 +34,6 @@
       "titulo": "Summer of 1985",
       "link": "https://elpais.com/television/series/summer-of-1985/",
       "imagen": "https://imagenes.elpais.com/resizer/v2/LQ3T5BMBKVDUNPLLW2H65OZ7D4.jpg?auth=2fc81f1bfe5a85b65a72be68a334186bee666d6e8549d299a5cc934350c3e0c1",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cupertino",
-      "link": "https://elpais.com/television/series/cupertino/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/2I7AGWDC6ZFX7LZJWOIAO7PNOE.jpg?auth=b9927b827672c3536225b8c954567118f8904320656a750358ff65510c642c0b",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Orgullo y Prejuicio",
-      "link": "https://elpais.com/television/series/orgullo-y-prejuicio/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/P52LQBG7YZCXZBNLNRHT2HPFOM.jpg?auth=b85e6cc0238242c72f47a85b16ddf184aa97caef8ef1a228f92601b1658a8585",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Muere a los 65 años el actor Chi McBride, famoso por series como ‘Hawai 5.0′, ‘House’ y ‘Pushing Daisies’",
-      "link": "https://elpais.com/television/series/2026-12-03/muere-a-los-65-anos-el-actor-chi-mcbride-famoso-por-series-como-hawai-50-house-y-pushing-daisies.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/YCAU7QC2JVCS3L6SZI5YIQV4TI.jpg?auth=a69792cb989cc615896177f558978a97a3830c1422f7d4764349b4a1a4d228c6",
       "tipo": "imagen"
     }
   ]

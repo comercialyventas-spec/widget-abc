@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Miquel Iceta",
+      "link": "https://www.elconfidencialdigital.com/politica/miquel-iceta/202612040500001508220.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/03/2026120317121668105.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Pedro Sánchez",
       "link": "https://www.elconfidencialdigital.com/politica/pedro-sanchez/202611302319581507205.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/30/2026113015252853008.jpg",
@@ -28,12 +34,6 @@
       "titulo": "PP",
       "link": "https://www.elconfidencialdigital.com/politica/pp/202611171251551502992.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/17/2026111712470039239.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pedro Sánchez",
-      "link": "https://www.elconfidencialdigital.com/politica/pedro-sanchez/202611161039021502563.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/10/26/2026102617104769966.jpg",
       "tipo": "imagen"
     }
   ]
