@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica Navarra 14:10 horas - 04/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-04-12-2026/17345102/",
+      "imagen": "https://img2.rtve.es/a/17345102/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía Navarra 13:30 horas - 04/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/mediodia-navarra-13-30-horas-04-12-2026/17345100/",
+      "imagen": "https://img2.rtve.es/a/17345100/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Navarra 07:45 horas - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-07-45-horas-04-12-2026/17344352/",
       "imagen": "https://img2.rtve.es/a/17344352/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Mediodía Navarra 13:30 horas - 03/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/mediodia-navarra-13-30-horas-03-12-2026/17343231/",
       "imagen": "https://img2.rtve.es/a/17343231/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Navarra 07:45 horas - 03/12/2026",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-07-45-horas-03-12-2026/17343168/",
-      "imagen": "https://img2.rtve.es/a/17343168/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Navarra 19:50 horas - 02/12/2026",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-02-12-2026/17341858/",
-      "imagen": "https://img2.rtve.es/a/17341858/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

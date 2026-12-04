@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Corrupción",
+      "link": "https://loquesomos.es/corrupcion/",
+      "imagen": "https://loquesomos.es/wp-content/uploads/2026/11/trampa-del-dinero-facil-fake-capitalismo-800x353.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Explotación y precariedad en el sector de la IA",
       "link": "https://loquesomos.es/explotacion-y-precariedad-en-el-sector-de-la-ia/",
       "imagen": "https://loquesomos.es/wp-content/uploads/2026/09/Moderadores_kenia.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Red neuronal prealimentada",
       "link": "https://loquesomos.es/red-neuronal-prealimentada/",
       "imagen": "https://loquesomos.es/wp-content/uploads/2026/09/RedNeuronal-800x450.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La IA en la universidad: ¿herramienta o amenaza?",
-      "link": "https://loquesomos.es/category/maneras-de-vivir/s-ciber-13/",
-      "imagen": "https://loquesomos.es/wp-content/uploads/2026/10/la-mitad-olvidada-de-la-IA-800x450.png",
       "tipo": "imagen"
     }
   ]

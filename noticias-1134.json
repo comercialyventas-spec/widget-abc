@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "EL PAÍS no miente",
+      "link": "https://elpais.com/defensor-a-del-lector/2026-12-02/el-pais-no-miente.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VOWZPHCOVBGNNN2KKPOPPBFFT4.jpg?auth=475353f59460f789c690b1e1f052bf3f39e33174a9dafaae3c55def9c882ed41&width=414",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El idioma de nuestro tiempo",
       "link": "https://elpais.com/defensor-a-del-lector/2026-11-22/el-idioma-de-nuestro-tiempo.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/STWAMI6FDNBNJPXBUKUFGFMXLU.jpg?auth=90dfd5e7eb72a7a271078ede8a88f52d3613558828a8126dccc6e65b3ecc93c3&width=414",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/STWAMI6FDNBNJPXBUKUFGFMXLU.jpg?auth=90dfd5e7eb72a7a271078ede8a88f52d3613558828a8126dccc6e65b3ecc93c3&width=1200",
       "tipo": "imagen"
     },
     {
@@ -15,19 +21,13 @@
     {
       "titulo": "Demasiados accesos",
       "link": "https://elpais.com/defensor-a-del-lector/2026-10-25/demasiados-accesos.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/UP5H5EDM5FGUFDNTM2KQMLO4JQ.jpg?auth=9fd69fad9f73f7519a496920c0471245aeaee79517e9cd185644f8592e19dfbf&width=1200",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/UP5H5EDM5FGUFDNTM2KQMLO4JQ.jpg?auth=9fd69fad9f73f7519a496920c0471245aeaee79517e9cd185644f8592e19dfbf&width=414&height=233&smart=true",
       "tipo": "imagen"
     },
     {
       "titulo": "Sin espacio para los matices",
       "link": "https://elpais.com/defensor-a-del-lector/2026-10-11/sin-espacio-para-los-matices.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/K2NR3MPRSRDBJJO3WIMRXCOGXA.jpg?auth=3a873dc4720ddfeaea0e31891f4bfe74ad47094dccb424354735018dab3399a1&width=414&height=233&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Opiniones incómodas",
-      "link": "https://elpais.com/defensor-a-del-lector/2026-09-27/opiniones-incomodas.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/GKO2E3CPBJAVPJJKBZEMPXEYK4.jpg?auth=1136c68a450a0653090f040533e79fbca96afee27b1944dd043251257d2003a2&width=1200",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/K2NR3MPRSRDBJJO3WIMRXCOGXA.jpg?auth=3a873dc4720ddfeaea0e31891f4bfe74ad47094dccb424354735018dab3399a1&width=1200",
       "tipo": "imagen"
     },
     {

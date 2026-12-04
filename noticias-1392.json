@@ -2,6 +2,12 @@
   "noticias": [
     {
       "titulo": "Noticias de Nuevo Sureste de Madrid",
+      "link": "https://nuevosureste.es/pleno-villa-vallecas-servicios-valdecarros/",
+      "imagen": "https://nuevosureste.es/wp-content/uploads/2026/04/Valdecarros20260423-37-1080x675.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Los Berrocales contará con un parque comercial de 50.000 metros cuadrados junto a la M-45",
       "link": "https://nuevosureste.es/parque-comercial-berrocales/",
       "imagen": "https://nuevosureste.es/wp-content/uploads/2026/12/Imagen2-Hipermercado.jpg",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "El PP gana las elecciones generales del 29N en El Cañaveral, seguido de Vox y PSOE",
       "link": "https://nuevosureste.es/resultados-elecciones-generales-el-canaveral/",
       "imagen": "https://nuevosureste.es/wp-content/uploads/2026/11/Elecciones-El-Canaveral-2026-1080x675.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cuando el Cerro Almodóvar servía para medir España: el gran vértice geodésico del sureste de Madrid",
-      "link": "https://nuevosureste.es/cerro-almodovar-vertice-geodesico/",
-      "imagen": "https://nuevosureste.es/wp-content/uploads/2024/03/Diseno-sin-titulo-55.jpg",
       "tipo": "imagen"
     }
   ]

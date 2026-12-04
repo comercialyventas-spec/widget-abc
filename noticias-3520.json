@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mañanas de cine - Dinamita Jim",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/dinamita-jim/5888523/",
+      "imagen": "https://img.rtve.es/imagenes/mananas-cine-dinamita-jim/1619439402527.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Western de la 2 - Veinte pasos para la muerte",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/veinte-pasos-muerte/5886711/",
       "imagen": "https://img.rtve.es/imagenes/western-2-veinte-pasos-para-muerte/1697185857898.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Mañanas de cine - El tigre del río Kwai",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/tigre-del-rio-kwai/5927501/",
       "imagen": "https://img.rtve.es/v/tigre-del-rio-kwai_5927501.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine - Mentes peligrosas",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/mentes-peligrosas/17333352/",
-      "imagen": "https://img.rtve.es/imagenes/cine-mentes-peligrosas/01795768787654.jpg",
       "tipo": "imagen"
     }
   ]

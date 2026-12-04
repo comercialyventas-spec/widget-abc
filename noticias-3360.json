@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Asturias 04/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-04-12-26/17345241/",
+      "imagen": "https://img2.rtve.es/a/17345241/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Asturias Deportiva 04/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/asturias-deportiva-04-12-26/17344931/",
+      "imagen": "https://img2.rtve.es/a/17344931/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Asturias Mañana 04/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-04-12-26/17344070/",
       "imagen": "https://img2.rtve.es/a/17344070/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Crónica de Asturias 03/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-03-12-26/17343089/",
       "imagen": "https://img2.rtve.es/a/17343089/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "SUITE 33 T01E11: DOS CONCIERTOS PARA PIANO",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/suite-33-t01e11-dos-conciertos-para-piano/17343066/",
-      "imagen": "https://img2.rtve.es/a/17343066/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Llar de Cultura: Raúl Mouro en el Bellas Artes",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/llar-cultura-03-12-26/17343082/",
-      "imagen": "https://img2.rtve.es/a/17343082/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

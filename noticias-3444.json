@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La hora azul - Baroja, mitos y bosque - 04/12/26",
+      "link": "https://www.rtve.es/play/audios/la-hora-azul/baroja-mitos-bosque-04-12-26/17345085/",
+      "imagen": "https://img2.rtve.es/a/17345085/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La hora azul - Jota, luna y estrella - 03/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/jota-luna-estrella-03-12-26/17343174/",
       "imagen": "https://img2.rtve.es/a/17343174/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La hora azul - De Pombo a Margaret Mitchell - 27/11/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/pombo-margaret-mitchell-27-11-26/17334261/",
       "imagen": "https://img2.rtve.es/a/17334261/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La hora azul - Lo que el viento...con Fernando Vicente - 26/11/26",
-      "link": "https://www.rtve.es/play/audios/la-hora-azul/vientocon-fernando-vicente-26-11-26/17332408/",
-      "imagen": "https://img2.rtve.es/a/17332408/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
