@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Fútbol - Sorteo de la Copa del Rey",
+      "link": "https://www.rtve.es/play/videos/copa-del-rey/futbol-sorteo/17345014/",
+      "imagen": "https://img.rtve.es/imagenes/futbol-sorteo-copa-del-rey/01796392295683.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Resumen del Amorebieta - Osasuna, partido de 2ª ronda de la Copa del Rey 2026/2027",
       "link": "https://www.rtve.es/play/videos/copa-del-rey/resumen-del-amorebieta-osasuna-partido-2a-ronda-copa-del-rey-2026-2027/17343939/",
       "imagen": "https://img.rtve.es/imagenes/resumen-del-amorebieta-osasuna-partido-2-ronda-copa-del-rey-20262027/01796333427688.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Fútbol - Copa del Rey. 2ª Eliminatoria: CD Extremadura - Real Betis",
       "link": "https://www.rtve.es/play/videos/copa-del-rey/futbol-2a-eliminatoria-cd-extremadura-real-betis/17340260/",
       "imagen": "https://img.rtve.es/imagenes/futbol-copa-del-rey-2-eliminatoria-cd-extremadura-real-betis/01796165779660.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los mejores momentos del sorteo de la segunda ronda de la Copa del Rey",
-      "link": "https://www.rtve.es/play/videos/copa-del-rey/mejores-momentos-del-sorteo-segunda-ronda-copa-del-rey/17326480/",
-      "imagen": "https://img.rtve.es/imagenes/mejores-momentos-del-sorteo-segunda-ronda-copa-del-rey/01795435761688.jpg",
       "tipo": "imagen"
     }
   ]

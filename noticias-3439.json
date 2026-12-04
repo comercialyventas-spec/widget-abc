@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Ojo Crítico - Depedro: la música entre la furia y la calma",
+      "link": "https://www.rtve.es/play/audios/el-ojo-critico/depedro-musica-entre-furia-calma/17345569/",
+      "imagen": "https://img2.rtve.es/a/17345569/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Ojo Crítico - Carmen Córdoba y María Zaragoza presentan 'Pinchu es así': la normalización del abuso",
       "link": "https://www.rtve.es/play/audios/el-ojo-critico/carmen-cordoba-maria-zaragoza-presentan-pinchu-asi-normalizacion-del-abuso/17343574/",
       "imagen": "https://img2.rtve.es/a/17343574/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "'Por qué no escribo nada', la mujer tras el mito de Carmen Laforet",
       "link": "https://www.rtve.es/play/audios/el-ojo-critico/no-escribo-nada-mujer-tras-mito-carmen-laforet/17336040/",
       "imagen": "https://img2.rtve.es/a/17336040/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El ojo crítico - Juanpe Sánchez López: \"El fracaso es una condición vital\"",
-      "link": "https://www.rtve.es/play/audios/el-ojo-critico/juanpe-sanchez-lopez-fracaso-condicion-vital/17335383/",
-      "imagen": "https://img2.rtve.es/a/17335383/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

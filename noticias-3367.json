@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "MEDIODÍA RNE CEUTA - 04/12/2026",
+      "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-04-12-2026/17345594/",
+      "imagen": "https://img2.rtve.es/a/17345594/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "INFORMATIVO DE CEUTA - 04/12/2026",
+      "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-04-12-2026/17345593/",
+      "imagen": "https://img2.rtve.es/a/17345593/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "MEDIODÍA RNE CEUTA SOCIEDAD - 03/12/2026",
       "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-sociedad-03-12-2026/17343693/",
       "imagen": "https://img2.rtve.es/a/17343693/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "INFORMATIVO DE CEUTA - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-02-12-2026/17341247/",
       "imagen": "https://img2.rtve.es/a/17341247/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODÍA RNE CEUTA CULTURA - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-cultura-01-12-2026/17339860/",
-      "imagen": "https://img2.rtve.es/a/17339860/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "INFORMATIVO DE CEUTA - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-01-12-2026/17339825/",
-      "imagen": "https://img2.rtve.es/a/17339825/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

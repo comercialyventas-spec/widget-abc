@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Castilla-La Mancha Tarde _04_12_2026",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-castilla-mancha-tarde-04-12-2026/17345801/",
+      "imagen": "https://img2.rtve.es/a/17345801/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Belenes que puedes ver en Castilla-La Mancha",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/belenes-puedes-ver-castilla-mancha/17345144/",
       "imagen": "https://img2.rtve.es/a/17345144/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Local Ciudad Real Matinal - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-ciudad-real-matinal-04-12-2026/17344644/",
       "imagen": "https://img2.rtve.es/a/17344644/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Toledo Matinal - 04/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-toledo-matinal-04-12-26/17344263/",
-      "imagen": "https://img2.rtve.es/a/17344263/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

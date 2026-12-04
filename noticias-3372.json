@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Madrid (tarde) - 04/12/26",
+      "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/cronica-madrid-tarde-04-12-26/17345737/",
+      "imagen": "https://img2.rtve.es/a/17345737/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "MEDIODIA RNE MADRID - 04/12/26",
       "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/mediodia-rne-madrid-04-12-26/17345063/",
       "imagen": "https://img2.rtve.es/a/17345063/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "CRONICA DE MADRID - MEDIODIA - 03/12/26",
       "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/cronica-madrid-mediodia-03-12-26/17343163/",
       "imagen": "https://img2.rtve.es/a/17343163/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODIA RNE MADRID - 03/12/26",
-      "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/mediodia-rne-madrid-03-12-26/17343147/",
-      "imagen": "https://img2.rtve.es/a/17343147/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

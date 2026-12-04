@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Diario 24 - 04/12/26",
+      "link": "https://www.rtve.es/play/videos/diario-24/04-12-26/17345113/",
+      "imagen": "https://img.rtve.es/imagenes/diario-24-041226/01796393751571.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La reina Letizia destaca que la inclusión sea \"una estrategia\" y no solo una \"obligación legal\" al entregar los Premios de Discapacidad",
       "link": "https://www.rtve.es/play/videos/diario-24/reina-letizia-destaca-inclusion-sea-estrategia-no-solo-obligacion-legal-entregar-premios-discapacidad/17342744/",
       "imagen": "https://img.rtve.es/imagenes/reina-letizia-destaca-inclusion-sea-estrategia-no-solo-obligacion-legal-entregar-premios-discapacidad/01796298008935.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Diario 24 - 01/12/26",
       "link": "https://www.rtve.es/play/videos/diario-24/01-12-26/17339441/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-011226/01796132942357.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pedro Sánchez dimite como secretario general del PSOE",
-      "link": "https://www.rtve.es/play/videos/diario-24/pedro-sanchez-dimite-secretario-general-psoe/17337158/",
-      "imagen": "https://img.rtve.es/imagenes/pedro-sanchez-dimite-como-secretario-general-del-psoe/01796038932998.jpg",
       "tipo": "imagen"
     }
   ]

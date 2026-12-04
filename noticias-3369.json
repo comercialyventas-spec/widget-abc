@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Extremadura Tarde - 04/12/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-tarde-04-12-26/17345724/",
+      "imagen": "https://img2.rtve.es/a/17345724/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía RNE Extremadura - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/mediodia-rne-extremadura-04-12-2026/17344842/",
       "imagen": "https://img2.rtve.es/a/17344842/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo de Badajoz Mañana - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-badajoz-manana-04-12-2026/17345103/",
       "imagen": "https://img2.rtve.es/a/17345103/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Extremadura Mañana - 04/12/26",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-04-12-26/17344124/",
-      "imagen": "https://img2.rtve.es/a/17344124/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
