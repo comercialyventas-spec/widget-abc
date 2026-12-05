@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nieblas en gran parte de la Península y calima en Canarias",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/nieblas-gran-parte-peninsula-calima-canarias/17345949/",
+      "imagen": "https://img.rtve.es/imagenes/nieblas-gran-parte-peninsula-calima-canarias/01796449181731.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "No se esperan grandes cambios en las temperaturas, con variaciones locales por las nieblas",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-041226/17345822/",
       "imagen": "https://img.rtve.es/imagenes/no-se-esperan-grandes-cambios-temperaturas-variaciones-locales-nieblas/01796417065282.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nieblas matinales en amplias zonas de la Península, densas en ambas mesetas y depresiones del nordeste",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-031226/17343403/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-matinales-amplias-zonas-peninsula-densas-ambas-mesetas-depresiones-del-nordeste/01796310763294.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nieblas densas por la mañana y algunas lluvias sueltas",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-03-12-2026/17342136/",
-      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-manana-algunas-lluvias-sueltas/01796229439068.jpg",
       "tipo": "imagen"
     }
   ]

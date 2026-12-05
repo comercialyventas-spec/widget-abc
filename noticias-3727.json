@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Barrio Sésamo - Los viajes de Espinete",
+      "link": "https://www.rtve.es/play/videos/barrio-sesamo/viajes-espinete/17313210/",
+      "imagen": "https://img.rtve.es/imagenes/barrio-sesamo-viajes-espinete/01794656021449.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Barrio Sésamo - 03/06/1980",
       "link": "https://www.rtve.es/play/videos/barrio-sesamo/03-06-1980/17301006/",
       "imagen": "https://img.rtve.es/imagenes/barrio-sesamo-03061980/01793875055780.png",
@@ -28,12 +34,6 @@
       "titulo": "Barrio Sésamo - 30/06/1980",
       "link": "https://www.rtve.es/play/videos/barrio-sesamo/30-06-1980/17264980/",
       "imagen": "https://img.rtve.es/imagenes/barrio-sesamo-30061980/01791902560626.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Barrio Sésamo - Espinete y Venus",
-      "link": "https://www.rtve.es/play/videos/barrio-sesamo/espinete-venus/17263927/",
-      "imagen": "https://img.rtve.es/imagenes/barrio-sesamo-espinete-venus/01791880525552.png",
       "tipo": "imagen"
     }
   ]

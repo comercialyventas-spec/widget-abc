@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
+      "link": "https://www.rtve.es/noticias/20261205/trump-secretario-prensa-casa-blanca-michael-waltz/17345951.shtml",
+      "imagen": "https://img.rtve.es/imagenes/trump-secretario-prensa-casa-blanca-michael-waltz/01796454551988.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "EE.UU. rescata al piloto de un avión estrellado cerca del estrecho de Ormuz",
       "link": "https://www.rtve.es/noticias/20261205/eeuu-rescata-piloto-avion-estrellado-cerca-del-estrecho-ormuz/17345942.shtml",
       "imagen": "https://img.rtve.es/imagenes/eeuu-rescata-piloto-avion-estrellado-cerca-del-estrecho-ormuz/01796439518657.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Jensen Huang reconoce que se han desviado chips de Nvidia a China en su comparecencia ante el Senado de EE. UU.",
       "link": "https://www.rtve.es/noticias/20261203/jensen-huang-reconoce-se-han-introducido-chips-nvidia-china/17343642.shtml",
       "imagen": "https://img.rtve.es/imagenes/jensen-huang-reconoce-se-han-introducido-chips-nvidia-china/01796317804379.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El abogado de Nvidia contradice a Jensen Huang y revela que la supuesta espía china le pidió ser contratada",
-      "link": "https://www.rtve.es/noticias/20261203/abogado-nvidia-contradice-jensen-huang/17342128.shtml",
-      "imagen": "https://img.rtve.es/imagenes/abogado-nvidia-contradice-jensen-huang/01796268476318.jpg",
       "tipo": "imagen"
     }
   ]

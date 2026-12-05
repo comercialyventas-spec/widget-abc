@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Notícies Matí Balears - 04/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-04-12-2026/17346005/",
+      "imagen": "https://img2.rtve.es/a/17346005/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informatiu Vespre Balears - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/informatiu-vespre-balears-04-12-2026/17345707/",
       "imagen": "https://img2.rtve.es/a/17345707/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Noticies Mati Balears - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-04-12-2026/17344226/",
       "imagen": "https://img2.rtve.es/a/17344226/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informatiu Vespre Balears - 03/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/informatiu-vespre-balears-03-12-2026/17343768/",
-      "imagen": "https://img2.rtve.es/a/17343768/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

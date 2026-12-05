@@ -1,7 +1,25 @@
 {
   "noticias": [
     {
-      "titulo": "EE.UU. rescata al piloto de un avión que habría sido abatido “por fuego amigo” en Ormuz",
+      "titulo": "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China",
+      "link": "https://www.lavanguardia.com/internacional/20261205/11701632/fallecen-26-personas-incendiarse-camion-tunel-china.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2023/06/22/6493d8ffbaba5.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cuba tilda de “provocador” el vuelo de una avioneta sobre La Habana",
+      "link": "https://www.lavanguardia.com/internacional/20261205/11701624/cuba-tilda-provocador-vuelo-avioneta-sobre-habana.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b13d943918a8.r_d.4007-2671-560.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Al menos cinco muertos y más de 20 rehenes en el ataque a una mina en Pakistán",
+      "link": "https://www.lavanguardia.com/internacional/20261205/11701618/cinco-muertos-mas-20-rehenes-ataque-mina-pakistan.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b13d55763460.r_d.797-470-2806.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "EE.UU. rescata al piloto de un avión que habría sido abatido cerca del estrecho de Ormuz",
       "link": "https://www.lavanguardia.com/internacional/20261205/11701604/ee-uu-rescata-piloto-avion-estrellado-cerca-estrecho-ormuz.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/10/11/6acbd9b73c690.r_d.2000-1121-1122.jpeg",
       "tipo": "imagen"
@@ -9,31 +27,13 @@
     {
       "titulo": "Trump nombra a Mike Waltz como el nuevo portavoz de la Casa Blanca",
       "link": "https://www.lavanguardia.com/internacional/20261205/11701599/trump-nombra-mike-waltz-nuevo-portavoz-casa-blanca.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b13a272d2139.r_d.3755-2503-597.jpeg",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
       "tipo": "imagen"
     },
     {
       "titulo": "Cuarenta países acuerdan aumentar la presión sobre la ‘flota fantasma’ rusa",
       "link": "https://www.lavanguardia.com/internacional/20261205/11701311/cuarenta-paises-acuerdan-aumentar-presion-sobre-flota-fantasma-rusa.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b130a794cdf5.r_d.796-251-4885.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Cuál será el papel de Edmundo González en la transición de Venezuela tras volver del exilio?",
-      "link": "https://www.lavanguardia.com/internacional/20261205/11701223/cual-sera-papel-edmundo-gonzalez-transicion-venezuela-volver-exilio.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12ef3d51e65.r_d.3046-1732-753.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El avance del liberal Lisnard alivia la presión de los mercados sobre Francia",
-      "link": "https://www.lavanguardia.com/internacional/20261205/11701201/avance-liberal-lisnard-alivia-presion-mercados-sobre-francia.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12e8102f34a.r_d.716-306-4885.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Meloni y Le Pen acercan posiciones para cambiar el rumbo de la UE",
-      "link": "https://www.lavanguardia.com/internacional/20261205/11701136/juego-equilibrios-meloni-von-der-leyen-le-pen.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12d7c0e999a.r_d.1372-1191-1620.jpeg",
       "tipo": "imagen"
     }
   ]
