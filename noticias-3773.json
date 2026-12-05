@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "EE.UU. rescata al piloto de un avión estrellado cerca del estrecho de Ormuz",
+      "link": "https://www.rtve.es/noticias/20261205/eeuu-rescata-piloto-avion-estrellado-cerca-del-estrecho-ormuz/17345942.shtml",
+      "imagen": "https://img.rtve.es/imagenes/eeuu-rescata-piloto-avion-estrellado-cerca-del-estrecho-ormuz/01796439518657.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Seis meses de prisión para John Bolton, exasesor de Trump, por retener información clasificada",
       "link": "https://www.rtve.es/noticias/20261204/seis-meses-prision-para-exasesor-trump-por-retener-informacion-clasificada/17345700.shtml",
       "imagen": "https://img.rtve.es/imagenes/seis-meses-prision-para-exasesor-trump-por-retener-informacion-clasificada/01796414659573.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El abogado de Nvidia contradice a Jensen Huang y revela que la supuesta espía china le pidió ser contratada",
       "link": "https://www.rtve.es/noticias/20261203/abogado-nvidia-contradice-jensen-huang/17342128.shtml",
       "imagen": "https://img.rtve.es/imagenes/abogado-nvidia-contradice-jensen-huang/01796268476318.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un tribunal anula la suspensión y da luz verde a la ejecución por fusilamiento de Nidal Hasan por la masacre de Fort Hood",
-      "link": "https://www.rtve.es/noticias/20261203/tribunal-luz-verde-ejecucion-nidal-hasan-masacre-fort-hood/17342108.shtml",
-      "imagen": "https://img.rtve.es/imagenes/tribunal-luz-verde-ejecucion-nidal-hasan-masacre-fort-hood/01796256479380.jpg",
       "tipo": "imagen"
     }
   ]

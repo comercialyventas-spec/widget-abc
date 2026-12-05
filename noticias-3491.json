@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La lira de Apolo - 'Andrómeda y Perseo' en la Compañía Nacional",
+      "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/andromeda-perseo-compania-nacional/17344781/",
+      "imagen": "https://img2.rtve.es/a/17344781/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La lira de Apolo - Chela de Ferrari regresa al CDN con 'Magda'",
       "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/chela-ferrari-regresa-cdn-magda/17328078/",
       "imagen": "https://img2.rtve.es/a/17328078/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La lira de Apolo - El regreso de 'El rey de la farándula'",
       "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/lira-apolo-regreso-rey-farandula/17293377/",
       "imagen": "https://img2.rtve.es/a/17293377/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La lira de Apolo - 41ª edición del FIT de Cádiz",
-      "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/41a-edicion-del-fit-cadiz/17275523/",
-      "imagen": "https://img2.rtve.es/a/17275523/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
