@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "13:30 Comunidad Valenciana - 05/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/13-30-comunidad-valenciana-05-12-26/17346212/",
+      "imagen": "https://img2.rtve.es/a/17346212/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "19.50 Comunidad Valenciana - 04/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1950-comunidad-valenciana-04-12-26/17345726/",
       "imagen": "https://img2.rtve.es/a/17345726/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Entidades denuncian vulneraciones de los derechos lingüísticos de los valencianohablantes",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/entidades-denuncian-vulneraciones-derechos-lingueisticos-valencianohablantes/17344834/",
       "imagen": "https://img2.rtve.es/a/17344834/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Comunidad Valenciana - 04/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/mediodia-rne-comunidad-valenciana-04-12-26/17345158/",
-      "imagen": "https://img2.rtve.es/a/17345158/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El árbol de Nvidia",
+      "link": "https://www.abc.es/internacional/arbol-nvidia-20261128124407-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/28/huang-trump-RNQfJ2GRjIIAmAI0mYBK5wM-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Muere un cocinero chino de Nueva York tras una paliza en el metro por parte de tres menores, uno de doce años",
       "link": "https://www.abc.es/internacional/muere-cocinero-nueva-york-tras-paliza-metro-20261205075546-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/05/metro-ny-kpuD-U40731143157H0C-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Meloni reúne a la derecha radical europea en la fiesta anual de su partido",
       "link": "https://www.abc.es/internacional/meloni-reune-derecha-radical-europea-fiesta-anual-20261204211432-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/1521034381-kqeB-U40725854759gu-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "María Corina Machado y Edmundo González abren su campaña electoral ante la impotencia del chavismo",
-      "link": "https://www.abc.es/internacional/maria-corina-machado-edmundo-gonzalez-abren-campana-20261204205809-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/edmundo-corina-venezuela-Rharo2aF2vK0zWUL9Zc8J6H-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

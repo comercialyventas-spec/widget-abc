@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía Aragón 05/12/26",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-aragon-05-12-26/17346228/",
+      "imagen": "https://img2.rtve.es/a/17346228/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Aragón 9:05- 05/12/26",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-aragon-9-05-05-12-26/17346227/",
+      "imagen": "https://img2.rtve.es/a/17346227/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Prueba De Sonido: Gabriela Añaños y Los Modos - 05/12/2026",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/prueba-sonido-gabriela-ananos-modos-05-12-2026/17344292/",
+      "imagen": "https://img2.rtve.es/a/17344292/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Aragón 19:50 - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-aragon-19-50-04-12-2026/17345729/",
       "imagen": "https://img2.rtve.es/a/17345729/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Con Gema Cortijo - Informativo Huesca - 04/12/2026 - 13:35",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/gema-cortijo-informativo-huesca/17344838/",
       "imagen": "https://img2.rtve.es/a/17344838/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía Aragón 13:30 - 04/12/2026",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-aragon-13-30-04-12-2026/17344979/",
-      "imagen": "https://img2.rtve.es/a/17344979/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo 7.45 Aragón 04/12/25",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-745-aragon-04-12-25/17344133/",
-      "imagen": "https://img2.rtve.es/a/17344133/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Con Gema Cortijo y Aurora Martinez - Informativo Huesca - 04/12/2026 - 08:45",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/gema-cortijo-aurora-martinez-informativo-huesca/17344236/",
-      "imagen": "https://img2.rtve.es/a/17344236/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Castilla- La Mancha - 05/12/2026",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cronica-castilla-mancha-05-12-2026/17346150/",
+      "imagen": "https://img2.rtve.es/a/17346150/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Castilla-La Mancha Tarde _04_12_2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-castilla-mancha-tarde-04-12-2026/17345801/",
       "imagen": "https://img2.rtve.es/a/17345801/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Local Cuenca Matinal - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cuenca-matinal-04-12-2026/17344989/",
       "imagen": "https://img2.rtve.es/a/17344989/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Ciudad Real Matinal - 04/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-ciudad-real-matinal-04-12-2026/17344644/",
-      "imagen": "https://img2.rtve.es/a/17344644/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

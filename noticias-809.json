@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Previsión meteorológica en España este fin de semana: una dana dejará lluvias fuertes en el Mediterráneo y mantendrá las nieblas en el interior",
+      "link": "https://www.eldiario.es/sociedad/el-tiempo/prevision-meteorologica-espana-semana-dana-dejara-lluvias-fuertes-mediterraneo-mantendra-nieblas-interior-pm_1_13717920.html",
+      "imagen": "https://static.eldiario.es/clip/15caec82-33d5-4263-9cc9-d76d674db598_16-9-discover-aspect-ratio_default_1157330.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La niebla vuelve a complicar la mañana y la Aemet activa avisos en siete comunidades",
       "link": "https://www.eldiario.es/sociedad/el-tiempo/niebla-vuelve-complicar-manana-aemet-activa-avisos-siete-comunidades-pm_1_13711515.html",
       "imagen": "https://static.eldiario.es/clip/96ca5f00-fe63-4032-8c29-033889f45903_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El frío llega este miércoles a toda España: mínimas por debajo de los 10 grados y nevadas",
       "link": "https://www.eldiario.es/sociedad/el-tiempo/frio-llega-miercoles-espana-minimas-debajo-10-grados-nevadas-pm_1_13689551.html",
       "imagen": "https://static.eldiario.es/clip/ecee05c8-af8d-46ee-a3b8-4c71800fd81b_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las lluvias vuelven este martes a casi toda España y solo se libran en estas zonas",
-      "link": "https://www.eldiario.es/sociedad/el-tiempo/lluvias-vuelven-martes-espana-libran-zonas-pm_1_13686383.html",
-      "imagen": "https://static.eldiario.es/clip/42139508-cf36-41da-985a-dc1d284552d1_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
