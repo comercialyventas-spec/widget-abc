@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La IA te quita ahora los datos con los que te robará en el futuro",
+      "link": "https://www.abc.es/tecnologia/robos-bancarios-mensajes-descubierto-efectos-ia-capaz-20261205012254-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/07/curated-lifestyle-HbrkV4cRThE-unsplash-RzdaD0PbZMNW1jIj9QhXdHP-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Google presenta una nueva herramienta de IA para que cualquiera pueda crear su propio videojuego sin saber programar",
       "link": "https://www.abc.es/tecnologia/videojuegos/google-presenta-nueva-herramienta-ia-pueda-crear-20261204190615-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/04/bloom-pillowfort-RgtK30LpU3k7dsSMw8YGWbO-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Problemas para reparar el iPhone Duo: Apple afronta escasez de pantallas y piezas tras las quejas por cristales agrietados",
       "link": "https://www.abc.es/tecnologia/moviles/problemas-reparar-iphone-duo-apple-afronta-escasez-20261203180935-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/03/iphone-duo-RT7HrzYjTfeJ1ebBSrfnm1L-1200x840@diario_abc.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "«Ya no es un simulacro»: EE.UU., OpenAI y Anthropic alertan de que la protección de internet está en peligro",
-      "link": "https://www.abc.es/tecnologia/simulacro-openai-anthropic-microsoft-exigen-cambio-urgente-20261203100535-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/03/openai-RNgjQ0O4z45kmP0APMSCbSK-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

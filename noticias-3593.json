@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Plano general - Adolfo Suárez",
+      "link": "https://www.rtve.es/play/videos/plano-general/adolfo-suarez/17345894/",
+      "imagen": "https://img.rtve.es/imagenes/plano-general-adolfo-suarez/01796423351467.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Plano general - José Antonio Marina",
       "link": "https://www.rtve.es/play/videos/plano-general/jose-antonio-marina/17335090/",
       "imagen": "https://img.rtve.es/imagenes/plano-general-jose-antonio-marina/01795817443915.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Plano general - Rosa Rabbani",
       "link": "https://www.rtve.es/play/videos/plano-general/rosa-rabbani/17294642/",
       "imagen": "https://img.rtve.es/imagenes/plano-general-rosa-rabbani/01793396200757.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Plano general - Jorge Blass",
-      "link": "https://www.rtve.es/play/videos/plano-general/jorge-blass/17281547/",
-      "imagen": "https://img.rtve.es/imagenes/plano-general-jorge-blass/01792790597204.jpg",
       "tipo": "imagen"
     }
   ]
