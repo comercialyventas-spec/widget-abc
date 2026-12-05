@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Policía Nacional",
+      "link": "https://www.elconfidencialdigital.com/seguridad/policia-nacional/202612042313141508714.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120423101139651.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Air Europa",
       "link": "https://www.elconfidencialdigital.com/seguridad/air-europa/202612032119291508355.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/03/2026120321042326517.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Afganos",
       "link": "https://www.elconfidencialdigital.com/seguridad/afganos/202611252033271505809.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/25/2026112520294975251.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Estafas telefónicas",
-      "link": "https://www.elconfidencialdigital.com/seguridad/estafas-telefonicas/202611241305311505257.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/09/08/2026090811235014405.jpg",
       "tipo": "imagen"
     }
   ]

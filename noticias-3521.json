@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine en familia - La Patrulla Canina: La película",
+      "link": "https://www.rtve.es/play/videos/cine-en-familia/patrulla-canina-pelicula/16877423/",
+      "imagen": "https://img.rtve.es/imagenes/cine-familia-patrulla-canina-pelicula/01767028029846.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine en familia - Operación Cacahuete",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/operacion-cacahuete/5978179/",
       "imagen": "https://img.rtve.es/imagenes/cine-familia-operacion-cacahuete/1625818464394.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine en familia - La película Pokémon. Diancie y la crisálida de la destrucción",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/pokemon-diancie-crisalida-destruccion/16762723/",
       "imagen": "https://img.rtve.es/imagenes/cine-familia-pelicula-pokemon-diancie-crisalida-destruccion/01759948328432.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine infantil - 100 por ciento Wolf: Pequeño gran lobo",
-      "link": "https://www.rtve.es/play/videos/cine-en-familia/100-wolf-pequeno-gran-lobo/6430122/",
-      "imagen": "https://img.rtve.es/imagenes/cine-infantil-100-ciento-wolf-pequeno-gran-lobo/1646999868499.jpg",
       "tipo": "imagen"
     }
   ]

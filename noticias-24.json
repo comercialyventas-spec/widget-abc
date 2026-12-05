@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Literatura de hospital",
+      "link": "https://www.lavanguardia.com/cultura/20261205/11701539/literatura-hospital.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Polémica por negar la subvención a un disco porque Maria del Mar Bonet es mallorquina",
       "link": "https://www.lavanguardia.com/cultura/20261204/11701302/polemica-negar-subvencion-disco-maria-mar-bonet-mallorquina.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/07/26/6a667a3454d01.r_d.981-726-2904.jpeg",
@@ -25,15 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "La presentación oficial de Jonathan Nott como nuevo director musical del Liceu (★★★★✩)",
+      "titulo": "¡Danzantes! (★★★★✩) con Jonathan Nott como nuevo director musical del Liceu",
       "link": "https://www.lavanguardia.com/cultura/20261204/11701225/presentacion-oficial-jonathan-nott-nuevo-director-musical-liceu.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12f0f243eaa.r_d.2737-2509-808.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Catalunya eleva al Constitucional el litigio por las pinturas de la sala capitular de Sijena",
-      "link": "https://www.lavanguardia.com/cultura/20261204/11701154/catalunya-eleva-constitucional-litigio-pinturas-sala-capitular-sijena.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/05/28/68373cad79ded.r_d.1920-1440-1169.jpeg",
       "tipo": "imagen"
     }
   ]
