@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los novios de la Muerte",
+      "link": "https://www.eldiario.es/opinion/zona-critica/novios-muerte_129_13718965.html",
+      "imagen": "https://static.eldiario.es/clip/8e7f1199-a20a-4844-982b-8eb3c0a2c0c0_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mañana, y mañana y mañana",
       "link": "https://www.eldiario.es/opinion/zona-critica/manana-manana-manana_129_13703837.html",
       "imagen": "https://static.eldiario.es/clip/f12c3666-bb05-4269-b4c6-0b3e28138963_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "No me sale una columna 'de izquierdas'",
       "link": "https://www.eldiario.es/opinion/zona-critica/no-sale-columna-izquierdas_129_13630786.html",
       "imagen": "https://static.eldiario.es/clip/91d76055-8bd7-4680-bd15-6093dd37d37e_16-9-discover-aspect-ratio_default_0_x780y319.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Y si gana la izquierda?",
-      "link": "https://www.eldiario.es/opinion/zona-critica/si-gana-izquierda_129_13613758.html",
-      "imagen": "https://static.eldiario.es/clip/cb615376-f31b-420d-9c81-fbd5f2f8c188_16-9-discover-aspect-ratio_default_0_x985y1084.jpg",
       "tipo": "imagen"
     }
   ]

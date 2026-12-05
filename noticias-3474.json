@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El cine que viene - Los amantes de la noche / Yo también os miro - 05/12/26",
+      "link": "https://www.rtve.es/play/audios/el-cine-que-viene/cine-viene-amantes-noche-yo-tambien-miro-05-12-26/17342544/",
+      "imagen": "https://img2.rtve.es/a/17342544/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El cine que viene - Estrany riu / Krakatoa / Márgenes 16 - 28/11/26",
       "link": "https://www.rtve.es/play/audios/el-cine-que-viene/cine-viene-estrany-riu-krakatoa-margenes-16/17331953/",
       "imagen": "https://img2.rtve.es/a/17331953/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El cine que viene - Crónica del cansancio - 31/10/26",
       "link": "https://www.rtve.es/play/audios/el-cine-que-viene/cine-viene-cronica-del-cansancio/17289774/",
       "imagen": "https://img2.rtve.es/a/17289774/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El cine que viene - Todo es cárcel - 24/10/26",
-      "link": "https://www.rtve.es/play/audios/el-cine-que-viene/todo-carcel/17281002/",
-      "imagen": "https://img2.rtve.es/a/17281002/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

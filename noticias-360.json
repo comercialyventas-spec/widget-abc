@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Detenido un hombre acusado de la muerte de una mujer en L'Hospitalet (Barcelona)",
+      "link": "https://www.elconfidencial.com/espana/cataluna/2026-12-05/detenido-hombre-homicidio-mujer-hospitalet-1tna-1tps_4479525/",
+      "imagen": "https://images.ecestaticos.com/avRpqLFeKz4lb69vgwhrW8gnTQw=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff76%2Ffb0%2F380%2Ff76fb0380d9f0fd2a2ac96e8a573eb48.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Muere embestido por un toro un cazador de 86 años en San Lorenzo de Calatrava",
+      "link": "https://www.elconfidencial.com/espana/2026-12-05/hombre-muere-embestido-toro-monteria-1tna-1tps_4479505/",
+      "imagen": "https://images.ecestaticos.com/EDUuceUvWZvjUn_yAbcxKgA24O4=/0x0:930x548/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff45%2Fd7c%2Ffd6%2Ff45d7cfd68e6dc50f34b109c73527e6d.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Auxilian a un hombre que ha sufrido un infarto en una ruta entre Costa d'en Blanes y Portals Nous (Baleares)",
+      "link": "https://www.elconfidencial.com/espana/2026-12-05/guardia-civil-auxilia-hombre-infarto-1tna-1tps_4479489/",
+      "imagen": "https://images.ecestaticos.com/n_yCWyJy6oEk-eO6jNGKCNXuFeE=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff47%2Fd8c%2Fcfb%2Ff47d8ccfb52cc45819fee0fc303bf8ea.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Moncloa avisa al PP de que desvelará a los españoles toda la información que comparta en el traspaso de poderes",
       "link": "https://www.elconfidencial.com/espana/2026-12-05/moncloa-pp-traspaso-poderes-transparencia-1hms_4479476/",
       "imagen": "https://images.ecestaticos.com/Am813yYPOD1-pJ_WpPcmE7veuXc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcbe%2Ff77%2Fc3b%2Fcbef77c3b1441d2e08c63296bcb17854.jpg",
@@ -13,27 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Tres hombres asaltan de madrugada una vivienda del barrio España de Valladolid y agreden a su propietario",
-      "link": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-05/detenidos-robo-violencia-vivienda-valladolid-1tna-1tps_4479451/",
-      "imagen": "https://images.ecestaticos.com/jcfyEl_r5jqF5I7LqAbZD9jAuYg=/0x0:1920x1440/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe36%2F915%2Fd62%2Fe36915d6231dcc5bcbd816e31058050c.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Un hombre muere tiroteado en plena calle en el municipio de Águilas (Murcia)",
       "link": "https://www.elconfidencial.com/espana/2026-12-05/guardia-civil-muerte-disparos-aguilas-1tna-1tps_4479450/",
       "imagen": "https://images.ecestaticos.com/sG_0jN22ZaWQlIbSK_HKUbGcG8w=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F781%2Fe82%2F877%2F781e82877db15140d3cb9e9497e0c25c.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La jueza Beatriz Biedma galardonada en los Premios Justicia Andalucía 2026",
-      "link": "https://www.elconfidencial.com/espana/andalucia/2026-12-05/beatriz-biedma-jueza-premio-justicia-andalucia_4479433/",
-      "imagen": "https://images.ecestaticos.com/bacSPjuvvjQwkjbNHrgXof08mWc=/0x0:2272x1509/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F29f%2F9b0%2F5fd%2F29f9b05fd7a16e7dd25ef4cef3f0bc41.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Detenido un hombre que captó menores para un grupo violento nihilista llamado 'The Com'",
-      "link": "https://www.elconfidencial.com/espana/madrid/2026-12-05/detenido-the-com-captacion-menores-1tna-1tps_4479411/",
-      "imagen": "https://images.ecestaticos.com/K2wDQyzGYQY0IeCVd8NjPnc9du0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Faae%2Fa89%2F003%2Faaea89003634bd997d770c3e2c5ce155.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "El Ejército de EE UU se prepara para ejecutar a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
-      "link": "https://elpais.com/us/2026-12-05/nidal-hasan-el-primer-fusilamiento-militar-desde-la-segunda-guerra-mundial.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/FYM2MIFZ3BNPXH3W5NL34G4GEY.jpg?auth=51e6567288a74e8d566d1245a170cfecd7dbdbe078750b62df740188548fa9b8",
+      "titulo": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+      "link": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261205/1246590_185812_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Barbarie disfrazada de justicia",
+      "link": "https://elpais.com/opinion/2026-12-05/barbarie-disfrazada-de-justicia.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/DVEQJ445P5DNXMJI6MJTBECIHQ.jpg?auth=c0b011142ec42a6bb050705f217e05ecad45daa5a7a07fdfb47ce2825a57f6e6",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Pete Hegseth, el gran entusiasta de la ejecución de Nidal Hasan, el autor de la matanza de Fort Hood",
+      "link": "https://elpais.com/us/2026-12-05/pete-hegseth-el-gran-entusiasta-de-la-ejecucion-de-nidal-hasan-el-autor-de-la-matanza-de-fort-hood.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ENNIDCHKQBLWDP7UDMCVFQS2WM.jpg?auth=e52104e7862c86aad848a111de19d2197bdbd9811819c79f5e8cfa849cedf860",
       "tipo": "imagen"
     },
     {
@@ -13,27 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Con un perro y cargado de panfletos y comida: la travesía del canadiense Steve Edwin Mylrea sobre el cielo de La Habana",
-      "link": "https://elpais.com/us/2026-12-05/con-un-perro-y-cargado-de-panfletos-y-comida-la-travesia-del-canadiense-steve-edwin-mylrea-sobre-el-cielo-de-la-habana.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/7JXWDG6KMZAVXJPQJOGFSIAZKI.jpg?auth=ba93785f02d41ce74c4575eb85c9e9a81f07e1126a8fc42b9589c93ca143bb5c",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La caravana de María Corina Machado, atacada durante su peregrinación católica en Venezuela",
+      "titulo": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
       "link": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261205/1246547_154214_video_1800.mp4",
       "tipo": "imagen"
     },
     {
-      "titulo": "“Me voy a morir”: un agente del ICE hiere de un disparo en el torso a un hombre en San Antonio, Texas",
-      "link": "https://elpais.com/us/migracion/2026-12-04/agentes-del-ice-disparan-e-hieren-a-una-persona-en-san-antonio-texas.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261205/1246418_004129_video_1800.mp4",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Michael Stipe: “Losing My Religion’ me cambió la vida. Nunca he mirado atrás y nada ha vuelto a ser igual”",
-      "link": "https://elpais.com/icon/2026-12-05/michael-stipe-losing-my-religion-me-cambio-la-vida-nunca-he-mirado-atras-y-nada-ha-vuelto-a-ser-igual.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261203/1245779_153215_video_1800.mp4",
+      "titulo": "Con un perro y cargado de panfletos y comida: la travesía del canadiense Steve Edwin Mylrea sobre el cielo de La Habana",
+      "link": "https://elpais.com/us/2026-12-05/con-un-perro-y-cargado-de-panfletos-y-comida-la-travesia-del-canadiense-steve-edwin-mylrea-sobre-el-cielo-de-la-habana.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/7JXWDG6KMZAVXJPQJOGFSIAZKI.jpg?auth=ba93785f02d41ce74c4575eb85c9e9a81f07e1126a8fc42b9589c93ca143bb5c",
       "tipo": "imagen"
     }
   ]
