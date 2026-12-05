@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "El precio de la vivienda sube un 11,9% y acumula ya 12 años y medio ininterrumpidos al alza",
+      "link": "https://www.abc.es/economia/precio-vivienda-sube-119-acumula-anos-medio-20261204101132-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/04/construccion-pisos-RmyMTPhxXEeg0nIspyjiAbJ-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El móvil de Juanma Serrano",
       "link": "https://www.abc.es/espana/ketty-garat-movil-juanma-serrano-20261205012711-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/04/1407313219-RQ6saUSrS3aPSjxUU2XTvWN-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Borja Sémper, 50 años: «Desayuno tres tostadas integrales con queso, jamón, fruta y mucho café. A veces tomate triturado»",
+      "link": "https://www.abc.es/gente/borja-semper-anos-desayuno-tres-tostadas-integrales-20261205083000-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/10/26/ger-klrD-RCd6s59l4WmpgfYONsREB3O-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Los primeros escrutinios del voto CERA confirman que el PSOE gana al PP en varias provincias",
       "link": "https://www.abc.es/espana/primeros-escrutinios-voto-cera-confirman-psoe-gana-20261205012844-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/1521215600-ROtMjSBTgJCfjjqZSdHHt4L-1200x840@diario_abc.JPG",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "De profesión, funcionario: las plazas no han dejado de crecer desde 2018",
-      "link": "https://www.abc.es/economia/cuentas-corrientes/falsa-profesion-funcionario-plazas-dejado-crecer-2018-20261204012856-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/05/1200x840-kWyD-U4071202296845F-1200x630@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las iguanas esconden un secreto capaz de frenar algunos de los virus más mortales",
-      "link": "https://www.abc.es/salud/iguanas-esconden-secreto-capaz-frenar-virus-mortales-20261203200000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/salud/2026/12/03/linus-mimietz-7xm5J9FbZmw-unsplash-RIY1IgPQGLVXoFXbISroIgJ-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]
