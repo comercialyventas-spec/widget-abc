@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Inteligencia artificial para llegar a la noticia: la experiencia de RTVE",
+      "link": "https://www.rtve.es/noticias/20261206/inteligencia-artificial-noticia-experiencia-rtve/17343755.shtml",
+      "imagen": "https://img.rtve.es/imagenes/inteligencia-artificial-noticia-experiencia-rtve/01796402705349.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Europa reivindica su papel en la inteligencia artificial: \"Estamos convencidos de que podemos ganar esta carrera\"",
       "link": "https://www.rtve.es/noticias/20261203/europa-reivindica-papel-inteligencia-artificial/17342729.shtml",
       "imagen": "https://img.rtve.es/imagenes/europa-reivindica-papel-inteligencia-artificial/01796298826082.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Base Esperanza, la colonia humana más austral del planeta y reclamo soberano de Argentina en la Antártida",
       "link": "https://www.rtve.es/noticias/20261202/base-esperanza-colonia-humana-mas-austral-reclamo-argentina-antartida/17323053.shtml",
       "imagen": "https://img.rtve.es/imagenes/base-esperanza-colonia-humana-mas-austral-reclamo-argentina-antartida/01795173687979.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Jensen Huang asegura que no proporcionó información sensible a su amante china y que no creyó que fuese una espía",
-      "link": "https://www.rtve.es/noticias/20261201/jensen-huang-proporciono-informacion-sensible-amante-china-espia/17339891.shtml",
-      "imagen": "https://img.rtve.es/imagenes/jensen-huang-proporciono-informacion-sensible-amante-china-espia/01796145240303.jpg",
       "tipo": "imagen"
     }
   ]
