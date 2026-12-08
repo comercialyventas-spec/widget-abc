@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La NASA revela las primeras imágenes captadas por el telescopio Roman: una \"mina de oro\" para explorar el universo",
+      "link": "https://www.rtve.es/noticias/20261208/nasa-primeras-imagenes-telescopio-roman-universo/17348142.shtml",
+      "imagen": "https://img.rtve.es/imagenes/nasa-primeras-imagenes-telescopio-roman-universo/01796693388694.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rayman Legends Retold mira al pasado para reivindicar la magia de lo hecho a mano",
       "link": "https://www.rtve.es/noticias/20261207/rayman-legends-retold-pasado-reivindicar-magia/17344395.shtml",
       "imagen": "https://img.rtve.es/imagenes/rayman-legends-retold-pasado-reivindicar-magia/01796380411985.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Las grandes tecnológicas urgen en un comunicado a blindar la seguridad de internet ante los descubrimientos de la IA",
       "link": "https://www.rtve.es/noticias/20261203/tecnologicas-urgen-seguridad-inteligencia-artificial-reforzar-internet/17341138.shtml",
       "imagen": "https://img.rtve.es/imagenes/tecnologicas-urgen-seguridad-inteligencia-artificial-reforzar-internet/01796219748790.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Niño bate récords y continuará al menos hasta marzo de 2027: \"Nos estamos quedando sin superlativos para este episodio\"",
-      "link": "https://www.rtve.es/noticias/20261203/nino-bate-records-marzo-2027-superlativos/17340791.shtml",
-      "imagen": "https://img.rtve.es/imagenes/nino-bate-records-marzo-2027-superlativos/01796219341264.jpg",
       "tipo": "imagen"
     }
   ]
