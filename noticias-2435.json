@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Anthropic bloquea a su herramienta de inteligencia artificial Claude para evitar ataques que rompan sistemas de cifrados",
+      "link": "https://www.rtve.es/noticias/20261209/anthropic-bloquea-ia-claude-evitar-ataques-cifrados/17348970.shtml",
+      "imagen": "https://img.rtve.es/imagenes/anthropic-bloquea-ia-claude-evitar-ataques-cifrados/01796780164115.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La NASA revela las primeras imágenes captadas por el telescopio Roman: una \"mina de oro\" para explorar el universo",
       "link": "https://www.rtve.es/noticias/20261208/nasa-primeras-imagenes-telescopio-roman-universo/17348142.shtml",
       "imagen": "https://img.rtve.es/imagenes/nasa-primeras-imagenes-telescopio-roman-universo/01796693388694.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Europa reivindica su papel en la inteligencia artificial: \"Estamos convencidos de que podemos ganar esta carrera\"",
       "link": "https://www.rtve.es/noticias/20261203/europa-reivindica-papel-inteligencia-artificial/17342729.shtml",
       "imagen": "https://img.rtve.es/imagenes/europa-reivindica-papel-inteligencia-artificial/01796298826082.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las grandes tecnológicas urgen en un comunicado a blindar la seguridad de internet ante los descubrimientos de la IA",
-      "link": "https://www.rtve.es/noticias/20261203/tecnologicas-urgen-seguridad-inteligencia-artificial-reforzar-internet/17341138.shtml",
-      "imagen": "https://img.rtve.es/imagenes/tecnologicas-urgen-seguridad-inteligencia-artificial-reforzar-internet/01796219748790.jpg",
       "tipo": "imagen"
     }
   ]
