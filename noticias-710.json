@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Samsung hace la mayor compra de su historia para enfriar los centros de datos de la inteligencia artificial",
+      "link": "https://www.eldiario.es/tecnologia/samsung-mayor-compra-historia-enfriar-centros-datos-inteligencia-artificial_1_13723313.html",
+      "imagen": "https://static.eldiario.es/clip/f604cb95-bbd5-4b9f-aac8-e607ee1987de_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tesla y SpaceX dan por terminadas las conversaciones para una posible fusión",
       "link": "https://www.eldiario.es/tecnologia/tesla-spacex-dan-terminadas-conversaciones-posible-fusion_1_13721417.html",
       "imagen": "https://static.eldiario.es/clip/a07644f0-7815-4926-9cee-549cce2830d7_facebook-aspect-ratio-1200-675_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Amazon se rinde al modelo chino con una IA barata para frenar a DeepSeek",
       "link": "https://www.eldiario.es/tecnologia/amazon-rinde-modelo-chino-ia-barata-frenar-deepseek_1_13711430.html",
       "imagen": "https://static.eldiario.es/clip/e9ce9d44-44fa-417e-b486-579c3c38bb53_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La norma europea que prohíbe los desnudos falsos con IA entra en vigor este miércoles",
-      "link": "https://www.eldiario.es/tecnologia/norma-europea-prohibe-desnudos-falsos-ia-entra-vigor-miercoles_1_13710666.html",
-      "imagen": "https://static.eldiario.es/clip/983bab83-6c24-476d-bedf-51bb6e06e787_facebook-aspect-ratio-1200-675_default_0_x408y198.jpg",
       "tipo": "imagen"
     }
   ]
