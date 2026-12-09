@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Punts de Vista - Pepa Plana",
+      "link": "https://www.rtve.es/play/videos/punts-de-vista/pepa-plana/17347347/",
+      "imagen": "https://img.rtve.es/imagenes/punts-vista-pepa-plana/1796637455039.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Punts de Vista - Manel Barceló i Mont Plans",
       "link": "https://www.rtve.es/play/videos/punts-de-vista/manel-barcelo-mont-plans/17336773/",
       "imagen": "https://img.rtve.es/imagenes/punts-vista-manel-barcelo-mont-plans/01796030118603.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Punts de Vista - Especial Castanyada i Halloween",
       "link": "https://www.rtve.es/play/videos/punts-de-vista/especial-castanyada-halloween/17296214/",
       "imagen": "https://img.rtve.es/imagenes/punts-vista-especial-castanyada-halloween/01793620186130.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Punts de Vista - Judit Martín presenta 'Digamelón'",
-      "link": "https://www.rtve.es/play/videos/punts-de-vista/judit-martin-presenta-digamelon/17283319/",
-      "imagen": "https://img.rtve.es/imagenes/punts-vista-judit-martin-presenta-digamelon/01793010003315.jpg",
       "tipo": "imagen"
     }
   ]

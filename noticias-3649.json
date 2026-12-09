@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Flash Moda - Palacio Santa Bárbara",
+      "link": "https://www.rtve.es/play/videos/flash-moda/flash-moda-palacio-santa-barbara/17346840/",
+      "imagen": "https://img.rtve.es/imagenes/flash-moda-palacio-santa-barbara/01796561929590.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Flash Moda - Nota Bene Agencia de Comunicación II",
       "link": "https://www.rtve.es/play/videos/flash-moda/nota-bene-agencia-comunicacion-ii/17336033/",
       "imagen": "https://img.rtve.es/imagenes/flash-moda-nota-bene-agencia-comunicacion-ii/01795955565954.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Flash Moda - Hotel Petit Palace",
       "link": "https://www.rtve.es/play/videos/flash-moda/flash-moda-hotel-petit-palace/17295530/",
       "imagen": "https://img.rtve.es/imagenes/flash-moda-hotel-petit-palace/01793538925965.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Flash Moda - Creative Campus Universidad Europea II",
-      "link": "https://www.rtve.es/play/videos/flash-moda/creative-campus-universidad-europea-ii/17282527/",
-      "imagen": "https://img.rtve.es/imagenes/flash-moda-creative-campus-universidad-europea-ii/01792933487232.jpg",
       "tipo": "imagen"
     }
   ]

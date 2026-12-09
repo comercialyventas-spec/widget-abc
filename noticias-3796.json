@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La NASA revela las primeras imágenes captadas por el telescopio Roman: una \"mina de oro\" para explorar el universo",
+      "link": "https://www.rtve.es/noticias/20261208/nasa-primeras-imagenes-telescopio-roman-universo/17348142.shtml",
+      "imagen": "https://img.rtve.es/imagenes/nasa-primeras-imagenes-telescopio-roman-universo/01796693388694.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El experimento de defensa planetaria de la NASA deja un cráter del tamaño de un estadio en el asteroide Dimorphos",
       "link": "https://www.rtve.es/noticias/20261126/nasa-dart-defensa-planetaria-crater-asteroide-dimorphos/17331466.shtml",
       "imagen": "https://img.rtve.es/imagenes/nasa-dart-defensa-planetaria-crater-asteroide-dimorphos/01795661110864.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El espacio, el nuevo foco de inversión imprescindible para garantizar seguridad y desarrollo económico",
       "link": "https://www.rtve.es/noticias/20260911/espacio-nuevo-foco-inversion-imprescindible-seguridad-desarrollo-economico/17221266.shtml",
       "imagen": "https://img.rtve.es/imagenes/espacio-nuevo-foco-inversion-imprescindible-seguridad-desarrollo-economico/01789134512469.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La NASA lanza el telescopio Roman, el observatorio que creará un nuevo atlas del universo",
-      "link": "https://www.rtve.es/noticias/20260830/nasa-lanza-telescopio-roman-observatorio-mas-grande-jamas-constuido-capaz-observar-2000-galaxias/17206186.shtml",
-      "imagen": "https://img.rtve.es/imagenes/nasa-lanza-telescopio-roman-observatorio-mas-grande-jamas-constuido-capaz-observar-2000-galaxias/01788091621698.jpg",
       "tipo": "imagen"
     }
   ]

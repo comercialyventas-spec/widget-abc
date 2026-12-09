@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "GP de Abu Dhabi de F1: horario y dónde ver la carrera de Yas Marina en directo",
+      "titulo": "GP de Abu Dhabi de F1: resumen y podio de la carrera de Yas Marina",
       "link": "https://elpais.com/deportes/formula-1/2026-12-04/gp-de-abu-dhabi-de-f1-horario-y-donde-ver-la-carrera-de-yas-marina.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/DNIS2VDC45MWNOHEKZRLENB44I.jpg?auth=cc4bbd9132ba5c4b5bd64eb9143698c3e229dd64dce5fbb280f45c5b86b38697&width=8414&height=5609&focal=4605%2C2544",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Verstappen pone fin a un cuento de hadas: victoria en Abu Dabi para cerrar el Mundial",
+      "link": "https://elpais.com/deportes/formula-1/2026-12-06/verstappen-pone-fin-a-un-cuento-de-hadas-victoria-en-abu-dabi-para-cerrar-el-mundial.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VLR7PFZDMBK7NHYJW7VSUEYWH4.jpg?auth=4a0fdd13cfe942e9ccd2b48932a9e452b0449e3dcf5329f4e064e9391e772272&width=5078&height=3386&focal=1504%2C2913",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Max Verstappen se queda sin voz",
+      "link": "https://elpais.com/deportes/formula-1/2026-12-06/max-verstappen-se-queda-sin-voz.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/2DNDALS7DRGKPHYNA6H24QZ27M.jpg?auth=952e36f68c4dce6b17c2bd4de67cce14bd41460d23e2f09be8fc03cda7cd1f80&width=5075&height=3383&focal=3218%2C1283",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La última victoria de Marc Márquez, retirarse a tiempo y en la cumbre",
+      "link": "https://elpais.com/deportes/motociclismo/2026-12-06/la-ultima-victoria-de-marc-marquez-retirarse-a-tiempo-y-en-la-cumbre.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/V5W7P3ZFONHKZIHO6OMHYD6WSY.jpg?auth=f6ecc352b67d0d057972c2e6b770c1592cf273bd2d9fecb9dd89d54cecf91b36&width=3959&height=2969&focal=2031%2C850",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "Marc Márquez pone el broche de oro a su leyenda desde el podio del GP de Valencia",
       "link": "https://elpais.com/deportes/motociclismo/2026-11-29/marc-marquez-pone-el-broche-de-oro-a-su-leyenda-desde-el-podio-del-gp-de-valencia.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/GFK7KGRFIROCJCP6FHPIONGCOY.jpg?auth=989677f5c585cc1927952ca01c39ad42c7d9233db924f2f290fd19b18e25ae6d&width=3177&height=2118&focal=1675%2C847",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Manu González, un campeón de Moto2 sin hueco en MotoGP",
-      "link": "https://elpais.com/deportes/motociclismo/2026-11-29/manu-gonzalez-un-campeon-de-moto2-sin-hueco-en-motogp.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/RE2JNIAASNIYDMZ2G5C6WJ5K6E.jpg?auth=260ead543196dfce86bd42e5d89d7c98be0a888b2041ecaaae6635f69690fc34&width=7575&height=5201&focal=4489%2C2698",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "GP de Qatar de F1: horario y dónde ver las carreras de Lusail en directo",
-      "link": "https://elpais.com/deportes/formula-1/2026-11-27/gp-de-qatar-de-f1-horario-y-donde-ver-las-carreras-de-lusail.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/AYR5SRJWGVJWTKAXLD2ITZNIFM.jpg?auth=e5ae9130c9427afaf382a92bdd316d93068aecdc3347a9b075ba85b34bd7a04e&width=4895&height=3264&focal=2360%2C1624",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "GP de Valencia de MotoGP, Moto2 y Moto 3: horarios y dónde ver las carreras en directo",
-      "link": "https://elpais.com/deportes/motociclismo/2026-11-27/gp-de-valencia-de-motogp-moto2-y-moto-3-horarios-y-donde-ver-las-carreras.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/ECQAMUZ6QJB6ZPAQQMDOOXUYHI.jpg?auth=e70e0b081eda473d9b4ee2e5eafc5ed318a6a9691aa5ef723503f80b9bd6ed7c&width=4474&height=2983&smart=true",
       "tipo": "imagen"
     }
   ]

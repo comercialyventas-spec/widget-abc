@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Claro que sí, alegría",
+      "link": "https://www.eldiario.es/opinion/zona-critica/claro-si-alegria_129_13720352.html",
+      "imagen": "https://static.eldiario.es/clip/7400af80-4e3f-452d-8937-385c332b938a_16-9-discover-aspect-ratio_default_0_x1679y455.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La UCO y la resurrección de Sánchez",
       "link": "https://www.eldiario.es/opinion/zona-critica/resucitar-sanchez_129_13712516.html",
       "imagen": "https://static.eldiario.es/clip/76bdbbd3-7512-4113-9d5a-f86a427e5d36_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La gente es muy rara",
       "link": "https://www.eldiario.es/opinion/zona-critica/gente-rara_129_13684003.html",
       "imagen": "https://static.eldiario.es/clip/0ba17933-5cf2-4cf4-b993-1d67980768d7_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pedro Sánchez se ha aficionado al ajedrez",
-      "link": "https://www.eldiario.es/opinion/zona-critica/pedro-sanchez-aficionado-ajedrez_129_13679056.html",
-      "imagen": "https://static.eldiario.es/clip/ce91a468-2784-4dc6-9355-c93842fc6802_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nous guerrers - Els Pavellons de la Finca Güell",
+      "link": "https://www.rtve.es/play/videos/nous-guerrers/pavellons-finca-guell-erik-harley/17244670/",
+      "imagen": "https://img.rtve.es/imagenes/nous-guerrers-els-pavellons-finca-guell/01790942604236.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nous guerrers - El Palau Güell",
       "link": "https://www.rtve.es/play/videos/nous-guerrers/palau-guell-erik-harley/17215356/",
       "imagen": "https://img.rtve.es/imagenes/nous-guerrers-palau-guell/01790937962154.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nous guerrers - La Casa Vicens",
       "link": "https://www.rtve.es/play/videos/nous-guerrers/casa-vicens-erik-harley/17215501/",
       "imagen": "https://img.rtve.es/imagenes/nous-guerrers-casa-vicens/01790931938996.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nous guerrers - La Casa Milà: La Pedrera",
-      "link": "https://www.rtve.es/play/videos/nous-guerrers/casa-mila-pedrera-erik-harley/17215295/",
-      "imagen": "https://img.rtve.es/imagenes/nous-guerrers-casa-mila-pedrera/01790536155424.jpg",
       "tipo": "imagen"
     }
   ]

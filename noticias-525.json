@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Convento de San Leandro en Sevilla",
+      "link": "https://www.elconfidencialdigital.com/religion/convento-san-leandro-sevilla/202612090230011509328.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/09/2026120902242392850.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Seminario menor",
       "link": "https://www.elconfidencialdigital.com/religion/seminario-menor/202612030642021507914.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/03/2026120304573534527.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Papa en Argentina",
       "link": "https://www.elconfidencialdigital.com/religion/papa-argentina/202611120515501501676.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/12/2026111204544463823.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Papa en Uruguay.",
-      "link": "https://www.elconfidencialdigital.com/religion/el-papa-en-uruguay/202611090500041500648.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/09/2026110904321637439.png",
       "tipo": "imagen"
     }
   ]

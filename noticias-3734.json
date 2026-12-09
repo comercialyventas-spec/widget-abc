@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La noche abierta - Joaquín Leguina, Francisco Rabal y Concha Cuetos",
+      "link": "https://www.rtve.es/play/videos/la-noche-abierta/joaquin-leguina-francisco-rabal-concha-cuetos/17289856/",
+      "imagen": "https://img.rtve.es/imagenes/noche-abierta-joaquin-leguina-francisco-rabal-concha-cuetos/01793357059468.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La noche abierta - Carmen Rigalt, José María García y Esther Arroyo",
       "link": "https://www.rtve.es/play/videos/la-noche-abierta/carmen-rigalt-jose-maria-garcia-esther-arroyo/17288023/",
       "imagen": "https://img.rtve.es/imagenes/noche-abierta-carmen-rigalt-jose-maria-garcia-esther-arroyo/01793268619799.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La noche abierta - Luis María Ansón y El Cordobés",
       "link": "https://www.rtve.es/play/videos/la-noche-abierta/luis-maria-anson-cordobes/17245111/",
       "imagen": "https://img.rtve.es/imagenes/noche-abierta-luis-maria-anson-cordobes/01790664155728.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La noche abierta - Juan Mari Atutxa, José Luis Garci y Lina Morgan",
-      "link": "https://www.rtve.es/play/videos/la-noche-abierta/27-1-1998/17230090/",
-      "imagen": "https://img.rtve.es/imagenes/noche-abierta-juan-mari-atutxa-jose-luis-garci-lina-morgan/01789722956208.jpg",
       "tipo": "imagen"
     }
   ]

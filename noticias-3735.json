@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "De cerca - Eduardo Naranjo",
+      "link": "https://www.rtve.es/play/videos/de-cerca/eduardo-naranjo/17292151/",
+      "imagen": "https://img.rtve.es/imagenes/cerca-eduardo-naranjo/01793357874419.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "De cerca - Pedro Fernández Arias",
       "link": "https://www.rtve.es/play/videos/de-cerca/pedro-fernandez-arias/17286671/",
       "imagen": "https://img.rtve.es/imagenes/cerca-pedro-fernandez-arias/01793185927233.jpg",
@@ -28,12 +34,6 @@
       "titulo": "De cerca - Mari Trini",
       "link": "https://www.rtve.es/play/videos/de-cerca/mari-trini/17243668/",
       "imagen": "https://img.rtve.es/imagenes/cerca-mari-trini/01790588462448.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "De cerca - Plácido Domingo",
-      "link": "https://www.rtve.es/play/videos/de-cerca/placido-domingo/17226711/",
-      "imagen": "https://img.rtve.es/imagenes/cerca-placido-domingo/01789548448299.jpg",
       "tipo": "imagen"
     }
   ]

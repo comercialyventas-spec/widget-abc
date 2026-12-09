@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La NASA revela las primeras imágenes captadas por el telescopio Roman: una \"mina de oro\" para explorar el universo",
+      "link": "https://www.rtve.es/noticias/20261208/nasa-primeras-imagenes-telescopio-roman-universo/17348142.shtml",
+      "imagen": "https://img.rtve.es/imagenes/nasa-primeras-imagenes-telescopio-roman-universo/01796693388694.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Millones de estrellas, exoplanetas y agujeros negros: un proyecto europeo revela el mapa más detallado de la galaxia",
       "link": "https://www.rtve.es/noticias/20261202/proyecto-gaia-nuevo-mapa-galaxia-estrellas-exoplanetas/17339837.shtml",
       "imagen": "https://img.rtve.es/imagenes/proyecto-gaia-nuevo-mapa-galaxia-estrellas-exoplanetas/01796147314059.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La misión BepiColombo, que cuenta con tecnología vasca, está a punto de llegar a Mercurio",
       "link": "https://www.rtve.es/noticias/20261119/mision-bepicolombo-cuenta-tecnologia-vasca-punto-llegar-mercurio/17321410.shtml",
       "imagen": "https://img.rtve.es/imagenes/mision-bepicolombo-cuenta-tecnologia-vasca-punto-llegar-mercurio/01795097582823.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La sonda espacial Voyager 1 se convierte en el primer objeto humano en situarse a un día luz de distancia de la Tierra",
-      "link": "https://www.rtve.es/noticias/20261118/sonda-espacial-voyager-dia-luz-distancia-tierra/17319094.shtml",
-      "imagen": "https://img.rtve.es/imagenes/sonda-espacial-voyager-dia-luz-distancia-tierra/01795017223758.jpg",
       "tipo": "imagen"
     }
   ]

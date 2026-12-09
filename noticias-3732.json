@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Hoy hablamos de - El monasterio de El Escorial",
+      "link": "https://www.rtve.es/play/videos/hoy-hablamos-de/monasterio-escorial/17296042/",
+      "imagen": "https://img.rtve.es/imagenes/hoy-hablamos-monasterio-escorial/01793616034775.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Hoy hablamos de... - La Mesta",
       "link": "https://www.rtve.es/play/videos/hoy-hablamos-de/mesta/17288291/",
       "imagen": "https://img.rtve.es/imagenes/hoy-hablamos-mesta/01793272384391.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Hoy hablamos de - Mérida",
       "link": "https://www.rtve.es/play/videos/hoy-hablamos-de/merida/17243701/",
       "imagen": "https://img.rtve.es/imagenes/hoy-hablamos-merida/01790589972916.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hoy hablamos de - Quevedo",
-      "link": "https://www.rtve.es/play/videos/hoy-hablamos-de/quevedo/17228846/",
-      "imagen": "https://img.rtve.es/imagenes/hoy-hablamos-quevedo/01789644545673.jpg",
       "tipo": "imagen"
     }
   ]

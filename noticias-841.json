@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Apple TV 4K: la mejor forma de ver la tele es un pequeño lujo",
+      "link": "https://www.elmundo.es/tecnologia/2026/12/08/6b18416efc6c830c148b458e.html",
+      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967515785767.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "RSA está a salvo pero la IA de Anthropic ha descubierto un punto débil en los sistemas de cifrado postcuántico",
       "link": "https://www.elmundo.es/tecnologia/creadores/2026/12/01/6b0e6c6fe4d4d85e268b4574.html",
       "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961073554480.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Adobe abre Photoshop y Premiere a los agentes de inteligencia artificial de otras compañías",
       "link": "https://www.elmundo.es/tecnologia/innovacion/2026/11/11/6af4596521efa0de228b457e.html",
       "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/11/17943985187846.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Instagram restringirá circulación de audios, fotos y videos creados con IA sin etiquetar",
-      "link": "https://www.elmundo.es/tecnologia/2026/12/02/6b10991dfdddff83638b457f.html",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962503342256.jpg",
       "tipo": "imagen"
     }
   ]

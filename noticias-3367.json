@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "INFORMATIVO DE CEUTA - 09/12/26",
+      "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-09-12-26/17349866/",
+      "imagen": "https://img2.rtve.es/a/17349866/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "MEDIODÍA RNE CEUTA ECONOMÍA - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-economia-10-12-2026/17349832/",
+      "imagen": "https://img2.rtve.es/a/17349832/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "MEDIODÍA RNE CEUTA - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-04-12-2026/17345594/",
       "imagen": "https://img2.rtve.es/a/17345594/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "INFORMATIVO DE CEUTA - 03/12/2026",
       "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-03-12-2026/17343691/",
       "imagen": "https://img2.rtve.es/a/17343691/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODÍA RNE CEUTA SOCIEDAD - 02/12/2026",
-      "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-sociedad-02-12-2026/17341813/",
-      "imagen": "https://img2.rtve.es/a/17341813/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "INFORMATIVO DE CEUTA - 02/12/2026",
-      "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-02-12-2026/17341247/",
-      "imagen": "https://img2.rtve.es/a/17341247/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

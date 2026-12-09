@@ -1,7 +1,31 @@
 {
   "noticias": [
     {
-      "titulo": "Tiempo en Catalunya mañana domingo: sol y lluvias durante el Día de la Constitución",
+      "titulo": "Tiempo en Catalunya hoy jueves: niebla y ligero ascenso de las temperaturas",
+      "link": "https://www.elperiodico.com/es/tiempo/20261209/tiempo-catalunya-jueves-hoy-niebla-dv-137320512",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/dcddb6da-ecca-4199-81a7-f1614905da63_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tiempo en Catalunya hoy miércoles: la niebla, el viento y la inversión térmica marcarán la jornada",
+      "link": "https://www.elperiodico.com/es/tiempo/20261208/tiempo-cataluna-hoy-miercoles-9-diciembre-niebla-frio-dv-loc-137289329",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ba70f7d9-6cdb-406a-a1a2-062874f94f84_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tiempo en Catalunya hoy martes, Día de la Inmaculada Concepción: la Aemet activa el aviso por niebla",
+      "link": "https://www.elperiodico.com/es/tiempo/20261207/tiempo-cataluna-hoy-martes-8-diciembre-inmaculada-concepcion-puente-niebla-dv-loc-137268354",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/1b15503c-df0e-416d-9017-ba8c36718c88_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tiempo en Catalunya hoy lunes: tregua meteorológica y descenso de los termómetros",
+      "link": "https://www.elperiodico.com/es/tiempo/20261206/tiempo-cataluna-hoy-lunes-7-diciembre-inmaculada-concepcion-puente-dv-loc-137239004",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/01d65247-2b4a-4685-8f9c-5ad32d877540_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tiempo en Catalunya hoy domingo: sol y lluvias durante el Día de la Constitución",
       "link": "https://www.elperiodico.com/es/tiempo/20261205/tiempo-cataluna-domingo-6-de-diciembre-constitucion-puente-barcelona-dv-loc-137216885",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/4cd4dd54-ccec-40f2-a6e0-a274fbe8d907_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
@@ -10,30 +34,6 @@
       "titulo": "Cambio de tiempo en Catalunya para el puente de la Purísima: el pronóstico del para este fin de semana",
       "link": "https://www.elperiodico.com/es/tiempo/20261205/tiempo-puente-diciembre-cataluna-barcelona-lluvia-temperatura-frio-dv-loc-137053925",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/dcddb6da-ecca-4199-81a7-f1614905da63_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tiempo en Catalunya hoy sábado: llega una dana que hará descender los termómetros de forma pronunciada",
-      "link": "https://www.elperiodico.com/es/tiempo/20261204/tiempo-cataluna-manana-sabado-5-de-diciembre-puente-temperaturas-lluvia-dv-loc-137193708",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/91ddedbd-e830-4d76-b22b-99ee9ba881e8_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tiempo en Catalunya hoy viernes: niebla y nubes bajas antes de la llegada de una pequeña dana",
-      "link": "https://www.elperiodico.com/es/tiempo/20261203/tiempo-catalunya-hoy-viernes-nieblas-llegada-dana-dv-137149735",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ded219dd-6489-494e-aaec-09f50cf5b66a_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Lo que ocurra hoy con el tiempo en Catalunya pasará todo el mes: es lo que dice el refrán y esto es lo que pronostica el Meteocat",
-      "link": "https://www.elperiodico.com/es/tiempo/20261203/tiempo-hoy-catalunya-3-diciembre-refran-mes-dv-loc-137127998",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/a1421cbe-52ba-4bac-8f49-bcda4bd1f3dd_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tiempo en Catalunya hoy jueves: cielos cubiertos y posibles lluvias débiles",
-      "link": "https://www.elperiodico.com/es/tiempo/20261202/tiempo-catalunya-hoy-jueves-cielos-lluvia-meteocat-dv-137105243",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ded219dd-6489-494e-aaec-09f50cf5b66a_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
