@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Tarde - 09/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/informativo-tarde-09-12-26/17350613/",
+      "imagen": "https://img2.rtve.es/a/17350613/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Cantabria - 09/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-09-12-26/17349831/",
       "imagen": "https://img2.rtve.es/a/17349831/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Buenos Días Cantabria - 08/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-08-12-26/17348586/",
       "imagen": "https://img2.rtve.es/a/17348586/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Cantabria - 07/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-07-12-26/17347670/",
-      "imagen": "https://img2.rtve.es/a/17347670/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

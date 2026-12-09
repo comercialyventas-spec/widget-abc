@@ -1,16 +1,22 @@
 {
   "noticias": [
     {
-      "titulo": "46 años sin John - El resto es ruido - 08/12/2026",
-      "link": "https://www.rtve.es/play/audios/el-resto-es-ruido/46-anos-sin-john-resto-ruido-08-12-2026/17348916/",
+      "titulo": "Canciones nuevas por doquier - El resto es ruido - 09/12/2026",
+      "link": "https://www.rtve.es/play/audios/el-resto-es-ruido/canciones-nuevas-doquier-resto-ruido-09-12-2026/17350815/",
       "imagen": "",
       "tipo": ""
     },
     {
+      "titulo": "46 años sin John - El resto es ruido - 08/12/2026",
+      "link": "https://www.rtve.es/play/audios/el-resto-es-ruido/46-anos-sin-john-resto-ruido-08-12-2026/17348916/",
+      "imagen": "https://img2.rtve.es/a/17348916/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Slayyyter, la vida en canciones - El resto es ruido - 07/12/2026",
       "link": "https://www.rtve.es/play/audios/el-resto-es-ruido/slayyyter-vida-canciones-resto-ruido-07-12-2026/17348092/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://img2.rtve.es/a/17348092/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
     },
     {
       "titulo": "Recta final del año - El resto es ruido - 04/12/2026",
@@ -28,12 +34,6 @@
       "titulo": "Actualización de la semana - El resto es ruido - 02/12/2026",
       "link": "https://www.rtve.es/play/audios/el-resto-es-ruido/actualizacion-semana-resto-ruido-02-12-2026/17342038/",
       "imagen": "https://img2.rtve.es/a/17342038/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El lugar feliz de Mafalda Cardenal - El resto es ruido - 01/12/2026",
-      "link": "https://www.rtve.es/play/audios/el-resto-es-ruido/lugar-feliz-mafalda-cardenal-resto-ruido-01-12-2026/17340243/",
-      "imagen": "https://img2.rtve.es/a/17340243/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

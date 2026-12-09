@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Grimaldo da ventaja al Atlético",
+      "titulo": "El Atlético no cierra el partido",
       "link": "https://www.abc.es/deportes/atletico-madrid/psv-atletico-madrid-directo-resultado-ganador-goles-20261209203237-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/09/champions-j6-psv-atletico_20261209113838-Rhra7dqsPrgnrDfnWehExxI-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/09/champions-j6-psv-atletico_20261209113838-Rhra7dqsPrgnrDfnWehExxI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Remate al palo de Diomande",
+      "link": "https://www.abc.es/deportes/real-madrid/arsenal-real-madrid-directo-resultado-ganador-goles-20261209185006-di.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/09/champions-j6-arsenal-rmadrid_20261209114128-RTXo5TWOvSKexVTXDgl0jIL-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Puigdemont estudia recurrir la negativa de Illa a pagar con dinero público su conferencia de retorno",
       "link": "https://www.abc.es/espana/cataluna/puigdemont-estudia-recurrir-negativa-illa-pagar-dinero-20261209215112-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/09/pu-Rbuv8yQnTyzLJiBr8XFlXWO-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Marca Bellingham; el Madrid manda en Londres",
-      "link": "https://www.abc.es/deportes/real-madrid/arsenal-real-madrid-directo-resultado-ganador-goles-20261209185006-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/09/champions-j6-arsenal-rmadrid_20261209114128-RTXo5TWOvSKexVTXDgl0jIL-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/09/pu-Rbuv8yQnTyzLJiBr8XFlXWO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El Gobierno maniobra para borrar un agujero de cerca de mil millones de las cuentas de RTVE",
       "link": "https://www.abc.es/economia/gobierno-maniobra-borrar-agujero-cerca-1000-millones-20261210204431-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/10/Jose%20Pablo%20Lopez%20TVE-RI8v6zy6SYDMsOXaxsF6IQN-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/10/Jose%20Pablo%20Lopez%20TVE-RI8v6zy6SYDMsOXaxsF6IQN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "La Reserva Federal resiste a las presiones de Trump y vuelve a subir los tipos",
       "link": "https://www.abc.es/economia/fed-resiste-presiones-directas-trump-vuelve-subir-20261209200612-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/09/1517411298-kZfD-U40788576971FgC-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/09/1517411298-kZfD-U40788576971FgC-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El Barça cede el Camp Nou a Dani Alves para que dé una rueda de prensa tras su absolución",
       "link": "https://www.abc.es/deportes/futbol/barca-cede-camp-nou-dani-alves-rueda-20261209210648-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/09/DAMBin%20(1)-RbqOUGMTlnKstz3eqYiq66H-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/09/DAMBin%20(1)-RbqOUGMTlnKstz3eqYiq66H-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

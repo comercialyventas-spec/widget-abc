@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Región de Murcia tarde - 09/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-tarde-09-12-2026/17350656/",
+      "imagen": "https://img2.rtve.es/a/17350656/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía RNE Región de Murcia - 09/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-09-12-2026/17350580/",
+      "imagen": "https://img2.rtve.es/a/17350580/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica Región de Murcia - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-09-12-2026/17349997/",
       "imagen": "https://img2.rtve.es/a/17349997/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Crónica Región de Murcia - 08/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-08-12-2026/17349024/",
       "imagen": "https://img2.rtve.es/a/17349024/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Región de Murcia - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-09-12-2026/17349017/",
-      "imagen": "https://img2.rtve.es/a/17349017/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Región de Murcia - 08/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-08-12-2026/17348176/",
-      "imagen": "https://img2.rtve.es/a/17348176/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

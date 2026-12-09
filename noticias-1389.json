@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "El Santander y los sindicatos mantienen las negociaciones sobre el ERE de las filiales tecnológicas",
-      "link": "https://cincodias.elpais.com/companias/2026-12-09/el-santander-y-los-sindicatos-mantienen-las-negociaciones-sobre-el-ere-de-las-filiales-tecnologicas.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/3RPFZHSQEFLAZLOHTABR56J3BQ.jpg?auth=1d074ccefc1615ff1e98e241b1c5fa8a7e23c27d2702ec377dd8d9c54e6acfec",
+      "titulo": "La Reserva Federal sube los tipos pese a las presiones de Trump y augura más alzas en 2027",
+      "link": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/M3ECNS3A25I2DNBJGQQ5EA7ZEI.jpg?auth=f03a501b2bd94df1409774c0a6c9407498088f8610f03ab7fc18cdd6117f6021",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Las expectativas de tipos más altos enfrían a las Bolsas",
+      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/V4OPMYXBG5MVFOEF2S7DZATKRQ.jpg?auth=6419bc4250beb792fec95f07d76eef6d4d13cb701b32e7ecbfd79c7189287075",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Christine Lagarde sitúa en 3.000 euros el límite máximo de tenencia del euro digital por persona",
+      "link": "https://cincodias.elpais.com/criptoactivos/2026-12-09/christine-lagarde-situa-en-3000-euros-el-limite-maximo-de-tenencia-del-euro-digital-por-persona.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/IQHYK2Y4BNOHNB4VHCKVF5MNOM.jpg?auth=1aefa5cae0c9fbb72f57894db941ff3cb84e39905a26fe5bdd5202129353be8f",
       "tipo": "imagen"
     },
     {
@@ -13,27 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Trump escribió a los miembros de la Reserva Federal para exigir que bajen tipos en la reunión de hoy",
-      "link": "https://elpais.com/economia/2026-12-09/trump-escribio-a-los-miembros-de-la-reserva-federal-para-exigir-que-bajen-tipos-en-la-reunion-de-hoy.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/IBDITIWBXVNVZL3VTTWOBW33PM.jpg?auth=631512f283f9ede59fadab9c99016251fd1a4a0487a58304616b00450e3e4a18",
+      "titulo": "Renfe, Iryo y Ouigo reciben permiso para circular en pruebas en el corredor Madrid-Andalucía",
+      "link": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/QRYQPRJCJNFEVMARHUYZYH7AUI.jpg?auth=deb20d78ff47263a42787dd771c726ddb564756347ab524f6046b071aec9eebd",
       "tipo": "imagen"
     },
     {
       "titulo": "San Basilio (CNMV) pide “transparencia” al nuevo Gobierno ante posibles desinversiones en CaixaBank o Telefónica",
       "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/san-basilio-cnmv-pide-transparencia-al-nuevo-gobierno-ante-posibles-desinversiones-en-caixabank-o-telefonica.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/DEH7BQUQTFP45M7LKCNJXQR3MY.jpg?auth=6de5309f117da0a474b732c11e15ffaa0f4262b1cee8ce28e175cb677b468a49",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Renfe, Iryo y Ouigo apuntan a reanudar los trenes Madrid-Sevilla el 17 de diciembre, pero Adif sigue sin concretar la fecha",
-      "link": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/QRYQPRJCJNFEVMARHUYZYH7AUI.jpg?auth=deb20d78ff47263a42787dd771c726ddb564756347ab524f6046b071aec9eebd",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las Bolsas europeas rebotan antes del examen de la Fed y Nvidia",
-      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/V4OPMYXBG5MVFOEF2S7DZATKRQ.jpg?auth=6419bc4250beb792fec95f07d76eef6d4d13cb701b32e7ecbfd79c7189287075",
       "tipo": "imagen"
     }
   ]

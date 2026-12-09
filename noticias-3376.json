@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "SALDA DAGO 6/12",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/salda-dago-6-12/17350543/",
+      "imagen": "https://img2.rtve.es/a/17350543/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Bizkaia 8:45 - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-09-12-2026/17349239/",
       "imagen": "https://img2.rtve.es/a/17349239/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "BESAIDE 08/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-08-12-2026/17348992/",
       "imagen": "https://img2.rtve.es/a/17348992/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "BESAIDE 07/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-07-12-2026/17348991/",
-      "imagen": "https://img2.rtve.es/a/17348991/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

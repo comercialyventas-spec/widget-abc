@@ -1,16 +1,22 @@
 {
   "noticias": [
     {
+      "titulo": "Fin de mes - Radiografía del comercio minorista",
+      "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-radiografia-comercio-minorista/17350585/",
+      "imagen": "https://img2.rtve.es/a/17350585/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Fin de mes - La \"agrovoltaica\" y los recelos del campo",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-agrovoltaica-recelos-campo/17349870/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://img2.rtve.es/a/17349870/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
     },
     {
       "titulo": "Fin de mes - Los seguros de coches, por las nubes",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/seguros-aseguradoras-tesla-spacex-auto-plus-moves-iii/17347904/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://img2.rtve.es/a/17347904/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
     },
     {
       "titulo": "Fin de mes - La fiebre por las cartas Pokémon",
@@ -28,12 +34,6 @@
       "titulo": "Fin de mes - La campaña navideña impulsa el empleo temporal",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-campana-navidena-impulsa-empleo-temporal/17341751/",
       "imagen": "https://img2.rtve.es/a/17341751/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fin de mes - Vox y su relación con el voto obrero",
-      "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-vox-voto-obrero/17339996/",
-      "imagen": "https://img2.rtve.es/a/17339996/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Toledo Mediodía 09/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-toledo-mediodia-09-12-26/17350642/",
+      "imagen": "https://img2.rtve.es/a/17350642/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía de Castilla-La Mancha 09/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/mediodia-castilla-mancha-09-12-26/17350628/",
+      "imagen": "https://img2.rtve.es/a/17350628/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica de Castilla-La Mancha 09/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cronica-castilla-mancha-09-12-26/17350621/",
+      "imagen": "https://img2.rtve.es/a/17350621/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Hablamos con la Asociación de Belenistas de Ciudad Real",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/hablamos-asociacion-belenistas-ciudad-real/17350018/",
       "imagen": "https://img2.rtve.es/a/17350018/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Local Ciudad Real Mediodía - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-ciudad-real-mediodia-09-12-2026/17349728/",
       "imagen": "https://img2.rtve.es/a/17349728/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Cuenca Mediodía 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-cuenca-mediodia-09-12-2026/17349679/",
-      "imagen": "https://img2.rtve.es/a/17349679/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Guadalajara Mediodía - 09/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-guadalajara-mediodia-09-12-26/17349654/",
-      "imagen": "https://img2.rtve.es/a/17349654/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Cuenca Matinal 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-cuenca-matinal-09-12-2026/17349481/",
-      "imagen": "https://img2.rtve.es/a/17349481/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

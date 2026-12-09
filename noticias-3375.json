@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Navarra 19:50 horas - 09/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-09-12-2026/17350614/",
+      "imagen": "https://img2.rtve.es/a/17350614/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica Navarra 14:10 horas - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-09-12-2026/17350011/",
       "imagen": "https://img2.rtve.es/a/17350011/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Ciclo VOCES por la Tierra y MIRADAS Críticas",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/ciclo-voces-tierra-miradas-criticas/17349507/",
       "imagen": "https://img2.rtve.es/a/17349507/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Navarra 07:45 horas - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-07-45-horas-09-12-2026/17349032/",
-      "imagen": "https://img2.rtve.es/a/17349032/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
