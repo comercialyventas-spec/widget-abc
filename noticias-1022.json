@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE",
-      "link": "https://www.abc.es/cultura/ines-fernandezordonez-convierte-primera-mujer-dirigir-rae-20261210160040-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/10/ines-fernandez-ordo-tsieira-RwJn9MWGqnH9UySqE7X3dZM-1200x840@diario_abc.jpg"
+      "titulo": "Marc Márquez, a todo gas en Zarzuela",
+      "link": "https://www.abc.es/deportes/motos/marc-marquez-gas-zarzuela-20261210174014-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/10/1521461763-RQspdXPw5W0coJDot6hepUM-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Pollo venezolano en brasas con ají dulce",
+      "link": "https://www.abc.es/recetasderechupete/pollo-en-brasas-venezolano-dorado-al-carbon-con-adobo-de-aji-dulce/182308/",
+      "imagen": "https://cdn.recetasderechupete.com/wp-content/uploads/2026/11/Pollo-asado-venezolano-portada-2.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Rollitos de jamón cocido con huevo",
+      "link": "https://www.abc.es/recetasderechupete/rollitos-de-jamon-cocido-con-huevo-hilado-un-entrante-frio-para-navidad/181649/",
+      "imagen": "https://cdn.recetasderechupete.com/wp-content/uploads/2026/11/rollitos-de-jamon-cocido-y-huevo-hilado-portada.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Turrón de Agramunt casero con avellanas",
+      "link": "https://www.abc.es/gastronomia/falsa-rechupete-20240712032340-nt.html",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
+      "titulo": "Recetas típicas de Navidad en España",
+      "link": "https://www.abc.es/recetasderechupete/platos-tipicos-de-navidad-en-espana-las-recetas-tradicionales-de-nochebuena-a-reyes/180526/",
+      "imagen": "https://cdn.recetasderechupete.com/wp-content/uploads/2026/10/platos-tipicos-de-navidad-portada.png",
+      "tipo": "imagen"
     },
     {
       "titulo": "El juez cita a Cerdán, Leire y Dolset y advierte al PSOE de desobediencia grave si no entrega la documentación que pide",
       "link": "https://www.abc.es/espana/juez-cita-cerdan-leire-dolset-advierte-psoe-20261210132702-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/LEIRE-kTdE-U40800103624WR-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Marc Márquez, a todo gas en Zarzuela",
-      "link": "https://www.abc.es/deportes/motos/marc-marquez-gas-zarzuela-20261210174014-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/10/1521461763-RQspdXPw5W0coJDot6hepUM-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Las prendas de abrigo que marcan tendencia este invierno (y una que conviene evitar)",
-      "link": "https://www.abc.es/estilo/moda/prendas-abrigo-marcan-tendencia-invierno-conviene-evitar-20261210130936-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/estilo/2026/12/10/puntadas-dic-9-R1dDoeIHtWhxSwPlF1mBebL-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "La denunciante de Alves se plantea recurrir su absolución ante el Constitucional",
-      "link": "https://www.abc.es/deportes/denunciante-alves-plantea-recurrir-absolucion-ante-constitucional-20261210174855-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/10/dani-alves-efe-RNB76jT6bA0Gms9UdveUQPN-1200x840@diario_abc.jpeg"
-    },
-    {
-      "titulo": "Los socialdemócratas giran a la izquierda y amenazan la coalición de Gobierno en Alemania",
-      "link": "https://www.abc.es/internacional/socialdemocratas-giran-izquierda-amenazan-coalicion-gobierno-alemania-20261210182715-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/noticias/2026/12/10/1521448761-RJh2pqXW92bqv0jdCsVb6RM-1200x840@diario_abc.JPG"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/LEIRE-kTdE-U40800103624WR-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

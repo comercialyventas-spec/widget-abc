@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El escondite: lunes, nuevo programa",
+      "link": "https://www.rtve.es/play/videos/el-escondite/lunes-nuevo-programa/17352333/",
+      "imagen": "https://img.rtve.es/imagenes/escondite-lunes-nuevo-programa/01795792259535.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "ASHA encuentra a Sergio Bezos en la última búsqueda y dobla su Bote hasta los 17.200 euros",
       "link": "https://www.rtve.es/play/videos/el-escondite/asha-encuentra-sergio-bezos-ultima-busqueda-dobla-su-bote-hasta-17200-euros/17347892/",
       "imagen": "https://img.rtve.es/imagenes/asha-encuentra-sergio-bezos-ultima-busqueda-dobla-su-bote-hasta-17200-euros/01796663271940.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Ana Fernández e Inés Hernand, primeras finalistas de El Escondite",
       "link": "https://www.rtve.es/play/videos/el-escondite/ana-fernandez-ines-hernand-primeras-finalistas-escondite/17338111/",
       "imagen": "https://img.rtve.es/imagenes/ana-fernandez-ines-hernand-primeras-finalistas-escondite/01796061453856.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Guillermo Furiase encuentra a Ana Fernández pero el susto se lo lleva él",
-      "link": "https://www.rtve.es/play/videos/el-escondite/guillermo-furiase-encuentra-ana-fernandez-pero-susto-se-lleva/17338099/",
-      "imagen": "https://img.rtve.es/imagenes/guillermo-furiase-encuentra-ana-fernandez-pero-susto-se-lleva/01796060787377.jpg",
       "tipo": "imagen"
     }
   ]

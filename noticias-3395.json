@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sinfonía de la mañana - Verdi y lo español - 10/12/26",
+      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/verdi-espanol-10-12-26/17351052/",
+      "imagen": "https://img2.rtve.es/a/17351052/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sinfonía de la mañana - Schönberg o la muerte de la música, con Xavier Güell - 09/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/schoenberg-muerte-musica-xavier-gueell-09-12-26/17349944/",
       "imagen": "https://img2.rtve.es/a/17349944/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Sinfonía de la mañana - Los ocho segundos de Michael Caine - 03/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/ocho-segundos-michael-caine-03-12-26/17342849/",
       "imagen": "https://img2.rtve.es/a/17342849/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sinfonía de la mañana - Maitines en el cielo, con José María Muñoz Quirós - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/maitines-cielo-jose-maria-munoz-quiros-02-12-26/17340480/",
-      "imagen": "https://img2.rtve.es/a/17340480/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

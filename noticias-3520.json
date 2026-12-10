@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Western de la 2 - La caza del oro",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/caza-del-oro/5916030/",
+      "imagen": "https://img.rtve.es/imagenes/western-2-caza-del-oro/1621945654019.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mañanas de cine - Un hombre y un colt",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/hombre-colt/6363880/",
       "imagen": "https://img.rtve.es/imagenes/mananas-cine-hombre-colt/1644415207113.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Sesión de tarde - Grease",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/grease/7047909/",
       "imagen": "https://img.rtve.es/imagenes/sesion-tarde-grease/1704194667417.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine - Algo que perder",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/algo-perder/16654101/",
-      "imagen": "https://img.rtve.es/imagenes/cine-algo-perder/01751876059099.jpg",
       "tipo": "imagen"
     }
   ]

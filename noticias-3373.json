@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía en Melilla - Asamblea Abierta - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/melilla-informativos/mediodia-melilla-asamblea-abierta-10-12-2026/17351567/",
+      "imagen": "https://img2.rtve.es/a/17351567/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Melilla 07:45H - 10/12/2026",
       "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-07-45h-10-12-2026/17351111/",
       "imagen": "https://img2.rtve.es/a/17351111/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo de Melilla - 04/12/2026",
       "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-04-12-2026/17344756/",
       "imagen": "https://img2.rtve.es/a/17344756/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Melilla 7.45H - 04/12/2026",
-      "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-745h-04-12-2026/17344239/",
-      "imagen": "https://img2.rtve.es/a/17344239/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

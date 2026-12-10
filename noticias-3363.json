@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Tarde - 10/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/informativo-tarde-10-12-26/17352596/",
+      "imagen": "https://img2.rtve.es/a/17352596/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica de Cantabria - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-10-12-2026/17351861/",
+      "imagen": "https://img2.rtve.es/a/17351861/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Al Natural - 10/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/natural-10-12-26/17351684/",
+      "imagen": "https://img2.rtve.es/a/17351684/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Buenos Días Cantabria - 10/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-10-12-26/17350938/",
       "imagen": "https://img2.rtve.es/a/17350938/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Crónica de Cantabria - 09/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-09-12-26/17349831/",
       "imagen": "https://img2.rtve.es/a/17349831/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Aula Magna - 09/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/aula-magna-09-12-26/17349794/",
-      "imagen": "https://img2.rtve.es/a/17349794/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Buenos Días Cantabria - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-09-12-2026/17349478/",
-      "imagen": "https://img2.rtve.es/a/17349478/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Cantabria - 08/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-08-12-26/17348589/",
-      "imagen": "https://img2.rtve.es/a/17348589/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

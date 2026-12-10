@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Bizkaia 8:45 - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-10-12-2026/17351170/",
+      "imagen": "https://img2.rtve.es/a/17351170/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo de Gipuzkoa 8:45 - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-gipuzkoa-8-45-10-12-2026/17351133/",
+      "imagen": "https://img2.rtve.es/a/17351133/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo de Álava 8:45 - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-alava-8-45-10-12-2026/17351125/",
+      "imagen": "https://img2.rtve.es/a/17351125/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo territorial País Vasco 7:45 - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-7-45-10-12-2026/17351142/",
+      "imagen": "https://img2.rtve.es/a/17351142/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "SALDA DAGO 6/12",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/salda-dago-6-12/17350543/",
       "imagen": "https://img2.rtve.es/a/17350543/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "Informativo de Bizkaia 8:45 - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-09-12-2026/17349239/",
       "imagen": "https://img2.rtve.es/a/17349239/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Gipuzkoa 8:45 - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-gipuzkoa-8-45-09-12-2026/17349227/",
-      "imagen": "https://img2.rtve.es/a/17349227/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Álava 8:45 - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-alava-8-45-09-12-2026/17349206/",
-      "imagen": "https://img2.rtve.es/a/17349206/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo territorial País Vasco 7:45 - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-7-45-09-12-2026/17349246/",
-      "imagen": "https://img2.rtve.es/a/17349246/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "BESAIDE 08/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-08-12-2026/17348992/",
-      "imagen": "https://img2.rtve.es/a/17348992/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

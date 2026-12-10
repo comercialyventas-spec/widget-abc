@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las burbujas también son cosa de Cádiz",
+      "link": "https://www.abc.es/gastronomia/vinos/burbujas-cadiz-20261210104931-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/10/vinedos-joyeria-wine-Rea7qNVaeuxExfnW6ysdeVP-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Bodegas subterráneas: el patrimonio oculto del vino",
       "link": "https://www.abc.es/gastronomia/vinos/bodegas-subterraneas-patrimonio-oculto-vino-20261209161722-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/09/baltanas-portada-RKdvi2UjhDHQtta1tsiYD7H-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La cocina italiana ya no tiene quien la herede: un año como patrimonio mundial",
       "link": "https://www.abc.es/gastronomia/cocina-italiana-abuelas-bandera-meloni-20261206193408-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/06/6287381-RS0RYCORLSYEl6uEth2M6PI-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Madrid, capital de la cocina japonesa",
-      "link": "https://www.abc.es/gastronomia/madrid-capital-cocina-japonesa-20261205132219-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/05/58622654-R3PHr4soiNmOgXrrepks3tK-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

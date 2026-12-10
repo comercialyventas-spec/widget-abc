@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Luz verde - Armas para jugar",
+      "link": "https://www.rtve.es/play/videos/luz-verde/armas-para-jugar/16991840/",
+      "imagen": "https://img.rtve.es/imagenes/luz-verde-armas-para-jugar/01794297921360.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Luz verde - Don Juan",
       "link": "https://www.rtve.es/play/videos/luz-verde/don-juan/16991830/",
       "imagen": "https://img.rtve.es/imagenes/luz-verde-don-juan/01793278926680.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Luz verde - Los suspendidos",
       "link": "https://www.rtve.es/play/videos/luz-verde/suspendidos/16989932/",
       "imagen": "https://img.rtve.es/imagenes/luz-verde-suspendidos/01790765279852.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Luz verde - El pueblo español de Barcelona",
-      "link": "https://www.rtve.es/play/videos/luz-verde/pueblo-espanol-barcelona/16989909/",
-      "imagen": "https://img.rtve.es/imagenes/luz-verde-pueblo-espanol-barcelona/01790319620111.jpg",
       "tipo": "imagen"
     }
   ]

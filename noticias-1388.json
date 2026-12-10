@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "País de fireta",
+      "link": "https://elpais.com/quadern/2026-12-10/pais-de-fireta.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/WXFML737FZM2ZC6XM56L6NWVKM.jpg?auth=85bd6bab38654fda1eac1e59e9a55905bd7c5ef0a25e406b094c37762157a09f",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El virtuosisme de Jaume Coll Mariné a ‘Com les fulles’",
       "link": "https://elpais.com/quadern/literatura/2026-12-09/el-virtuosisme-de-jaume-coll-marine-a-com-les-fulles.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/UMCNO62YFVG6XAHOKC5TS37QEA.jpg?auth=cfd2bbfe68b5d0bd1e73a7136dbe67328977cdbe6b0dec4c22e64f8a066db45b",
@@ -28,12 +34,6 @@
       "titulo": "Arriba el maximalisme a les llibreries catalanes amb ‘Meritòria’, d’Alexis Wright",
       "link": "https://elpais.com/quadern/literatura/2026-12-06/arriba-el-maximalisme-a-les-llibreries-catalanes-amb-meritoria-dalexis-wright.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/3Z5QUAWRDBA3NBDVH5XPAXCWDU.JPG?auth=0787743913d21ca50c0382b5536a9be5453695352ef41089272ae5b856d4329d",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La imaginació i el tremp narratiu d’Albert Mestres a ‘Tot és res’",
-      "link": "https://elpais.com/quadern/literatura/2026-12-05/la-imaginacio-i-el-tremp-narratiu-dalbert-mestres-a-tot-es-res.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/CRCG5NINABE7VEDTM5MQHQT7OY.jpg?auth=e2936dbc7af53462b14915b32970e3ae6f14e0425d282055556c954c08acf013",
       "tipo": "imagen"
     }
   ]

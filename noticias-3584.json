@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La hora de La 1 - 10/12/26",
+      "link": "https://www.rtve.es/play/videos/la-hora-de-la-1/10-12-26/17351311/",
+      "imagen": "https://img.rtve.es/imagenes/hora-1-101226/01796899041506.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Delgado no se postula para liderar la izquierda, pero asegura que “si mis compañeros creen que soy útil, no voy a renunciar a nada”",
       "link": "https://www.rtve.es/play/videos/la-hora-de-la-1/delgado-si-companeros-creen-soy-util-no-renunciar/17349194/",
       "imagen": "https://img.rtve.es/imagenes/delgado-no-se-postula-para-liderar-izquierda-pero-asegura-si-companeros-creen-soy-util-no-voy-renunciar-nada/01796808500025.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La hora de La 1 - 07/12/26",
       "link": "https://www.rtve.es/play/videos/la-hora-de-la-1/07-12-26/17347440/",
       "imagen": "https://img.rtve.es/imagenes/hora-1-071226/01796641237454.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El barco Med Emre llega al puerto de Cartagena",
-      "link": "https://www.rtve.es/play/videos/la-hora-de-la-1/barco-med-emre-llega-puerto-cartagena/17344084/",
-      "imagen": "https://img.rtve.es/imagenes/barco-med-emre-llega-puerto-cartagena/01796369647204.jpg",
       "tipo": "imagen"
     }
   ]

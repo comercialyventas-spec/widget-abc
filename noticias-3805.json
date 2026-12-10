@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "El caballo, animal de uso destacado en el mundo tartésico",
+      "link": "https://www.rtve.es/noticias/20261210/caballo-animal-destacado-mundo-tartesico/17351484.shtml",
+      "imagen": "https://img.rtve.es/imagenes/caballo-animal-destacado-mundo-tartesico/01796910325920.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Filip Custic, en La Comentada: \"La Policía me ha llegado a parar por escándalo público\"",
       "link": "https://www.rtve.es/noticias/20261210/filip-custic-comentada-policia-escandalo-publico/17350529.shtml",
-      "imagen": "https://img.rtve.es/imagenes/filip-custic-comentada-policia-escandalo-publico/01796838242532.jpg",
+      "imagen": "https://img.rtve.es/imagenes/filip-custic-comentada-policia-escandalo-publico/01796835202065.jpg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "El dibujo expandido de Abigail Lazkoz aterriza en Metrópolis",
       "link": "https://www.rtve.es/play/noticias/20261207/metropolis-abigail-lazkoz-dibujo-expandido/17343695.shtml",
       "imagen": "https://img.rtve.es/imagenes/metropolis-abigail-lazkoz-dibujo-expandido/01796318556193.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Carta Blanca a Miguel Álvarez-Fernández: el \"Arte Sonoro\" en Metrópolis",
-      "link": "https://www.rtve.es/play/noticias/20261207/metropolis-miguel-alvarez-fernandez-arte-sonoro/17339193.shtml",
-      "imagen": "https://img.rtve.es/imagenes/metropolis-miguel-alvarez-fernandez-arte-sonoro/01796130124929.jpg",
       "tipo": "imagen"
     }
   ]

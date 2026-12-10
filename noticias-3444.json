@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La hora azul - Libros para terminar un año - 10/12/26",
+      "link": "https://www.rtve.es/play/audios/la-hora-azul/libros-para-terminar-ano-10-12-26/17351939/",
+      "imagen": "https://img2.rtve.es/a/17351939/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La hora azul - El árbol sonoro de Manuel de Falla (entrevista) - 09/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/arbol-sonoro-manuel-falla-entrevista-09-12-26/17349908/",
       "imagen": "https://img2.rtve.es/a/17349908/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La hora azul - Jota, luna y estrella - 03/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/jota-luna-estrella-03-12-26/17343174/",
       "imagen": "https://img2.rtve.es/a/17343174/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La hora azul - Encuentro con Baroja - 02/12/26",
-      "link": "https://www.rtve.es/play/audios/la-hora-azul/encuentro-baroja-02-12-26/17341276/",
-      "imagen": "https://img2.rtve.es/a/17341276/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

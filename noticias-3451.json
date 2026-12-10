@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El palabrero - El dueño del duende - 10/12/26",
+      "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-dueno-del-duende/17348297/",
+      "imagen": "https://img2.rtve.es/a/17348297/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El palabrero - Un ameno santiamén - 08/12/26",
       "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-ameno-santiamen/17347444/",
       "imagen": "https://img2.rtve.es/a/17347444/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El palabrero - De aquellos mimbres, estas wifis - 24/11/26",
       "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-mimbres-wifis/17326055/",
       "imagen": "https://img2.rtve.es/a/17326055/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El palabrero - Por causa de la cosa - 19/11/26",
-      "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-causa-cosa/17317277/",
-      "imagen": "https://img2.rtve.es/a/17317277/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
