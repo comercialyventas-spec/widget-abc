@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "EEUU explora el océano a 5,6 km de profundidad y encuentra un diente de megalodón recubierto de metal",
+      "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-10/eeuu-oceano-5-6-km-diente-megalodon-metal-1qrt_4401412/",
+      "imagen": "https://images.ecestaticos.com/XVEk8fk3wIzpOI6ZKfqfZP-tPhI=/0x0:2272x1679/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe22%2F0cc%2Fbc8%2Fe220ccbc81a9e4f653f9a57e985da091.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "De 0 a 1.450 grados en dos minutos: el CSIC logra cerámicas que conducen la electricidad gracias a la celulosa",
+      "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-10/csic-ceramicas-conductoras-celulosa-circonia-1450-grados_4479873/",
+      "imagen": "https://images.ecestaticos.com/WTY0jzgbtLpyJUPSKmAyv4eLfis=/0x0:1322x915/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0a1%2Fafa%2Fa6e%2F0a1afaa6ee381e1c100e55c86f55a9a0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Acabamos de encontrar el agujero negro más cercano a la Tierra, pero puede haber otro muchísimo más cerca",
+      "link": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-10/agujero-negro-mas-cercano-tierra-gaia-bh27-enana-blanca-avi-loeb_4480841/",
+      "imagen": "https://images.ecestaticos.com/UO011MOOVKkJ5TreIuE9gymdpFc=/0x0:1200x675/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff7b%2F416%2F8a0%2Ff7b4168a0e2bf4c66da7a2e895e3206f.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Olvídate de la espía china: el verdadero problema de Nvidia es la trama de contrabando de chips que nadie vio a tiempo",
       "link": "https://www.elconfidencial.com/tecnologia/2026-12-10/espia-nvidia-china-singapur_4480937/",
       "imagen": "https://images.ecestaticos.com/aC265idqRfS-n6-nWuarHSIz3B8=/0x24:2272x1302/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0a4%2F2c0%2F4a9%2F0a42c04a9ed397a6cd6980c9a0a27fd3.jpg",
@@ -13,27 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Acabamos de encontrar el agujero negro más cercano a la Tierra, pero puede haber otro muchísimo más cerca",
-      "link": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-10/agujero-negro-mas-cercano-tierra-gaia-bh27-enana-blanca-avi-loeb_4480841/",
-      "imagen": "https://images.ecestaticos.com/UO011MOOVKkJ5TreIuE9gymdpFc=/0x0:1200x675/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff7b%2F416%2F8a0%2Ff7b4168a0e2bf4c66da7a2e895e3206f.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "China va a producir drones kamikaze como nunca antes se ha visto: 100.000 al año",
       "link": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-09/drones-kamikaze-chinos-100000-al-ano_4481030/",
       "imagen": "https://images.ecestaticos.com/NSox2juQfVk0o5Wyhp7k6n_XbB8=/0x0:843x632/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1dc%2Ff3b%2Fa5f%2F1dcf3ba5f82da4f1bcdc53a0750cb8a7.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Envejecer no borra los recuerdos: los desordena. Científicos españoles ven cómo las neuronas de la memoria pierden la sincronía con la edad",
-      "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-09/envejecer-borra-recuerdos-cientificos-espanoles-1qrt_4480515/",
-      "imagen": "https://images.ecestaticos.com/BDE6n2lJOjo30619Q0raYuGWsgE=/0x0:1000x750/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff1d%2F119%2Fd59%2Ff1d119d595fb0cbb91906a54d1b3d096.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "China presenta su nuevo buque de guerra: un arsenal flotante de cinco cascos que navega sin tripulación",
-      "link": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-09/china-flying-blade-buque-dron-sin-tripulacion-cinco-cascos-arsenal-zhuhai_4480852/",
-      "imagen": "https://images.ecestaticos.com/xNfyEbrZhnht-8SO5mbOsIkU-4A=/0x0:2272x1495/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd81%2F58a%2F6ed%2Fd8158a6edc0849084ed3f476aa2cf2df.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Navarra 07:45 horas - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-07-45-horas-10-12-2026/17350931/",
+      "imagen": "https://img2.rtve.es/a/17350931/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Navarra 19:50 horas - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-09-12-2026/17350614/",
       "imagen": "https://img2.rtve.es/a/17350614/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "\"Dormir cuando no puedes dormir\" última publicación de Rafael Santandreu",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/dormir-cuando-no-puedes-dormir-ultima-publicacion-rafael-santandreu/17349543/",
       "imagen": "https://img2.rtve.es/a/17349543/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ciclo VOCES por la Tierra y MIRADAS Críticas",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/ciclo-voces-tierra-miradas-criticas/17349507/",
-      "imagen": "https://img2.rtve.es/a/17349507/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

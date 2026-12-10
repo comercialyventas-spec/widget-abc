@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Badajoz Mañana - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-badajoz-manana-10-12-2026/17351028/",
+      "imagen": "https://img2.rtve.es/a/17351028/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Extremadura Tarde - 09/12/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-tarde-09-12-26/17350615/",
       "imagen": "https://img2.rtve.es/a/17350615/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "\"SANTA EULALIA DE AUGUSTA EMÉRITA. La niña que desafió a un imperio\" - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/eulalia-augusta-emerita-nina-09-12-2026/17342455/",
       "imagen": "https://img2.rtve.es/a/17342455/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Badajoz Mañana - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-badajoz-manana-09-12-2026/17349179/",
-      "imagen": "https://img2.rtve.es/a/17349179/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

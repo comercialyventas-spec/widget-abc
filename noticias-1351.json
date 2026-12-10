@@ -1,19 +1,28 @@
 {
   "noticias": [
     {
-      "titulo": "Última hora de la actualidad política, en directo | El PP asegura que para el 23 de diciembre habrá acuerdo con Vox",
+      "titulo": "Última hora de la actualidad política, en directo | El PP derogará la ley de amnistía y la Ley de Memoria Democrática",
       "link": "https://elpais.com/espana/2026-12-10/ultima-hora-de-la-actualidad-politica-en-directo.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/CIRGJLYTAVDV3DLLETP5FJA2CE.jpg?auth=eca48f1834188351435820a94fb8df07b029e63e2df0963b72f94ca802ccd82c"
+      "imagen": "https://imagenes.elpais.com/resizer/v2/CIRGJLYTAVDV3DLLETP5FJA2CE.jpg?auth=eca48f1834188351435820a94fb8df07b029e63e2df0963b72f94ca802ccd82c",
+      "tipo": "imagen"
     },
     {
       "titulo": "Abascal quiere sumar el Gobierno de Feijóo al futuro eje ultra París-Roma-Madrid",
       "link": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/T46TBH7KHRASXDVKO4YLVUZKIA.jpg?auth=8e9a95089e0a7ec14cd12a62c4ab97a521c405d79eeb60d5b9d487eca81b96bc"
+      "imagen": "https://imagenes.elpais.com/resizer/v2/T46TBH7KHRASXDVKO4YLVUZKIA.jpg?auth=8e9a95089e0a7ec14cd12a62c4ab97a521c405d79eeb60d5b9d487eca81b96bc",
+      "tipo": "imagen"
     },
     {
       "titulo": "¿Votaron los barrios de izquierda por PP y Vox? Lo explicamos calle a calle",
       "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-10/fugados-abstencionistas-y-jovenes-quien-voto-a-la-derecha.html",
-      "imagen": ""
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4YJLGEBESJCCDNEYA7I5734D4U.png?auth=26236a436b188f00be85d91d560a01b08c54d43774605a832a13bf8d725db1a5&width=1200",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-10/el-triunfo-de-la-derecha-no-frena-la-agitacion-sobre-un-supuesto-fraude-electoral.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ZCVEF3F4LZM4XIUCL6IO5XMCZI.jpg?auth=ceb7e5e7311d5570a9cea6f1e73db6a06dd58719ddc0b58cc08a2e7186e5e12e",
+      "tipo": "imagen"
     },
     {
       "titulo": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
@@ -23,12 +32,14 @@
     {
       "titulo": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
       "link": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261209/1247674_144643_video_1800.mp4"
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261209/1247674_144643_video_1800.mp4",
+      "tipo": "imagen"
     },
     {
       "titulo": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
       "link": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/DRUCXPYIAVHUHIHOM66D7TKTZ4.jpg?auth=db793804d62f5c85f6067d5d8ca8f14586a6b65e1adddd7735c3024d1a982261"
+      "imagen": "https://imagenes.elpais.com/resizer/v2/DRUCXPYIAVHUHIHOM66D7TKTZ4.jpg?auth=db793804d62f5c85f6067d5d8ca8f14586a6b65e1adddd7735c3024d1a982261",
+      "tipo": "imagen"
     }
   ]
 }

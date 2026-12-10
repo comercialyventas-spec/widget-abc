@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Edició Matí Barcelona - 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-barcelona-10-12-2026/17351113/",
+      "imagen": "https://img2.rtve.es/a/17351113/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Edició Matí Tarragona - l'Ajuntament de Tarragona vol liderar la defensa del sector pesquer de casa nostra a Europa",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-tarragona-lajuntament-tarragona-vol-liderar-defensa-del-sector-pesquer-casa-nostra-europa/17351031/",
+      "imagen": "https://img2.rtve.es/a/17351031/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Edició Matí Lleida 09/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-lleida-09-12-2026/17350925/",
+      "imagen": "https://img2.rtve.es/a/17350925/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Territorial Vespre Catalunya - 09/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/territorial-vespre-catalunya-09-12-2026/17351171/",
+      "imagen": "https://img2.rtve.es/a/17351171/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Edició Migdia Catalunya - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-migdia-catalunya-09-12-2026/17350050/",
       "imagen": "https://img2.rtve.es/a/17350050/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "Mediodía RNE Catalunya - 09/12/2026",
       "link": "https://www.rtve.es/play/audios/cataluna-informativos/mediodia-rne-catalunya-09-12-2026/17349741/",
       "imagen": "https://img2.rtve.es/a/17349741/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Matí Girona - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/girona/17349491/",
-      "imagen": "https://img2.rtve.es/a/17349491/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Matí Catalunya - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-catalunya-09-12-2026/17349447/",
-      "imagen": "https://img2.rtve.es/a/17349447/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Matí Barcelona - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-barcelona-09-12-2026/17349304/",
-      "imagen": "https://img2.rtve.es/a/17349304/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Matí Tarragona - Els Bombers de la Generalitat treballen en un incendi que ha cremat residus plàstics ubicats en una estructura metàl·lica de quatre plantes en una empresa d'Alcanar",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-tarragona-els-bombers-generalitat-treballen-incendi-cremat-residus-plastics-ubicats-estructura-metal-lica-quatre-plantes-empresa-dalcanar/17349127/",
-      "imagen": "https://img2.rtve.es/a/17349127/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,27 +1,9 @@
 {
   "noticias": [
     {
-      "titulo": "La Reserva Federal sube los tipos pese a las presiones de Trump y augura más alzas en 2027",
-      "link": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/M3ECNS3A25I2DNBJGQQ5EA7ZEI.jpg?auth=f03a501b2bd94df1409774c0a6c9407498088f8610f03ab7fc18cdd6117f6021",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Marco Rubio: “Sería muy destructivo para Venezuela” no respetar los acuerdos petroleros pactados con EE UU",
-      "link": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/EZ2QRAV7F5JCHHMYC4MIB2I7PE.jpg?auth=b59e4f502d501338bf87e1d8d59afd8d2fbefb88acb33e6a734e3c16844b5f5e",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Con Alexandria Ocasio-Cortez fuera de la carrera, los progresistas demócratas buscan candidato para la Casa Blanca",
-      "link": "https://elpais.com/us/2026-12-09/con-alexandria-ocasio-cortez-fuera-de-la-carrera-los-progresistas-democratas-buscan-candidato-para-la-casa-blanca.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261208/1247305_142034_video_1800.mp4",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un representante de la ONU: “El Gobierno de Ortega no colabora con nosotros”",
-      "link": "https://elpais.com/america/2026-12-09/un-representante-de-la-onu-el-gobierno-de-ortega-no-colabora-con-nosotros.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/UBB5JQLC6ZHFLPGPAPI42H5CUI.jpg?auth=e9ba248476ac146bfd3a9b6bc8e3f1880dbb73a0c363e67b3895877ed50e5607",
+      "titulo": "Milei inicia el último año de su mandato con una desaprobación social cercana al 60%",
+      "link": "https://elpais.com/argentina/2026-12-10/milei-inicia-el-ultimo-ano-de-su-mandato-con-una-desaprobacion-social-cercana-al-60.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/H5VL4TPB45P2DGBIYP3JYKBHBY.jpg?auth=6f2496f12f5f2ecdc44b5a5e7f083284c194c446580819b5b71a48af4569bc92",
       "tipo": "imagen"
     },
     {
@@ -31,9 +13,27 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
-      "link": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261209/1247853_221159_video_1800.mp4",
+      "titulo": "Nariño, de laboratorio de paz territorial a foco del conflicto armado",
+      "link": "https://elpais.com/america-colombia/2026-12-10/narino-de-laboratorio-de-paz-territorial-a-foco-del-conflicto-armado.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ZZYPNE4QMJBS7PBDOHCWTIAMS4.jpg?auth=9089052020146e9ad8d6e48dab82ac23a07664ecad4ab6ef30dacaf9fbbef384",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Elegir un Tribunal Supremo sin los jueces del chavismo: el primer examen de la transición venezolana",
+      "link": "https://elpais.com/america/2026-12-10/elegir-un-tribunal-supremo-sin-los-jueces-del-chavismo-el-primer-examen-de-la-transicion-venezolana.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/KA7IEYI6HFGCNOEOE7CZA4H5CQ.jpg?auth=8190be4bbdfe1cda8ed847f78b710f01a4fba83ece385016181b14a2301d2dff",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Se agota el tiempo para evitar un cierre parcial del Gobierno de EE UU: ¿qué pasa ahora en el Congreso?",
+      "link": "https://elpais.com/us/2026-12-10/se-agota-el-tiempo-para-evitar-un-cierre-del-gobierno-de-ee-uu-que-pasa-ahora-en-el-congreso.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YVXMB7QRQJOADLDWSI7ZKSYOH4.jpg?auth=7ca0c6524efae560abef65367806fc486c3bc75541c3a81b2ef064d940a335e5",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "¿Por qué sigue existiendo trabajo esclavo en Brasil?: “Comencé a trabajar a los ocho años limpiando y criando niños. Nunca he cobrado nada”",
+      "link": "https://elpais.com/planeta-futuro/2026-12-10/por-que-sigue-existiendo-trabajo-esclavo-en-brasil-comence-a-trabajar-a-los-ocho-anos-limpiando-y-criando-ninos-nunca-he-cobrado-nada.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/CBMZ6AVTQNBZBNUKFDFLEGOIPA.png?auth=a61a872c97b62e94c3728a2998ee4b25aa20332af4688004ad687012fd9e4c12",
       "tipo": "imagen"
     }
   ]

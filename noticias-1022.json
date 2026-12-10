@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Libros de adviento: la moda de contar los días hasta Navidad",
-      "link": "https://www.abc.es/cultura/libros/libros-adviento-moda-contar-dias-navidad-20261209103713-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/09/IMG_5691%202-R27Pv9GISpJvvfQFQpNMOeJ-1200x672@diario_abc.jpg"
-    },
-    {
       "titulo": "La increíble historia de dos hombres que compartieron corazón, esposa y destino",
       "link": "https://www.abc.es/xlsemanal/traplante-dos-hombres-comparten-corazon-esposa-destino-20261207095709-ntrc.html",
-      "imagen": "https://static.vocento.com/xlsemanal/2026/12/07/xlsemanal-2042-boda-primera-terry-kFpG-U40669078535CIF-1200x1200@RC.jpg"
+      "imagen": "https://static.vocento.com/xlsemanal/2026/12/07/xlsemanal-2042-boda-primera-terry-kFpG-U40669078535CIF-1200x1200@RC.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "La detención de película de Sito Miñanco: huida a nado en chándal y a cabezazos en el calabozo",
       "link": "https://www.abc.es/espana/galicia/detencion-pelicula-sito-minanco-huida-nado-cabezazos-20261210011122-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/000001521379590-R3ONR8F0lsRTWJ6dr7mtCTJ-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/000001521379590-R3ONR8F0lsRTWJ6dr7mtCTJ-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Thomas Markle, trasladado a California para ser juzgado",
       "link": "https://www.abc.es/gente/thomas-markle-trasladado-california-juzgado-dos-delitos-20261210102258-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/10/thomas-markle-prision-RDJIhHnfO0rJXOphErxqsVP-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/10/thomas-markle-prision-RDJIhHnfO0rJXOphErxqsVP-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Ryanair amplía su presencia en España y lanza una advertencia a Feijóo para que no suba las tasas aeroportuarias",
       "link": "https://www.abc.es/economia/ryanair-amplia-presencia-espana-lanza-advertencia-feijoo-20261210101912-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/10/ryanair-RXoN2pmAD3OJhwdFSCYqo0I-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/10/ryanair-RXoN2pmAD3OJhwdFSCYqo0I-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Una secretaria desvía más de 300.000 euros de un taller de Valencia para amueblarse la casa",
       "link": "https://www.abc.es/espana/comunidad-valenciana/secretaria-desvia-300000-euros-taller-valencia-amueblarse-20261210094801-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/taller-estafa-valencia-Rf1aYd0wQisJqVTxdKPTXvI-1200x840@diario_abc.PNG"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/taller-estafa-valencia-Rf1aYd0wQisJqVTxdKPTXvI-1200x840@diario_abc.PNG",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La UE cierra el marco legal del euro digital, que estará operativo en 2029",
+      "link": "https://www.abc.es/economia/ue-cierra-marco-legal-euro-digital-operativo-20261210095207-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/10/euro-digital-kJH-U40795448193YYF-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Somos cine - La pecera",
+      "link": "https://www.rtve.es/play/videos/somos-cine/pecera/17349476/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-pecera/01796815189773.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Somos cine - Llobàs",
       "link": "https://www.rtve.es/play/videos/somos-cine/llobas/17349289/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-llobas/01796810444342.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Somos cine - Teresa",
       "link": "https://www.rtve.es/play/videos/somos-cine/teresa/17349062/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-teresa/01796804083352.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos cine - El aspirante",
-      "link": "https://www.rtve.es/play/videos/somos-cine/aspirante/17349048/",
-      "imagen": "https://img.rtve.es/imagenes/somos-cine-aspirante/01796803209639.jpg",
       "tipo": "imagen"
     }
   ]
