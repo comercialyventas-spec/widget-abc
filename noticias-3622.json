@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cervells mínims - Viatjar i mercats de Nadal",
+      "link": "https://www.rtve.es/play/videos/cervells-minims/viatjar-mercats-nadal/17347338/",
+      "imagen": "https://img.rtve.es/imagenes/cervells-minims-viatjar-mercats-nadal/01796814664582.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cervells mínims - Sopars de Nadal i fires medievals",
       "link": "https://www.rtve.es/play/videos/cervells-minims/sopars-empresa-fires-medievals/17340100/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-sopars-nadal-fires-medievals/01796213831251.png",
@@ -28,12 +34,6 @@
       "titulo": "Cervells mínims - Eleccions del 29N",
       "link": "https://www.rtve.es/play/videos/cervells-minims/eleccions-29n/17299136/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-eleccions-del-29n/01793806753880.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cervells mínims - La Castanyada",
-      "link": "https://www.rtve.es/play/videos/cervells-minims/castanyada/17287253/",
-      "imagen": "https://img.rtve.es/imagenes/cervells-minims-castanyada/01793195939714.jpg",
       "tipo": "imagen"
     }
   ]

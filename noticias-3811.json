@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Galetes de pizza cruixents amb mozzarella i pernil",
+      "link": "https://www.rtve.es/play/noticies/20261209/galetes-pizza-cruixents-mozzarella-pernil/17342689.shtml",
+      "imagen": "https://img.rtve.es/imagenes/galetes-pizza-cruixents-mozzarella-pernil/01796298618458.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Unes piruletes Dràcula amb xocolata i gerds irresistibles",
       "link": "https://www.rtve.es/play/noticies/20261208/piruletes-xocolata-dracula-irresistibles/17342519.shtml",
       "imagen": "https://img.rtve.es/imagenes/piruletes-xocolata-dracula-irresistibles/01796294688881.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Pastís de pastanaga saludable",
       "link": "https://www.rtve.es/play/noticies/20261203/recepta-carrot-cake-pastis-pastanaga-saludable/17326428.shtml",
       "imagen": "https://img.rtve.es/imagenes/recepta-carrot-cake-pastis-pastanaga-saludable/01795431953412.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Falàfels tailandesos amb salsa cremosa de iogurt i herbes fresques",
-      "link": "https://www.rtve.es/play/noticies/20261202/recepta-falafel-tailandes-salsa-iogurt/17321145.shtml",
-      "imagen": "https://img.rtve.es/imagenes/recepta-falafel-tailandes-salsa-iogurt/01795083359408.jpg",
       "tipo": "imagen"
     }
   ]

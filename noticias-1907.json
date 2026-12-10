@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La España de las concesiones",
+      "link": "https://www.eldiario.es/opinionsocios/espana-concesiones_129_13725467.html",
+      "imagen": "https://static.eldiario.es/clip/d89efcc5-232d-47c5-9338-c1e4e3654135_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Buffet, el último capitalista",
       "link": "https://www.eldiario.es/opinion/zona-critica/buffet-ultimo-capitalista_129_13711988.html",
       "imagen": "https://static.eldiario.es/clip/6edfb88d-4afa-4672-9c21-c95935e7218b_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "5 lecciones y una pregunta sin responder en las 'midterms' americanas",
       "link": "https://www.eldiario.es/opinion/zona-critica/5-lecciones-pregunta-responder-midterms-americanas_129_13638867.html",
       "imagen": "https://static.eldiario.es/clip/be02d040-33f8-482a-9030-517b58d0bcbe_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Responsables",
-      "link": "https://www.eldiario.es/opinion/zona-critica/responsables_129_13622628.html",
-      "imagen": "https://static.eldiario.es/clip/2724aed3-efd4-4f23-8634-978bc141b48b_16-9-discover-aspect-ratio_default_1154394.jpg",
       "tipo": "imagen"
     }
   ]

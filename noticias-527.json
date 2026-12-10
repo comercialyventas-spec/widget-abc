@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Francina Armengol",
+      "link": "https://www.elconfidencialdigital.com/politica/francina-armengol/202612100500001509602.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/09/2026120919511021318.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Antonio Maíllo",
       "link": "https://www.elconfidencialdigital.com/politica/antonio-maillo/202612042106081508705.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120421004527804.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Pedro Sánchez en La Moncloa",
       "link": "https://www.elconfidencialdigital.com/politica/pedro-sanchez-moncloa/202612041012461508391.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120410094939324.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Miquel Iceta",
-      "link": "https://www.elconfidencialdigital.com/politica/miquel-iceta/202612040500001508220.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/03/2026120317121668105.jpg",
       "tipo": "imagen"
     }
   ]

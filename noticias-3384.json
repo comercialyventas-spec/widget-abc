@@ -2,6 +2,12 @@
   "noticias": [
     {
       "titulo": "Tablero deportivo - 09/12/26",
+      "link": "https://www.rtve.es/play/audios/tablero-deportivo/09-12-26/17350868/",
+      "imagen": "https://img2.rtve.es/a/17350868/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tablero deportivo - 08/12/26",
       "link": "https://www.rtve.es/play/audios/tablero-deportivo/09-12-26/17348946/",
       "imagen": "https://img2.rtve.es/a/17348946/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "Tablero deportivo - 02/12/26",
       "link": "https://www.rtve.es/play/audios/tablero-deportivo/02-12-26/17342088/",
       "imagen": "https://img2.rtve.es/a/17342088/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Arengas: cuando el verbo precede a la batalla... ¡esta semana, en Tablero Ilustrado!",
-      "link": "https://www.rtve.es/play/audios/tablero-deportivo/arengas-cuando-verbo-precede-batalla-tablero-ilustrado/17338113/",
-      "imagen": "https://img2.rtve.es/a/17338113/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

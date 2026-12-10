@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Calima en Canarias",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-091226/17350758/",
+      "imagen": "https://img.rtve.es/imagenes/calima-canarias/01796849002386.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rachas muy fuertes en el litoral y prelitoral de Tarragona",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-09-12-26/17350090/",
       "imagen": "https://img.rtve.es/imagenes/rachas-muy-fuertes-litoral-prelitoral-tarragona/01796828144813.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Estabilidad generalizada con nieblas densas en el interior",
       "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-08-12-2026/17348165/",
       "imagen": "https://img.rtve.es/imagenes/estabilidad-generalizada-nieblas-densas-interior/01796666758985.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nieblas densas en la meseta norte, este de la sur, interiores de Galicia y depresiones del nordeste",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-071226/17348039/",
-      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-meseta-norte-este-sur-interiores-galicia-depresiones-del-nordeste/01796676026424.jpg",
       "tipo": "imagen"
     }
   ]
