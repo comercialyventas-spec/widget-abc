@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mueren al menos 20 personas en un ataque contra un autobús en la ciudada ucraniana de Zaporiyia",
+      "link": "https://www.rtve.es/noticias/20261211/guerra-ucrania-rusia-ataque-zaporiyia-autobus-kiev/17354164.shtml",
+      "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-ataque-zaporiyia-autobus-kiev/01797002904100.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Al menos 13 heridos en un ataque hutí contra el rascacielos Kingdom Centre en el centro financiero de Riad",
       "link": "https://www.rtve.es/noticias/20261209/ataque-huties-riad-rascacielos-arabia-saudi/17348972.shtml",
       "imagen": "https://img.rtve.es/imagenes/ataque-huties-riad-rascacielos-arabia-saudi/01796783210955.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Rutte promete a Ucrania que la OTAN hará todo lo posible para reforzar sus defensas contra los misiles rusos",
       "link": "https://www.rtve.es/noticias/20261201/guerra-ucrania-rusia-otan-rutte-defensas-aereas-misiles-zelenski/17339023.shtml",
       "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-otan-rutte-defensas-aereas-misiles-zelenski/01796126433720.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un informe de la ONU acusa a Israel de crímenes de guerra y de lesa humanidad en el Líbano",
-      "link": "https://www.rtve.es/noticias/20261201/informe-onu-acusa-israel-crimenes-guerra-lesa-humanidad-libano/17338764.shtml",
-      "imagen": "https://img.rtve.es/imagenes/informe-onu-acusa-israel-crimenes-guerra-lesa-humanidad-libano/01796124125382.jpg",
       "tipo": "imagen"
     }
   ]

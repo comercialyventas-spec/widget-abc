@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La sabiduría de la lengua",
+      "link": "https://elpais.com/opinion/2026-12-11/la-sabiduria-de-la-lengua.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VYJL357IX5C2HOCLNYL5ABU2EI.jpg?auth=6f99e0b791b43fa5135c271efa91d02637460ee1c5aacf5a181d7aa1b311ca47",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Peridis: la alfombra voladora",
       "link": "https://elpais.com/opinion/2026-12-11/peridis-la-alfombra-voladora.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/63Z3ILP7ONEYZK3Y2BPWQM64IY.jpg?auth=4eb12493239cea24049427a519e110b5554c193904c214fffdb71b60114cbedd",
@@ -28,12 +34,6 @@
       "titulo": "Españoles: ¡a trabajar!",
       "link": "https://elpais.com/opinion/2026-12-11/espanoles-a-trabajar.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/ZCGW637VU5A6ZFMCKKIIF6WNTM.jpg?auth=883ae3415759af5840f2da0aba8ece1294fdf3e10c6eb6182ee767cc2845c940",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La política exterior y el Gobierno que viene",
-      "link": "https://elpais.com/opinion/2026-12-11/la-politica-exterior-y-el-gobierno-que-viene.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/VDDVLSSL4RCR5LS7BGSMBXDPQE.jpg?auth=f62b9981436ee29c5566d682792f47a23e30ef21b6185bca25babead654ed970",
       "tipo": "imagen"
     }
   ]

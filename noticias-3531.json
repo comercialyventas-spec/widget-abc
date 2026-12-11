@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nieblas densas, calima y viento fuerte",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-11-12-2026/17352833/",
+      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-calima-viento-fuerte/01796920672106.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rachas muy fuertes de tramontana en zonas expuestas del Ampurdán",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-101226/17352697/",
       "imagen": "https://img.rtve.es/imagenes/rachas-muy-fuertes-tramontana-zonas-expuestas-del-ampurdan/1796935188430.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Rachas muy fuertes en el litoral y prelitoral de Tarragona",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-09-12-26/17350090/",
       "imagen": "https://img.rtve.es/imagenes/rachas-muy-fuertes-litoral-prelitoral-tarragona/01796828144813.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las nieblas densas y las heladas marcarán este miércoles",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-09-12-2026/17348989/",
-      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-heladas-marcaran-este-miercoles/01796750169062.jpg",
       "tipo": "imagen"
     }
   ]

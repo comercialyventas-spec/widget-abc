@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "La Organización Nacional de Trasplantes sufre un ciberataque",
+      "link": "https://elpais.com/tecnologia/2026-12-11/la-organizacion-nacional-de-transplantes-sufre-un-ciberataque.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/MX6K2ZNPIVJ2LEPLN5HQB3I7SA.jpg?auth=de73c9a856096b592100e4cee4afc5feadd3af910cbff6ebe1242d4dff20e507",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
+      "link": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/EK7XMCXPZBOMJA4DEW4GJ3Z2BY.jpg?auth=07b839e79dec0b714ac87050b60aaeb077c77d11900314298014096f6b99fdc4",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
       "link": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/2CWY7XTLLRBHHO54RN6JWKR7FQ.jpg?auth=bd6741f83887e4cfcb5987917a29aa7db7c22dd4ce5ae24b68f8f46fd4148318",
@@ -22,18 +34,6 @@
       "titulo": "Una comunicación irresponsable de los avances criptográficos de la IA",
       "link": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/R2IJ76WEHD33CKJHI6ND6R5ZDE.jpg?auth=7026875bea257261fdedcc5a75c99e38802cc3c3b08b25c22d82bfee73b994f7",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
-      "link": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/OUPUG6CCLJFPNO7TCKULX5RH5Y.jpg?auth=3dd5ab8c36ba016951d308c5201cdddb9330cf7960ccac607aa06dcd3cae45d0",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
-      "link": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/EZ6S4J5QYVDY3GRBT4U4RLN77Y.JPG?auth=2c933a96760fe971cbc42015cadcd6f919cc99f688b496356b7f2e6c19d7504f",
       "tipo": "imagen"
     }
   ]

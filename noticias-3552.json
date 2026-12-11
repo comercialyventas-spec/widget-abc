@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "El tiempo en Asturias - 11/12/26",
+      "link": "https://www.rtve.es/play/videos/panorama-regional/tiempo-asturias-11-12-26/17353715/",
+      "imagen": "https://img.rtve.es/imagenes/tiempo-asturias-111226/01796996051619.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Panorama Regional - 11/12/26",
+      "link": "https://www.rtve.es/play/videos/panorama-regional/panorama-regional-11-12-26/17353709/",
+      "imagen": "https://img.rtve.es/imagenes/panorama-regional-111226/1796995797972.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Panorama Regional 2 - 10/12/26",
       "link": "https://www.rtve.es/play/videos/panorama-regional/panorama-regional-2-10-12-26/17352071/",
       "imagen": "https://img.rtve.es/imagenes/panorama-regional-2-101226/01796915234138.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Panorama Regional 2 - 09/12/26",
       "link": "https://www.rtve.es/play/videos/panorama-regional/panorama-regional-2-09-12-26/17350156/",
       "imagen": "https://img.rtve.es/imagenes/panorama-regional-2-091226/01796828965432.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Principado pone en marcha una campaña navideña para fomentar el consumo de merluza",
-      "link": "https://www.rtve.es/play/videos/panorama-regional/principado-fomentar-consumo-merluza/17349861/",
-      "imagen": "https://img.rtve.es/imagenes/principado-pone-marcha-campana-navidena-para-fomentar-consumo-merluza/01796824668164.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El tiempo en Asturias - 09/12/26",
-      "link": "https://www.rtve.es/play/videos/panorama-regional/tiempo-asturias-09-12-26/17349837/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-asturias-091226/01796823798448.jpg",
       "tipo": "imagen"
     }
   ]

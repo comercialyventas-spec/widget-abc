@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Madrid (mediodía) - 11/12/26",
+      "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/cronica-madrid-mediodia-11-12-26/17354266/",
+      "imagen": "https://img2.rtve.es/a/17354266/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "MEDIODIA RNE MADRID - 11/12/26",
+      "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/mediodia-rne-madrid-11-12-26/17353650/",
+      "imagen": "https://img2.rtve.es/a/17353650/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Madrid (tarde) - 10/12/26",
       "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/cronica-madrid-tarde-10-12-26/17352984/",
       "imagen": "https://img2.rtve.es/a/17352984/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Crónica de Madrid (tarde) - 09/12/26",
       "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/cronica-madrid-tarde-09-12-26/17350629/",
       "imagen": "https://img2.rtve.es/a/17350629/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODIA RNE MADRID - 09/12/26",
-      "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/mediodia-rne-madrid-09-12-26/17349938/",
-      "imagen": "https://img2.rtve.es/a/17349938/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Madrid (mediodía) - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/madrid-informativos-rne/cronica-madrid-mediodia-09-12-2026/17349904/",
-      "imagen": "https://img2.rtve.es/a/17349904/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Universo UNED - 11/12/26",
+      "link": "https://www.rtve.es/play/videos/universo-uned/11-12-26/17353374/",
+      "imagen": "https://img.rtve.es/imagenes/universo-uned-111226/01796988947702.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Universo UNED - 04/12/26",
       "link": "https://www.rtve.es/play/videos/universo-uned/04-12-26/17344442/",
       "imagen": "https://img.rtve.es/imagenes/universo-uned-041226/01796380027164.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Universo UNED - 06/11/26",
       "link": "https://www.rtve.es/play/videos/universo-uned/06-11-26/17302952/",
       "imagen": "https://img.rtve.es/imagenes/universo-uned-061126/1793960721116.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Universo UNED - 30/10/26",
-      "link": "https://www.rtve.es/play/videos/universo-uned/30-10-26/17289825/",
-      "imagen": "https://img.rtve.es/imagenes/universo-uned-301026/01793355366514.jpg",
       "tipo": "imagen"
     }
   ]
