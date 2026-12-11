@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Historia de nuestro cine - Calle Mayor",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/calle-mayor/6547810/",
+      "imagen": "https://img.rtve.es/imagenes/historia-nuestro-cine-calle-mayor/1654268954625.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Western de la 2 - La caza del oro",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/caza-del-oro/5916030/",
       "imagen": "https://img.rtve.es/imagenes/western-2-caza-del-oro/1621945654019.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine de siempre - City of Angels",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/city-angels/16613699/",
       "imagen": "https://img.rtve.es/imagenes/cine-siempre-city-of-angels/01749205440975.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sesión de tarde - Grease",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/grease/7047909/",
-      "imagen": "https://img.rtve.es/imagenes/sesion-tarde-grease/1704194667417.jpg",
       "tipo": "imagen"
     }
   ]

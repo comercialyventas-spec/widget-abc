@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Extremadura Mañana 11/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-11-12-2026/17352865/",
+      "imagen": "https://img2.rtve.es/a/17352865/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica de Extremadura 10/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-10-12-2026/17352861/",
+      "imagen": "https://img2.rtve.es/a/17352861/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Extremadura Tarde - 10/12/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-tarde-10-12-26/17352591/",
       "imagen": "https://img2.rtve.es/a/17352591/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Un año sin Robe. Lo recordamos con Javier Menéndez Flores, autor de \"Extremoduro. De profundis\" - 10/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/robe-javier-menendez-flores-extremoduro-profundis-10-12-2026/17349442/",
       "imagen": "https://img2.rtve.es/a/17349442/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Extremadura Mañana 10/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-10-12-2026/17351131/",
-      "imagen": "https://img2.rtve.es/a/17351131/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Badajoz Mañana - 10/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-badajoz-manana-10-12-2026/17351028/",
-      "imagen": "https://img2.rtve.es/a/17351028/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

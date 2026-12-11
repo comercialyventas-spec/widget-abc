@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Aston Martin le quita los grilletes a Adrian Newey",
+      "link": "https://elpais.com/deportes/formula-1/2026-12-11/aston-martin-le-quita-los-grilletes-a-adrian-newey.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/6IS2CIYJMNGW7MIQQUC6WIKXEE.jpg?auth=d6c35aad8c20fca9c56418af89eb530fb8751d72559dc4b3b7cc344a16590fc6&width=3801&height=2575&smart=true",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Rey recibe a Marc Márquez, que llega en una Ducati Scrambler a La Zarzuela",
       "link": "https://elpais.com/deportes/motociclismo/2026-12-10/el-rey-recibe-a-marc-marquez-que-llega-en-una-ducati-scrambler-a-la-zarzuela.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/ENPTBJNWMVBFDFKJUAXBUVSUOM.JPG?auth=58c443ae16deb53b6f3cd849e24e88ec9f73a11515f5b9e6d48440d2979aa616&width=2976&height=1984&smart=true",
@@ -19,21 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Max Verstappen se queda sin voz",
-      "link": "https://elpais.com/deportes/formula-1/2026-12-06/max-verstappen-se-queda-sin-voz.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/2DNDALS7DRGKPHYNA6H24QZ27M.jpg?auth=952e36f68c4dce6b17c2bd4de67cce14bd41460d23e2f09be8fc03cda7cd1f80&width=5075&height=3383&focal=3218%2C1283",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "La última victoria de Marc Márquez, retirarse a tiempo y en la cumbre",
       "link": "https://elpais.com/deportes/motociclismo/2026-12-06/la-ultima-victoria-de-marc-marquez-retirarse-a-tiempo-y-en-la-cumbre.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/V5W7P3ZFONHKZIHO6OMHYD6WSY.jpg?auth=f6ecc352b67d0d057972c2e6b770c1592cf273bd2d9fecb9dd89d54cecf91b36&width=3959&height=2969&focal=2031%2C850",
       "tipo": "imagen"
     },
     {
-      "titulo": "No hay consuelo para Russell en un GP de Qatar que gana Antonelli",
-      "link": "https://elpais.com/deportes/formula-1/2026-11-29/no-hay-consuelo-para-russell-en-un-gp-de-qatar-que-gana-antonelli.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/WBUEYOBV6FOLVJ464DYLRXYIOI.jpg?auth=dca52ab5d6a6e9018e918f57789f650805dec5418f75a7fdbbacb6eb0023f42f&width=5210&height=3397&focal=3044%2C1913",
+      "titulo": "Max Verstappen se queda sin voz",
+      "link": "https://elpais.com/deportes/formula-1/2026-12-06/max-verstappen-se-queda-sin-voz.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/2DNDALS7DRGKPHYNA6H24QZ27M.jpg?auth=952e36f68c4dce6b17c2bd4de67cce14bd41460d23e2f09be8fc03cda7cd1f80&width=5075&height=3383&focal=3218%2C1283",
       "tipo": "imagen"
     }
   ]
