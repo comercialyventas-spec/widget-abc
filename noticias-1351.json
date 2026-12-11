@@ -1,40 +1,34 @@
 {
   "noticias": [
     {
+      "titulo": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+      "link": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/TZUBVMRT4NBIPDZYDIMJK647JM.jpg?auth=57d73da2187e7f08431ffd0ac1b703a8e249b2bc703948ced8c0d5f22e709936"
+    },
+    {
+      "titulo": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+      "link": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/THBQEYFLMJBTVNZ7RDWCQ2JJHA.jpg?auth=0922d99f441ec6e129ebc3127935490945f4e17ab75976094fa1a345e6f90508"
+    },
+    {
+      "titulo": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+      "link": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/CWHP776B7NGPVLAE6J5PUEOJ3M.jpeg?auth=0cde5f5b78bb08e95a5fdb040b9c67e7f3946b9f78723758e85693ca274b6b3b"
+    },
+    {
+      "titulo": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/TUSFKGPK7RL6HDECVZF6MLUMSE.jpg?auth=345c76eb49779f69cd03263f3f173b0e3c9dde5bfb4625af7ca7140bba49f8b6"
+    },
+    {
+      "titulo": "La Junta Electoral Central abre un segundo expediente a Silvia Intxaurrondo por criticar la negativa de Feijóo a ser entrevistado",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-abre-un-segundo-expediente-a-silvia-intxaurrondo-por-criticar-la-negativa-de-feijoo-a-ser-entrevistado.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/5TTDRVP735DI3IVWGW4JJGYVGU.jpg?auth=82c09259d84ead168ef6da8b60d540608a459f39cb4caec2d1a2fd5c85499375"
+    },
+    {
       "titulo": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
       "link": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261211/1248398_091541_video_1800.mp4",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La política exterior y el Gobierno que viene",
-      "link": "https://elpais.com/opinion/2026-12-11/la-politica-exterior-y-el-gobierno-que-viene.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/VDDVLSSL4RCR5LS7BGSMBXDPQE.jpg?auth=f62b9981436ee29c5566d682792f47a23e30ef21b6185bca25babead654ed970",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
-      "link": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Qué ganan PP y VOX insistiendo en el fraude electoral?",
-      "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-11/que-ganan-pp-y-vox-insistiendo-en-el-fraude-electoral.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/EKNMI6X6YJDOJJLEETPLIHWSIM.png?auth=3d14506827f70d82e1104c0bf321305db5dc4be179ea20b1171a1199d76da3b5&width=1200",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La memoria no puede derogarse",
-      "link": "https://elpais.com/opinion/2026-12-11/la-memoria-no-puede-derogarse.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/D2Z5GZQ5EJEOZL6S6N4G546XZA.jpg?auth=f417b0d3e51651905510425d5e68631ed251ce31bd80b8754d7af5fe9bc7c87b",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "“A más grande, más alcalde”: cómo los insultos gordofóbicos contra Zohran Mamdani se han vuelto a favor del líder socialista",
-      "link": "https://elpais.com/icon/2026-12-11/a-mas-grande-mas-alcalde-como-los-insultos-gordofobicos-contra-zohran-mamdani-se-han-vuelto-a-favor-del-lider-socialista.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/6267Y36EDZFH7PKZIRV2S6S7IE.jpg?auth=8cbecd954b06f2ba9ba006bcb35d84115611c2a3c2c515ad4772a55eccee38fc",
-      "tipo": "imagen"
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261211/1248398_091541_video_1800.mp4"
     }
   ]
 }
