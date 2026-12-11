@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los que han ganado",
+      "link": "https://www.eldiario.es/opinion/han-ganado_131_13728744.html",
+      "imagen": "https://static.eldiario.es/clip/c6303ff6-dc44-4e3b-9c9a-e3b6b83e03ae_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¡Más madera!",
       "link": "https://www.eldiario.es/opinion/madera_131_13723052.html",
       "imagen": "https://static.eldiario.es/clip/666fb8b6-ff39-4028-96e3-7d810bad4850_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El informe",
       "link": "https://www.eldiario.es/opinion/informe_131_13712624.html",
       "imagen": "https://static.eldiario.es/clip/71cffd81-2934-43c7-a36d-966b3b66736c_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ya tenemos ganador",
-      "link": "https://www.eldiario.es/opinion/ganador_131_13704326.html",
-      "imagen": "https://static.eldiario.es/clip/81d7d7bf-211e-4fbc-951b-045451d5e5c7_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

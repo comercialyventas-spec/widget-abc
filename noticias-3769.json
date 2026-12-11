@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un ave causó el accidente de helicóptero donde murió una familia española en Nueva York",
+      "link": "https://www.rtve.es/noticias/20261211/ave-causo-accidente-helicoptero-donde-murio-familia-espanola-nueva-york/17352811.shtml",
+      "imagen": "https://img.rtve.es/imagenes/ave-causo-accidente-helicoptero-donde-murio-familia-espanola-nueva-york/01744345603684.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Detenido un hombre tras apuñalar a su mujer y a su hijo de 9 años en Leganés, Madrid",
       "link": "https://www.rtve.es/noticias/20261208/detenido-hombre-tras-apunalar-mujer-hijo-leganes-madrid/17348423.shtml",
       "imagen": "https://img.rtve.es/imagenes/detenido-hombre-tras-apunalar-mujer-hijo-leganes-madrid/01796730104368.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Mueren cinco personas en Rusia en un \"incidente\" en un centro de investigación nuclear",
       "link": "https://www.rtve.es/noticias/20261204/mueren-cinco-personas-rusia-incendio-centro-investigacion-nuclear/17344294.shtml",
       "imagen": "https://img.rtve.es/imagenes/mueren-cinco-personas-rusia-incendio-centro-investigacion-nuclear/01796379074163.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un home, atacat per tres gossos de caça a Pedralbes: \"Van venir contra mi\"",
-      "link": "https://www.rtve.es/play/noticies/20261203/home-atacat-gossos-caca-pedralbes/17343473.shtml",
-      "imagen": "https://img.rtve.es/imagenes/home-atacat-gossos-caca-pedralbes/01796312865155.jpg",
       "tipo": "imagen"
     }
   ]

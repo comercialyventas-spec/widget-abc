@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La caída de Netanyahu",
+      "link": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4JSZ37IEIRAETEUJRWRN3JLHVM.jpg?auth=aed2034761e3f3eb037a27311f8daea8d638400c23d3fa5822a69c91f82113f8",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Roto: vivienda",
       "link": "https://elpais.com/opinion/2026-12-10/el-roto-vivienda.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/VHGWZRYDKJD7TFMA5NMLX7ADDE.jpg?auth=d1f5bb1e455abd5f24ccc830ffe5518673dbd6666a42e3b791cae5b0b8ae6d7d",
@@ -28,12 +34,6 @@
       "titulo": "Persistir en el control de las redes",
       "link": "https://elpais.com/opinion/2026-12-10/persistir-en-el-control-de-las-redes.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/MTHU2MHRKJBRXHK6ERN3LET324.jpg?auth=18c9fdb9149671fc65ba300b8f76bdb3686c61a6609e7ca2c950d39a6a374d7b",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Me casé con el CEO",
-      "link": "https://elpais.com/opinion/2026-12-10/me-case-con-el-ceo.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/RDHWKKR4DFBF3PKO4FW4KCLHRI.jpeg?auth=434b35d0e39de694c3f3d8cb84be97f6aa19d32a3b633145f325404a3b8aa260",
       "tipo": "imagen"
     }
   ]
