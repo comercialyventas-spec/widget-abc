@@ -1,7 +1,7 @@
 name: Diagnostico de tienda (solo lectura)
 
 # Se lanza cuando Claude sube migracion/diagnostico_tienda.txt (una URL por linea).
-# Descarga cada URL desde GitHub y deja como avisos: codigo, pistas de plataforma y enlaces internos. No cambia nada.
+# Descarga cada URL desde GitHub y deja UN resumen como aviso (GitHub solo muestra 10 avisos por paso). No cambia nada.
 on:
   push:
     branches: [main]
@@ -17,22 +17,15 @@ jobs:
         run: |
           set +e
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          : > /tmp/res.txt
           while IFS= read -r url; do
             case "$url" in http://*|https://*) ;; *) continue ;; esac
-            info=$(curl -s -L -m 45 -A "$UA" -H "Accept-Language: es-ES,es;q=0.9" -o /tmp/c -w "%{http_code} %{size_download} %{url_effective}" "$url")
-            ld=$(grep -o -i -E '"@type" *: *"[A-Za-z]+"' /tmp/c | sort | uniq -c | sort -rn | head -6 | tr '\n' ',')
-            enl=$(grep -o -E 'href="[^"#]+"' /tmp/c | sed 's/href="//;s/"$//' | awk '!v[$0]++' | head -70 | tr '\n' ' ')
-            echo "::notice::$info | LD: $ld"
-            echo "::notice::ENLACES $url => $enl"
-            img=$(grep -o -i -E '(src|data-src|content)="[^"]+\.(jpg|jpeg|png|webp)[^"]*"' /tmp/c | awk '!v[$0]++' | head -25 | tr '\n' ' ')
-            echo "::notice::IMG $url => $img"
-            eur=$(grep -o -E '.{80}[0-9]+[,.][0-9]{2} ?€.{20}' /tmp/c | head -3 | tr '\n' '|')
-            echo "::notice::EUR $url => $eur"
-            og=$(grep -o -i -E '<(meta|title)[^>]*(og:|title)[^>]*>' /tmp/c | head -8 | tr '\n' ' ')
-            echo "::notice::META $url => $og"
+            info=$(curl -s -L -m 45 -A "$UA" -H "Accept-Language: es-ES,es;q=0.9" -o /tmp/c -w "%{http_code} %{size_download}" "$url")
             cnt=$(grep -o -E 'href="/[a-z-]+/[a-z0-9-]+/[a-z0-9-]+-[0-9]{12}"' /tmp/c | sort -u | wc -l)
-            echo "::notice::NPROD $url => $cnt"
-            raw=$(grep -o -E '.{700}href="/[a-z-]+/[a-z0-9-]+/[a-z0-9-]+-[0-9]{12}".{900}' /tmp/c | head -1 | sed 's/_ngcontent-[a-z0-9]*=""//g')
-            echo "::notice::RAW $url => $raw"
+            txt=$(grep -o -E '[0-9]+ productos' /tmp/c | head -1)
+            pag=$(grep -o -E '<app-pagination>.{0,300}' /tmp/c | head -1 | sed 's/_ngcontent-[a-z0-9]*=""//g' | cut -c1-300)
+            echo "$url => $info | enlaces de producto: $cnt | $txt | pag: $pag" >> /tmp/res.txt
             sleep 2
           done < migracion/diagnostico_tienda.txt
+          split -l 3 /tmp/res.txt /tmp/trozo_
+          for f in /tmp/trozo_*; do echo "::notice::$(paste -sd'#' "$f" | sed 's/#/ ### /g')"; done
