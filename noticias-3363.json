@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Cantabria - 12/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-12-12-26/17354974/",
+      "imagen": "https://img2.rtve.es/a/17354974/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Comer de Oído - 12/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/comer-oido-12-12-26/17354971/",
+      "imagen": "https://img2.rtve.es/a/17354971/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Tarde - 11/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/informativo-tarde-11-12-26/17354548/",
       "imagen": "https://img2.rtve.es/a/17354548/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Buenos Días Cantabria - 11/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-11-12-26/17352894/",
       "imagen": "https://img2.rtve.es/a/17352894/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Tarde - 10/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/informativo-tarde-10-12-26/17352596/",
-      "imagen": "https://img2.rtve.es/a/17352596/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Cantabria - 10/12/2026",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-10-12-2026/17351861/",
-      "imagen": "https://img2.rtve.es/a/17351861/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las noches del Monumental - Traffic Strin",
+      "link": "https://www.rtve.es/play/videos/las-noches-del-monumental/traffic-strin/17354767/",
+      "imagen": "https://img.rtve.es/imagenes/noches-del-monumental-traffic-strin/01797059922031.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las noches del Monumental - Andrea Motis Trío",
       "link": "https://www.rtve.es/play/videos/las-noches-del-monumental/andrea-motis-trio/17345957/",
       "imagen": "https://img.rtve.es/imagenes/noches-del-monumental-andrea-motis-trio/01796454896009.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Las noches del Monumental - Ignacio Álvarez Blas",
       "link": "https://www.rtve.es/play/videos/las-noches-del-monumental/ignacio-alvarez-blas/17092914/",
       "imagen": "https://img.rtve.es/imagenes/noches-del-monumental-ignacio-alvarez-blas/01780122304212.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las noches del Monumental - Kontrastes",
-      "link": "https://www.rtve.es/play/videos/las-noches-del-monumental/kontrastes/17082702/",
-      "imagen": "https://img.rtve.es/imagenes/noches-del-monumental-kontrastes/01779516876537.jpg",
       "tipo": "imagen"
     }
   ]

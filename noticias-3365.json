@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de fin de semana Castilla-La Mancha 12/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cronica-fin-semana-castilla-mancha-12-12-26/17354998/",
+      "imagen": "https://img2.rtve.es/a/17354998/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Tarde Castilla-La Mancha 11/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-tarde-castilla-mancha-11-12-26/17354560/",
       "imagen": "https://img2.rtve.es/a/17354560/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Local Toledo Matinal - 11/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-toledo-matinal-11-12-26/17353589/",
       "imagen": "https://img2.rtve.es/a/17353589/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Albacete Mediodía - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-albacete-mediodia-11-12-26/17353559/",
-      "imagen": "https://img2.rtve.es/a/17353559/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

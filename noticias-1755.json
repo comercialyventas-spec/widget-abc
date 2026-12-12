@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Querido planeta",
+      "link": "https://www.publico.es/opinion/vinetas/querido-planeta.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/10/6b1aa1f79c698.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Posiciones",
+      "link": "https://www.publico.es/opinion/vinetas/posiciones.html",
+      "imagen": "https://www.publico.es/files/listing_square/files/fp/uploads/2026/12/08/6b1830e5358d8.r_d.679-457-1928.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Intercambio de ideas",
+      "link": "https://www.publico.es/opinion/vinetas/intercambio-ideas.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/06/6b15a19403c13.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Hipocresía",
       "link": "https://www.publico.es/opinion/vinetas/hipocresia-2.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/03/6b119b11d69fe.jpeg",
@@ -16,24 +34,6 @@
       "titulo": "Pintan bastos",
       "link": "https://www.publico.es/opinion/vinetas/pintan-bastos.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/11/30/6b0d615cda0b3.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ya lo decía el Principito",
-      "link": "https://www.publico.es/opinion/vinetas/decia-principito.html",
-      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/11/26/6b0815b61c948.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Izquierda, derecha, ultraderecha",
-      "link": "https://www.publico.es/opinion/vinetas/izquierda-derecha-ultraderecha.html",
-      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/11/22/6b02e0fb0def4.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Europa exporta valores",
-      "link": "https://www.publico.es/opinion/vinetas/europa-exporta-valores.html",
-      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/11/19/6aff236cc0136.jpeg",
       "tipo": "imagen"
     }
   ]

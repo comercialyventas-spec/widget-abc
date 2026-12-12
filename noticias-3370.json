@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Galicia 13:30 - 12/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/cronica-galicia-13-30-12-12-26/17354973/",
+      "imagen": "https://img2.rtve.es/a/17354973/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Entrevista a Ivana Abuin - 12/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/entrevista-ivana-abuin-12-12-26/17354943/",
+      "imagen": "https://img2.rtve.es/a/17354943/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Galicia 19:50 - 11/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-19-50-11-12-26/17354546/",
       "imagen": "https://img2.rtve.es/a/17354546/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo A Coruña 8:45 - 11/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-coruna-8-45-11-12-26/17353528/",
       "imagen": "https://img2.rtve.es/a/17353528/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Galicia 7:45 - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-7-45-11-12-26/17353524/",
-      "imagen": "https://img2.rtve.es/a/17353524/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "20261211094308884 INFORMATIVO PONTEVEDRA 8:45 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/20261211094308884-informativo-pontevedra-8-45-11-12-2026/17353499/",
-      "imagen": "https://img2.rtve.es/a/17353499/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

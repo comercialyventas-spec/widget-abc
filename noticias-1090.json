@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "El primer ministro belga dimite por segunda vez tras no alcanzar un acuerdo presupuestario",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-12/primer-ministro-belga-dimite-segunda-vez-no-alcanzar-acuerdo-presupuestario_4482999/",
+      "imagen": "https://images.ecestaticos.com/jpy-YX8Gu5Guh80KQnjW1bEueHU=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff73%2F7d1%2F7c1%2Ff737d17c1f39adebe86eacd4272a568c.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un ruso gana un millón de dólares en la lotería pero no lo cobra",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-12/ruso-gana-millones-loteria-1tps_4482991/",
+      "imagen": "https://images.ecestaticos.com/YyZKeNNEn5KIkQg6GuN53J67pJI=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F985%2F6df%2F39c%2F9856df39cc9e8b97dc487fd440e6fb6f.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "¿Está Líbano al borde de una nueva guerra civil?: \"Hezbolá está dispuesto a ir más allá\"",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-12/libano-borde-nueva-guerra-civilno-toleraran-hezbola-sea-un-grupo-armado_4482904/",
+      "imagen": "https://images.ecestaticos.com/ZIKwHLU-iRxmGd7EMydhYrAbAKM=/0x58:2272x1336/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F44d%2F415%2Fe7b%2F44d415e7b723ba02f012126a0dfe41d0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Senado de EEUU aprueba fondos provisionales para evitar el cierre del Gobierno",
       "link": "https://www.elconfidencial.com/mundo/2026-12-12/senado-aprueba-financiacion-gobierno-federal-1hms_4482922/",
       "imagen": "https://images.ecestaticos.com/Y_LF3n1qXZDs0z0b9x83JA8YjJ0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb9f%2F802%2F782%2Fb9f80278236cc1239dd3def535ec7909.jpg",
@@ -13,27 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Una cadena de detonaciones en una fábrica de explosivos cerca de Belgrado deja más de 1.000 heridos y una persona muerta",
+      "titulo": "Una cadena de detonaciones en una fábrica de explosivos cerca de Belgrado deja más de 1.600 heridos y al menos 11 muertos",
       "link": "https://www.elconfidencial.com/mundo/2026-12-12/detonaciones-fabrica-de-explosivos-belgrado-300-heridos_4482882/",
       "imagen": "https://images.ecestaticos.com/WpndCvuPdBdJIMhlpba2LA6yywE=/0x237:2272x1515/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe2a%2Fc8a%2Ffa9%2Fe2ac8afa9e4125426459dfce0d313126.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El alimento que Estados Unidos odia que la Unión Europea no consuma: \"el nuestro es bonito, y el suyo es débil\"",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-12/eeuu-alimento-union-europea-prohibido-bonito-1qrt_4100751/",
-      "imagen": "https://images.ecestaticos.com/FruBPwORXvoV1suJfxU_Vk2xdjM=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F1b7%2F404%2Fdb2%2F1b7404db26c3e8c4c5f1beedd5040bbc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El 'mago' Netanyahu siempre tiene un as en la manga: esta vez, agitar las calles para \"salvar\" el país",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-12/el-mago-netanyahu-siempre-tiene-un-as-en-la-manga_4482842/",
-      "imagen": "https://images.ecestaticos.com/3qfIhUPHl3cJ7g5Aqb_oVmw8pCw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F206%2Fd3b%2F04e%2F206d3b04e5bbf4a6d2be47068278a38a.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Al menos dos muertos en un tiroteo cerca de un centro islámico en Milwaukee (Wisconsin)",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-11/milwaukee-confirma-multiples-victimas-en-un-tiroteo-cerca-de-un-centro-islamico_4482858/",
-      "imagen": "https://images.ecestaticos.com/SGFDR7wYmnrufAUB5JmnPUx95fI=/0x0:1200x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb94%2F205%2Fb6a%2Fb94205b6a180212ab3d93094eafbb1c4.jpg",
       "tipo": "imagen"
     }
   ]

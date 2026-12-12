@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Asturias 12/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-12-12-26/17354956/",
+      "imagen": "https://img2.rtve.es/a/17354956/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Asturias Tarde 11/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-tarde-11-12-26/17354962/",
+      "imagen": "https://img2.rtve.es/a/17354962/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Asturias 11/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-11-12-26/17353798/",
       "imagen": "https://img2.rtve.es/a/17353798/?imgProgApi=imgBackground&w=800",
@@ -9,8 +21,8 @@
     {
       "titulo": "Crónica de Asturias 10/12/2026",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-10-12-2026/17353289/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://img2.rtve.es/a/17353289/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
     },
     {
       "titulo": "Asturias Deportiva 11/12/26",
@@ -22,18 +34,6 @@
       "titulo": "Asturias Deportiva 13/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/asturias-deportiva-13-12-26/17353594/",
       "imagen": "https://img2.rtve.es/a/17353594/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Asturias Mañana 11/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-11-12-26/17352857/",
-      "imagen": "https://img2.rtve.es/a/17352857/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Asturias Tarde 10/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-tarde-10-12-26/17352581/",
-      "imagen": "https://img2.rtve.es/a/17352581/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

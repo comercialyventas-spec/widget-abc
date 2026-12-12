@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica Navarra 13:30 horas - 12/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-13-30-horas-12-12-2026/17354959/",
+      "imagen": "https://img2.rtve.es/a/17354959/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Navarra 09:05 horas - 12/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-09-05-horas-12-12-2026/17354791/",
       "imagen": "https://img2.rtve.es/a/17354791/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Salinas de Oro estrena en breve su Centro de Interpretación de la Sal",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/salinas-oro-estrena-breve-su-centro-interpretacion-sal/17353432/",
       "imagen": "https://img2.rtve.es/a/17353432/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Casa de las Mujeres de Pamplona celebra su séptimo aniversario",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/casa-mujeres-pamplona-celebra-su-septimo-aniversario/17353323/",
-      "imagen": "https://img2.rtve.es/a/17353323/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
