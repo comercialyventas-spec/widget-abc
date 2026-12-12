@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Un hombre ha muerto tras recibir dos impactos de bala en un tiroteo en Guardamal del Segura",
+      "link": "https://www.elperiodico.com/es/videos/sucesos/hombre-muerto-recibir-impactos-bala/137433675.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/919b02ec-6178-473e-b435-84f3f18c015c_1-1-large-aspect-ratio_default_0_x512y227.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cuestión de Estado: ¿Último gol de Sánchez?",
+      "link": "https://www.elperiodico.com/es/videos/politica/cuestion-ultimo-gol-sanchez/137402856.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/768db02a-7b52-4cd1-9560-632fcc088e9c_alta-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Localizada a 70 metros de profundidad en aguas de Pontevedra la avioneta portuguesa que se estrelló con tres personas a bordo",
       "link": "https://www.elperiodico.com/es/videos/sucesos/localizada-aeronave-metros-profundidad-aguas-avioneta/137425458.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/d067f966-b4c3-40a3-b964-d9a029b9cdf2_1-1-large-aspect-ratio_default_0_x441y125.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Una explosión de una planta industrial en Serbia causa más de mil heridos",
       "link": "https://www.elperiodico.com/es/videos/sociedad/explosion-planta-industrial-serbia-heridos-video/137421771.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/cf1da46e-8022-483e-9be9-e333023ec35f_1-1-large-aspect-ratio_default_0_x960y360.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Puigdemont: \"Disculpad el retraso, he tardado nueve años\"",
-      "link": "https://www.elperiodico.com/es/videos/politica/puigdemont-disculpad-retraso-he-tardado-video/137421053.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/2b00120d-c8c3-4866-bef2-20408b085bea_1-1-large-aspect-ratio_default_0_x562y249.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Carles Puigdemont llega al Parlament entre aplausos",
-      "link": "https://www.elperiodico.com/es/videos/politica/carles-puigdemont-llega-parlament-aplausos-video/137419076.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/a41c0d24-0ea5-4f7b-96d0-dc2b6edfa45f_1-1-large-aspect-ratio_default_0_x1252y463.jpg",
       "tipo": "imagen"
     }
   ]

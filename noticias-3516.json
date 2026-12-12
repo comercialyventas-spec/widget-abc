@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine - Sólo la verdad (Saint Judy)",
+      "link": "https://www.rtve.es/play/videos/cine-internacional/solo-verdad-saint-judy/17014291/",
+      "imagen": "https://img.rtve.es/imagenes/cine-solo-verdad-saint-judy/01775651922976.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine - Un reino unido",
       "link": "https://www.rtve.es/play/videos/cine-internacional/reino-unido/17351352/",
       "imagen": "https://img.rtve.es/imagenes/cine-reino-unido/01796902106775.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine - Ocean's 8",
       "link": "https://www.rtve.es/play/videos/cine-internacional/oceans-8/16995648/",
       "imagen": "https://img.rtve.es/imagenes/cine-oceans-8/01774378274330.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine - La memoria de un asesino",
-      "link": "https://www.rtve.es/play/videos/cine-internacional/memoria-asesino/17344520/",
-      "imagen": "https://img.rtve.es/imagenes/cine-memoria-asesino/01796384445186.jpg",
       "tipo": "imagen"
     }
   ]

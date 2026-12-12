@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine de barrio - El alegre divorciado",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/alegre-divorciado/15931376/",
+      "imagen": "https://img.rtve.es/imagenes/cine-barrio-alegre-divorciado/01706277724955.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine de barrio - Guapo heredero busca esposa",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/guapo-heredero-busca-esposa/17339328/",
       "imagen": "https://img.rtve.es/imagenes/cine-barrio-guapo-heredero-busca-esposa/01796131732308.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine - Soltera y madre en la vida",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/soltera-madre-vida/3624299/",
       "imagen": "https://img.rtve.es/imagenes/cine-soltera-madre-vida/01741347104036.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine de barrio - Soltera y madre en la vida (Presentación)",
-      "link": "https://www.rtve.es/play/videos/cine-de-barrio/soltera-madre-vida-presentacion/17325117/",
-      "imagen": "https://img.rtve.es/imagenes/cine-barrio-soltera-madre-vida-presentacion/1795289523141.jpg",
       "tipo": "imagen"
     }
   ]

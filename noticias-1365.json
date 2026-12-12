@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Puigdemont, en otra Cataluña",
+      "link": "https://elpais.com/opinion/2026-12-13/puigdemont-en-otra-cataluna.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261212/1248871_165354_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cómo doblar una toalla",
       "link": "https://elpais.com/opinion/2026-12-12/como-doblar-una-toalla.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/SYOBHNZW7RHNTHVAJSXA5IWY7Q.JPG?auth=c79221aeb593832b410f13f46c5a91fadfa6014f1563afad3055ad173eff4b97",
@@ -28,12 +34,6 @@
       "titulo": "Una lectora sobre los pacientes en lista de espera: “Me pregunto cuántos siguen mirando el móvil por si suena”",
       "link": "https://elpais.com/opinion/2026-12-12/una-lectora-sobre-los-pacientes-en-lista-de-espera-me-pregunto-cuantos-siguen-mirando-el-movil-por-si-suena.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/MOHZVYDDTNCOTGDIVCEGSNUYUI.jpg?auth=919fb49f5284eb31db746e8e8ccae039d8be768916980a569958a10e7ffd499c",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Flavita Banana: el chiste",
-      "link": "https://elpais.com/opinion/2026-12-12/flavita-banana-el-chiste.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/QBVLRTYSGFAHZDV335DKILA6MA.jpg?auth=2c49e95f9a3391a911da833642e73556bc6785ab2c836400855e8c87384d9541",
       "tipo": "imagen"
     }
   ]
