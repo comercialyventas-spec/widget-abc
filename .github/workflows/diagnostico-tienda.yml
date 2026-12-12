@@ -30,5 +30,9 @@ jobs:
             echo "::notice::EUR $url => $eur"
             og=$(grep -o -i -E '<(meta|title)[^>]*(og:|title)[^>]*>' /tmp/c | head -8 | tr '\n' ' ')
             echo "::notice::META $url => $og"
+            cnt=$(grep -o -E 'href="/[a-z-]+/[a-z0-9-]+/[a-z0-9-]+-[0-9]{12}"' /tmp/c | sort -u | wc -l)
+            echo "::notice::NPROD $url => $cnt"
+            raw=$(grep -o -E '.{700}href="/[a-z-]+/[a-z0-9-]+/[a-z0-9-]+-[0-9]{12}".{900}' /tmp/c | head -1 | sed 's/_ngcontent-[a-z0-9]*=""//g')
+            echo "::notice::RAW $url => $raw"
             sleep 2
           done < migracion/diagnostico_tienda.txt
