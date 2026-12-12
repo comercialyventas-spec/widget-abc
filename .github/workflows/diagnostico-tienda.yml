@@ -30,6 +30,17 @@ jobs:
             echo "$url => $info | API: $api | STATE: $est" >> /tmp/res.txt
             echo "$url => $info | enlaces de producto: $cnt | $txt | pag: $pag" >> /tmp/res.txt
             case "$url" in https://api.*) echo "CUERPO $url => $(head -c 1800 /tmp/c | tr '\n' ' ')" >> /tmp/res.txt;; esac
+            case "$url" in https://alquimiagranadashop.com/*) python3 - <<'PY' >> /tmp/res.txt
+import re,json,html
+t=open('/tmp/c',encoding='utf-8',errors='ignore').read()
+m=re.search(r'<script id="alquimia-app-state"[^>]*>(.*?)</script>',t,re.S)
+if m:
+    d=json.loads(m.group(1).replace('&q;','"').replace('&a;','&').replace('&l;','<').replace('&g;','>').replace('&s;',"'"))
+    for k,v in d.items():
+        if k.startswith('G.https://api.alquimiagranadashop.com/menu'): continue
+        print('CLAVE',k[:300],'| cuerpo:',json.dumps(v,ensure_ascii=False)[:700])
+PY
+;; esac
             sleep 2
           done < migracion/diagnostico_tienda.txt
           a=$(ls /tmp/l_*.txt | head -9 | tr '\n' ' '); echo "FICHEROS $a" >> /tmp/res.txt
