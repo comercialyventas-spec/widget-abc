@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine en familia - Kung Fu Panda 2",
+      "link": "https://www.rtve.es/play/videos/cine-en-familia/kung-fu-panda-2/16869970/",
+      "imagen": "https://img.rtve.es/imagenes/cine-familia-kung-fu-panda-2/01766406533283.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine infantil - Deep",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/deep/6643528/",
       "imagen": "https://img.rtve.es/imagenes/cine-infantil-deep/1657294523369.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine en familia - La película Pokémon. Volcanion y la maravilla mecánica",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/pokemon-volcanion-maravilla-mecanica/16762619/",
       "imagen": "https://img.rtve.es/imagenes/cine-familia-pelicula-pokemon-volcanion-maravilla-mecanica/01759941365454.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine en familia - La película Pokémon. Diancie y la crisálida de la destrucción",
-      "link": "https://www.rtve.es/play/videos/cine-en-familia/pokemon-diancie-crisalida-destruccion/16762723/",
-      "imagen": "https://img.rtve.es/imagenes/cine-familia-pelicula-pokemon-diancie-crisalida-destruccion/01759948328432.jpg",
       "tipo": "imagen"
     }
   ]
