@@ -29,6 +29,7 @@ jobs:
             est=$(grep -o -E '<script id="[^"]*state"[^>]*>.{0,700}' /tmp/c | head -1 | cut -c1-800)
             echo "$url => $info | API: $api | STATE: $est" >> /tmp/res.txt
             echo "$url => $info | enlaces de producto: $cnt | $txt | pag: $pag" >> /tmp/res.txt
+            case "$url" in https://api.*) echo "CUERPO $url => $(head -c 1800 /tmp/c | tr '\n' ' ')" >> /tmp/res.txt;; esac
             sleep 2
           done < migracion/diagnostico_tienda.txt
           a=$(ls /tmp/l_*.txt | head -9 | tr '\n' ' '); echo "FICHEROS $a" >> /tmp/res.txt
