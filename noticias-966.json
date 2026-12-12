@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "A paso lento e intenso",
+      "link": "https://elpais.com/television/series/a-paso-lento-e-intenso/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/UTK5KGJMWFAQTBOENTDKMZU5WQ.jpg?auth=dc0d712a59e714c24b52709fd1d06d28d77b003ef9a076fbb05543f0c7fa4186",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Supersubmarina emociona a Broncano en ‘La revuelta’: “Son amigos, son los más grandes. Os he visto cuando tocabais para 35 personas”",
       "link": "https://elpais.com/television/2026-12-11/supersubmarina-emociona-a-broncano-en-su-visita-a-la-revuelta-son-amigos-son-los-mas-grandes.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/7T2LGK6VABDU7GM7W7UHJ2J2UA.jpeg?auth=f3b738b6c63499f9e967dea6e4997304e8002ef27dcbd6fbaf28cb43d494565e",
@@ -28,12 +34,6 @@
       "titulo": "‘Matar a un oso’, un excelente thriller para un insólito caso real",
       "link": "https://elpais.com/television/series/2026-12-11/matar-a-un-oso-un-excelente-thriller-para-un-insolito-caso-real.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261130/1244199_121934_video_1800.mp4",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Matar a un oso",
-      "link": "https://elpais.com/television/series/matar-a-un-oso/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/CAOKRAXQTNCXDBZ2YJURXAENWI.jpeg?auth=9bddd72c8a7d280b2577299ac4f06e7caff3576a1bafdc43c8484db5ced46d95",
       "tipo": "imagen"
     }
   ]
