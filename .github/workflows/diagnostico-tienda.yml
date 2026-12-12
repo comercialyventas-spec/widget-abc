@@ -21,29 +21,9 @@ jobs:
           while IFS= read -r url; do
             case "$url" in http://*|https://*) ;; *) continue ;; esac
             info=$(curl -s -L -m 45 -A "$UA" -H "Accept-Language: es-ES,es;q=0.9" -o /tmp/c -w "%{http_code} %{size_download}" "$url")
-            cnt=$(grep -o -E 'href="/[a-z-]+/[a-z0-9-]+/[a-z0-9-]+-[0-9]{12}"' /tmp/c | sort -u | wc -l)
-            txt=$(grep -o -E '[0-9]+ productos' /tmp/c | head -1)
-            pag=$(grep -o -E '<app-pagination>.{0,300}' /tmp/c | head -1 | sed 's/_ngcontent-[a-z0-9]*=""//g' | cut -c1-300)
-            grep -o -E 'href="/[^"]+-[0-9]{12}"' /tmp/c | sort -u > "/tmp/l_$(echo "$url" | md5sum | cut -c1-6).txt"
-            api=$(grep -o -E 'https://[a-zA-Z0-9./_-]*(api|azurewebsites|backend)[a-zA-Z0-9./_?=&%-]{0,120}' /tmp/c | sort -u | head -6 | tr '\n' ' ')
-            est=$(grep -o -E '<script id="[^"]*state"[^>]*>.{0,700}' /tmp/c | head -1 | cut -c1-800)
-            echo "$url => $info | API: $api | STATE: $est" >> /tmp/res.txt
-            echo "$url => $info | enlaces de producto: $cnt | $txt | pag: $pag" >> /tmp/res.txt
-            case "$url" in https://api.*) echo "CUERPO $url => $(head -c 1800 /tmp/c | tr '\n' ' ')" >> /tmp/res.txt;; esac
-            case "$url" in https://alquimiagranadashop.com/*) python3 - <<'PY' >> /tmp/res.txt
-import re,json,html
-t=open('/tmp/c',encoding='utf-8',errors='ignore').read()
-m=re.search(r'<script id="alquimia-app-state"[^>]*>(.*?)</script>',t,re.S)
-if m:
-    d=json.loads(m.group(1).replace('&q;','"').replace('&a;','&').replace('&l;','<').replace('&g;','>').replace('&s;',"'"))
-    for k,v in d.items():
-        if k.startswith('G.https://api.alquimiagranadashop.com/menu'): continue
-        print('CLAVE',k[:300],'| cuerpo:',json.dumps(v,ensure_ascii=False)[:700])
-PY
-;; esac
+            echo "$url => $info" >> /tmp/res.txt
+            python3 migracion/diag_estado.py >> /tmp/res.txt 2>&1
             sleep 2
           done < migracion/diagnostico_tienda.txt
-          a=$(ls /tmp/l_*.txt | head -9 | tr '\n' ' '); echo "FICHEROS $a" >> /tmp/res.txt
-          for f in /tmp/l_*.txt; do echo "$f $(wc -l < $f)" >> /tmp/res.txt; done
           split -l 3 /tmp/res.txt /tmp/trozo_
           for f in /tmp/trozo_*; do echo "::notice::$(paste -sd'#' "$f" | sed 's/#/ ### /g')"; done
