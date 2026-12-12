@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El retorn, com una pel·lícula",
+      "link": "https://elpais.com/quadern/cinema-i-televisio/2026-12-12/el-retorn-com-una-pellicula.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/GHWUSOFCWJBQPDIOEU4FVNFK5M.JPG?auth=520a4acb943e69f0130a12c8a7999378954e0ec6bd306295b614094d1a0c2777",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Els 30 millors llibres del 2026",
       "link": "https://elpais.com/quadern/literatura/2026-12-11/els-30-millors-llibres-del-2026.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/YT5EOEBSSJGOLKK72MKVHUZ2B4.jpg?auth=b6489b95116aa4388b76bd27bbbec1c6d5256dd6b10de7e845913aa12a176482&width=1200",
@@ -28,12 +34,6 @@
       "titulo": "Les latituds de la veu a ‘Eleusis’, de Míriam Cano",
       "link": "https://elpais.com/quadern/literatura/2026-12-08/les-latituds-de-la-veu-a-eleusis-de-miriam-cano.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/QD6BANPW3RHHFAR7F5VPA5GGP4.jpg?auth=219e0f82f30f17ca2793384e373d3d650a5069124b9d2a7d7e04ed66c98af8a2",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El comiat de Portaceli: Mercè Rodoreda amb danses absurdes i llums de neó",
-      "link": "https://elpais.com/quadern/teatre/2026-12-07/el-comiat-de-portaceli-merce-rodoreda-amb-danses-absurdes-i-llums-de-neo.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/2BTUAWKVURF3PMJATDMPUD6FDE.jpg?auth=ba9d68f5a9df8ded3bd7753ab0d02e3a0b25121ad210b80593d611d9bb2337b8",
       "tipo": "imagen"
     }
   ]

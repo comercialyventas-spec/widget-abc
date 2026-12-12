@@ -1,7 +1,13 @@
 {
   "noticias": [
     {
-      "titulo": "Un tiroteo en un centro islámico en Milwaukee, Estados Unidos, deja un muerto y un herido",
+      "titulo": "El Senado de EE.UU. aprueba fondos provisionales para evitar el cierre del Gobierno",
+      "link": "https://www.rtve.es/noticias/20261212/senado-eeuu-aprueba-fondos-provisionales-para-evitar-cierre-del-gobierno/17354747.shtml",
+      "imagen": "https://img.rtve.es/imagenes/senado-eeuu-aprueba-fondos-provisionales-para-evitar-cierre-del-gobierno/01797066768745.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un tiroteo en un centro islámico en Milwaukee, Estados Unidos, deja dos muertos, incluido el atacante y un herido",
       "link": "https://www.rtve.es/noticias/20261211/tiroteo-centro-islamico-milwaukee-estados-unidos-deja-muerto-herido/17354650.shtml",
       "imagen": "https://img.rtve.es/imagenes/tiroteo-centro-islamico-milwaukee-estados-unidos-deja-muerto-herido/01797026737595.jpg",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "Navi Pillay denuncia el \"desprecio\" a la Justicia internacional al recoger el Nobel de la Paz: \"El Estado de derecho está siendo atacado\"",
       "link": "https://www.rtve.es/noticias/20261210/navi-pillay-recoge-nobel-paz-oslo/17351165.shtml",
       "imagen": "https://img.rtve.es/imagenes/navi-pillay-recoge-nobel-paz-oslo/01796906456040.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Putin presume de avanzar en Ucrania pese a la falta de combustible y advierte a los europeos en su rueda de prensa anual",
-      "link": "https://www.rtve.es/noticias/20261210/putin-rueda-prensa-anual/17347822.shtml",
-      "imagen": "https://img.rtve.es/imagenes/putin-rueda-prensa-anual/01796895860403.jpg",
       "tipo": "imagen"
     }
   ]

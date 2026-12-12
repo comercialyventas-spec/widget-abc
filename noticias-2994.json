@@ -1,16 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Próximos eventos",
-      "link": "https://www.europapress.es/desayunos/informativos/foro-sanidad-espana-investigacion-innovacion-salud-1495.html",
-      "imagen": "https://img.europapress.es/imagenes/desayunos/dc251fc6-9873-4e9f-a664-04dd6d09ed5e.jpg",
+      "titulo": "Desayunos Informativos",
+      "link": "https://www.europapress.es/desayunos/informativos/",
+      "imagen": "https://s01.europapress.net/imagenes/desayunos/portada/PORTADA_DESAYUNOS_INFORMATIVOS.png",
       "tipo": "imagen"
     },
     {
-      "titulo": "Últimas Noticias",
-      "link": "https://www.europapress.es/noticias/",
-      "imagen": "",
-      "tipo": ""
+      "titulo": "Desayunos Sociosanitarios",
+      "link": "https://www.europapress.es/desayunos/socio-sanitarios/",
+      "imagen": "https://s01.europapress.net/imagenes/desayunos/portada/1.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Desayunos Madrid",
+      "link": "https://www.europapress.es/desayunos/madrid/",
+      "imagen": "https://s01.europapress.net/imagenes/desayunos/portada/2.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Encuentros Informativos",
+      "link": "https://www.europapress.es/desayunos/encuentros-informativos/",
+      "imagen": "https://s01.europapress.net/imagenes/desayunos/portada/PORTADA_DESAYUNOS_INFORMATIVOS_1.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Desayunos Andalucía",
+      "link": "https://www.europapress.es/desayunos/andalucia/",
+      "imagen": "https://s01.europapress.net/imagenes/desayunos/portada/3.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Desayunos Deportivos",
+      "link": "https://www.europapress.es/desayunos/deportivos/",
+      "imagen": "https://s01.europapress.net/imagenes/desayunos/portada/4.png",
+      "tipo": "imagen"
     }
   ]
 }

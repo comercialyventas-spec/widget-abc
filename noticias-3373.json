@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Melilla 14:10H - 11/12/2026",
+      "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-14-10h-11-12-2026/17354807/",
+      "imagen": "https://img2.rtve.es/a/17354807/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía en Melilla - Quinto Recinto - 11/12/2026",
       "link": "https://www.rtve.es/play/audios/melilla-informativos/mediodia-melilla-quinto-recinto-11-12-2026/17353662/",
       "imagen": "https://img2.rtve.es/a/17353662/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo de Melilla 07:45H - 10/12/2026",
       "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-07-45h-10-12-2026/17351111/",
       "imagen": "https://img2.rtve.es/a/17351111/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Melilla 14:10H - 09/12/2026",
-      "link": "https://www.rtve.es/play/audios/melilla-informativos/informativo-melilla-14-10h-09-12-2026/17349853/",
-      "imagen": "https://img2.rtve.es/a/17349853/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Navarra 09:05 horas - 12/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-09-05-horas-12-12-2026/17354791/",
+      "imagen": "https://img2.rtve.es/a/17354791/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Navarra 19:50 horas - 11/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-11-12-2026/17354551/",
       "imagen": "https://img2.rtve.es/a/17354551/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La Casa de las Mujeres de Pamplona celebra su séptimo aniversario",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/casa-mujeres-pamplona-celebra-su-septimo-aniversario/17353323/",
       "imagen": "https://img2.rtve.es/a/17353323/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Asier Yurrita nuevo director deportivo de Anaitasuna balonmano",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/asier-yurrita-nuevo-director-deportivo-anaitasuna-balonmano/17352958/",
-      "imagen": "https://img2.rtve.es/a/17352958/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

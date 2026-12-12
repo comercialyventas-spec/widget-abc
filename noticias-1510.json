@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "¿Un repunte de los nacimientos?",
+      "link": "https://www.eldiario.es/piedrasdepapel/repunte-nacimientos_132_13726999.html",
+      "imagen": "https://static.eldiario.es/clip/3fa898d4-3587-4722-ab89-f3ccdc8c0c6c_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La inteligencia artificial ya está en el trabajo",
       "link": "https://www.eldiario.es/piedrasdepapel/inteligencia-artificial-trabajo_132_13694258.html",
       "imagen": "https://static.eldiario.es/clip/d2f792a0-2970-49e5-86c1-e9d40fb34af0_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La digitalización como cuestión distributiva: estructura ocupacional y relaciones laborales",
       "link": "https://www.eldiario.es/piedrasdepapel/digitalizacion-cuestion-distributiva-estructura-ocupacional-relaciones-laborales_132_13603397.html",
       "imagen": "https://static.eldiario.es/clip/270c75cd-f503-4151-8702-98544b433982_16-9-discover-aspect-ratio_default_0_x752y354.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mandamos 3.500 solicitudes de alquiler con nombres falsos, y esto fue lo que pasó",
-      "link": "https://www.eldiario.es/piedrasdepapel/mandamos-3-500-solicitudes-alquiler-nombres-falsos-paso_132_13585440.html",
-      "imagen": "https://static.eldiario.es/clip/e835ca7f-f4f6-43b8-b24f-49aa14382dbe_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

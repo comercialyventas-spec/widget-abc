@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "AEMET prevé viento fuerte y nubes bajas en Zaragoza",
+      "link": "https://okdiario.com/aragon/aemet-preve-viento-fuerte-y-nubes-bajas-en-zaragoza-21386078",
+      "imagen": "https://okdiario.com/img/2026/12/12/mujer-se-tapa-con-un-abanico-ante-la-mejora-de-temperatuas.-europa-press-1.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "AEMET prevé viento fuerte y cielos nubosos en Zaragoza",
       "link": "https://okdiario.com/aragon/aemet-preve-viento-fuerte-y-cielos-nubosos-en-zaragoza-21378434",
       "imagen": "https://okdiario.com/img/2026/12/11/suben-las-temperaturas.-europa-press.jpg",
@@ -28,12 +34,6 @@
       "titulo": "AEMET prevé nieblas matinales y cielos despejados en Zaragoza",
       "link": "https://okdiario.com/aragon/aemet-preve-nieblas-matinales-y-cielos-despejados-en-zaragoza-21355496",
       "imagen": "https://okdiario.com/img/2026/12/07/suben-las-temperaturas.-europa-press.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "AEMET prevé nieblas y lluvias débiles en Zaragoza, con claros por la tarde",
-      "link": "https://okdiario.com/aragon/aemet-preve-nieblas-y-lluvias-debiles-en-zaragoza-con-claros-por-la-tarde-21352023",
-      "imagen": "https://okdiario.com/img/2026/12/06/lluvia-en-zaragoza.-europa-press.jpg",
       "tipo": "imagen"
     }
   ]
