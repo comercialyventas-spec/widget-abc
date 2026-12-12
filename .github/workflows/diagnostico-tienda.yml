@@ -24,8 +24,14 @@ jobs:
             cnt=$(grep -o -E 'href="/[a-z-]+/[a-z0-9-]+/[a-z0-9-]+-[0-9]{12}"' /tmp/c | sort -u | wc -l)
             txt=$(grep -o -E '[0-9]+ productos' /tmp/c | head -1)
             pag=$(grep -o -E '<app-pagination>.{0,300}' /tmp/c | head -1 | sed 's/_ngcontent-[a-z0-9]*=""//g' | cut -c1-300)
+            grep -o -E 'href="/[^"]+-[0-9]{12}"' /tmp/c | sort -u > "/tmp/l_$(echo "$url" | md5sum | cut -c1-6).txt"
+            api=$(grep -o -E 'https://[a-zA-Z0-9./_-]*(api|azurewebsites|backend)[a-zA-Z0-9./_?=&%-]{0,120}' /tmp/c | sort -u | head -6 | tr '\n' ' ')
+            est=$(grep -o -E '<script id="[^"]*state"[^>]*>.{0,700}' /tmp/c | head -1 | cut -c1-800)
+            echo "$url => $info | API: $api | STATE: $est" >> /tmp/res.txt
             echo "$url => $info | enlaces de producto: $cnt | $txt | pag: $pag" >> /tmp/res.txt
             sleep 2
           done < migracion/diagnostico_tienda.txt
+          a=$(ls /tmp/l_*.txt | head -9 | tr '\n' ' '); echo "FICHEROS $a" >> /tmp/res.txt
+          for f in /tmp/l_*.txt; do echo "$f $(wc -l < $f)" >> /tmp/res.txt; done
           split -l 3 /tmp/res.txt /tmp/trozo_
           for f in /tmp/trozo_*; do echo "::notice::$(paste -sd'#' "$f" | sed 's/#/ ### /g')"; done
