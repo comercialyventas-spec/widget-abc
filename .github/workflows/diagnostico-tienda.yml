@@ -1,0 +1,28 @@
+name: Diagnostico de tienda (solo lectura)
+
+# Se lanza cuando Claude sube migracion/diagnostico_tienda.txt (una URL por linea).
+# Descarga cada URL desde GitHub y deja como avisos: codigo, pistas de plataforma y enlaces internos. No cambia nada.
+on:
+  push:
+    branches: [main]
+    paths: ['migracion/diagnostico_tienda.txt']
+
+jobs:
+  diagnosticar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Diagnosticar
+        run: |
+          set +e
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          while IFS= read -r url; do
+            case "$url" in http://*|https://*) ;; *) continue ;; esac
+            info=$(curl -s -L -m 45 -A "$UA" -H "Accept-Language: es-ES,es;q=0.9" -o /tmp/c -w "%{http_code} %{size_download} %{url_effective}" "$url")
+            ld=$(grep -o -i -E '"@type" *: *"[A-Za-z]+"' /tmp/c | sort | uniq -c | sort -rn | head -6 | tr '\n' ',')
+            enl=$(grep -o -E 'href="[^"#]+"' /tmp/c | sed 's/href="//;s/"$//' | awk '!v[$0]++' | head -70 | tr '\n' ' ')
+            echo "::notice::$info | LD: $ld"
+            echo "::notice::ENLACES $url => $enl"
+            sleep 2
+          done < migracion/diagnostico_tienda.txt
