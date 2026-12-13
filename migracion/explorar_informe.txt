@@ -1,33 +1,168 @@
-=== www.annefontaine.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=6 imgs=0 https://www.annefontaine.com/sitemap.xml
-     hijo https://www.annefontaine.com/sitemap-fr-fr.xml
-     hijo https://www.annefontaine.com/sitemap-en-eu.xml
-     hijo https://www.annefontaine.com/sitemap-en-us.xml
-     hijo https://www.annefontaine.com/sitemap-en-gb.xml
-     hijo https://www.annefontaine.com/sitemap-de-eu.xml
-     hijo https://www.annefontaine.com/sitemap-en-ca.xml
-     -> 200 locs=2082 imgs=1464 titulos_img=0
-         https://www.annefontaine.com/fr_fr/aquarelle
-         https://www.annefontaine.com/fr_fr/majestic
-         https://www.annefontaine.com/fr_fr/sculpture
-=== www.antonymorato.com  robots=200  sitemaps_en_robots=20
-  SM 200 URLSET locs=2134 imgs=13746 https://www.antonymorato.com/media/sitemap/es/sitemap.xml
-      https://www.antonymorato.com/es/ropa.html
-      https://www.antonymorato.com/es/ropa/vaqueros.html
-      https://www.antonymorato.com/es/zapatos.html
-  SM 200 URLSET locs=2132 imgs=13738 https://www.antonymorato.com/media/sitemap/sa_es/sitemap.xml
-      https://www.antonymorato.com/sa_es/ropa.html
-      https://www.antonymorato.com/sa_es/ropa/vaqueros.html
-      https://www.antonymorato.com/sa_es/zapatos.html
-  SM 200 URLSET locs=2134 imgs=13746 https://www.antonymorato.com/media/sitemap/it/sitemap.xml
-      https://www.antonymorato.com/it/abbigliamento.html
-      https://www.antonymorato.com/it/abbigliamento/jeans.html
-      https://www.antonymorato.com/it/scarpe.html
-  SM 200 URLSET locs=2134 imgs=13746 https://www.antonymorato.com/media/sitemap/bx_en/sitemap.xml
-      https://www.antonymorato.com/bx_en/clothing.html
-      https://www.antonymorato.com/bx_en/clothing/jeans.html
-      https://www.antonymorato.com/bx_en/footwear.html
-=== www.attitude-morlaix.com  robots=200  sitemaps_en_robots=0
-  SM 404 URLSET locs=0 imgs=0 https://www.attitude-morlaix.com/sitemap.xml
-  SM 404 URLSET locs=0 imgs=0 https://www.attitude-morlaix.com/sitemap_index.xml
-  SM 404 URLSET locs=0 imgs=0 https://www.attitude-morlaix.com/sitemap-index.xml
+=== shop.basile-basile.be  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=5 imgs=0 https://james-basile.be/sitemap.xml
+     hijo https://james-basile.be/sitemap-pages.xml
+     hijo https://james-basile.be/sitemap-looks.xml
+     hijo https://james-basile.be/sitemap-categories.xml
+     hijo https://james-basile.be/sitemap-products-1.xml
+     hijo https://james-basile.be/sitemap-products-2.xml
+     -> 200 locs=24 imgs=0 titulos_img=0
+         https://james-basile.be/nl/home
+         https://james-basile.be/nl/verkennen
+         https://james-basile.be/nl/over
+=== beau4fashion.be  robots=200  sitemaps_en_robots=0
+  SM 200 INDICE locs=4 imgs=0 https://beau4fashion.be/sitemap.xml
+     hijo https://beau4fashion.be/page-sitemap.xml
+     hijo https://beau4fashion.be/elementor_library-sitemap.xml
+     hijo https://beau4fashion.be/onze-winkels-sitemap.xml
+     hijo https://beau4fashion.be/onze-merken-sitemap.xml
+     -> 200 locs=5 imgs=0 titulos_img=0
+         https://beau4fashion.be/
+         https://beau4fashion.be/privacy-policy/
+         https://beau4fashion.be/cookie-policy/
+  SM 404 URLSET locs=0 imgs=0 https://beau4fashion.be/sitemap_index.xml
+  SM 404 URLSET locs=0 imgs=0 https://beau4fashion.be/sitemap-index.xml
+=== becomers-project.com  robots=0  sitemaps_en_robots=0
+  SM 0 URLSET locs=0 imgs=0 https://becomers-project.com/sitemap.xml
+  SM 0 URLSET locs=0 imgs=0 https://becomers-project.com/sitemap_index.xml
+  SM 0 URLSET locs=0 imgs=0 https://becomers-project.com/sitemap-index.xml
+=== bendittashop.es  robots=0  sitemaps_en_robots=0
+  SM 0 URLSET locs=0 imgs=0 https://bendittashop.es/sitemap.xml
+  SM 0 URLSET locs=0 imgs=0 https://bendittashop.es/sitemap_index.xml
+  SM 0 URLSET locs=0 imgs=0 https://bendittashop.es/sitemap-index.xml
+=== www.berlinclothing.co.uk  robots=200  sitemaps_en_robots=2
+  SM 200 INDICE locs=10 imgs=0 https://www.berlinclothing.co.uk/sitemap-index.xml
+     hijo https://www.berlinclothing.co.uk/sitemap-seodescriptions.xml
+     hijo https://www.berlinclothing.co.uk/sitemap-categories.xml
+     hijo https://www.berlinclothing.co.uk/sitemap-brands.xml
+     hijo https://www.berlinclothing.co.uk/sitemap-products_clothing-c6-1.xml
+     hijo https://www.berlinclothing.co.uk/sitemap-products_clothing-c6-2.xml
+     hijo https://www.berlinclothing.co.uk/sitemap-products_clothing-c6-3.xml
+     -> 200 locs=0 imgs=0 titulos_img=0
+  SM 200 URLSET locs=47 imgs=421 https://www.berlinclothing.co.uk/news/sitemap.xml
+      https://www.berlinclothing.co.uk/news/
+      https://www.berlinclothing.co.uk/news/a-stylish-christmas-gift-guide/
+      https://www.berlinclothing.co.uk/news/womens-winter-coats-the-style-edit/
+=== bestmoda.cz  robots=200  sitemaps_en_robots=1
+  SM 200 URLSET locs=647 imgs=1507 https://www.bestmoda.cz/sitemap.xml
+      https://www.bestmoda.cz/znacka/bella-fashion/
+      https://www.bestmoda.cz/znacka/bestmoda/
+      https://www.bestmoda.cz/znacka/blackorwhite/
+=== bestsellerspain.com  robots=200  sitemaps_en_robots=0
+  SM 200 INDICE locs=5 imgs=0 https://bestsellerspain.com/sitemap.xml
+     hijo https://bestsellerspain.com/post-sitemap.xml
+     hijo https://bestsellerspain.com/page-sitemap.xml
+     hijo https://bestsellerspain.com/wpsl_stores-sitemap.xml
+     hijo https://bestsellerspain.com/category-sitemap.xml
+     hijo https://bestsellerspain.com/wpsl_store_category-sitemap.xml
+     -> 200 locs=2 imgs=2 titulos_img=0
+         https://bestsellerspain.com/bestseller-desarrolla-procesos-para-reciclar-poliester-de-la-mano-de-un-consorcio-danes/
+         https://bestsellerspain.com/bestseller-alcanza-mil-tiendas-de-jackjones-en-europa-con-una-apertura-en-lisboa/
+  SM 200 INDICE locs=5 imgs=0 https://bestsellerspain.com/sitemap_index.xml
+     hijo https://bestsellerspain.com/post-sitemap.xml
+     hijo https://bestsellerspain.com/page-sitemap.xml
+     hijo https://bestsellerspain.com/wpsl_stores-sitemap.xml
+     hijo https://bestsellerspain.com/category-sitemap.xml
+     hijo https://bestsellerspain.com/wpsl_store_category-sitemap.xml
+     -> 200 locs=2 imgs=2 titulos_img=0
+         https://bestsellerspain.com/bestseller-desarrolla-procesos-para-reciclar-poliester-de-la-mano-de-un-consorcio-danes/
+         https://bestsellerspain.com/bestseller-alcanza-mil-tiendas-de-jackjones-en-europa-con-una-apertura-en-lisboa/
+  SM 404 URLSET locs=0 imgs=0 https://bestsellerspain.com/sitemap-index.xml
+=== www.betsylinda.shop  robots=0  sitemaps_en_robots=0
+  SM 0 URLSET locs=0 imgs=0 https://www.betsylinda.shop/sitemap.xml
+  SM 0 URLSET locs=0 imgs=0 https://www.betsylinda.shop/sitemap_index.xml
+  SM 0 URLSET locs=0 imgs=0 https://www.betsylinda.shop/sitemap-index.xml
+=== bilingualadies.store  robots=200  sitemaps_en_robots=2
+  SM 200 URLSET locs=15 imgs=0 https://bilingualadies.store/sitemap.xml
+      https://bilingualadies.store/new
+      https://bilingualadies.store/about
+      https://bilingualadies.store/privacy
+  SM 200 URLSET locs=144 imgs=0 https://bilingualadies.store/sitemap-store.xml
+      https://bilingualadies.store/underwear/tproduct/352397218942-trusi-tanga-dusty-purple
+      https://bilingualadies.store/clothes/tproduct/413393580912-kurtka-lainer-steganaya-pure-white
+      https://bilingualadies.store/catalog/tproduct/567583350322-nizkie-trusi-sky
+=== bilingualadies.com  robots=200  sitemaps_en_robots=0
+  SM 521 URLSET locs=0 imgs=0 https://bilingualadies.com/sitemap.xml
+  SM 521 URLSET locs=0 imgs=0 https://bilingualadies.com/sitemap_index.xml
+  SM 521 URLSET locs=0 imgs=0 https://bilingualadies.com/sitemap-index.xml
+=== bjorka.fr  robots=403  sitemaps_en_robots=0
+  SM 403 URLSET locs=0 imgs=0 https://bjorka.fr/sitemap.xml
+  SM 403 URLSET locs=0 imgs=0 https://bjorka.fr/sitemap_index.xml
+  SM 403 URLSET locs=0 imgs=0 https://bjorka.fr/sitemap-index.xml
+=== eu.blackboughswim.com  robots=0  sitemaps_en_robots=0
+  SM 0 URLSET locs=0 imgs=0 https://eu.blackboughswim.com/sitemap.xml
+  SM 0 URLSET locs=0 imgs=0 https://eu.blackboughswim.com/sitemap_index.xml
+  SM 0 URLSET locs=0 imgs=0 https://eu.blackboughswim.com/sitemap-index.xml
+=== blizhelingerie.com  robots=200  sitemaps_en_robots=0
+  SM 200 URLSET locs=0 imgs=0 https://blizhelingerie.com/sitemap.xml
+  SM 404 URLSET locs=0 imgs=0 https://blizhelingerie.com/sitemap_index.xml
+  SM 404 URLSET locs=0 imgs=0 https://blizhelingerie.com/sitemap-index.xml
+=== blue7vestidos.com  robots=200  sitemaps_en_robots=0
+  SM 403 URLSET locs=0 imgs=0 https://blue7vestidos.com/sitemap.xml
+  SM 403 URLSET locs=0 imgs=0 https://blue7vestidos.com/sitemap_index.xml
+  SM 403 URLSET locs=0 imgs=0 https://blue7vestidos.com/sitemap-index.xml
+=== bolf.es  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=2 imgs=0 https://www.bolf.es/sitemap.xml.gz
+     hijo https://www.bolf.es/sitemap-https-18-1.xml.gz
+     hijo https://www.bolf.es/sitemap-https-18-2.xml.gz
+     -> 200 locs=1235 imgs=0 titulos_img=0
+         https://www.bolf.es/sitemap.php
+         https://www.bolf.es/
+         https://www.bolf.es/contact-spa.html
+=== www.bonprix.es  robots=200  sitemaps_en_robots=1
+  SM 403 URLSET locs=0 imgs=0 https://www.bonprix.es/sitemap.xml
+=== fr.boohoo.com  robots=200  sitemaps_en_robots=3
+  SM 200 URLSET locs=7258 imgs=0 https://fr.boohoo.com/buy/nc/sitemap/keyword.xml
+      https://fr.boohoo.com/buy/accessoires
+      https://fr.boohoo.com/buy/accessoires-a-imprime-leopard
+      https://fr.boohoo.com/buy/accessoires-cheveux-demoiselle-d-honneur
+  SM 200 URLSET locs=1296 imgs=0 https://fr.boohoo.com/sitemap/boohoowwfr/sitemap.xml
+      https://fr.boohoo.com/buy/nc/sitemap/keyword.xml
+      https://fr.boohoo.com/
+      https://fr.boohoo.com/categories/black-friday-hauts-femme
+  SM 200 URLSET locs=38251 imgs=0 https://fr.boohoo.com/sitemap/boohoowwfr/products-0.xml
+      https://fr.boohoo.com/product/boohooman-floral-tapestry-washed-baggy-fit-jeans_cmm31182
+      https://fr.boohoo.com/product/boohooman-half-half-waistband-straight-fit-linen-blend-trousers_cmm08050
+      https://fr.boohoo.com/product/boohooman-slim-fit-cross-gusset-joggers_cmm09572
+=== bostonwear.com  robots=200  sitemaps_en_robots=0
+  SM 200 URLSET locs=0 imgs=0 https://bostonwear.com/sitemap.xml
+  SM 200 URLSET locs=0 imgs=0 https://bostonwear.com/sitemap_index.xml
+  SM 200 URLSET locs=0 imgs=0 https://bostonwear.com/sitemap-index.xml
+=== www.boutiquelores.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=4 imgs=0 https://www.boutiquelores.com/wp-sitemap.xml
+     hijo https://www.boutiquelores.com/wp-sitemap-posts-page-1.xml
+     hijo https://www.boutiquelores.com/wp-sitemap-posts-product-1.xml
+     hijo https://www.boutiquelores.com/wp-sitemap-taxonomies-product_cat-1.xml
+     hijo https://www.boutiquelores.com/wp-sitemap-users-1.xml
+     -> 200 locs=14 imgs=0 titulos_img=0
+         https://www.boutiquelores.com/
+         https://www.boutiquelores.com/politica-privacidad/
+         https://www.boutiquelores.com/tienda-2/
+=== www.boutiqueallure.net  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=4 imgs=0 https://www.boutiqueallure.net/wp-sitemap.xml
+     hijo https://www.boutiqueallure.net/wp-sitemap-posts-post-1.xml
+     hijo https://www.boutiqueallure.net/wp-sitemap-posts-page-1.xml
+     hijo https://www.boutiqueallure.net/wp-sitemap-taxonomies-category-1.xml
+     hijo https://www.boutiqueallure.net/wp-sitemap-users-1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://www.boutiqueallure.net/le-chocolat-sinvite-dans-nos-looks/
+=== www.buylopez.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=7 imgs=0 https://www.buylopez.com/sitemap_index_shop_1.xml
+     hijo https://www.buylopez.com/sitemap/shop_1/sitemap_shop_1_001.xml.gz
+     hijo https://www.buylopez.com/sitemap/shop_1/sitemap_shop_1_002.xml.gz
+     hijo https://www.buylopez.com/sitemap/shop_1/sitemap_shop_1_003.xml.gz
+     hijo https://www.buylopez.com/sitemap/shop_1/sitemap_shop_1_004.xml.gz
+     hijo https://www.buylopez.com/sitemap/shop_1/sitemap_shop_1_005.xml.gz
+     hijo https://www.buylopez.com/sitemap/shop_1/sitemap_shop_1_006.xml.gz
+     -> 200 locs=12006 imgs=68340 titulos_img=68340
+         https://www.buylopez.com/es/
+         https://www.buylopez.com/en/
+         https://www.buylopez.com/de/
+        titulo_img: BOOTIE TACKS ABSATZ IN SCHWARZEM WILDLEDER
+=== calistabarcelona.com  robots=0  sitemaps_en_robots=0
+  SM 0 URLSET locs=0 imgs=0 https://calistabarcelona.com/sitemap.xml
+  SM 0 URLSET locs=0 imgs=0 https://calistabarcelona.com/sitemap_index.xml
+  SM 0 URLSET locs=0 imgs=0 https://calistabarcelona.com/sitemap-index.xml
+=== www.baur.de  robots=200  sitemaps_en_robots=0
+  SM 404 URLSET locs=0 imgs=0 https://www.baur.de/sitemap.xml
+  SM 404 URLSET locs=0 imgs=0 https://www.baur.de/sitemap_index.xml
+  SM 404 URLSET locs=0 imgs=0 https://www.baur.de/sitemap-index.xml
