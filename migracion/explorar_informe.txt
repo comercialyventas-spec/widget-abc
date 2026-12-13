@@ -1,164 +1,274 @@
-=== cafenoir.it  robots=200  sitemaps_en_robots=8
-  SM 200 URLSET locs=5643 imgs=18259 https://es.cafenoir.it/sitemap/es/sitemap.xml
-      https://es.cafenoir.it/ropa-mujer.html
-      https://es.cafenoir.it/accessorios.html
-      https://es.cafenoir.it/bolsos.html
-  SM 200 URLSET locs=5653 imgs=18297 https://www.cafenoir.it/sitemap/it/sitemap.xml
-      https://www.cafenoir.it/abbigliamento-donna.html
-      https://www.cafenoir.it/accessori.html
-      https://www.cafenoir.it/borse.html
-  SM 200 URLSET locs=5665 imgs=18351 https://de.cafenoir.it/sitemap/de/sitemap.xml
-      https://de.cafenoir.it/damenbekleidung.html
-      https://de.cafenoir.it/accessories.html
-      https://de.cafenoir.it/taschen.html
-  SM 200 URLSET locs=5673 imgs=18378 https://fr.cafenoir.it/sitemap/fr/sitemap.xml
-      https://fr.cafenoir.it/vetements-femme.html
-      https://fr.cafenoir.it/accessories.html
-      https://fr.cafenoir.it/sacs.html
-=== bicocamoda.com  robots=404  sitemaps_en_robots=0
-  SM 404 URLSET locs=0 imgs=0 https://bicocamoda.com/sitemap.xml
-  SM 404 URLSET locs=0 imgs=0 https://bicocamoda.com/sitemap_index.xml
-  SM 404 URLSET locs=0 imgs=0 https://bicocamoda.com/sitemap-index.xml
-=== www.balmain.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=1744 imgs=0 https://balmain.com/sitemap.xml
-     hijo https://balmain.com/sitemap_agentic_discovery.xml
-     hijo https://balmain.com/sitemap_products_1.xml?from=10825830990170&amp;to=11055722037594
-     hijo https://balmain.com/sitemap_products_2.xml?from=11055722791258&amp;to=11087639314778
-     hijo https://balmain.com/sitemap_pages_1.xml?from=160541770074&amp;to=161535852890
-     hijo https://balmain.com/sitemap_collections_1.xml?from=676782539098&amp;to=683212833114
-     hijo https://balmain.com/sitemap_blogs_1.xml
+=== curviesmoda.es  robots=200  sitemaps_en_robots=0
+  SM 404 URLSET locs=0 imgs=0 https://curviesmoda.es/sitemap.xml
+  SM 401 URLSET locs=0 imgs=0 https://curviesmoda.es/sitemap_index.xml
+  SM 401 URLSET locs=0 imgs=0 https://curviesmoda.es/sitemap-index.xml
+=== cultgaia.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=7 imgs=0 https://cultgaia.com/sitemap.xml
+     hijo https://cultgaia.com/sitemap_agentic_discovery.xml
+     hijo https://cultgaia.com/sitemap_products_1.xml?from=227388241&amp;to=8130198995018
+     hijo https://cultgaia.com/sitemap_products_2.xml?from=8130199060554&amp;to=15529512370250
+     hijo https://cultgaia.com/sitemap_pages_1.xml?from=53678080074&amp;to=168808382538
+     hijo https://cultgaia.com/sitemap_collections_1.xml?from=1270120464&amp;to=290598584394
+     hijo https://cultgaia.com/sitemap_collections_2.xml?from=290598912074&amp;to=514953642058
      -> 200 locs=1 imgs=0 titulos_img=0
-         https://balmain.com/agents.md
-=== www.bimbaylola.com  robots=200  sitemaps_en_robots=31
-  SM 200 INDICE locs=3 imgs=0 https://www.bimbaylola.com/co_es/sitemap_index.xml
-     hijo https://www.bimbaylola.com/co_es/sitemap_0.xml
-     hijo https://www.bimbaylola.com/co_es/sitemap_1.xml
-     hijo https://www.bimbaylola.com/co_es/sitemap_2.xml
-     -> 200 locs=5000 imgs=5018 titulos_img=5018
-         https://www.bimbaylola.com/co_es/top-ajustado-guindilla-blanco-241BR7461.11050.html
-         https://www.bimbaylola.com/co_en/white-fitted-chili-top-241BR7461.11050.html
-         https://www.bimbaylola.com/co_es/bolso-pocket-mediano-nylon-piedra-oscuro-242BBLJ1N.10003.html
-        titulo_img: 
-  SM 200 URLSET locs=0 imgs=0 https://www.bimbaylola.com/ec_es/sitemap_index.xml
-  SM 200 INDICE locs=3 imgs=0 https://www.bimbaylola.com/es_es/sitemap_index.xml
-     hijo https://www.bimbaylola.com/es_es/sitemap_0.xml
-     hijo https://www.bimbaylola.com/es_es/sitemap_1.xml
-     hijo https://www.bimbaylola.com/es_es/sitemap_2.xml
-     -> 200 locs=5000 imgs=5022 titulos_img=5022
-         https://www.bimbaylola.com/es_es/top-ajustado-guindilla-blanco-241BR7461.11050.html
-         https://www.bimbaylola.com/es_en/white-fitted-chili-top-241BR7461.11050.html
-         https://www.bimbaylola.com/es_es/gorra-algodon-animal-print-242BAGO01.10340.html
-        titulo_img: 
-  SM 200 INDICE locs=2 imgs=0 https://www.bimbaylola.com/pa_es/sitemap_index.xml
-     hijo https://www.bimbaylola.com/pa_es/sitemap_0.xml
-     hijo https://www.bimbaylola.com/pa_es/sitemap_1.xml
-     -> 200 locs=5000 imgs=0 titulos_img=0
-         https://www.bimbaylola.com/pa_es/top-ajustado-guindilla-blanco-241BR7461.11050.html
-         https://www.bimbaylola.com/pa_es/gafas-bimba-y-lola-by-rsf%22-storia-negra-251BAGF01.10000.html
-         https://www.bimbaylola.com/pa_es/gafas-bimba-y-lola-by-rsf%22-storia-marron-251BAGF01.10600.html
-=== carolinebiss.com  robots=403  sitemaps_en_robots=0
-  SM 403 URLSET locs=0 imgs=0 https://carolinebiss.com/sitemap.xml
-  SM 403 URLSET locs=0 imgs=0 https://carolinebiss.com/sitemap_index.xml
-  SM 403 URLSET locs=0 imgs=0 https://carolinebiss.com/sitemap-index.xml
-=== cardiemoda.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=3 imgs=0 https://cardiemoda.com/sitemap_index.xml
-     hijo https://cardiemoda.com/page-sitemap.xml
-     hijo https://cardiemoda.com/product-sitemap.xml
-     hijo https://cardiemoda.com/local-sitemap.xml
-     -> 200 locs=20 imgs=43 titulos_img=0
-         https://cardiemoda.com/
-         https://cardiemoda.com/envios-y-devoluciones/
-         https://cardiemoda.com/finalizar-compra/
-=== carmenhorneros.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=1 imgs=0 https://carmenhorneros.com/1_index_sitemap.xml
-     hijo https://carmenhorneros.com/1_es_0_sitemap.xml
-     -> 200 locs=3472 imgs=3314 titulos_img=3314
-         https://carmenhorneros.com/
-         https://carmenhorneros.com/contactenos
-         https://carmenhorneros.com/
-        titulo_img: <![CDATA[Conjunto MANU GARCÍA Topitos]]>
-=== www.caroll.com  robots=403  sitemaps_en_robots=0
-  SM 403 URLSET locs=0 imgs=0 https://www.caroll.com/sitemap.xml
-  SM 403 URLSET locs=0 imgs=0 https://www.caroll.com/sitemap_index.xml
-  SM 403 URLSET locs=0 imgs=0 https://www.caroll.com/sitemap-index.xml
-=== catchallstore.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=12 imgs=0 https://catchallstore.com/sitemap.xml
-     hijo https://catchallstore.com/sitemap_page_1.xml
-     hijo https://catchallstore.com/de/sitemap_page_1.xml
-     hijo https://catchallstore.com/fr/sitemap_page_1.xml
-     hijo https://catchallstore.com/sitemap_blogs_1.xml
-     hijo https://catchallstore.com/de/sitemap_blogs_1.xml
-     hijo https://catchallstore.com/fr/sitemap_blogs_1.xml
-     -> 200 locs=52 imgs=0 titulos_img=0
-         https://catchallstore.com/pages/track-order
-         https://catchallstore.com/pages/contact-us
-         https://catchallstore.com/pages/about-us
-=== chela.es  robots=0  sitemaps_en_robots=0
-  SM 0 URLSET locs=0 imgs=0 https://chela.es/sitemap.xml
-  SM 0 URLSET locs=0 imgs=0 https://chela.es/sitemap_index.xml
-  SM 0 URLSET locs=0 imgs=0 https://chela.es/sitemap-index.xml
-=== chrisbotti.es  robots=200  sitemaps_en_robots=0
-  SM 200 INDICE locs=1 imgs=0 https://chrisbotti.es/sitemap.xml
-     hijo https://chrisbotti.es/product-sitemap.xml
-     -> 200 locs=201 imgs=622 titulos_img=0
-         https://chrisbotti.es/tienda/
-         https://chrisbotti.es/chaqueta-tapiz-flecos-teresa/
-         https://chrisbotti.es/blazer-micropana-cordelia-taupe-oscuro/
-  SM 200 INDICE locs=1 imgs=0 https://chrisbotti.es/sitemap_index.xml
-     hijo https://chrisbotti.es/product-sitemap.xml
-     -> 200 locs=201 imgs=622 titulos_img=0
-         https://chrisbotti.es/tienda/
-         https://chrisbotti.es/chaqueta-tapiz-flecos-teresa/
-         https://chrisbotti.es/blazer-micropana-cordelia-taupe-oscuro/
-  SM 404 URLSET locs=0 imgs=0 https://chrisbotti.es/sitemap-index.xml
-=== es.churchoflabels.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=4 imgs=0 https://es.churchoflabels.com/sitemap.xml
-     hijo https://es.churchoflabels.com/store-products-sitemap.xml
-     hijo https://es.churchoflabels.com/booking-services-sitemap.xml
-     hijo https://es.churchoflabels.com/event-pages-sitemap.xml
-     hijo https://es.churchoflabels.com/pages-sitemap.xml
-     -> 200 locs=300 imgs=1162 titulos_img=0
-         https://es.churchoflabels.com/product-page/boa-dep-hw-suede-pants-wide-leg-depeche
-         https://es.churchoflabels.com/product-page/naomi-dep-trench-coat
-         https://es.churchoflabels.com/product-page/yashioka-garden-voluspa
-=== www.cks-fashion.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=1 imgs=0 https://www.cks-fashion.com/nl-be/sitemap_index.xml
-     hijo https://www.cks-fashion.com/nl-be/sitemap_0.xml
-     -> 200 locs=3984 imgs=1672 titulos_img=1672
-         https://www.cks-fashion.com/nl-be/exclude-promotions/giftcard-digital-giftcard-meerkleurig-000020AO1.html
-         https://www.cks-fashion.com/fr-be/exclude-promotions/giftcard-digital-giftcard-meerkleurig-000020AO1.html
-         https://www.cks-fashion.com/en-be/influencers-women/giftcard-digital-giftcard-meerkleurig-000020AO1.html
-        titulo_img: DIGITAL GIFTCARD
-=== es.claudiepierlot.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=0 imgs=0 https://es.claudiepierlot.com/sitemap_index.xml
-=== clementacoruna.com  robots=200  sitemaps_en_robots=0
-  SM 403 URLSET locs=0 imgs=0 https://clementacoruna.com/sitemap.xml
-  SM 403 URLSET locs=0 imgs=0 https://clementacoruna.com/sitemap_index.xml
-  SM 403 URLSET locs=0 imgs=0 https://clementacoruna.com/sitemap-index.xml
-=== www.confeccioneslage.com  robots=404  sitemaps_en_robots=0
-  SM 404 URLSET locs=0 imgs=0 https://www.confeccioneslage.com/sitemap.xml
-  SM 404 URLSET locs=0 imgs=0 https://www.confeccioneslage.com/sitemap_index.xml
-  SM 404 URLSET locs=0 imgs=0 https://www.confeccioneslage.com/sitemap-index.xml
-=== www.coveringstore.es  robots=200  sitemaps_en_robots=1
-  SM 200 URLSET locs=537 imgs=0 https://coveringstore.es/sitemap.xml
-      https://coveringstore.es
-      https://coveringstore.es/producto/4834-plumifero-dolores-promesas-aida-verde
-      https://coveringstore.es/producto/4835-blusa-dolores-promesas-cruda
-=== cravimoda.com  robots=200  sitemaps_en_robots=1
-  SM 200 INDICE locs=4 imgs=0 https://www.cravimoda.com/sitemap.xml
-     hijo https://www.cravimoda.com/sitemap-dync.xml.gz
-     hijo https://www.cravimoda.com/sitemap-dynm.xml.gz
-     hijo https://www.cravimoda.com/sitemap-dynp.xml.gz
-     hijo https://www.cravimoda.com/sitemap-sta.xml.gz
-     -> 200 locs=18 imgs=0 titulos_img=0
-         https://www.cravimoda.com/hombre_ca25355
-         https://www.cravimoda.com/mujer_ca25377
-         https://www.cravimoda.com/camisetas-y-tops_ca25378
-=== www.cos.com  robots=403  sitemaps_en_robots=0
-  SM 403 URLSET locs=0 imgs=0 https://www.cos.com/sitemap.xml
-  SM 403 URLSET locs=0 imgs=0 https://www.cos.com/sitemap_index.xml
-  SM 403 URLSET locs=0 imgs=0 https://www.cos.com/sitemap-index.xml
-=== www.deguisezmoi.com  robots=200  sitemaps_en_robots=0
-  SM 200 URLSET locs=0 imgs=0 https://www.deguisezmoi.com/sitemap.xml
-  SM 200 URLSET locs=0 imgs=0 https://www.deguisezmoi.com/sitemap_index.xml
-  SM 200 URLSET locs=0 imgs=0 https://www.deguisezmoi.com/sitemap-index.xml
+         https://cultgaia.com/agents.md
+=== cynthiarowley.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=11 imgs=0 https://cynthiarowley.com/sitemap.xml
+     hijo https://cynthiarowley.com/sitemap_agentic_discovery.xml
+     hijo https://cynthiarowley.com/sitemap_products_1.xml?from=9363724752&amp;to=15405428572340
+     hijo https://cynthiarowley.com/sitemap_pages_1.xml?from=220976784&amp;to=165173690548
+     hijo https://cynthiarowley.com/sitemap_collections_1.xml?from=433409424&amp;to=512191004852
+     hijo https://cynthiarowley.com/sitemap_blogs_1.xml
+     hijo https://cynthiarowley.com/sitemap_articles_1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://cynthiarowley.com/agents.md
+=== dawndenim.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=13 imgs=0 https://dawndenim.com/sitemap.xml
+     hijo https://dawndenim.com/sitemap_agentic_discovery.xml
+     hijo https://dawndenim.com/sitemap_products_1.xml?from=4521521283153&amp;to=16568324653324
+     hijo https://dawndenim.com/sitemap_pages_1.xml?from=27375992913&amp;to=728946278668
+     hijo https://dawndenim.com/sitemap_collections_1.xml?from=163593584721&amp;to=725891842316
+     hijo https://dawndenim.com/sitemap_blogs_1.xml
+     hijo https://dawndenim.com/sitemap_articles_1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://dawndenim.com/agents.md
+=== dannanicole.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=6 imgs=0 https://dannanicole.com/sitemap.xml
+     hijo https://dannanicole.com/sitemap_agentic_discovery.xml
+     hijo https://dannanicole.com/sitemap_products_1.xml?from=6138617561272&amp;to=9653027274990
+     hijo https://dannanicole.com/sitemap_pages_1.xml?from=75814043832&amp;to=139705188590
+     hijo https://dannanicole.com/sitemap_collections_1.xml?from=241722818744&amp;to=476208169198
+     hijo https://dannanicole.com/sitemap_blogs_1.xml
+     hijo https://dannanicole.com/sitemap_articles_1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://dannanicole.com/agents.md
+=== divisionroadinc.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=6 imgs=0 https://divisionroadinc.com/sitemap.xml
+     hijo https://divisionroadinc.com/sitemap_agentic_discovery.xml
+     hijo https://divisionroadinc.com/sitemap_products_1.xml?from=8539294855&amp;to=15627763515604
+     hijo https://divisionroadinc.com/sitemap_pages_1.xml?from=221567303&amp;to=127814926548
+     hijo https://divisionroadinc.com/sitemap_collections_1.xml?from=335917831&amp;to=516549083348
+     hijo https://divisionroadinc.com/sitemap_blogs_1.xml
+     hijo https://divisionroadinc.com/sitemap_articles_1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://divisionroadinc.com/agents.md
+=== www.dodo.club  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=7 imgs=0 https://www.dodo.club/sitemap.xml
+     hijo https://www.dodo.club/sitemap_agentic_discovery.xml
+     hijo https://www.dodo.club/sitemap_products_1.xml?from=6329242695&amp;to=15491986620740
+     hijo https://www.dodo.club/sitemap_products_2.xml?from=15492016800068&amp;to=15781534630212
+     hijo https://www.dodo.club/sitemap_pages_1.xml?from=179004423&amp;to=157840769348
+     hijo https://www.dodo.club/sitemap_collections_1.xml?from=270712839&amp;to=663975362884
+     hijo https://www.dodo.club/sitemap_blogs_1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://www.dodo.club/agents.md
+=== donacarmen.com  robots=200  sitemaps_en_robots=23
+  SM 200 INDICE locs=37 imgs=0 https://donacarmen.com/sitemap.xml
+     hijo https://donacarmen.com/sitemap_agentic_discovery.xml
+     hijo https://donacarmen.com/sitemap_products_1.xml?from=9876415643946&amp;to=10395653865770
+     hijo https://donacarmen.com/sitemap_products_2.xml?from=10395653964074&amp;to=10529815822634
+     hijo https://donacarmen.com/sitemap_pages_1.xml?from=141985775914&amp;to=169919611178
+     hijo https://donacarmen.com/sitemap_collections_1.xml?from=495174091050&amp;to=524179439914
+     hijo https://donacarmen.com/sitemap_blogs_1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://donacarmen.com/agents.md
+  SM 200 URLSET locs=983 imgs=982 https://donacarmen.com/sitemap_products_1.xml?from=9804927631658&to=10056235221290
+      https://donacarmen.com/
+      https://donacarmen.com/products/look-28
+      https://donacarmen.com/products/look-31
+  SM 200 URLSET locs=11 imgs=0 https://donacarmen.com/sitemap_pages_1.xml?from=141985775914&to=152515838250
+      https://donacarmen.com/pages/contact
+      https://donacarmen.com/pages/quien-es-dona-carmen
+      https://donacarmen.com/pages/envios-cambios-y-devoluciones
+  SM 200 URLSET locs=151 imgs=0 https://donacarmen.com/sitemap_collections_1.xml?from=495174025514&to=506690011434
+      https://donacarmen.com/collections/complementos
+      https://donacarmen.com/collections/pijamas
+      https://donacarmen.com/collections/sacos-y-colchas
+=== www.dresscode.nl  robots=403  sitemaps_en_robots=0
+  SM 403 URLSET locs=0 imgs=0 https://www.dresscode.nl/sitemap.xml
+  SM 403 URLSET locs=0 imgs=0 https://www.dresscode.nl/sitemap_index.xml
+  SM 403 URLSET locs=0 imgs=0 https://www.dresscode.nl/sitemap-index.xml
+=== www.drezzy.it  robots=403  sitemaps_en_robots=0
+  SM 403 URLSET locs=0 imgs=0 https://www.drezzy.it/sitemap.xml
+  SM 403 URLSET locs=0 imgs=0 https://www.drezzy.it/sitemap_index.xml
+  SM 403 URLSET locs=0 imgs=0 https://www.drezzy.it/sitemap-index.xml
+=== drykorn.com  robots=200  sitemaps_en_robots=20
+  SM 200 INDICE locs=1 imgs=0 https://drykorn.com/de-de/sitemap.xml
+     hijo https://drykorn.com/de-de/sitemap/salesChannel-01900ba5e34a76cd9bb32c71cf46306e-019091e396fc72ef8eb6c3d18a61dcff/01900ba5e34a76cd9bb32c71cf46306e-019092ba7af771db8a334d1d557c868c-sitemap-drykorn-com-de-de-1.xml.gz
+     -> 200 locs=23783 imgs=0 titulos_img=0
+         https://drykorn.com/de-de/
+         https://drykorn.com/de-de/damen/
+         https://drykorn.com/de-de/damen/featured/
+  SM 200 INDICE locs=1 imgs=0 https://drykorn.com/fr-fr/sitemap.xml
+     hijo https://drykorn.com/fr-fr/sitemap/salesChannel-0190bb25137272c893b893035346e0a3-0190bc438ac77a768ddea1fa816b39d8/0190bb25137272c893b893035346e0a3-0190bc45c33276cb997385419696b763-sitemap-drykorn-com-fr-fr-1.xml.gz
+     -> 200 locs=23777 imgs=0 titulos_img=0
+         https://drykorn.com/fr-fr/
+         https://drykorn.com/fr-fr/femme/
+         https://drykorn.com/fr-fr/femme/featured/
+  SM 200 INDICE locs=1 imgs=0 https://drykorn.com/de-ch/sitemap.xml
+     hijo https://drykorn.com/de-ch/sitemap/salesChannel-0190bb245d247214a39f4d3be5090665-019091e396fc72ef8eb6c3d18a61dcff/0190bb245d247214a39f4d3be5090665-0190da23c0ab76db973116021c0af29b-sitemap-drykorn-com-de-ch-1.xml.gz
+     -> 200 locs=23777 imgs=0 titulos_img=0
+         https://drykorn.com/de-ch/
+         https://drykorn.com/de-ch/damen/
+         https://drykorn.com/de-ch/damen/featured/
+  SM 200 INDICE locs=1 imgs=0 https://drykorn.com/en-ch/sitemap.xml
+     hijo https://drykorn.com/en-ch/sitemap/salesChannel-0190bb245d247214a39f4d3be5090665-2fbb5fe2e29a4d70aa5854ce7ce3e20b/0190bb245d247214a39f4d3be5090665-0190da24353b7ec090887251fb85ff56-sitemap-drykorn-com-en-ch-1.xml.gz
+     -> 200 locs=23777 imgs=0 titulos_img=0
+         https://drykorn.com/en-ch/
+         https://drykorn.com/en-ch/women/
+         https://drykorn.com/en-ch/women/featured/
+=== www.duvetica.com  robots=404  sitemaps_en_robots=0
+  SM 404 URLSET locs=0 imgs=0 https://www.duvetica.com/sitemap.xml
+  SM 404 URLSET locs=0 imgs=0 https://www.duvetica.com/sitemap_index.xml
+  SM 404 URLSET locs=0 imgs=0 https://www.duvetica.com/sitemap-index.xml
+=== eden-park.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=19 imgs=0 https://www.eden-park.com/sitemap.xml
+     hijo https://www.eden-park.com/sitemap_agentic_discovery.xml
+     hijo https://www.eden-park.com/sitemap_products_1.xml?from=7105279393988&amp;to=15423290212737
+     hijo https://www.eden-park.com/sitemap_products_2.xml?from=15423290278273&amp;to=15588499194241
+     hijo https://www.eden-park.com/sitemap_pages_1.xml?from=86894379204&amp;to=701229957505
+     hijo https://www.eden-park.com/sitemap_collections_1.xml?from=279897243844&amp;to=695503978881
+     hijo https://www.eden-park.com/sitemap_blogs_1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://www.eden-park.com/agents.md
+=== editorialist.com  robots=200  sitemaps_en_robots=0
+  SM 200 INDICE locs=10 imgs=0 https://editorialist.com/sitemap.xml
+     hijo https://editorialist.com/post-sitemap1.xml
+     hijo https://editorialist.com/post-sitemap2.xml
+     hijo https://editorialist.com/post-sitemap3.xml
+     hijo https://editorialist.com/post-sitemap4.xml
+     hijo https://editorialist.com/post-sitemap5.xml
+     hijo https://editorialist.com/post-sitemap6.xml
+     -> 200 locs=849 imgs=16110 titulos_img=1896
+         https://editorialist.com/magazine/fall-winter-2017/
+         https://editorialist.com/magazine/spring-2016/
+         https://editorialist.com/magazine/fall-winter-2015/
+        titulo_img: <![CDATA[2017-09-02-COVER_750_1020]]>
+  SM 200 INDICE locs=10 imgs=0 https://editorialist.com/sitemap_index.xml
+     hijo https://editorialist.com/post-sitemap1.xml
+     hijo https://editorialist.com/post-sitemap2.xml
+     hijo https://editorialist.com/post-sitemap3.xml
+     hijo https://editorialist.com/post-sitemap4.xml
+     hijo https://editorialist.com/post-sitemap5.xml
+     hijo https://editorialist.com/post-sitemap6.xml
+     -> 200 locs=849 imgs=16110 titulos_img=1896
+         https://editorialist.com/magazine/fall-winter-2017/
+         https://editorialist.com/magazine/spring-2016/
+         https://editorialist.com/magazine/fall-winter-2015/
+        titulo_img: <![CDATA[2017-09-02-COVER_750_1020]]>
+  SM 404 URLSET locs=0 imgs=0 https://editorialist.com/sitemap-index.xml
+=== elarmariodezoe.es  robots=200  sitemaps_en_robots=0
+  SM 200 URLSET locs=0 imgs=0 https://elarmariodezoe.es/sitemap.xml
+  SM 404 URLSET locs=0 imgs=0 https://elarmariodezoe.es/sitemap_index.xml
+  SM 404 URLSET locs=0 imgs=0 https://elarmariodezoe.es/sitemap-index.xml
+=== elisechalmin.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=9 imgs=0 https://elisechalmin.com/sitemap.xml
+     hijo https://elisechalmin.com/sitemap_agentic_discovery.xml
+     hijo https://elisechalmin.com/sitemap_products_1.xml?from=9357635844&amp;to=16102878052686
+     hijo https://elisechalmin.com/sitemap_pages_1.xml?from=249355268&amp;to=752670343502
+     hijo https://elisechalmin.com/sitemap_blogs_1.xml
+     hijo https://elisechalmin.com/sitemap_articles_1.xml
+     hijo https://elisechalmin.com/en-en/sitemap_products_1.xml?from=9357635844&amp;to=16102878052686
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://elisechalmin.com/agents.md
+=== www.elizabeth-rose.com  robots=0  sitemaps_en_robots=0
+  SM 0 URLSET locs=0 imgs=0 https://www.elizabeth-rose.com/sitemap.xml
+  SM 0 URLSET locs=0 imgs=0 https://www.elizabeth-rose.com/sitemap_index.xml
+  SM 0 URLSET locs=0 imgs=0 https://www.elizabeth-rose.com/sitemap-index.xml
+=== elhofreestyle.com  robots=200  sitemaps_en_robots=0
+  SM 404 URLSET locs=0 imgs=0 https://elhofreestyle.com/sitemap.xml
+  SM 401 URLSET locs=0 imgs=0 https://elhofreestyle.com/sitemap_index.xml
+  SM 401 URLSET locs=0 imgs=0 https://elhofreestyle.com/sitemap-index.xml
+=== www.elpelut.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=5 imgs=0 https://elpelut.com/sitemap.xml
+     hijo https://elpelut.com/sitemap_agentic_discovery.xml
+     hijo https://elpelut.com/sitemap_products_1.xml?from=15751050985802&amp;to=16313862521162
+     hijo https://elpelut.com/sitemap_pages_1.xml?from=713592701258&amp;to=715818008906
+     hijo https://elpelut.com/sitemap_collections_1.xml?from=716460753226&amp;to=725232550218
+     hijo https://elpelut.com/sitemap_blogs_1.xml
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://elpelut.com/agents.md
+=== empressluxuryclothing.com  robots=0  sitemaps_en_robots=0
+  SM 0 URLSET locs=0 imgs=0 https://empressluxuryclothing.com/sitemap.xml
+  SM 0 URLSET locs=0 imgs=0 https://empressluxuryclothing.com/sitemap_index.xml
+  SM 0 URLSET locs=0 imgs=0 https://empressluxuryclothing.com/sitemap-index.xml
+=== www.endource.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=79 imgs=0 https://www.endource.com/sitemap
+     hijo https://www.endource.com/sitemap/static
+     hijo https://www.endource.com/sitemap/landing
+     hijo https://www.endource.com/sitemap/brand/0
+     hijo https://www.endource.com/sitemap/brand/sale/0
+     hijo https://www.endource.com/sitemap/store/0
+     hijo https://www.endource.com/sitemap/post
+     -> 200 locs=6 imgs=0 titulos_img=0
+         https://www.endource.com/inspiration
+         https://www.endource.com/inspiration/edit
+         https://www.endource.com/inspiration/post
+=== es-fascinante.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=33 imgs=0 https://es-fascinante.com/sitemap.xml
+     hijo https://es-fascinante.com/sitemap_agentic_discovery.xml
+     hijo https://es-fascinante.com/sitemap_products_1.xml?from=1613860307011&amp;to=9054903959898
+     hijo https://es-fascinante.com/sitemap_products_2.xml?from=9054904090970&amp;to=10839202365786
+     hijo https://es-fascinante.com/sitemap_products_3.xml?from=10839202398554&amp;to=11072558399834
+     hijo https://es-fascinante.com/sitemap_products_4.xml?from=11072558530906&amp;to=11109142266202
+     hijo https://es-fascinante.com/sitemap_pages_1.xml?from=18551734380&amp;to=161418117466
+     -> 200 locs=1 imgs=0 titulos_img=0
+         https://es-fascinante.com/agents.md
+=== estylopia.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=4 imgs=0 https://estylopia.com/sitemap_index.xml
+     hijo https://estylopia.com/post-sitemap.xml
+     hijo https://estylopia.com/page-sitemap.xml
+     hijo https://estylopia.com/category-sitemap.xml
+     hijo https://estylopia.com/author-sitemap.xml
+     -> 200 locs=105 imgs=1938 titulos_img=0
+         https://estylopia.com/estylopedia/
+         https://estylopia.com/fashion-tips/mitos-de-la-moda/
+         https://estylopia.com/fashion-tips/feliz-cumpleanos-amiga-planes-hoy-miami/
+=== etam.es  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=4 imgs=0 https://www.etam.es/sitemap_index.xml
+     hijo https://www.etam.es/sitemap_0-product.xml
+     hijo https://www.etam.es/sitemap_1-image.xml
+     hijo https://www.etam.es/sitemap_2-category.xml
+     hijo https://www.etam.es/sitemap_3.xml
+     -> 200 locs=2866 imgs=0 titulos_img=0
+         https://www.etam.es/p/pack-de-3-braga-de-algodon-644902901.html
+         https://www.etam.es/p/set-de-3-bragas-de-algodon-644902905.html
+         https://www.etam.es/p/set-de-3-bragas-de-algodon-644902981.html
+=== www.eterna.de  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=1 imgs=0 https://www.eterna.de/sitemap_index.xml
+     hijo https://www.eterna.de/web/sitemap/shop-13/sitemap-1.xml.gz
+     -> 200 locs=1475 imgs=0 titulos_img=0
+         https://www.eterna.de/
+         https://www.eterna.de/aenderungsservice
+         https://www.eterna.de/hemd-mit-monogramm
+=== www.essentiel-antwerp.com  robots=200  sitemaps_en_robots=16
+  SM 200 URLSET locs=4727 imgs=0 https://www.essentiel-antwerp.com/sitemaps/sitemap_es_es.xml
+      https://www.essentiel-antwerp.com/es_es/c/women
+      https://www.essentiel-antwerp.com/es_es/c/women/clothing/coats-jackets
+      https://www.essentiel-antwerp.com/es_es/c/women/clothing/sweaters-cardigans
+  SM 200 URLSET locs=4783 imgs=0 https://www.essentiel-antwerp.com/sitemaps/sitemap_eu.xml
+      https://www.essentiel-antwerp.com/eu/c/ready-to-wear
+      https://www.essentiel-antwerp.com/eu/c/ready-to-wear/clothing/coats-jackets
+      https://www.essentiel-antwerp.com/eu/catalog/category/view/id/122
+  SM 200 URLSET locs=4794 imgs=0 https://www.essentiel-antwerp.com/sitemaps/sitemap_nl_en.xml
+      https://www.essentiel-antwerp.com/nl_en/c/women
+      https://www.essentiel-antwerp.com/nl_en/c/women/clothing/coats-jackets
+      https://www.essentiel-antwerp.com/nl_en/catalog/category/view/id/122
+  SM 200 URLSET locs=4796 imgs=0 https://www.essentiel-antwerp.com/sitemaps/sitemap_nl_nl.xml
+      https://www.essentiel-antwerp.com/nl_nl/c/women
+      https://www.essentiel-antwerp.com/nl_nl/c/women/clothing/coats-jackets
+      https://www.essentiel-antwerp.com/nl_nl/catalog/category/view/id/122
+=== ellesse.es  robots=200  sitemaps_en_robots=1
+  SM 403 URLSET locs=0 imgs=0 https://www.ellesse.es/1_index_sitemap.xml
+=== es.modalova.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=11 imgs=0 https://es.modalova.com/sitemap
+     hijo https://es.modalova.com/sitemap/brands
+     hijo https://es.modalova.com/sitemap/categories
+     hijo https://es.modalova.com/sitemap/promotions
+     hijo https://es.modalova.com/sitemap/promotions-brands
+     hijo https://es.modalova.com/sitemap/text_refs
+     hijo https://es.modalova.com/sitemap/whitelists
+     -> 200 locs=6244 imgs=0 titulos_img=0
+         https://es.modalova.com/marcas
+         https://es.modalova.com/marcas/0-105
+         https://es.modalova.com/marcas/04651-a-trip-in-a-bag
