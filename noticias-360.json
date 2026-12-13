@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "La senadora del PP que señaló a Landaluce pidió al partido \"la mayor discreción\" por su familia",
+      "link": "https://www.elconfidencial.com/espana/2026-12-13/senadora-pp-landaluce-pidio-discrepcion-familia_4483329/",
+      "imagen": "https://images.ecestaticos.com/is0KPZ6yHEhnhEfBORgsuvFG4hs=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff0f%2Ffa0%2F32e%2Ff0ffa032e29975c68b2525b442ff7d19.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Villamanín, un año después del Gordo que acabó en disputa: qué pasó con el premio",
+      "link": "https://www.elconfidencial.com/espana/2026-12-13/villamanin-ano-despues-gordo-acabo-disputa-paso-1qrt_4483189/",
+      "imagen": "https://images.ecestaticos.com/jmvBfRxhJ0rcDVYcwLa3A1KA1II=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd67%2F914%2Fd5e%2Fd67914d5e267c7bdd5222f48ab5f3914.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cinco heridos leves en una colisión entre dos turismos cerca de Castilblanco (Badajoz)",
       "link": "https://www.elconfidencial.com/espana/2026-12-13/heridos-colision-trafico-castilblanco-1tna-1tps_4483313/",
       "imagen": "https://images.ecestaticos.com/v9H4RyfVfEgAxap1E2LCyCrsFZE=/0x0:930x548/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F57e%2Fb4f%2Fb0d%2F57eb4fb0d6f69c99bcf4e78cdfc7dd7b.jpg",
@@ -22,18 +34,6 @@
       "titulo": "La Guardia Civil rescata a 68 perros en Amposta (Tarragona) y activa ayuda social para propietario en situación vulnerable",
       "link": "https://www.elconfidencial.com/espana/2026-12-13/guardia-civil-perros-amposta-1tna-1tps_4483226/",
       "imagen": "https://images.ecestaticos.com/PLR8ikvQqPHvJvYRsg8xfP3S10M=/0x0:800x533/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F2c8%2F9c5%2F155%2F2c89c51553642bf36f821fa82d3f1a95.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Detenidos cinco miembros de una organización itinerante especializada en robos con fuerza, estafa y tráfico de drogas",
-      "link": "https://www.elconfidencial.com/espana/2026-12-13/policia-desmantela-grupo-criminal-1tna-1tps_4483208/",
-      "imagen": "https://images.ecestaticos.com/EYPuN3HsozVoDd2pX3pj3tUWPvc=/0x0:869x644/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fef2%2F126%2Fa46%2Fef2126a46e22a4e92187376178490182.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un camión portacoches vuelca en la A-66 en Béjar (Salamanca) y obliga a cortar la circulación",
-      "link": "https://www.elconfidencial.com/espana/2026-12-13/camion-portacoches-vuelca-bejar-1tna-1tps_4483206/",
-      "imagen": "https://images.ecestaticos.com/GY5dGsO_2Ne1LvAEu0OtFSb-OlY=/0x0:930x548/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F985%2F083%2F953%2F98508395308617082d2d4fe32495c14c.jpg",
       "tipo": "imagen"
     }
   ]

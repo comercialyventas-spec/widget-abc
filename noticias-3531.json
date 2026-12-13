@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nieblas en la meseta norte, interior de Galicia, depresiones de Extremadura y del nordeste peninsular",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-13-12-26/17355672/",
+      "imagen": "https://img.rtve.es/imagenes/nieblas-meseta-norte-interior-galicia-depresiones-extremadura-del-nordeste-peninsular/01797174216605.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tiempo estable en la península con nieblas en la mitad norte y lluvias en los archipiélagos",
       "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-estable-peninsula-nieblas-mitad-norte-lluvias-archipielagos/17355337/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-estable-peninsula-nieblas-mitad-norte-lluvias-archipielagos/01797143338740.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Viento fuerte en Pirineos, Ibérica oriental y bajo Ebro",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-111226/17354646/",
       "imagen": "https://img.rtve.es/imagenes/viento-fuerte-pirineos-iberica-oriental-bajo-ebro/1797021611973.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Heladas intensas en la Cantábrica",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-11-12-26/17354024/",
-      "imagen": "https://img.rtve.es/imagenes/heladas-intensas-cantabrica/01797000707058.jpg",
       "tipo": "imagen"
     }
   ]

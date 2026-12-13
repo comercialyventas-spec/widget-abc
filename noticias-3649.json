@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Flash Moda - The One I",
+      "link": "https://www.rtve.es/play/videos/flash-moda/one/17355545/",
+      "imagen": "https://img.rtve.es/imagenes/flash-moda-one/01797166747397.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Flash Moda - Palacio Santa Bárbara",
       "link": "https://www.rtve.es/play/videos/flash-moda/flash-moda-palacio-santa-barbara/17346840/",
       "imagen": "https://img.rtve.es/imagenes/flash-moda-palacio-santa-barbara/01796561929590.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Flash Moda - Club Financiero Génova",
       "link": "https://www.rtve.es/play/videos/flash-moda/club-financiero-genova/17305254/",
       "imagen": "https://img.rtve.es/imagenes/flash-moda-club-financiero-genova/01794141269159.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Flash Moda - Hotel Petit Palace",
-      "link": "https://www.rtve.es/play/videos/flash-moda/flash-moda-hotel-petit-palace/17295530/",
-      "imagen": "https://img.rtve.es/imagenes/flash-moda-hotel-petit-palace/01793538925965.jpg",
       "tipo": "imagen"
     }
   ]
