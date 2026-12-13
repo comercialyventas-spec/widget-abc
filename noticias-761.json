@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "En defensa del que está en medio",
+      "link": "https://www.eldiario.es/la-rioja/opinion/defensa-medio_129_13732734.html",
+      "imagen": "https://static.eldiario.es/clip/96f81616-8865-4573-91e4-2db9dcd6430d_avatar-200-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Recuperar la iniciativa, renovar la ilusión",
+      "link": "https://www.eldiario.es/la-rioja/opinion/recuperar-iniciativa-renovar-ilusion_129_13728086.html",
+      "imagen": "https://www.eldiario.es/assets/img/rrss/eldiario-default.h-8633d25f56f34d31ef33e613af8f4c70.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cuando la izquierda deja de escuchar, suenan otras voces",
       "link": "https://www.eldiario.es/la-rioja/opinion/izquierda-deja-escuchar-suenan-voces_129_13717868.html",
       "imagen": "https://static.eldiario.es/clip/ae37e179-6f9d-4b7f-b021-1b4a6c66f468_avatar-200-aspect-ratio_default_0.jpeg",
@@ -19,21 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Utopías 58. ¿Le he dicho la verdad?",
-      "link": "https://www.eldiario.es/la-rioja/opinion/utopias-58-le-he-dicho_129_13718740.html",
-      "imagen": "https://static.eldiario.es/clip/71e5bb61-5ba6-4c88-93ee-e7e9ad4bfdcc_avatar-200-aspect-ratio_default_0.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un estudio del CIBIR analiza cómo el deterioro de los telómeros de los cromosomas afecta al asma grave",
-      "link": "https://www.eldiario.es/la-rioja/estudio-cibir-analiza-deterioro-telomeros-cromosomas-afecta-asma-grave_1_13729951.html",
-      "imagen": "https://static.eldiario.es/clip/cf8712be-cd30-4847-ab4e-68741f99f555_facebook-aspect-ratio-1200-675_default_0_x980y463.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Consejo Regulador del vino de Rioja aprueba sus presupuestos con el foco en once mercados",
-      "link": "https://www.eldiario.es/la-rioja/consejo-regulador-vino-rioja-aprueba-presupuestos-foco-once-mercados_1_13730258.html",
-      "imagen": "https://static.eldiario.es/clip/2a5e7bd1-d18b-4c89-aeb5-895d98efb102_facebook-aspect-ratio-1200-675_default_0_x854y513.jpg",
+      "titulo": "La Junta Electoral de La Rioja desestima la reclamación de Vox sobre el voto CERA: “Fuera de plazo y sin fundamento”",
+      "link": "https://www.eldiario.es/la-rioja/junta-electoral-provincial-rioja-desestima-reclamacion-vox-voto-cera-fuera-plazo-fundamento_1_13731643.html",
+      "imagen": "https://static.eldiario.es/clip/dd66f422-7dfa-4382-b420-0c555721dec0_facebook-aspect-ratio-1200-675_default_0_x167y243.jpg",
       "tipo": "imagen"
     }
   ]

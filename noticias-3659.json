@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Día del Señor - Capilla de Ntra. Sra. y San Juan de Letrán, Madrid",
+      "link": "https://www.rtve.es/play/videos/el-dia-del-senor/capilla-ntra-sra-san-juan-letran-madrid/17355456/",
+      "imagen": "https://img.rtve.es/imagenes/dia-del-senor-capilla-ntra-sra-san-juan-letran-madrid/01797157988229.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Día del Señor - Iglesia del Monasterio de La Concepción, Tenerife",
       "link": "https://www.rtve.es/play/videos/el-dia-del-senor/iglesia-del-monasterio-concepcion-tenerife/17348371/",
       "imagen": "https://img.rtve.es/imagenes/dia-del-senor-iglesia-del-monasterio-concepcion-tenerife/01796726795212.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Día del Señor - Capilla San Pablo Ceu, Madrid",
       "link": "https://www.rtve.es/play/videos/el-dia-del-senor/capilla-san-pablo-ceu-madrid/17314745/",
       "imagen": "https://img.rtve.es/imagenes/dia-del-senor-capilla-san-pablo-ceu-madrid/1794739662517.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Día del Señor - Iglesia de San Nicolás de Bari, Valencia",
-      "link": "https://www.rtve.es/play/videos/el-dia-del-senor/iglesia-san-nicolas-bari-valencia/17305180/",
-      "imagen": "https://img.rtve.es/imagenes/dia-del-senor-iglesia-san-nicolas-bari-valencia/1794135106487.jpg",
       "tipo": "imagen"
     }
   ]

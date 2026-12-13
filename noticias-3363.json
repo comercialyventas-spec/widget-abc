@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Cantabria - 13/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-13-12-26/17355602/",
+      "imagen": "https://img2.rtve.es/a/17355602/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Cantabria - 12/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-12-12-26/17354974/",
       "imagen": "https://img2.rtve.es/a/17354974/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Ex Libris - 11/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/ex-libris-11-12-26/17353580/",
       "imagen": "https://img2.rtve.es/a/17353580/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Buenos Días Cantabria - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-11-12-26/17352894/",
-      "imagen": "https://img2.rtve.es/a/17352894/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

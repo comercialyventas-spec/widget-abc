@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Galicia 13:30 - 13/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/cronica-galicia-13-30-13-12-26/17355562/",
+      "imagen": "https://img2.rtve.es/a/17355562/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Entrevista a Ana Pontón - 13/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/entrevista-ana-ponton-13-12-26/17355527/",
+      "imagen": "https://img2.rtve.es/a/17355527/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Galicia 13:30 - 12/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/cronica-galicia-13-30-12-12-26/17354973/",
       "imagen": "https://img2.rtve.es/a/17354973/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Mediodía en Rne Crónica de Galicia 14:10 - 11/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-cronica-galicia-14-10-11-12-26/17353797/",
       "imagen": "https://img2.rtve.es/a/17353797/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía en Rne Galicia 13:40 - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-galicia-13-40-11-12-26/17353592/",
-      "imagen": "https://img2.rtve.es/a/17353592/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo A Coruña 8:45 - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-coruna-8-45-11-12-26/17353528/",
-      "imagen": "https://img2.rtve.es/a/17353528/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

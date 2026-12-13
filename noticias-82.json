@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ètica i Sostenibilitat Corporatives",
+      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/7670607/aida-torrens-capellades.html",
+      "imagen": "https://edv-static.lavanguardia.com/assets/img/7670607/banner-1736418474000.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "J.ROCA JOIER",
       "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/6926847/jroca-borifontesta-sl.html",
       "imagen": "https://edv-static.lavanguardia.com/assets/img/6926847/banner-1742901075000.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Núria Masip - Vende más con tu Marca Personal",
       "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/1786358/nuria-masip-marimon.html",
       "imagen": "https://edv-static.lavanguardia.com/assets/img/1786358/banner-1766923805000.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "JOM metal parts manufacturing, S.L.",
-      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/9559983/jom-metal-parts-manufacturing-sl.html",
-      "imagen": "https://edv-static.lavanguardia.com/assets/img/9559983/banner-1781620183000.jpeg",
       "tipo": "imagen"
     }
   ]

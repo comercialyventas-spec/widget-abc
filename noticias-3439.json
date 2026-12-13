@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La nueva propuesta musical de Fernando Trueba",
+      "link": "https://www.rtve.es/play/audios/el-ojo-critico/nueva-propuesta-musical-fernando-trueba/17355563/",
+      "imagen": "https://img2.rtve.es/a/17355563/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rafael Moneo, el constructor de las ideas",
       "link": "https://www.rtve.es/play/audios/el-ojo-critico/rafael-moneo-constructor-ideas/17354948/",
       "imagen": "https://img2.rtve.es/a/17354948/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El Ojo Crítico - Luis Parés y 'Bailar la muerte': la historia de España a través del flamenco y el cine",
       "link": "https://www.rtve.es/play/audios/el-ojo-critico/luis-pares-bailar-muerte-historia-espana-traves-del-flamenco-cine/17350286/",
       "imagen": "https://img2.rtve.es/a/17350286/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El ojo crítico - Abrapalabra, un oasis para la literatura",
-      "link": "https://www.rtve.es/play/audios/el-ojo-critico/ojo-critico-abrapalabra-oasis-para-literatura/17348710/",
-      "imagen": "https://img2.rtve.es/a/17348710/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
