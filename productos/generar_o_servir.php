@@ -212,8 +212,13 @@ function extraerProductosDeCategoria($html) {
                     }
                 }
                 $titulo = '';
-                if (preg_match('/alt="([^"]+)"/', $m[2], $mt)) {
+                // 13 dic 2026 (AÑADIDO): alt con espacios alrededor del "=" (alt = "...", attitude-morlaix.com) y, si el alt
+                // falta, titulo desde <h3 class="... product-title"><a>..</a></h3> (solo si lo anterior no dio titulo).
+                if (preg_match('/\balt\s*=\s*"([^"]+)"/', $m[2], $mt)) {
                     $titulo = html_entity_decode(trim($mt[1]), ENT_QUOTES, 'UTF-8');
+                }
+                if ((!$titulo || $titulo === 'Producto') && preg_match('/<h[2-4][^>]*product-title[^>]*>\s*<a[^>]*>\s*([^<]+?)\s*<\/a>/i', $m[3], $mh3)) {
+                    $titulo = html_entity_decode(trim($mh3[1]), ENT_QUOTES, 'UTF-8');
                 }
                 if (!$titulo || $titulo === 'Producto') continue;
                 $precio = '';
@@ -252,7 +257,7 @@ function extraerProductosDeCategoria($html) {
         }
 
         $titulo = '';
-        if (preg_match('/alt="([^"]+)"/', $bloque, $mt)) {
+        if (preg_match('/\balt\s*=\s*"([^"]+)"/', $bloque, $mt)) {   // 13 dic 2026: tambien con espacios alrededor del "=".
             $titulo = html_entity_decode(trim($mt[1]), ENT_QUOTES, 'UTF-8');
         }
         if (!$titulo || $titulo === 'Producto') continue;
