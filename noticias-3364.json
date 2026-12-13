@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Castilla y León 9:05 13/12/2026",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-castilla-leon-9-05-13-12-2026/17355486/",
+      "imagen": "https://img2.rtve.es/a/17355486/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Castilla y León 13.30 12/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/cronica-castilla-leon-1330-12-12-2026/17355001/",
       "imagen": "https://img2.rtve.es/a/17355001/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Segovia 13:35 - 11/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-segovia-13-35-11-12-26/17353691/",
       "imagen": "https://img2.rtve.es/a/17353691/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Soria 13:35 - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-soria-13-35-11-12-26-podcast-rne-radio-nacional/17353678/",
-      "imagen": "https://img2.rtve.es/a/17353678/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

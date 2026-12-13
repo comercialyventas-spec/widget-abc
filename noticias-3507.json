@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Una tarde en la Ópera - Negrín, desde Gran Canaria - 12/12/26",
+      "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/negrin-desde-gran-canaria-12-12-26/17355314/",
+      "imagen": "https://img2.rtve.es/a/17355314/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Una tarde en la ópera - L'equivoco stravagante, desde Wexford - 05/12/26",
       "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/lequivoco-stravagante-desde-wexford-05-12-26/17346536/",
       "imagen": "https://img2.rtve.es/a/17346536/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Una tarde en la ópera - Manon Lescaut en 10 palabras - 24/10/26",
       "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/manon-lescaut-10-palabras-24-10-26/17342323/",
       "imagen": "https://img2.rtve.es/a/17342323/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Una tarde en la ópera - Alcina en 10 palabras - 17/10/26",
-      "link": "https://www.rtve.es/play/audios/una-tarde-en-la-opera/alcina-10-palabras-17-11-26/17320000/",
-      "imagen": "https://img2.rtve.es/a/17320000/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

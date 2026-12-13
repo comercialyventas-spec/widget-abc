@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "«Sánchez puso de rodillas al Estado ante alguien que estaba perseguido por la justicia como es Puigdemont»",
-      "link": "https://www.abc.es/play/television/noticias/tomas-gomez-exsecretario-psoe-madrid-pedro-sanchez-20261213123414-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/13/tomasgomez-puigdemont-kmlF-U40846552232vIC-1200x840@diario_abc.jpg"
-    },
-    {
       "titulo": "Récord histórico para un cine español que recauda más de 130 millones de euros",
       "link": "https://www.abc.es/play/cine/noticias/bola-oro-taquilla-cine-espana-20261213021906-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/13/1517603310-RlRbmejQQft1Bt9L53hTkvI-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/13/1517603310-RlRbmejQQft1Bt9L53hTkvI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "«Sánchez puso de rodillas al Estado ante alguien que estaba perseguido por la justicia como es Puigdemont»",
+      "link": "https://www.abc.es/play/television/noticias/tomas-gomez-exsecretario-psoe-madrid-pedro-sanchez-20261213123414-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/13/tomasgomez-puigdemont-kmlF-U40846552232vIC-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El efecto Harry Potter: el hechizo nostálgico que vacía la Navidad en 'streaming'",
       "link": "https://www.abc.es/play/series/noticias/efecto-harry-potter-hechizo-nostalgico-vacia-navidad-20261212021850-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/12/harry-potter-piedra-R7WgsQ4zMBs3oGgIrk8O7AJ-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/12/harry-potter-piedra-R7WgsQ4zMBs3oGgIrk8O7AJ-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Feijóo pedirá a Sánchez un equipo negociador para organizar el traspaso de poderes",
       "link": "https://www.abc.es/espana/feijoo-pedira-sanchez-equipo-negociador-organizar-traspaso-20261213121655-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/13/1521321877-RmAD0A2Eg5DF8FotiysPS3J-1200x840@diario_abc.JPG"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/13/1521321877-RmAD0A2Eg5DF8FotiysPS3J-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
     },
     {
       "titulo": "En el Reino Unido, la adolescencia es cada vez más interminable",
       "link": "https://www.abc.es/sociedad/reino-unido-adolescencia-vez-interminable-20261213120018-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/13/economist_1200x840_ado-kcGD-U40804184258pnH-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/13/economist_1200x840_ado-kcGD-U40804184258pnH-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El mecanismo de la intolerancia, por Jon Echeverría",
       "link": "https://www.abc.es/opinion/jon-echeverria-mecanismo-20261213185802-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/13/DAMBin%20-%202026-12-10T170832.303-khjE-Rck3aNgOjcSqhTZhgRi1p4M-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/13/DAMBin%20-%202026-12-10T170832.303-khjE-Rck3aNgOjcSqhTZhgRi1p4M-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tiempo estable en la península con nieblas en la mitad norte y lluvias en los archipiélagos",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-estable-peninsula-nieblas-mitad-norte-lluvias-archipielagos/17355337/",
+      "imagen": "https://img.rtve.es/imagenes/tiempo-estable-peninsula-nieblas-mitad-norte-lluvias-archipielagos/01797143338740.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Viento fuerte en cumbres del Pirineo, entorno del bajo Ebro, Ampurdán y Menorca",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-121226/17355279/",
       "imagen": "https://img.rtve.es/imagenes/viento-fuerte-cumbres-del-pirineo-entorno-del-bajo-ebro-ampurdan-menorca/1797107120857.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Heladas intensas en la Cantábrica",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-11-12-26/17354024/",
       "imagen": "https://img.rtve.es/imagenes/heladas-intensas-cantabrica/01797000707058.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nieblas densas, calima y viento fuerte",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-11-12-2026/17352833/",
-      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-calima-viento-fuerte/01796920672106.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Historias peregrinas - Antonio López Fernández - 13/12/26",
+      "link": "https://www.rtve.es/play/audios/historias-peregrinas/antonio-lopez-fernandez/17350343/",
+      "imagen": "https://img2.rtve.es/a/17350343/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Historias peregrinas - Elvira Rodríguez Sotelo - 06/12/26",
       "link": "https://www.rtve.es/play/audios/historias-peregrinas/historias-peregrinas-elvira-rodriguez-sotelo-06-12-26/17338604/",
       "imagen": "https://img2.rtve.es/a/17338604/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Historias peregrinas - Paco - 08/11/26",
       "link": "https://www.rtve.es/play/audios/historias-peregrinas/historias-peregrinas-paco-08-11-26/17299096/",
       "imagen": "https://img2.rtve.es/a/17299096/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Historias peregrinas - Rafi del Pozo - 01/11/26",
-      "link": "https://www.rtve.es/play/audios/historias-peregrinas/historias-peregrinas-rafi-del-pozo-01-11-26/17285749/",
-      "imagen": "https://img2.rtve.es/a/17285749/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

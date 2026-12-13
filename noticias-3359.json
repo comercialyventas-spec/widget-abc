@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Con Aurora Martinez - Informativo Aragón - 13/12/2026 - 09:05",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/aurora-martinez-informativo-aragon/17355397/",
+      "imagen": "https://img2.rtve.es/a/17355397/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Con Aurora Martinez - Noticias de Aragón - 12/12/2026 - 13:30",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/aurora-martinez-noticias-aragon/17354947/",
       "imagen": "https://img2.rtve.es/a/17354947/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mediodía RNE Crónica de Aragón - 11/12/2026",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-rne-cronica-aragon-11-12-2026/17354553/",
       "imagen": "https://img2.rtve.es/a/17354553/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Aragón - 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-rne-aragon-11-12-2026/17354550/",
-      "imagen": "https://img2.rtve.es/a/17354550/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

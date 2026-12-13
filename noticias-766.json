@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "Feijóo está descubriendo que no ha ganado las elecciones",
+      "link": "https://www.eldiario.es/contracorriente/feijoo-descubriendo-no-ganado-elecciones_132_13722737.html",
+      "imagen": "https://static.eldiario.es/clip/3f5e63e4-86d3-4e0c-9b45-dc9a8665d1ad_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La corrupción de la democracia",
       "link": "https://www.eldiario.es/contracorriente/corrupcion-democracia_132_13717408.html",
-      "imagen": "https://static.eldiario.es/clip/4517650a-7981-42c3-a1cb-72558530123f_16-9-discover-aspect-ratio_default_0.jpg",
+      "imagen": "https://static.eldiario.es/clip/d8ae9666-c6b2-4ddf-8dc0-3ba3933e4eeb_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Amnistía: El destinatario del auto del Tribunal Supremo",
       "link": "https://www.eldiario.es/contracorriente/amnistia-destinatario-auto-tribunal-supremo_132_13687230.html",
       "imagen": "https://static.eldiario.es/clip/3559903c-2ce5-4795-a708-e04fa6e4ec2e_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Roma no paga traidores",
-      "link": "https://www.eldiario.es/contracorriente/roma-no-paga-traidores_132_13681012.html",
-      "imagen": "https://static.eldiario.es/clip/b46e44bd-bf53-4cc1-b947-60f1631bec4c_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
