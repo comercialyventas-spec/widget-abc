@@ -1,34 +1,33 @@
-=== www.comprafrutaonline.com  robots=404  sitemaps_en_robots=0
-  SM 404 URLSET locs=0 imgs=0 https://www.comprafrutaonline.com/sitemap.xml
-  SM 404 URLSET locs=0 imgs=0 https://www.comprafrutaonline.com/sitemap_index.xml
-  SM 404 URLSET locs=0 imgs=0 https://www.comprafrutaonline.com/sitemap-index.xml
-=== www.shahigrocery.com  robots=404  sitemaps_en_robots=0
-  SM 200 URLSET locs=0 imgs=0 https://www.shahigrocery.com/sitemap.xml
-  SM 404 URLSET locs=0 imgs=0 https://www.shahigrocery.com/sitemap_index.xml
-  SM 404 URLSET locs=0 imgs=0 https://www.shahigrocery.com/sitemap-index.xml
-=== www.mitiendavegana.com  robots=200  sitemaps_en_robots=0
-  SM 200 INDICE locs=8 imgs=0 https://www.mitiendavegana.com/sitemap.xml
-     hijo https://www.mitiendavegana.com/post-sitemap.xml
-     hijo https://www.mitiendavegana.com/page-sitemap.xml
-     hijo https://www.mitiendavegana.com/product-sitemap1.xml
-     hijo https://www.mitiendavegana.com/product-sitemap2.xml
-     hijo https://www.mitiendavegana.com/category-sitemap.xml
-     hijo https://www.mitiendavegana.com/product_cat-sitemap.xml
-     -> 200 locs=164 imgs=440 titulos_img=163
-         https://www.mitiendavegana.com/
-         https://www.mitiendavegana.com/galletas-veganas-de-avena/
-         https://www.mitiendavegana.com/el-tempeh-en-tu-cocina/
-        titulo_img: <![CDATA[galletas-veganas]]>
-  SM 200 INDICE locs=8 imgs=0 https://www.mitiendavegana.com/sitemap_index.xml
-     hijo https://www.mitiendavegana.com/post-sitemap.xml
-     hijo https://www.mitiendavegana.com/page-sitemap.xml
-     hijo https://www.mitiendavegana.com/product-sitemap1.xml
-     hijo https://www.mitiendavegana.com/product-sitemap2.xml
-     hijo https://www.mitiendavegana.com/category-sitemap.xml
-     hijo https://www.mitiendavegana.com/product_cat-sitemap.xml
-     -> 200 locs=164 imgs=440 titulos_img=163
-         https://www.mitiendavegana.com/
-         https://www.mitiendavegana.com/galletas-veganas-de-avena/
-         https://www.mitiendavegana.com/el-tempeh-en-tu-cocina/
-        titulo_img: <![CDATA[galletas-veganas]]>
-  SM 500 URLSET locs=0 imgs=0 https://www.mitiendavegana.com/sitemap-index.xml
+=== www.annefontaine.com  robots=200  sitemaps_en_robots=1
+  SM 200 INDICE locs=6 imgs=0 https://www.annefontaine.com/sitemap.xml
+     hijo https://www.annefontaine.com/sitemap-fr-fr.xml
+     hijo https://www.annefontaine.com/sitemap-en-eu.xml
+     hijo https://www.annefontaine.com/sitemap-en-us.xml
+     hijo https://www.annefontaine.com/sitemap-en-gb.xml
+     hijo https://www.annefontaine.com/sitemap-de-eu.xml
+     hijo https://www.annefontaine.com/sitemap-en-ca.xml
+     -> 200 locs=2082 imgs=1464 titulos_img=0
+         https://www.annefontaine.com/fr_fr/aquarelle
+         https://www.annefontaine.com/fr_fr/majestic
+         https://www.annefontaine.com/fr_fr/sculpture
+=== www.antonymorato.com  robots=200  sitemaps_en_robots=20
+  SM 200 URLSET locs=2134 imgs=13746 https://www.antonymorato.com/media/sitemap/es/sitemap.xml
+      https://www.antonymorato.com/es/ropa.html
+      https://www.antonymorato.com/es/ropa/vaqueros.html
+      https://www.antonymorato.com/es/zapatos.html
+  SM 200 URLSET locs=2132 imgs=13738 https://www.antonymorato.com/media/sitemap/sa_es/sitemap.xml
+      https://www.antonymorato.com/sa_es/ropa.html
+      https://www.antonymorato.com/sa_es/ropa/vaqueros.html
+      https://www.antonymorato.com/sa_es/zapatos.html
+  SM 200 URLSET locs=2134 imgs=13746 https://www.antonymorato.com/media/sitemap/it/sitemap.xml
+      https://www.antonymorato.com/it/abbigliamento.html
+      https://www.antonymorato.com/it/abbigliamento/jeans.html
+      https://www.antonymorato.com/it/scarpe.html
+  SM 200 URLSET locs=2134 imgs=13746 https://www.antonymorato.com/media/sitemap/bx_en/sitemap.xml
+      https://www.antonymorato.com/bx_en/clothing.html
+      https://www.antonymorato.com/bx_en/clothing/jeans.html
+      https://www.antonymorato.com/bx_en/footwear.html
+=== www.attitude-morlaix.com  robots=200  sitemaps_en_robots=0
+  SM 404 URLSET locs=0 imgs=0 https://www.attitude-morlaix.com/sitemap.xml
+  SM 404 URLSET locs=0 imgs=0 https://www.attitude-morlaix.com/sitemap_index.xml
+  SM 404 URLSET locs=0 imgs=0 https://www.attitude-morlaix.com/sitemap-index.xml
