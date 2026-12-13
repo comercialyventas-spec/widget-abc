@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "¿Qué saben los turistas sobre Gaudí?",
+      "link": "https://www.elperiodico.com/es/videos/barcelona/video-turistas-gaudi/136808035.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/fa0d4ed9-2f17-4ef0-8ff5-7411492680e6_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "A pie de calle Los barceloneses, fatigados por el ruido del tráfico",
+      "link": "https://www.elperiodico.com/es/videos/barcelona/pie-calle-barceloneses-fatigados-ruido-trafico-video/137388047.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/9af1873b-2502-4111-a854-92500606bd05_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La accesibilidad no puede ser un añadido, debe formar parte del diseño",
       "link": "https://www.elperiodico.com/es/videos/barcelona/accesibilidad-anadido-debe-formar-parte/137196175.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/dfe40a6d-47ab-4b14-bf91-dddd958d19ce_media-libre-aspect-ratio_default_0.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Un pez luna se acerca a curiosear un barco en Barcelona",
       "link": "https://www.elperiodico.com/es/videos/barcelona/pez-luna-acerca-curiosear-barco/137187009.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/9bce7432-4e3f-4a18-bc2d-24c03493a88f_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Agentes en Barcelona, en el macrooperativo policial contra el crimen organizado y el narcotráfico",
-      "link": "https://www.elperiodico.com/es/videos/barcelona/agentes-barcelona-macrooperativo-policial-crimen-organizado-narcotrafico-video/137042600.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/59d3f6cc-8c98-44c0-84ae-bfc293830294_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cortado el servicio de metro de la L1 entre Hospital de Bellvitge y Avinguda Carrilet por una incidencia técnica",
-      "link": "https://www.elperiodico.com/es/videos/barcelona/cortado-servicio-metro-l1-hospital-bellvitge-avinguda-carrilet-indicencia-video/137042156.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/b5a4d3e4-57f2-4730-8294-103df5a8fc55_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
