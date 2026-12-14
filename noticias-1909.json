@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Les hemos dicho poco a los hombres",
+      "link": "https://www.eldiario.es/opinion/zona-critica/les-hemos-dicho-hombres_129_13733428.html",
+      "imagen": "https://static.eldiario.es/clip/82ae1704-5c11-4f49-9234-a4966bfe647e_16-9-discover-aspect-ratio_default_1157849.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los novios de la Muerte",
       "link": "https://www.eldiario.es/opinion/zona-critica/novios-muerte_129_13718965.html",
       "imagen": "https://static.eldiario.es/clip/8e7f1199-a20a-4844-982b-8eb3c0a2c0c0_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cómo aprendimos a dejar de preocuparnos y amar la IA",
       "link": "https://www.eldiario.es/opinion/zona-critica/aprendimos-preocuparnos-amar-ia_129_13648132.html",
       "imagen": "https://static.eldiario.es/clip/ded2ee4c-dbae-4d53-a41c-c8284417bf97_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "No me sale una columna 'de izquierdas'",
-      "link": "https://www.eldiario.es/opinion/zona-critica/no-sale-columna-izquierdas_129_13630786.html",
-      "imagen": "https://static.eldiario.es/clip/91d76055-8bd7-4680-bd15-6093dd37d37e_16-9-discover-aspect-ratio_default_0_x780y319.jpg",
       "tipo": "imagen"
     }
   ]

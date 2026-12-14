@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Telediario 2 en cuatro minutos - 13/12/26",
+      "link": "https://www.rtve.es/play/videos/telediario-fin-de-semana/2-cuatro-minutos-13-12-26/17355822/",
+      "imagen": "https://img.rtve.es/imagenes/telediario-2-cuatro-minutos-131226/01797192202518.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Llega al Teatro Real 'Simón Boccanegra', la ópera más desconocida de Verdi",
       "link": "https://www.rtve.es/play/videos/telediario-fin-de-semana/llega-teatro-real-simon-boccanegra-opera-mas-desconocida-verdi/17355694/",
       "imagen": "https://img.rtve.es/imagenes/llega-teatro-real-simon-boccanegra-opera-mas-desconocida-verdi/01797175049662.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El G20 tiene en la agenda la búsqueda del sucesor de Guterres en la ONU",
       "link": "https://www.rtve.es/play/videos/telediario-fin-de-semana/g20-tiene-agenda-busqueda-del-sucesor-guterres-onu/17355643/",
       "imagen": "https://img.rtve.es/imagenes/g20-tiene-agenda-busqueda-del-sucesor-guterres-onu/01797172709743.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un cura para 63 iglesias en Navarra",
-      "link": "https://www.rtve.es/play/videos/telediario-fin-de-semana/cura-para-63-iglesias-navarra/17355638/",
-      "imagen": "https://img.rtve.es/imagenes/cura-para-63-iglesias-navarra/01797172429196.jpg",
       "tipo": "imagen"
     }
   ]

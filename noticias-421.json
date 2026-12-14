@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Israel",
+      "link": "https://www.elconfidencialdigital.com/politica/israel/202612132234241510465.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/13/2026121322310959005.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Álbum Hyundai y el Atlético de Madrid",
       "link": "https://www.elconfidencialdigital.com/motor/album-hyundai-atletico-madrid/202612122305461510424.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/12/2026121223041647585.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Escuela de Técnicas de Seguridad, Defensa y Apoyo (ETESDA) del Ejército del Aire",
       "link": "https://www.elconfidencialdigital.com/defensa/escuela-tecnicas-seguridad-defensa-apoyo-etesda-ejercito-aire/202612112307531510351.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/07/09/2026070920351066533.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Guardia Civil",
-      "link": "https://www.elconfidencialdigital.com/seguridad/guardia-civil/guardia-civil/202612112256011510350.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/07/06/2026070620315016409.jpg",
       "tipo": "imagen"
     }
   ]

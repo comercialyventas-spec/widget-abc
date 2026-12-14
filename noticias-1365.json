@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "La victoria de Maragall",
+      "link": "https://elpais.com/opinion/2026-12-13/la-victoria-de-maragall.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/TAAGDH7GXZHRZH2PKIMP43UJVY.jpg?auth=366a1a29641bf1290c6566fbbb4b5ccf397718dd059deb6a54574a550864134c",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mi amigo Pasqual, un verso suelto",
+      "link": "https://elpais.com/opinion/2026-12-13/mi-amigo-pasqual-un-verso-suelto.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/CHDQKUHNUZASVPNWAQR5SDYCNU.jpg?auth=3aa83c14e06a89f0e9e5997158e8d78a6c6864b48d1d4ecba1c7c3eb202af52b",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Pasqual Maragall, una manera de entender la convivencia, un ejemplo a seguir",
+      "link": "https://elpais.com/opinion/2026-12-13/pasqual-maragall-una-manera-de-entender-la-convivencia-un-ejemplo-a-seguir.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/5NEF4K3IORKPDEX6AGADSQQD6M.jpg?auth=1d3ad5a94ed5807e8ded6bedc6219e47679451461797d343819dd50a719789ab",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "“Prioridad nacional”, propuesta de raíz nazi",
       "link": "https://elpais.com/opinion/2026-12-13/prioridad-nacional-propuesta-de-raiz-nazi.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/BAQMB74NTFHBVEVDOZRMEU4X5U.jpg?auth=b9408c6c8113045de2db73afead219adcbd946f2b6c3c83c8f80cb6a48affafd",
@@ -16,24 +34,6 @@
       "titulo": "Riki Blanco: deme un segundo",
       "link": "https://elpais.com/opinion/2026-12-13/riki-blanco-deme-un-segundo.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/3BBK3ONV6ZHIFHQNU4SO4KQRTM.jpg?auth=830d41943c0ee872b79348fe06ea227cb8e864851c0c4b9c22ce9ff3dd249889",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Circulan rumores sobre Enric Juliana",
-      "link": "https://elpais.com/opinion/2026-12-13/circulan-rumores-sobre-enric-juliana.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/5YNX4E4JLBHVTLJV4IQ2DLJJVU.jpg?auth=5f0626634af1fabe9a41e708eafd0dd2204355582e2e0371ff2fd7136f5f7151",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un antídoto contra el algoritmo",
-      "link": "https://elpais.com/opinion/2026-12-13/un-antidoto-contra-el-algoritmo.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/TP46DKW5KJHE3NEW7T7LZ374RM.jpg?auth=3f2b00b2928fe64da546d95f2152465fa0a67c56594ca0444619dd2570a91b78",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un lector: “Disfruta de la vida para que al final no te arrepientas de no haberla vivido”",
-      "link": "https://elpais.com/opinion/2026-12-13/un-lector-disfruta-de-la-vida-para-que-al-final-no-te-arrepientas-de-no-haberla-vivido.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/RC2JJJS4XNFVDKET3O32F6SDHY.jpg?auth=19ef622bd288f14a642a30bb494b743d54d114755e2d78564d25dc5771475e71",
       "tipo": "imagen"
     }
   ]

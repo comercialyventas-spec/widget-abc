@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tres gobiernos por el precio de uno",
+      "link": "https://www.eldiario.es/opinion/zona-critica/tres-gobiernos-precio_129_13733085.html",
+      "imagen": "https://static.eldiario.es/clip/a394f9a8-1208-462f-9059-627ea208f5c6_16-9-discover-aspect-ratio_default_0_x512y198.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Claro que sí, alegría",
       "link": "https://www.eldiario.es/opinion/zona-critica/claro-si-alegria_129_13720352.html",
       "imagen": "https://static.eldiario.es/clip/7400af80-4e3f-452d-8937-385c332b938a_16-9-discover-aspect-ratio_default_0_x1679y455.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Tres debates en uno",
       "link": "https://www.eldiario.es/opinion/zona-critica/tres-debates_129_13697674.html",
       "imagen": "https://static.eldiario.es/clip/04730fb0-676b-4247-ab2e-f5f49ce0bc36_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La gente es muy rara",
-      "link": "https://www.eldiario.es/opinion/zona-critica/gente-rara_129_13684003.html",
-      "imagen": "https://static.eldiario.es/clip/0ba17933-5cf2-4cf4-b993-1d67980768d7_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Israel",
+      "link": "https://www.elconfidencialdigital.com/politica/israel/202612132234241510465.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/13/2026121322310959005.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Francina Armengol",
       "link": "https://www.elconfidencialdigital.com/politica/francina-armengol/202612100500001509602.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/09/2026120919511021318.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Vox",
       "link": "https://www.elconfidencialdigital.com/politica/vox/202612041048121508407.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120410313639021.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pedro Sánchez en La Moncloa",
-      "link": "https://www.elconfidencialdigital.com/politica/pedro-sanchez-moncloa/202612041012461508391.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120410094939324.jpg",
       "tipo": "imagen"
     }
   ]

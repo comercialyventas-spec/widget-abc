@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Gobernar es explicarse",
+      "link": "https://www.eldiario.es/andalucia/desdeelsur/gobernar-explicarse_132_13733437.html",
+      "imagen": "https://static.eldiario.es/clip/b20ca803-7f71-4a81-a201-1b07530f294c_16-9-discover-aspect-ratio_default_0_x828y382.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sursum corda",
       "link": "https://www.eldiario.es/andalucia/desdeelsur/sursum-corda_132_13720157.html",
       "imagen": "https://static.eldiario.es/clip/1032c63a-b7e1-401b-b445-7394531baa40_16-9-discover-aspect-ratio_default_0_x1068y46.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La próxima semana hablaremos del gobierno",
       "link": "https://www.eldiario.es/andalucia/desdeelsur/proxima-semana-hablaremos-gobierno_132_13648636.html",
       "imagen": "https://static.eldiario.es/clip/03d21c29-4973-44b2-919d-79540d9f3b07_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Capitalismo criminal",
-      "link": "https://www.eldiario.es/andalucia/desdeelsur/capitalismo-criminal_132_13630833.html",
-      "imagen": "https://static.eldiario.es/clip/ed2f0c79-7e1b-4a30-ae0a-3887a5629fc5_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

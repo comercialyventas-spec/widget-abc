@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine - Indiana Jones y el templo maldito",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/indiana-jones-templo-maldito/16657278/",
+      "imagen": "https://img.rtve.es/imagenes/cine-indiana-jones-templo-maldito/01752048474710.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine - En busca del arca perdida",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/indiana-jones-busca-del-arca-perdida/16657259/",
       "imagen": "https://img.rtve.es/imagenes/cine-busca-del-arca-perdida/01752048067678.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Western de la 2 - La caza del oro",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/caza-del-oro/5916030/",
       "imagen": "https://img.rtve.es/imagenes/western-2-caza-del-oro/1621945654019.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mañanas de cine - Un hombre y un colt",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/hombre-colt/6363880/",
-      "imagen": "https://img.rtve.es/imagenes/mananas-cine-hombre-colt/1644415207113.jpg",
       "tipo": "imagen"
     }
   ]
