@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "La solución de Hansi Flick para blindar al Barça y ahorrarle un pastizal al club en el mercado de invierno",
+      "link": "https://www.elconfidencial.com/deportes/futbol/2026-12-14/solucion-compra-centrales-barca-hansi-flick-laporta-deco_4482667/",
+      "imagen": "https://images.ecestaticos.com/MgR8ifyCIy5kl6Cgom8Wv4KGu4g=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F863%2F8e0%2F385%2F8638e0385fa37e5628427b666cf9bf38.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Eric Cantona y una foto de Robert Capa: el viaje al exilio franquista de sus abuelos que explica su fútbol",
+      "link": "https://www.elconfidencial.com/deportes/futbol/2026-12-14/cantona-manchester-united-guerra-civil-franquismo-documental_4482169/",
+      "imagen": "https://images.ecestaticos.com/_kQa-6oBWUildOdZvrZHzCb4d1k=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe97%2F09d%2F9df%2Fe9709d9dfb02eced7c3f8da987acd69e.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Del fantasma de Rubiales a las preguntas del Madrid por la huida de Gasol: semana caliente en el fútbol español",
+      "link": "https://www.elconfidencial.com/deportes/futbol/2026-12-14/rfef-rubiales-louzan-asamblea-liga-f-real-madrid-pau-gasol_4482504/",
+      "imagen": "https://images.ecestaticos.com/NyQ230FecjSVQvFUdDzvjD85qYY=/0x143:2272x1421/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F30b%2Ff19%2Fc38%2F30bf19c388cf7b4d78b2c306361e121d.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Real Madrid es un terremoto: aplasta a Osasuna y Vinícius pone en pie al Santiago Bernabéu (5-0)",
       "link": "https://www.elconfidencial.com/deportes/futbol/liga/2026-12-13/real-madrid-osasuna-mbappe-vinicius-bellingham_4483405/",
       "imagen": "https://images.ecestaticos.com/OB4LMmSwukL_4uqjul5ZXdRxmUg=/0x194:2272x1472/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F86e%2F80b%2Ff1c%2F86e80bf1c170255ee013c9ae52623299.jpg",
@@ -16,24 +34,6 @@
       "titulo": "El Atlético se estrella contra el Valencia y se despide de LaLiga entre silbidos en el Metropolitano (2-2)",
       "link": "https://www.elconfidencial.com/deportes/futbol/liga/2026-12-13/atletico-madrid-valencia-simeone_4483276/",
       "imagen": "https://images.ecestaticos.com/CFJMS89Gpbofx6-NTvLyEUAZGgw=/0x43:2272x1321/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fde0%2F33b%2F236%2Fde033b236e3cbc62fe6c2214af74f049.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿A quién mandó callar Fermín López? El jugador del Barça se reivindica y firma una temporada descomunal",
-      "link": "https://www.elconfidencial.com/deportes/futbol/liga/2026-12-13/fermin-lopez-raphinha-barca-mandar-callar-real-madrid-mourinho_4483128/",
-      "imagen": "https://images.ecestaticos.com/m3swRYnZuTKMO6NZ6FCX-pWFWnE=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff06%2F26e%2Ffc6%2Ff0626efc67d8839c8da7be4a2e98df66.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Real Madrid vs. Osasuna: horario y dónde ver por TV en directo el partido de LaLiga EA Sports",
-      "link": "https://www.elconfidencial.com/deportes/futbol/2026-12-13/real-madrid-osasuna-horario-donde-ver-directo-partido-1qrt_4483171/",
-      "imagen": "https://images.ecestaticos.com/T3PbRD2cCUGjeTCbBmqcBibMG80=/0x0:2272x1512/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F728%2Ff18%2Fe30%2F728f18e30c68b3c719a86d38e9b32102.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Gabriel Jesus, delantero del Barcelona, sobre su falta de minutos: \"No es que yo sea malo, es que Raphinha está muy bien\"",
-      "link": "https://www.elconfidencial.com/deportes/futbol/liga/2026-12-13/gabriel-jesus-raphinha-fermin-barca-malaga-adeyemi-goles_4483172/",
-      "imagen": "https://images.ecestaticos.com/1CXon-Mmxuz5ysUjAo1BEfQ4KYk=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F125%2Fe87%2F568%2F125e8756831fffa66c2f8fd2e223c55c.jpg",
       "tipo": "imagen"
     }
   ]

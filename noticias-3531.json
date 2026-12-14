@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Chubascos y tormentas fuertes con granizo en La Palma",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-131226/17355856/",
+      "imagen": "https://img.rtve.es/imagenes/chubascos-tormentas-fuertes-granizo-palma/1797194844195.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nieblas en la meseta norte, interior de Galicia, depresiones de Extremadura y del nordeste peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-13-12-26/17355672/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-meseta-norte-interior-galicia-depresiones-extremadura-del-nordeste-peninsular/01797174216605.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nieblas densas en la meseta norte, Galicia y Extremadura, y lluvia en el Cantábrico",
       "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-matinal-26-12/17354760/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-densas-meseta-norte-galicia-extremadura-lluvia-cantabrico/01797058354975.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Viento fuerte en Pirineos, Ibérica oriental y bajo Ebro",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-111226/17354646/",
-      "imagen": "https://img.rtve.es/imagenes/viento-fuerte-pirineos-iberica-oriental-bajo-ebro/1797021611973.jpg",
       "tipo": "imagen"
     }
   ]

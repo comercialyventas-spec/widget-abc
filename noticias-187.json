@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Las salas de conciertos de Santiago cierran el año con una programación especial",
+      "link": "https://www.lavozdegalicia.es/noticia/santiago/2026/12/14/salas-conciertos-cierran-programacion-especial-ano/0003_202612S14C6991.htm",
+      "imagen": "https://cflvdg.avoz.es/sc/5Ff_Q1vKK9ZWf9tnxf3GDJcdulo=/768x/2026/12/13/00121797180782098204567/Foto/SD14C6F1_17515.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El medievalista Doubleday habla sobre la Reina Urraca",
+      "link": "https://www.lavozdegalicia.es/noticia/santiago/2026/12/14/span-langgl-medievalista-dubleday-habla-sobre-reina-urracaspan/0003_202612S14C6993.htm",
+      "imagen": "https://cflvdg.avoz.es/sc/SEGp2d0_NGU3MqOUs5Gg3AOj_Vo=/768x/2026/12/13/00121797185704744148103/Foto/j_20260428_215852000.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Talleres navideños y actos académicos para arrancar una semana de ocio y cultura en Compostela",
+      "link": "https://www.lavozdegalicia.es/noticia/santiago/2026/12/14/talleres-navidenos-actos-academicos-arrancar-semana-ocio-cultura-compostela/0003_202612S14C6994.htm",
+      "imagen": "https://cflvdg.avoz.es/sc/Bc4ZqWcc33fK_fG927nl1-QKBQY=/768x/2026/12/13/00121797186782377160203/Foto/S07J3036.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "«Castelao e Ramón Piñeiro, unha vez máis», de Siro López",
+      "link": "https://www.lavozdegalicia.es/noticia/santiago/2026/12/14/span-langglcastelao-ramon-pineiro-unha-vez-mais-siro-lopezspan/0003_202612S14C6992.htm",
+      "imagen": "https://cflvdg.avoz.es/sc/jsLAePZPkYvbdhrKShHjnO0ar7Y=/768x/2026/12/13/00121797181082635978905/Foto/SD14C6F2_17576.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Carlos de Lerma: «El Compostela es un equipo valiente, que propone y no se conforma nunca»",
       "link": "https://www.lavozdegalicia.es/noticia/santiago/2026/12/13/carlos-lerma-compostela-equipo-valiente-propone-conforma-nunca/00031797192928204120319.htm",
       "imagen": "https://cflvdg.avoz.es/sc/nUJwop8j9ziAacT9dJMYrKQtphc=/768x/2026/12/13/00121797189422381165279/Foto/s_20261213_190441001.jpg",
@@ -10,30 +34,6 @@
       "titulo": "El Compostela despide el año en casa con una corta y contundente goleada frente al débil Rayo Cantabria (3-0)",
       "link": "https://www.lavozdegalicia.es${contenidoRSS.getValorPropiedad('EnlaceContenido')}",
       "imagen": "https://cflvdg.avoz.es/sc/CXKFJ4r1oUW26743Il4Pf1zzGv4=/768x/2026/12/13/00121797189422658990627/Foto/s_20261213_190001000.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cuelgan carteles en el Ensanche de Santiago denunciando la inacción ante un narcopiso",
-      "link": "https://www.lavozdegalicia.es/noticia/santiago/2026/12/13/cuelgan-carteles-ensanche-santiago-denunciando-inaccion-ante-narcopiso/00031797179625254613126.htm",
-      "imagen": "https://cflvdg.avoz.es/sc/BTHT_Jroad4NF6J28XKAI0tRkTc=/768x/2026/12/13/00121797179762291382632/Foto/s_20261213_125418000.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Obradoiro suma su quinta victoria en un duelo marcado por los bajos porcentajes (74-77)",
-      "link": "https://www.lavozdegalicia.es/noticia/andarmiudino/2026/12/13/obradoiro-suma-quinta-victoria-duelo-marcado-bajos-porcentajes-74-77/00031797171184839853736.htm",
-      "imagen": "https://cflvdg.avoz.es/sc/L5VAtg2RBBgIK4JmYBaLqdNH54Q=/768x/2026/12/13/00121797171004842204560/Foto/s_20240826_120444530.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mercedes Rosón considera que Santiago está renunciando a liderar el Xacobeo del 2027",
-      "link": "https://www.lavozdegalicia.es/noticia/santiago/2026/12/13/mercedes-roson-considera-santiago-renuncia-liderar-xacobeo-2027/00031797166954700829533.htm",
-      "imagen": "https://cflvdg.avoz.es/sc/04lqfhPQ-Kz7413AFpAnX9YMkrA=/768x/2026/12/12/00121797092942856157358/Foto/s_20261211_120914000.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ruth Varela, directora do congreso Mercados de Abastos de Santiago: «Ás portas dunha crise alimentaria, urxe o modelo de proximidade»",
-      "link": "https://www.lavozdegalicia.es/noticia/santiago/2026/12/13/ruth-varela-directora-do-congreso-mercados-abastosas-portas-dunha-crise-alimentaria-urxe-modelo-proximidade/00031797165386278149825.htm",
-      "imagen": "https://cflvdg.avoz.es/sc/HsMWRycosTz-e0wLtR3Tt_-tiMA=/768x/2026/12/13/00121797165962941397353/Foto/s_20261207_191328004.jpg",
       "tipo": "imagen"
     }
   ]

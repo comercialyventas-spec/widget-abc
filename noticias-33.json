@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El vuelo del cormorán en paralelo al avión",
+      "link": "https://www.lavanguardia.com/opinion/20261214/11707600/vuelo-cormoran-paralelo-avion.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/14/6b1f2cd939f1f.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Policía local, al día",
       "link": "https://www.lavanguardia.com/opinion/20261214/11707557/policia-local-dia.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
@@ -28,12 +34,6 @@
       "titulo": "¿De quién es la democracia española?",
       "link": "https://www.lavanguardia.com/opinion/20261214/11707259/democracia-espanola.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/13/6b1e5cf5157ae.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Preguntas de IA y vuelta",
-      "link": "https://www.lavanguardia.com/opinion/20261214/11707256/preguntas-ia-vuelta.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/13/6b1ec443a1133.jpeg",
       "tipo": "imagen"
     }
   ]

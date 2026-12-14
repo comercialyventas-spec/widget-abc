@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Temps enrere - Mags de la vinyeta",
+      "link": "https://www.rtve.es/play/videos/temps-enrere/mags-vinyeta-comics/17337845/",
+      "imagen": "https://img.rtve.es/imagenes/temps-enrere-mags-vinyeta/01796138839221.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Temps enrere - La petjada del colonialisme a Catalunya",
       "link": "https://www.rtve.es/play/videos/temps-enrere/petjada-colonialisme-catalunya/17320575/",
       "imagen": "https://img.rtve.es/imagenes/temps-enrere-petjada-del-colonialisme-catalunya/01795174742622.png",
@@ -28,12 +34,6 @@
       "titulo": "Temps enrere - Pioneres",
       "link": "https://www.rtve.es/play/videos/temps-enrere/pioneres/17278378/",
       "imagen": "https://img.rtve.es/imagenes/temps-enrere-pioneres/01792670734548.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Temps enrere - Cantautors, esquivant la censura",
-      "link": "https://www.rtve.es/play/videos/temps-enrere/cantautors-esquivant-censura/17276083/",
-      "imagen": "https://img.rtve.es/imagenes/temps-enrere-cantautors-esquivant-censura/01792569763851.png",
       "tipo": "imagen"
     }
   ]
