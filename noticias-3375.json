@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Navarra 19:50 horas - 14/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-14-12-2026/17357581/",
+      "imagen": "https://img2.rtve.es/a/17357581/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica Navarra 14:10 horas - 14/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-14-12-2026/17356933/",
       "imagen": "https://img2.rtve.es/a/17356933/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Una manita en el Bernabeu para Osasuna. Antena Rojilla 14/12",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/manita-bernabeu-para-osasuna-antena-rojilla-14-12/17356290/",
       "imagen": "https://img2.rtve.es/a/17356290/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Al Horizonte. Entre el pesimismo y el optimismo por Jesús Hernández Aristu",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/horizontre-entre-pesimismo-optimismo-jesus-hernandez-aristu/17356238/",
-      "imagen": "https://img2.rtve.es/a/17356238/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

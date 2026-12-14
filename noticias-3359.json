@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Aragón 19:50 - 14/12/2026 - Noticias de Zaragoza, Huesca y Teruel",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-aragon-19-50-14-12-2026-noticias-zaragoza-huesca-teruel/17357594/",
+      "imagen": "https://img2.rtve.es/a/17357594/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía en RNE Noticias de Aragón - 14/12/2026 - Con Adriana Baquero a las 14:10",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-rne-noticias-aragon-14-12-2026-adriana-baquero-14-10/17356896/",
       "imagen": "https://img2.rtve.es/a/17356896/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Con Aurora Martinez y Gema Cortijo - Informativo Huesca - 14/12/2026 - 08:45",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/aurora-martinez-gema-cortijo-informativo-huesca/17356095/",
       "imagen": "https://img2.rtve.es/a/17356095/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo TERUEL 08:45 del 14/12/26",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-teruel-08-45-del-14-12-26/17356059/",
-      "imagen": "https://img2.rtve.es/a/17356059/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

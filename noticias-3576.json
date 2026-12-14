@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Diario 24 - 14/12/26",
+      "link": "https://www.rtve.es/play/videos/diario-24/14-12-26/17356923/",
+      "imagen": "https://img.rtve.es/imagenes/diario-24-141226/01797256533322.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Carles Puigdemont regresa a Cataluña tras 9 años de periplo judicial",
       "link": "https://www.rtve.es/play/videos/diario-24/carles-puigdemont-regresa-cataluna-tras-9-anos-periplo-judicial/17354776/",
       "imagen": "https://img.rtve.es/imagenes/carles-puigdemont-regresa-cataluna-tras-9-anos-periplo-judicial/01796995277234.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Diario 24 - 08/12/26",
       "link": "https://www.rtve.es/play/videos/diario-24/08-12-26/17348553/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-081226/01796735895385.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Diario 24 - 07/12/26",
-      "link": "https://www.rtve.es/play/videos/diario-24/07-12-26/17347652/",
-      "imagen": "https://img.rtve.es/imagenes/diario-24-071226/01796650825119.jpg",
       "tipo": "imagen"
     }
   ]

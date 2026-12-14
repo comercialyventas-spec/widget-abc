@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nuggets de verdures al forn amb salsa de iogurt",
+      "link": "https://www.rtve.es/play/noticies/20261214/nuggets-verdures-salsa-iogurt/17347482.shtml",
+      "imagen": "https://img.rtve.es/imagenes/nuggets-verdures-salsa-iogurt/01796652897528.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Lluç amb gambes i verdures saltejades, una recepta lleugera i plena de sabor",
       "link": "https://www.rtve.es/play/noticies/20261211/recepta-lluc-gambes-verdures-saltejades-lleugera/17342465.shtml",
       "imagen": "https://img.rtve.es/imagenes/recepta-lluc-gambes-verdures-saltejades-lleugera/01796373000669.png",
@@ -28,12 +34,6 @@
       "titulo": "Unes piruletes Dràcula amb xocolata i gerds irresistibles",
       "link": "https://www.rtve.es/play/noticies/20261208/piruletes-xocolata-dracula-irresistibles/17342519.shtml",
       "imagen": "https://img.rtve.es/imagenes/piruletes-xocolata-dracula-irresistibles/01796294688881.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Recepta de gaspatxo de remolatxa cremós",
-      "link": "https://www.rtve.es/play/noticies/20261207/recepta-gaspatxo-remolatxa-cremos/17328381.shtml",
-      "imagen": "https://img.rtve.es/imagenes/recepta-gaspatxo-remolatxa-cremos/01795522235342.jpg",
       "tipo": "imagen"
     }
   ]

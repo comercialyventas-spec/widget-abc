@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El mejor amigo",
+      "link": "https://www.publico.es/opinion/vinetas/mejor-amigo.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/13/6b1ea6302c833.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Querido planeta",
       "link": "https://www.publico.es/opinion/vinetas/querido-planeta.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/10/6b1aa1f79c698.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Marca blanca",
       "link": "https://www.publico.es/opinion/vinetas/marca-blanca.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/01/6b0eddd5511d9.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pintan bastos",
-      "link": "https://www.publico.es/opinion/vinetas/pintan-bastos.html",
-      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/11/30/6b0d615cda0b3.jpeg",
       "tipo": "imagen"
     }
   ]
