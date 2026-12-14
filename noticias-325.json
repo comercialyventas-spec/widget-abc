@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Vuelta quesera a España",
+      "link": "https://www.abc.es/gastronomia/vuelta-quesera-espana-20261214103251-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/14/Baleares-Mahon-marl_20261112133933-RtloD94axsbGktw4pv0djeO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Caracoles, de la granja al plato",
       "link": "https://www.abc.es/gastronomia/caracoles-granja-plato-20261213021223-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/13/foto-puesto-caracoles-Rj1qqw0leNPdHSbL9djDobP-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Campo y Alma Castilla-La Mancha: sabor y tradición en fechas navideñas",
       "link": "https://www.abc.es/gastronomia/campo-alma-castillala-mancha-sabor-tradicion-fechas-20261210083136-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/10/Queso--758x531.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las burbujas también son cosa de Cádiz",
-      "link": "https://www.abc.es/gastronomia/vinos/burbujas-cadiz-20261210104931-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/10/vinedos-joyeria-wine-Rea7qNVaeuxExfnW6ysdeVP-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

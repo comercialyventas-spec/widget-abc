@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Estabilidad generalizada y nieblas en la mitad norte peninsular",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-14-12-2026/17355937/",
+      "imagen": "https://img.rtve.es/imagenes/estabilidad-generalizada-nieblas-mitad-norte-peninsular/01797227013079.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Chubascos y tormentas fuertes con granizo en La Palma",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-131226/17355856/",
       "imagen": "https://img.rtve.es/imagenes/chubascos-tormentas-fuertes-granizo-palma/1797194844195.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nieblas en la meseta Norte, interiores de Galicia y depresiones de Extremadura",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-121226/17355085/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-meseta-norte-interiores-galicia-depresiones-extremadura/01797087043133.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nieblas densas en la meseta norte, Galicia y Extremadura, y lluvia en el Cantábrico",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-matinal-26-12/17354760/",
-      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-meseta-norte-galicia-extremadura-lluvia-cantabrico/01797058354975.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Novedades Carmona- De Julia de Arco a Laaza",
+      "link": "https://www.rtve.es/play/audios/novedades-carmona/novedades-carmona-julia-arco-laaza/17356203/",
+      "imagen": "https://img2.rtve.es/a/17356203/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Novedades Carmona - Robedades Carmona: de Robe a Lana del Rey",
       "link": "https://www.rtve.es/play/audios/novedades-carmona/robedades-carmona-robe-lana-del-rey/17344347/",
       "imagen": "https://img2.rtve.es/a/17344347/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Novedades Carmona - De Barry B a Zahara",
       "link": "https://www.rtve.es/play/audios/novedades-carmona/novedades-carmona-barry-zahara/17307311/",
       "imagen": "https://img2.rtve.es/a/17307311/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Novedades Carmona - De Hidrogenesse a Lambchop",
-      "link": "https://www.rtve.es/play/audios/novedades-carmona/novedades-carmona-hidrogenesse-lambchop/17293450/",
-      "imagen": "https://img2.rtve.es/a/17293450/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

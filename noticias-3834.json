@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Harry Potter hace magia en su nueva serie",
+      "link": "https://www.eluniversal.com.mx/espectaculos/harry-potter-hace-magia-en-su-nueva-serie/",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/WT7QLZ755NH2TCRE2JQVL7SB3Y.jpg?auth=47e8cbd4cf53592cc5966f6f2da04e1d21d0d3571b6d9a7c07292054a147cac3&smart=true&width=500",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La música cuesta según el país donde se escuche",
+      "link": "https://www.eluniversal.com.mx/espectaculos/la-musica-cuesta-segun-el-pais-donde-se-escuche/",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/D7LG6GGHSZEYHKSHK4SG7ETGA4.jpg?auth=5feae60faefa38e9786c88f2d41ef2cab4eb7a95b9a12a3350478c405aab8e7f&smart=true&width=500",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los Bukis dejan de lado a Ed Sheran",
       "link": "https://www.eluniversal.com.mx/espectaculos/los-bukis-dejan-de-lado-a-ed-sheran/",
       "imagen": "https://www.eluniversal.com.mx/resizer/v2/XAMOXTBA6ZFDXKB5K3ZKPAZ6EM.jpeg?auth=4be0abcde9d27e3266642d5eaf7e58badf049e85eb285ac87a296d757aff6ee1&smart=true&width=500",
@@ -22,18 +34,6 @@
       "titulo": "Howie D, de Backstreet Boys, cumple su sueño de ser un Menudo; el cantante se presentó con la banda en Puerto Rico",
       "link": "https://www.eluniversal.com.mx/espectaculos/howie-d-de-backstreet-boys-cumple-su-sueno-de-ser-un-menudo-el-cantante-se-presento-con-la-banda-en-puerto-rico/",
       "imagen": "https://www.eluniversal.com.mx/resizer/v2/OTUPOZ53EZBILENJ4Z3TMZI2CU.jpg?auth=e9464dc30ed904437f9389749fedcceb3e451adf068819268621af8d995f2067&smart=true&width=500",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Qué películas ver antes de \"Avengers: Doomsday\"?, guía para entender la nueva película de Marvel",
-      "link": "https://www.eluniversal.com.mx/espectaculos/que-peliculas-ver-antes-de-avengers-doomsday-guia-para-entender-la-nueva-pelicula-de-marvel/",
-      "imagen": "https://www.eluniversal.com.mx/resizer/v2/SXA4ZOFOPFHBFPS5NTGM6XWTKY.png?auth=fcc9f97347f2bdbc9bc5c144bb19a5db395da67d7a716735502dea5835f88a33&smart=true&width=500",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El regreso de los X-Men: de la saga de Fox a \"Avengers: Doomsday\"",
-      "link": "https://www.eluniversal.com.mx/espectaculos/el-regreso-de-los-x-men-de-la-saga-de-fox-a-avengers-doomsday/",
-      "imagen": "https://www.eluniversal.com.mx/resizer/v2/H6QF4472TNABFDWOWTOJTYSICA.png?auth=bb13e7096ac48d8cde44264da6ddd7c3ff79b377f684eb0ebaeaff8b34345816&smart=true&width=500",
       "tipo": "imagen"
     }
   ]

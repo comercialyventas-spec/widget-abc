@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Cáceres Mañana - 14/12/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-caceres-manana-14-12-26/17356100/",
+      "imagen": "https://img2.rtve.es/a/17356100/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativos Badajoz Mañana - 14/12/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativos-badajoz-manana-14-12-26/17356093/",
+      "imagen": "https://img2.rtve.es/a/17356093/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Extremadura Mañana - 14/12/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-14-12-26/17355974/",
       "imagen": "https://img2.rtve.es/a/17355974/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Crónica de Extremadura 13/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-13-12-2026/17355551/",
       "imagen": "https://img2.rtve.es/a/17355551/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Extremadura Mañana 13/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-13-12-2026/17355383/",
-      "imagen": "https://img2.rtve.es/a/17355383/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Extremadura 12/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-12-12-2026/17354955/",
-      "imagen": "https://img2.rtve.es/a/17354955/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

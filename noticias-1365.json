@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Vidas paralelas",
+      "link": "https://elpais.com/opinion/2026-12-14/vidas-paralelas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4SJQYYYUUFHLHF7ATTIBJNAWTY.jpg?auth=ad1dd3bc7f3acf74a1aad64147e51c7e38f915ca2cbfb1e729fca78254445917",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La oda inacabada de Pasqual",
+      "link": "https://elpais.com/opinion/2026-12-14/la-oda-inacabada-de-pasqual.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/5Q7RVTIILRDQNO4RVXOTMIIUJY.jpg?auth=5b8ffe5cb8d79bd64525881facfb67b213439cd7556c62b31396c9b41b095c99",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El arquitecto de la España plural",
+      "link": "https://elpais.com/opinion/2026-12-14/el-arquitecto-de-la-espana-plural.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/XLKADCPOXZGG5BOXZT5P2JMI4Q.jpg?auth=eb1f9e07156c423caf981853c7e6b6159ee4cc466d1b109be816f1c06d266668",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La guaracha del macho Camacho",
       "link": "https://elpais.com/opinion/2026-12-14/la-guaracha-del-macho-camacho.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/YFSCIDMD4NHV3K7OG7BWTH4LWU.jpg?auth=b7107390abab097829891dd092fa5ca021f7c4869053365a1a3d40dd0da78978",
@@ -9,31 +27,13 @@
     {
       "titulo": "Sus señorías (I)",
       "link": "https://elpais.com/opinion/2026-12-14/sus-senorias-i.html",
-      "imagen": "https://imagenes.elpais.com/resizer/Un6qXAIO-H7pS60xk9LcHOtCB0k=/arc-anglerfish-eu-central-1-prod-prisa/public/V6FLWRNNARCCVNCT2FBO37QDG4.jpg",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/QQ3PZJB2WVDBPI6GDN37JF6BBM.jpg?auth=59168c864d13251bb43d99c746c76bc79384554c14c260506a466477b48f56d7",
       "tipo": "imagen"
     },
     {
       "titulo": "El curioso caso del señor Lisnard",
       "link": "https://elpais.com/opinion/2026-12-14/el-curioso-caso-del-senor-lisnard.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/B2YSFUXEQRNIBKBV4E6BCU6DBA.jpg?auth=3f9d51b0b42299b59b432f52f9bba491713baf6740ae9c3c1e378fa1f3c2f099",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El aventurismo de Trump en Cuba",
-      "link": "https://elpais.com/opinion/2026-12-14/el-aventurismo-de-trump-en-cuba.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/EJXLHJBGK5GJFJY2W7K64UVM44.jpg?auth=9c6ab95fb43751634995b2e6d01ef25de2c2da89f687eabf10e158bdfc000fc9",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Roto: ¡Ya no hay espacio!",
-      "link": "https://elpais.com/opinion/2026-12-14/el-roto-ya-no-hay-espacio.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/WE5WAPN2ARBAPIQTJB6WVITGW4.jpg?auth=2490a0f35dde6dd53d273b1fed51f3b4b5687e40d90b2b56e98c4b9934f8352d",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Nos encaminamos hacia una Tercera Guerra Mundial?",
-      "link": "https://elpais.com/opinion/2026-12-14/nos-encaminamos-hacia-una-tercera-guerra-mundial.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/AAFDC2LE6NFOJEXNOVRQNJAWNE.jpg?auth=54fee85c7fc6fe39237ced8d4dce98fd5f151f54f43f32c97b82f678459d3391",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Notícies 8.45 Balears - 14/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-845-balears-14-12-2026/17356120/",
+      "imagen": "https://img2.rtve.es/a/17356120/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Notícies Matí Balears - 14/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-14-12-2026/17356113/",
+      "imagen": "https://img2.rtve.es/a/17356113/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Radiodiari Migdia Balears - 13/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-13-12-2026/17355556/",
       "imagen": "https://img2.rtve.es/a/17355556/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Notícies Matí Balears - 12/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-12-12-2026/17354916/",
       "imagen": "https://img2.rtve.es/a/17354916/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informatiu Vespre Balears - 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/informatiu-vespre-balears-11-12-2026/17354543/",
-      "imagen": "https://img2.rtve.es/a/17354543/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Radiodiari Migdia Balears - 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-11-12-2026/17354339/",
-      "imagen": "https://img2.rtve.es/a/17354339/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

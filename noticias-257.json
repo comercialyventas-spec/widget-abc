@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "El precio de elegir",
+      "link": "https://www.abc.es/internacional/precio-elegir-20261214145947-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/14/FOTO%20MULLER-U20407625788Ggn-562x393@diario_abc.jpg?width=562",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "«Todavía no puedo perdonarlos, pero tampoco los odio»",
+      "link": "https://www.abc.es/internacional/puedo-perdonarlos-tampoco-odio-20261213022851-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/13/1920x1080-k4qH--562x315@diario_abc.jpg?width=562",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cinco consejos para cuidarte antes y durante las fiestas",
       "link": "https://www.abc.es/bienestar/cinco-consejos-disfrutar-navidades-saludables-tener-cuenta-20261212010946-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/bienestar/2026/12/05/elisaok-U45634847413jcq-562x393@diario_abc.JPG?width=562",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/bienestar/2026/12/05/elisaok-U53488637417QXQ-562x315@diario_abc.JPG?width=562",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "«Adiós, Ultrasun»",
       "link": "https://www.abc.es/espana/adios-ultrasun-20261210210149-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/foto%20chapu-U70447446755VgO-562x315@diario_abc.png?width=562",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La metamorfosis de John Goodman: «Siempre me aferré a algo: primero, la comida; luego, el alcohol y la cocaína»",
-      "link": "https://www.abc.es/xlsemanal/john-goodman-entrevista-comida-alcohol-cocaina-cambio-fisico-20261207123750-ntrc.html",
-      "imagen": "https://static.vocento.com/xlsemanal/2026/12/07/xlsemanal-john-goodman-entrevista-cambio-fisico-kIh--562x315@RC.jpg?width=562",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Libros de adviento: la moda de contar los días hasta Navidad",
-      "link": "https://www.abc.es/cultura/libros/libros-adviento-moda-contar-dias-navidad-20261209103713-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/09/IMG_5691%202-U41766276400uka-562x315@diario_abc.jpg?width=562",
       "tipo": "imagen"
     }
   ]

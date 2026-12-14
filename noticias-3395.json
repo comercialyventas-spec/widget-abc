@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sinfonía de la mañana - Don Juan Tenorio - 14/12/26",
+      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/don-juan-tenorio-14-12-26/17356177/",
+      "imagen": "https://img2.rtve.es/a/17356177/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sinfonía de la mañana - El café de Vivaldi y La Música de Sara San Gregorio - 11/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/cafe-vivaldi-musica-sara-san-gregorio-11-12-26/17352934/",
       "imagen": "https://img2.rtve.es/a/17352934/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Sinfonía de la mañana - Cumpleaños feliz - 07/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/cumpleanos-feliz-07-12-26/17347271/",
       "imagen": "https://img2.rtve.es/a/17347271/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sinfonía de la mañana - Thomas Quasthoff y La Música de Pepa Sastre - 04/12/26",
-      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/thomas-quasthoff-musica-pepa-sastre-04-12-26/17344246/",
-      "imagen": "https://img2.rtve.es/a/17344246/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
