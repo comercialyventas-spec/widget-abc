@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "‘Destornillante’ Grijelmo",
+      "link": "https://elpais.com/opinion/2026-12-14/destornillante-grijelmo.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/FMRRKPRAEBCRFFBV3EBO4EBVHQ.jpg?auth=f49bbb751c5788459ca160fbb35a3f4267bfc55333f8deabe59ee3b0d0d3cab6",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Vidas paralelas",
       "link": "https://elpais.com/opinion/2026-12-14/vidas-paralelas.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/4SJQYYYUUFHLHF7ATTIBJNAWTY.jpg?auth=ad1dd3bc7f3acf74a1aad64147e51c7e38f915ca2cbfb1e729fca78254445917",
@@ -28,12 +34,6 @@
       "titulo": "Sus señorías (I)",
       "link": "https://elpais.com/opinion/2026-12-14/sus-senorias-i.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/QQ3PZJB2WVDBPI6GDN37JF6BBM.jpg?auth=59168c864d13251bb43d99c746c76bc79384554c14c260506a466477b48f56d7",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El curioso caso del señor Lisnard",
-      "link": "https://elpais.com/opinion/2026-12-14/el-curioso-caso-del-senor-lisnard.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/B2YSFUXEQRNIBKBV4E6BCU6DBA.jpg?auth=3f9d51b0b42299b59b432f52f9bba491713baf6740ae9c3c1e378fa1f3c2f099",
       "tipo": "imagen"
     }
   ]

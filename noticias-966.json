@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
+      "titulo": "Bright Minds",
+      "link": "https://elpais.com/television/series/bright-minds/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4ELRF64TJVD2HH4MM7OSQPMGBA.jpg?auth=71259009390529210a73dfc44ebcd23e7bb0a30978a2e9ef34596dc429349c8e",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Flemming",
+      "link": "https://elpais.com/television/series/flemming/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/F4JC4FUCDRAXRLX6S2DMVGE2MY.jpg?auth=b04270ee878b85c19c061c134aa0bbddf44178393dfef7ae83139a0e56231f30",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Silvia Intxaurrondo reacciona al segundo expediente de la Junta Electoral Central: “Me preocupan tanto como una multa de aparcamiento”",
+      "link": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261214/1249433_160447_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Robert De Niro y Mick Jagger, los padres más surrealistas de la Virgen María en ‘Saturday Night Live’: “Se parece muchísimo a Dios”",
       "link": "https://elpais.com/television/2026-12-14/robert-de-niro-y-mick-jagger-los-padres-mas-surrealistas-de-la-virgen-maria-en-saturday-night-live-se-parece-muchisimo-a-dios.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/PKDXCPP5F5DIJB4B7CK3I4G3BA.png?auth=3a650a561a4e05c02cf5cbbea68ebac3dfd71a2206ab1fdb2f3884fdcfa9e4c8",
+      "imagen": "https://www.youtube.com/watch?v=gXPhfMUw0IY",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "TVE cambia ‘La revuelta’ por el fútbol y adelanta ‘La cena de los idiotas’",
       "link": "https://elpais.com/television/2026-12-14/tve-cambia-la-revuelta-por-el-futbol-y-adelanta-la-cena-de-los-idiotas.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/7BVLRJFCV5AXVNZA36JVZBS4QU.jpeg?auth=feba8cedad056adfb60dc514b336ff2aa7291b1dbd9837b703c908e036c198a9",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "‘Farsante’: Nada es lo que parece, ni siquiera la nariz de tu madre",
-      "link": "https://elpais.com/television/series/2026-12-14/farsante-nada-es-lo-que-parece-ni-siquiera-la-nariz-de-tu-madre.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/5T7O4PC5DFGOBFJNRMWKU4XK3A.jpg?auth=bc3f09a4380b63090dd69f1e86eaeec2091cb79a97e680683fc639471f024d6f",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La rebelión de las niñeras",
-      "link": "https://elpais.com/television/2026-12-14/la-rebelion-de-las-nineras.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/YWY6APMLQJCJPGR4RZMMYD2MDQ.jpg?auth=7768030bf256fe4f655393d26c0e139dbb3d064b33ba7c5d2750807dedca75da",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
-      "link": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/WIO4QB76MNBJDCBKEXKYTDBZLQ.jpg?auth=68bbaa3480baa3527140d5c5d9c78f13c560565072a06bef8a3d10299be07096",
       "tipo": "imagen"
     }
   ]

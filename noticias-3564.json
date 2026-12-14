@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Esta semana, Paula Vázquez y Lidia San José, en 'Vale Ya!'",
+      "link": "https://www.rtve.es/play/videos/vale-ya/paula-vazquez-lidia-san-jose-vale-ya/17357335/",
+      "imagen": "https://img.rtve.es/imagenes/esta-semana-paula-vazquez-lidia-san-jose-vale-ya/01795775826198.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Vale ya - Programa 13",
       "link": "https://www.rtve.es/play/videos/vale-ya/programa-13/17351728/",
       "imagen": "https://img.rtve.es/imagenes/vale-ya-programa-13/01796908895195.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Vale Ya - Adri Romeo dice 'Vale ya!' a los cómicos quejicas",
       "link": "https://www.rtve.es/play/videos/vale-ya/vale-ya-adri-romeo-dice-vale-ya-comicos-quejicas/17333638/",
       "imagen": "https://img.rtve.es/imagenes/vale-ya-adri-romeo-dice-vale-ya-comicos-quejicas/01795775292259.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Esta semana, Conchita presenta disco en 'Vale Ya!'",
-      "link": "https://www.rtve.es/play/videos/vale-ya/conchita-vale-ya/17349271/",
-      "imagen": "https://img.rtve.es/imagenes/esta-semana-conchita-presenta-disco-vale-ya/01796809927619.png",
       "tipo": "imagen"
     }
   ]

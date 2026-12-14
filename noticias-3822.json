@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La IA está acelerando la investigación de vulnerabilidades. ¿Podrá seguirle el ritmo la seguridad de WordPress?",
+      "link": "https://kinsta.com/es/blog/proteccion-contra-vulnerabilidades-de-wordpress-con-ia/",
+      "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/ai-is-accelerating-vulnerability-research-can-wordpress-security-keep-up-1.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Novedades de WordPress 7.2: Editor mejorado, nuevas herramientas de diseño, nuevas APIS y más actualizaciones para desarrolladores",
       "link": "https://kinsta.com/es/blog/wordpress-7-2/",
       "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/wordpress-7.2.png",
@@ -10,12 +16,6 @@
       "titulo": "La IA puede hacer cambios en WordPress en cuestión de segundos. ¿Quién decide qué se publica?",
       "link": "https://kinsta.com/es/blog/cambios-wordpress-ia/",
       "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/ai-can-make-wordpress-changes-in-seconds-who-decides-what-goes-live.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tu campaña de Black Friday funcionó. ¿Por qué no compran los clientes?",
-      "link": "https://kinsta.com/es/blog/tu-campana-del-black-friday/",
-      "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/your-black-friday-campaign-worked-so-why-arent-customers-buying.png",
       "tipo": "imagen"
     }
   ]

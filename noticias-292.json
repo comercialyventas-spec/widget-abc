@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "La magia cotidiana de Almudena Lobera",
-      "link": "https://www.abc.es/cultura/cultural/magia-cotidiana-almudena-lobera-20261210143352-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/10/_DSC3079-RR786qjIN2q5F8tv5k3OpoN-1200x840@diario_abc.jpg",
+      "titulo": "Amaia Montero, sobre las críticas: «Se dicen muchas cosas. Convivo con ello»",
+      "link": "https://www.abc.es/cultura/musica/amaia-montero-sobre-criticas-dicen-convivo-20261215170741-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/15/oreja-vangogh-inigoroyo-REpUgSauJQydBNP1WlguB9K-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "'El desierto de los tártaros'",
+      "link": "https://www.abc.es/cultura/desierto-tartaros-20261214170319-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/14/9788420669861-el-desierto-de-los-tartaros-RE24taxkw8J8bmJVCi8xhVI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Rosalía estrenará una película sobre su gira en Amazon el día de Navidad",
+      "link": "https://www.abc.es/cultura/musica/rosalia-estrenara-pelicula-sobre-gira-amazon-dia-20261214135443-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/14/1-Rosalia%20Key%20Art%20-%20Press%20-%20ES-RZPEko6HkrEVwsOPc0so9nL-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     },
     {
@@ -13,21 +25,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Daniel Crespo: «He pasado años muy malos, pero estoy más que preparado para dar ese salto»",
-      "link": "https://www.abc.es/cultura/toros/sevilla/daniel-crespo-pasado-anos-malos-preparado-dar-20261214071812-nts.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/14/daniel-crespo-luisito-RSXeb1bmNNMa0omTksPZAMM-1200x840@diario_abc.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ludovic Tézier, barítono: «Si no estás atormentado, estás acabado como artista»",
-      "link": "https://www.abc.es/cultura/musica/ludovic-tezier-baritono-atormentado-acabado-artista-20261211014841-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/11/1521420327-RTNujicFoxR3U2yYzMWn2DO-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Eisenstein, el cineasta que quiso engañar a Stalin y sigue explicando la Rusia actual",
-      "link": "https://www.abc.es/cultura/libros/eisenstein-cineasta-quiso-enganar-stalin-acabo-atrapado-20261214014824-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/14/12219027-RX3HiWYHa5rD9wwllcZ7GXL-1200x840@diario_abc.JPG",
+      "titulo": "Mario Vilau, novillero triunfador de 2026 en Toroslam",
+      "link": "https://www.abc.es/cultura/toros/sevilla/mario-vilau-novillero-triunfador-2026-toroslam-20261214143157-nts.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/14/mario-vilau-RlhS68kAxFXsvNqHkC6EG6O-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     },
     {

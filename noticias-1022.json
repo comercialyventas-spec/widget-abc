@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Más de 53 horas sin dormir por un Fiat 500: el polémico reto de La Coruña acaba en empate",
-      "link": "https://www.abc.es/espana/galicia/camino-horas-comer-orinar-ganar-coche-reto-20261214131650-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/fds-RvE87rJv2xMs5cVj6tHMq2M-1200x840@diario_abc.jpg"
-    },
-    {
       "titulo": "Cinco detenciones, entre ellas las de dos cargos del PSOE, por la trama de las renovables",
       "link": "https://www.abc.es/espana/aragon/detenido-concejal-psoe-ayuntamiento-zaragoza-forestalia-20261214123636-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/newspaint-1797250307710-1200x840-RVYXCwSVUUOfg2MRkEU3tEP-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/newspaint-1797250307710-1200x840-RVYXCwSVUUOfg2MRkEU3tEP-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El BCE elige un diseño con aves y ríos para que aparezca en los nuevos billetes de euro",
       "link": "https://www.abc.es/economia/bce-elige-diseno-aves-rios-aparezcan-nuevos-20261214175419-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/14/fotoo-kjXE-U40869071606QZG-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/14/fotoo-kjXE-U40869071606QZG-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Los sueldos que superen los 64.000 euros pagarán a partir de enero más cotizaciones",
       "link": "https://www.abc.es/economia/cuentas-corrientes/cuota-solidaridad-sueldos-64000-euros-nueva-subida-20261214020122-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/14/1503264315-R7A5KO6x7mkekacVoCCfZrN-1200x840@diario_abc.JPG"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/14/1503264315-R7A5KO6x7mkekacVoCCfZrN-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
     },
     {
       "titulo": "El País Vasco se plantea no participar en PISA después de ser la comunidad que más cayó en los resultados",
       "link": "https://www.abc.es/sociedad/pais-vasco-plantea-participar-pisa-despues-comunidad-20261214132718-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/14/1521511793-R5Dj8May3T3kGXrubdb4TmL-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/14/1521511793-R5Dj8May3T3kGXrubdb4TmL-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Más de 53 horas sin dormir por un Fiat 500: el polémico reto de La Coruña acaba en empate",
+      "link": "https://www.abc.es/espana/galicia/camino-horas-comer-orinar-ganar-coche-reto-20261214131650-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/fds-RvE87rJv2xMs5cVj6tHMq2M-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Trump muestra sus preferencias en la foto del G20: Xi y otros líderes autoritarios, con él en primera fila",
       "link": "https://www.abc.es/internacional/sesion-plenaria-g20-20261214183000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/14/1521645569-RbnEqVA6eFb94N6Xx1k0QPO-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/14/1521645569-RbnEqVA6eFb94N6Xx1k0QPO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

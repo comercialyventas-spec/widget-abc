@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Especial de recetas de Navidad de El Comidista",
+      "link": "https://elpais.com/especiales/recetas-de-navidad/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ZEPN6MUDOVH7TLRITL4EJWNJ3Y.jpg?auth=ea40dba614100aae4f9685eb2d8720e17dc2917b94413aad858acb98265c1028",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los mejores productos del año: conservas, quesos, bebidas o dulces que nos gustaron en 2026",
       "link": "https://elpais.com/gastronomia/el-comidista/2026-12-14/las-mejores-productos-del-ano-conservas-quesos-bebidas-o-dulces-que-nos-gustaron-en-2026.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/VKRIAYQ7MVDV3NWSF7GEXG2DPY.jpg?auth=e4950c85c73def573ff3c77b2a697f45129951c839739cd8f54acde3a0010328",
@@ -28,12 +34,6 @@
       "titulo": "Salpicón de marisco con mango y salsa de aguacate, una receta fresca y colorida para Navidad",
       "link": "https://elpais.com/gastronomia/el-comidista/2026-12-12/salpicon-de-marisco-con-mango-y-salsa-de-aguacate-una-receta-fresca-y-colorida-para-navidad.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/2PBP72QB4ZGKRNDMHWIRL43YVA.jpeg?auth=0d1a2cce2bf48273a381552c86b853062ff21713fe4a872cdeae72f885a46141",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Recetas sencillas de cinco dulces clásicos de Navidad reinventados",
-      "link": "https://elpais.com/gastronomia/2026-12-12/recetas-sencillas-de-cinco-dulces-clasicos-de-navidad-reinventados.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/GEWIVZDZUFFMVB2AKDDWIOLUJ4.jpg?auth=75d57b2a2b9e5f88f3ac7576c2c8f252ac978cafd878b8e53ef6a7590607c4de",
       "tipo": "imagen"
     }
   ]

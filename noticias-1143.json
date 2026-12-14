@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "El diseño ganador para los nuevos billetes de euro incluirá aves y ríos",
+      "link": "https://elpais.com/economia/2026-12-14/los-billetes-de-euro-celebran-su-cuarto-de-siglo-con-aves-y-cascadas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/3CYYH5345JFGLLZEIVROSTU2BI.jpg?auth=4ba49655b3fb0765065b09e1dd06ee1fcb7006650cfa4f4ba5097223bfb5e506&width=414&height=233&smart=true",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "No matarán a la gallina de los huevos de oro",
+      "link": "https://elpais.com/noticias/mercados-financieros/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060&width=414&height=311&focal=1743%2C862",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Wall Street se prepara para trasnochar",
       "link": "https://elpais.com/noticias/nasdaq/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030&width=414&height=233&smart=true",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030&width=414&height=311&smart=true",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Las lecciones que el santo laico del mercado deja a la generación ‘criptobro’",
       "link": "https://elpais.com/noticias/warren-buffett/",
       "imagen": "https://imagenes.elpais.com/resizer/v2/7TA7ADTXGJMZJLFG5JVDJC4W2I.jpg?auth=a15a80e66719384e042e40c92bb9f852b2927eb6368ee16cf685e337a78d439e&width=414&height=311&focal=1286%2C862",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El debate | ¿Estamos preparados para un apocalipsis digital?",
-      "link": "https://elpais.com/opinion/el-debate/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/457PEWFPX5BKPNS3423YBUE5XM.jpg?auth=5f222b3735708071c293d9af59d4263e6f5201369d3d000ed7f3f249a6c44ad7&width=414&height=311&focal=2643%2C1930",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El euríbor toca máximos de 2024 tras subir al 3,314% en noviembre",
-      "link": "https://elpais.com/noticias/hipotecas/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/6SG7SCIDRFEABEVEVGV5QVHIIE.jpg?auth=8cbca747742799f215c292541ee80579e28a453aaec9391ac38a742a59be0647&width=414&height=311&focal=3140%2C1563",
       "tipo": "imagen"
     }
   ]

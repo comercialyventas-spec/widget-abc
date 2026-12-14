@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La semana, con Pepa Bueno - Capítulo 6: El rastro del lobo",
+      "link": "https://www.rtve.es/play/audios/la-semana/semana-pepa-bueno-rastro-lobo/17354654/",
+      "imagen": "https://img2.rtve.es/a/17354654/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La semana, con Pepa Bueno - Capítulo 5: Sísifo en Valdecañas",
       "link": "https://www.rtve.es/play/audios/la-semana/sisifo-valdecanas/17299308/",
       "imagen": "https://img2.rtve.es/a/17299308/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La semana, con Pepa Bueno - Capítulo 1: Muñagorri. El peso de una mochila - 09/11/26",
       "link": "https://www.rtve.es/play/audios/la-semana/munagorri-peso-mochila-09-11-26/17299267/",
       "imagen": "https://img2.rtve.es/a/17299267/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La semana, con Pepa Bueno - Capitulo 9: Memoria LGTBIQ+ - 25/06/26",
-      "link": "https://www.rtve.es/play/audios/la-semana/capitulo-9-memoria-lgtbiq-25-06-26/17126014/",
-      "imagen": "https://img2.rtve.es/a/17126014/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

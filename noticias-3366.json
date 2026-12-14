@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía RNE Catalunya - 14/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/mediodia-rne-catalunya-14-12-2026/17357259/",
+      "imagen": "https://img2.rtve.es/a/17357259/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Edició Migdia Catalunya - 14/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-migdia-catalunya-14-12-2026/17357218/",
+      "imagen": "https://img2.rtve.es/a/17357218/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Edició Matí Girona - 14/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/girona/17356595/",
+      "imagen": "https://img2.rtve.es/a/17356595/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Edició Matí Tarragona - Els pescadors han de conviure amb l'amenaçant espasa de Dàmocles europea des de fa anys i el 2027 no se'n salvaran.",
       "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-tarragona-els-pescadors-han-conviure-amb-lamenacant-espasa-damocles-europea-des-fa-anys-2027-no-sen-salvaran/17356112/",
       "imagen": "https://img2.rtve.es/a/17356112/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Territorial Vespre Catalunya - 11/12/2026",
       "link": "https://www.rtve.es/play/audios/cataluna-informativos/territorial-vespre-catalunya-11-12-2026/17356086/",
       "imagen": "https://img2.rtve.es/a/17356086/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Migdia Catalunya - 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-migdia-catalunya-11-12-2026/17354022/",
-      "imagen": "https://img2.rtve.es/a/17354022/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Catalunya - 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/mediodia-rne-catalunya-11-12-2026/17354009/",
-      "imagen": "https://img2.rtve.es/a/17354009/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Matí Catalunya - 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-catalunya-11-12-2026/17353206/",
-      "imagen": "https://img2.rtve.es/a/17353206/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
