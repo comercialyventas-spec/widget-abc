@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Galicia 7:45 - 14/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-7-45-14-12-26/17355953/",
+      "imagen": "https://img2.rtve.es/a/17355953/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo OUrense 13.35 - 11.12.2026",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-1335-11122026/17355940/",
+      "imagen": "https://img2.rtve.es/a/17355940/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Galicia 13:30 - 13/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/cronica-galicia-13-30-13-12-26/17355562/",
       "imagen": "https://img2.rtve.es/a/17355562/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Entrevista a Ivana Abuin - 12/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/entrevista-ivana-abuin-12-12-26/17354943/",
       "imagen": "https://img2.rtve.es/a/17354943/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Galicia 19:50 - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-19-50-11-12-26/17354546/",
-      "imagen": "https://img2.rtve.es/a/17354546/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía en Rne Crónica de Galicia 14:10 - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-cronica-galicia-14-10-11-12-26/17353797/",
-      "imagen": "https://img2.rtve.es/a/17353797/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

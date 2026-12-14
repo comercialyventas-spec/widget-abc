@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Paz Padilla: «No sé el dinero que tengo. No tengo miedo a quedarme sin trabajo»",
-      "link": "https://www.abc.es/gente/paz-padilla-anos-sobre-patrimonio-dinero-banco-20261214054500-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/09/gtrss-kpqG-U407792127592bG-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Los sueldos que superen los 64.000 euros pagarán a partir de enero más cotizaciones",
-      "link": "https://www.abc.es/economia/cuentas-corrientes/cuota-solidaridad-sueldos-64000-euros-nueva-subida-20261214020122-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/14/1503264315-R7A5KO6x7mkekacVoCCfZrN-1200x840@diario_abc.JPG"
-    },
-    {
-      "titulo": "Sara Vives, nutricionista: «El desayuno que debes tomar a los 50 es el que combina proteínas, fibra y grasas saludables»",
-      "link": "https://www.abc.es/bienestar/alimentacion/sara-vives-nutricionista-desayuno-debes-tomar-combina-proteinas-saludables-20261214053000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/bienestar/2026/12/14/sara-vives-nutricionista-yogur-griego-k4u-U40828496708mD-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Arturo Pérez-Reverte, alto y claro tras los resultados de las elecciones generales en España",
-      "link": "https://www.abc.es/recreo/arturo-perezreverte-alto-claro-tras-resultados-elecciones-20261214053000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/recreo/2026/12/11/newspaint-1796988593440-1200x840-RabHQh17WxbKV2oWLimmQmI-1200x840@diario_abc.jpg"
-    },
-    {
       "titulo": "Juan del Val, sobre las negociaciones entre PP y Vox para formar Gobierno: «No sabemos si Santiago Abascal va a ser vicepresidente»",
       "link": "https://www.abc.es/play/television/noticias/juan-val-sobre-negociaciones-pp-vox-formar-20261214105321-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/11/delval-kEPB-U40814901557qxH-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/11/delval-kEPB-U40814901557qxH-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Rosario Flores, 63 años: «Desayuno un zumo de frutas, con una infusión de manzanilla y una tostada de pan integral. No tomo harina de trigo»",
       "link": "https://www.abc.es/gente/desayuno-rosario-flores-20261217175213-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/17/rosario-k7qH-Rs0aClEEoTE4IRFpHvr0pbI-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/17/rosario-k7qH-Rs0aClEEoTE4IRFpHvr0pbI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La UE aplaza la votación del levantamiento de las sanciones a Delcy Rodríguez como solicitó España",
+      "link": "https://www.abc.es/internacional/ue-aplaza-levantamiento-sanciones-delcy-rodriguez-solicito-20261214082225-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/14/1518662492-kEXB-U40856975112oF-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Trade Republic paga un 4,07% TAE a nuevos clientes sin que tengas que dejar tu banco",
+      "link": "https://www.abc.es/economia/guia-financiera/trade-republic-paga-un-4-07-tae-a-nuevos-clientes-sin-que-tengas-que-dejar-tu-banco-20261210061103-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/10/trade-republic-paga-un-4-07-tae-a-nuevos-clientes-sin-que-tengas-que-dejar-tu-banco-portada-R2wqXl5PBKcxHITU7haliOM-1200x840@diario_abc.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Aemet pone fecha a la llegada de lluvias abundantes a España: estas son las zonas afectadas",
+      "link": "https://www.abc.es/sociedad/aemet-pone-fecha-llegada-lluvias-abundantes-espana-20261214082221-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/14/lluvias-aemet-k31C-U4084923683704F-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Ranking de las diez mejores hipotecas fijas de diciembre de 2026",
+      "link": "https://www.abc.es/economia/guia-financiera/mejores-hipotecas-fijas-del-mercado-20261203060007-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/03/mejores-hipotecas-fijas-del-mercado-portada-RWMSoG8TEundQhrceQiVq8N-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

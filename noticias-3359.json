@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo TERUEL 08:45 del 11/12/26",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-teruel-08-45-del-11-12-26/17355958/",
+      "imagen": "https://img2.rtve.es/a/17355958/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Con Aurora Martinez - Noticias de Aragón - 13/12/2026 - 13:30",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/aurora-martinez-noticias-aragon/17355550/",
       "imagen": "https://img2.rtve.es/a/17355550/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Con Aurora Martinez - Informativo Aragón - 12/12/2026 - 09:05",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/aurora-martinez-informativo-aragon/17354798/",
       "imagen": "https://img2.rtve.es/a/17354798/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Aragón 19:50 - 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-aragon-19-50-11-12-2026/17354556/",
-      "imagen": "https://img2.rtve.es/a/17354556/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

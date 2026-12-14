@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativos Canarias Mañana - 14/12/26",
+      "link": "https://www.rtve.es/play/audios/canarias-informativos/informativos-canarias-manana-14-12-26/17356019/",
+      "imagen": "https://img2.rtve.es/a/17356019/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Archipiélago Noticias Fin de Semana - 13/12/26",
       "link": "https://www.rtve.es/play/audios/canarias-informativos/archipielago-noticias-fin-semana-13-12-26/17355702/",
       "imagen": "https://img2.rtve.es/a/17355702/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Santa Cruz de Tenerife - 11/12/26",
       "link": "https://www.rtve.es/play/audios/canarias-informativos/informativo-santa-cruz-tenerife-11-12-26/17352901/",
       "imagen": "https://img2.rtve.es/a/17352901/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Entrevista Della Du - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/canarias-informativos/entrevista-della-du-11-12-26/17352897/",
-      "imagen": "https://img2.rtve.es/a/17352897/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

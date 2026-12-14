@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "BESAIDE 11/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-11-12-2026/17355954/",
+      "imagen": "https://img2.rtve.es/a/17355954/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "MEDIODIA EUSKADI 11/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-11-12-2026/17355952/",
+      "imagen": "https://img2.rtve.es/a/17355952/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Bizkaia 8:45 - 11/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-11-12-2026/17353090/",
       "imagen": "https://img2.rtve.es/a/17353090/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "BESAIDE 10/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-10-12-2026/17353295/",
       "imagen": "https://img2.rtve.es/a/17353295/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODIA EUSKADI 10/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-10-12-2026/17353292/",
-      "imagen": "https://img2.rtve.es/a/17353292/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Bizkaia 8:45 - 10/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-10-12-2026/17351170/",
-      "imagen": "https://img2.rtve.es/a/17351170/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
