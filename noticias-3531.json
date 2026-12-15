@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Altas presiones con nieblas intensas en la meseta Norte",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-15-12-2026/17357824/",
+      "imagen": "https://img.rtve.es/imagenes/altas-presiones-nieblas-intensas-meseta-norte/01797269441904.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Probables chubascos fuertes con tormenta en La Palma",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-141226/17357708/",
       "imagen": "https://img.rtve.es/imagenes/probables-chubascos-fuertes-tormenta-palma/01797281481493.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nieblas en la meseta norte, interior de Galicia, depresiones de Extremadura y del nordeste peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-13-12-26/17355672/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-meseta-norte-interior-galicia-depresiones-extremadura-del-nordeste-peninsular/01797174216605.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tiempo estable en la península con nieblas en la mitad norte y lluvias en los archipiélagos",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-estable-peninsula-nieblas-mitad-norte-lluvias-archipielagos/17355337/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-estable-peninsula-nieblas-mitad-norte-lluvias-archipielagos/01797143338740.jpg",
       "tipo": "imagen"
     }
   ]

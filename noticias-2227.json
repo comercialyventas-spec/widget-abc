@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Evento sociocultural en zona Chamberí. Afectadas 9 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261218-Desfile-Navideño-Chamberi.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Concentración en paseo de la Castellana. Afectadas 5 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261217-Paseo-Castellana.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Evento sociocultural en avenida del Presidente Carmona. Afectada línea 3 de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261217-Dulce-Navidad-Tetuan.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Manifestación en Vista Alegre y Puerta Bonita. Afectadas 11 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261216-M-Av-Aguilas-Gral-Ricardos.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -15,24 +33,6 @@
     {
       "titulo": "Manifestación en avenida de Abrantes. Afectadas 2 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261217-M-Av-Abrantes.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Manifestación en distrito Centro y Chamberí. Afectadas 28 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261215-M-Alcala-Santa-Engracia.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Recuperación de Parada: calle del Parque de la Paloma. Afectada línea 78 de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261215-RPS-5087-Parque-Paloma.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Traslado de Parada: carretera de Boadilla del Monte. Afectada línea 65 de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261215-TP-2636-Carretera-Boadilla.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }
