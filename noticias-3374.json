@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica Región de Murcia - 15/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-15-12-2026/17358786/",
+      "imagen": "https://img2.rtve.es/a/17358786/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía RNE Región de Murcia - 15/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-15-12-2026/17358425/",
+      "imagen": "https://img2.rtve.es/a/17358425/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Murcia - 15/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-15-12-2026/17358281/",
       "imagen": "https://img2.rtve.es/a/17358281/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Crónica Región de Murcia - 14/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-14-12-2026/17356907/",
       "imagen": "https://img2.rtve.es/a/17356907/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cartagena Mediodía - 14/12/26",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-mediodia-14-12-26/17356791/",
-      "imagen": "https://img2.rtve.es/a/17356791/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Región de Murcia - 14/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-14-12-2026/17356619/",
-      "imagen": "https://img2.rtve.es/a/17356619/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

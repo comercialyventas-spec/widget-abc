@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Asturias 15/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-15-12-26/17358628/",
+      "imagen": "https://img2.rtve.es/a/17358628/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Análisis 15/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/analisis-15-12-26/17358532/",
+      "imagen": "https://img2.rtve.es/a/17358532/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Asturias Mañana 15/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-15-12-26/17357839/",
       "imagen": "https://img2.rtve.es/a/17357839/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Asturias Deportiva 14/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/asturias-deportiva-14-12-26/17357017/",
       "imagen": "https://img2.rtve.es/a/17357017/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Asturias Mañana 14/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-14-12-26/17355973/",
-      "imagen": "https://img2.rtve.es/a/17355973/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Asturias 13/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-13-12-26/17355544/",
-      "imagen": "https://img2.rtve.es/a/17355544/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

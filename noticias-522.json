@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Generales",
+      "link": "https://www.elconfidencialdigital.com/defensa/generales/202612151428131510853.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/15/2026121514245789073.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ejército de Tierra",
       "link": "https://www.elconfidencialdigital.com/defensa/ejercito-de-tierra/202612151027141510776.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/15/2026121510252899632.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Militares",
       "link": "https://www.elconfidencialdigital.com/defensa/militares/202612112359391510354.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/07/14/2026071400395799575.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Corbeta",
-      "link": "https://www.elconfidencialdigital.com/defensa/corbeta/202612112333531510352.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/11/2026121123384258736.jpg",
       "tipo": "imagen"
     }
   ]

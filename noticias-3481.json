@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Va de cine en Radio 5 - 'Salen las lobas' - 12/12/26",
+      "link": "https://www.rtve.es/play/audios/va-de-cine-en-radio-5/va-cine-radio-5-salen-lobas/17358517/",
+      "imagen": "https://img2.rtve.es/a/17358517/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Va de cine en Radio 5 - Entre premios, vuelo y bolo de \"La bola negra\" - 28/11/26",
       "link": "https://www.rtve.es/play/audios/va-de-cine-en-radio-5/va-cine-radio-5-entre-premios-vuelo-bolo-bola-negra/17335293/",
       "imagen": "https://img2.rtve.es/a/17335293/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Va de cine en Radio 5 - En la recta final de la SEMINCI - 31/10/26",
       "link": "https://www.rtve.es/play/audios/va-de-cine-en-radio-5/va-cine-radio-5-recta-final-seminci/17297253/",
       "imagen": "https://img2.rtve.es/a/17297253/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Va de cine en Radio 5 - En Directo desde la SEMINCI - 24/10/26",
-      "link": "https://www.rtve.es/play/audios/va-de-cine-en-radio-5/va-cine-radio-5-directo-desde-seminci/17282295/",
-      "imagen": "https://img2.rtve.es/a/17282295/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
