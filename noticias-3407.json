@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nuestro flamenco - Bailar al Gallo - 15/12/26",
+      "link": "https://www.rtve.es/play/audios/nuestro-flamenco/bailar-gallo-15-12-26/17357796/",
+      "imagen": "https://img2.rtve.es/a/17357796/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nuestro flamenco - Flamenco de ayer y hoy (II) - 10/12/26",
       "link": "https://www.rtve.es/play/audios/nuestro-flamenco/flamenco-ayer-hoy-ii-10-12-26/17350895/",
       "imagen": "https://img2.rtve.es/a/17350895/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Nuestro flamenco - Festival FlamencOlee - 26/11/26",
       "link": "https://www.rtve.es/play/audios/nuestro-flamenco/festival-flamencolee-26-11-26/17331459/",
       "imagen": "https://img2.rtve.es/a/17331459/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nuestro flamenco - Manuel Fernández Gamero: Bernardo de los Lobitos -24/11/26",
-      "link": "https://www.rtve.es/play/audios/nuestro-flamenco/manuel-fernandez-gamero-bernardo-lobitos-24-11-26/17327671/",
-      "imagen": "https://img2.rtve.es/a/17327671/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

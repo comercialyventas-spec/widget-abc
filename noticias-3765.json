@@ -1,13 +1,31 @@
 {
   "noticias": [
     {
+      "titulo": "Mohamed VI nombra por primera vez a una embajadora de Marruecos en Israel",
+      "link": "https://www.rtve.es/noticias/20261215/mohamed-vi-nombra-embajadora-marruecos-israel/17357800.shtml",
+      "imagen": "https://img.rtve.es/imagenes/mohamed-vi-nombra-embajadora-marruecos-israel/01790096282088.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Delcy Rodríguez autoriza más de 1.000 indultos a personas \"vinculadas al conflicto político\" y comienzan las liberaciones",
+      "link": "https://www.rtve.es/noticias/20261215/delcy-rodriguez-autoriza-indultos-presos-politicos-venezuela/17357790.shtml",
+      "imagen": "https://img.rtve.es/imagenes/delcy-rodriguez-autoriza-indultos-presos-politicos-venezuela/01797298837327.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Muere un estudiante español en una avalancha de nieve en Bulgaria",
+      "link": "https://www.rtve.es/noticias/20261214/muere-estudiante-espanol-avalancha-nieve-bulgaria/17357711.shtml",
+      "imagen": "https://img.rtve.es/imagenes/muere-estudiante-espanol-avalancha-nieve-bulgaria/01797281574203.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Recuperan dos cuerpos de la avioneta siniestrada en Oia y siguen buscando al tercer ocupante",
       "link": "https://www.rtve.es/noticias/20261214/recuperan-dos-cuerpos-avioneta-siniestrada-oia-siguen-buscando-tercer-ocupante/17357641.shtml",
       "imagen": "https://img.rtve.es/imagenes/recuperan-dos-cuerpos-avioneta-siniestrada-oia-siguen-buscando-tercer-ocupante/01797278842758.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "El Gobierno de Lecornu supera una maratón de mociones de censura con la abstención de los diputados de Marine le Pen",
+      "titulo": "El Gobierno francés supera una maratón de mociones de censura con la abstención de la ultraderecha de Le Pen",
       "link": "https://www.rtve.es/noticias/20261214/gobierno-lecornu-supera-maraton-mociones-censura-abstencion-diputados-marine-pen/17357247.shtml",
       "imagen": "https://img.rtve.es/imagenes/gobierno-lecornu-supera-maraton-mociones-censura-abstencion-diputados-marine-pen/01797268429017.jpg",
       "tipo": "imagen"
@@ -16,24 +34,6 @@
       "titulo": "Esta condena a una mujer de origen marroquí a devolver una ayuda social no es en España, es en Países Bajos",
       "link": "https://www.rtve.es/noticias/20261214/condena-mujer-marroqui-devolver-ayuda-paises-bajos/17357253.shtml",
       "imagen": "https://img.rtve.es/imagenes/condena-mujer-marroqui-devolver-ayuda-paises-bajos/01797262001337.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La UE sanciona a Irán por los ciberataques a supermercados en Francia y a Rusia por desinformación",
-      "link": "https://www.rtve.es/noticias/20261214/ue-sanciona-iran-ciberataques-supermercados-rusia-desinformacion/17356723.shtml",
-      "imagen": "https://img.rtve.es/imagenes/ue-sanciona-iran-ciberataques-supermercados-rusia-desinformacion/01797262142591.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Al menos 13 muertos y siete heridos en el ataque de un grupo armado contra una aldea del suroeste de Colombia",
-      "link": "https://www.rtve.es/noticias/20261214/menos-13-muertos-siete-heridos-ataque-grupo-armado-aldea-suroeste-colombia/17356820.shtml",
-      "imagen": "https://img.rtve.es/imagenes/menos-13-muertos-siete-heridos-ataque-grupo-armado-aldea-suroeste-colombia/01797258111838.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Irán ataca una base militar con presencia estadounidense en Kuwait tras acusar a EE.UU. de un bombardeo el domingo",
-      "link": "https://www.rtve.es/noticias/20261214/iran-ataca-base-militar-presencia-estadounidense-kuwait-acusar-eeuu-bombardeo-domingo/17356236.shtml",
-      "imagen": "https://img.rtve.es/imagenes/iran-ataca-base-militar-presencia-estadounidense-kuwait-acusar-eeuu-bombardeo-domingo/01797254863865.jpg",
       "tipo": "imagen"
     }
   ]

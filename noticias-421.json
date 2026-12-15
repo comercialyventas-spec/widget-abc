@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ejército del Aire",
+      "link": "https://www.elconfidencialdigital.com/defensa/ejercito-del-aire/202612142354351510721.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/08/20/2026082013472671551.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Harrier",
       "link": "https://www.elconfidencialdigital.com/defensa/harrier/202612141353071510598.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/09/18/2026091815200246743.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Los primeros cardenales nombrados por León XIV",
       "link": "https://www.elconfidencialdigital.com/religion/primeros-cardenales-nombrados-leon-xiv/202612140502441510486.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/14/2026121404564128526.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Israel",
-      "link": "https://www.elconfidencialdigital.com/politica/israel/202612132234241510465.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/13/2026121322310959005.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sukha - Rosa Montero, Alex Grijelmo y adiós a José de Los Calis",
+      "link": "https://www.rtve.es/play/videos/sukha/rosa-montero-alex-grijelmo-adios-jose-calis/17357654/",
+      "imagen": "https://img.rtve.es/imagenes/sukha-rosa-montero-alex-grijelmo-adios-jose-calis/01797279281733.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sukha - José Manuel Casañ",
       "link": "https://www.rtve.es/play/videos/sukha/jose-manuel-casan/17354573/",
       "imagen": "https://img.rtve.es/imagenes/sukha-jose-manuel-casan/1797018027980.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Sukha - Hovik Keuchkerian y Grison",
       "link": "https://www.rtve.es/play/videos/sukha/programa-139/17345782/",
       "imagen": "https://img.rtve.es/imagenes/sukha-hovik-keuchkerian-grison/01796415486152.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sukha - Granada, humor y Día del Euskera con Zetak",
-      "link": "https://www.rtve.es/play/videos/sukha/programa-138/17343824/",
-      "imagen": "https://img.rtve.es/imagenes/sukha-granada-humor-dia-del-euskera-zetak/01796327710148.jpg",
       "tipo": "imagen"
     }
   ]

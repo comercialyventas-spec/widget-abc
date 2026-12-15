@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)",
+      "link": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
+      "imagen": "https://i.blogs.es/548bbf/skydive-macos-dock-hover/1024_2000.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
       "link": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
       "imagen": "https://i.blogs.es/4d1e3b/redsys-tarjetas-brecha/1024_2000.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Stallone, sobre por qué 'Rocky' y 'El Padrino' no podrían hacerse hoy: \"Los jóvenes ahora tienen una cultura totalmente distinta\"",
       "link": "https://www.xataka.com/cine-y-tv/stallone-que-rocky-padrino-no-podrian-hacerse-hoy-jovenes-ahora-tienen-cultura-totalmente-distinta",
       "imagen": "https://i.blogs.es/b22ad6/stallone-sobre-por-que-rocky-y-el-padrino-no-podrian-hacerse-hoy-22los-jovenes-ahora-tienen-una-cultura-totalmente-distinta-22/1024_2000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La compañía española iLovePDF sufre una brecha de seguridad que ha podido comprometer datos personales de usuarios",
-      "link": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios",
-      "imagen": "https://i.blogs.es/cdb79e/i-love-pdf-1/1024_2000.jpeg",
       "tipo": "imagen"
     }
   ]

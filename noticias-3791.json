@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Muere un estudiante español en una avalancha de nieve en Bulgaria",
+      "link": "https://www.rtve.es/noticias/20261214/muere-estudiante-espanol-avalancha-nieve-bulgaria/17357711.shtml",
+      "imagen": "https://img.rtve.es/imagenes/muere-estudiante-espanol-avalancha-nieve-bulgaria/01797281574203.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sans AI, la tipografía que dificulta a la IA el rastreo y la absorción de textos pero que no la puede frenar",
       "link": "https://www.rtve.es/noticias/20261211/sans-ai-tipografia-dificulta-inteligencia-artificial-no-frena/17351126.shtml",
       "imagen": "https://img.rtve.es/imagenes/sans-ai-tipografia-dificulta-inteligencia-artificial-no-frena/01796894526300.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Hallan arte paleolítico de 20.000 años de antigüedad en el Palmeral de Elche en el descanso de un examen",
       "link": "https://www.rtve.es/noticias/20261126/arte-paleolitico-palmeral-elche-descanso-examen/17331913.shtml",
       "imagen": "https://img.rtve.es/imagenes/arte-paleolitico-palmeral-elche-descanso-examen/01795691173761.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ángel Gabilondo, el filósofo que quiso entender a los demás antes que convencerlos",
-      "link": "https://www.rtve.es/noticias/20261118/angel-gabilondo-perfil-defensor-pueblo-profesor-filosofo-fraile-politico/17319404.shtml",
-      "imagen": "https://img.rtve.es/imagenes/angel-gabilondo-perfil-defensor-pueblo-profesor-filosofo-fraile-politico/01794999162566.jpg",
       "tipo": "imagen"
     }
   ]

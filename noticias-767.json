@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La política de Maragall",
+      "link": "https://www.eldiario.es/opinion/tribuna-abierta/politica-maragall_129_13735549.html",
+      "imagen": "https://static.eldiario.es/clip/8511930a-a615-4e9d-be7f-32828e525c09_avatar-200-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tiempos convulsos, también para votantes de PP y Vox",
       "link": "https://www.eldiario.es/opinion/tribuna-abierta/tiempos-convulsos-votantes-pp-vox_129_13732478.html",
       "imagen": "https://static.eldiario.es/clip/a96a6f38-a51a-4c89-b6dd-cfe02d0a2f77_avatar-200-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Los derechos humanos: una conquista que debemos defender cada día",
       "link": "https://www.eldiario.es/opinion/tribuna-abierta/derechos-humanos-conquista-debemos-defender-dia_129_13724867.html",
       "imagen": "https://static.eldiario.es/clip/e4bf58bc-e82d-4b8e-a2a6-fe90541ac163_avatar-200-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Otra vez en un país desconocido",
-      "link": "https://www.eldiario.es/opinion/tribuna-abierta/vez-pais-desconocido_129_13722774.html",
-      "imagen": "https://static.eldiario.es/clip/a97f300d-7e27-4f9c-a162-4fcceb2f40d3_avatar-200-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

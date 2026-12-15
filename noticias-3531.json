@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Probables chubascos fuertes con tormenta en La Palma",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-141226/17357708/",
+      "imagen": "https://img.rtve.es/imagenes/probables-chubascos-fuertes-tormenta-palma/01797281481493.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nieblas con probabilidad de ser densas en la meseta Norte, interiores de Galicia y Extremadura",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-141226/17357093/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-probabilidad-ser-densas-meseta-norte-interiores-galicia-extremadura/01797259384528.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Tiempo estable en la península con nieblas en la mitad norte y lluvias en los archipiélagos",
       "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-estable-peninsula-nieblas-mitad-norte-lluvias-archipielagos/17355337/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-estable-peninsula-nieblas-mitad-norte-lluvias-archipielagos/01797143338740.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Viento fuerte en cumbres del Pirineo, entorno del bajo Ebro, Ampurdán y Menorca",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-121226/17355279/",
-      "imagen": "https://img.rtve.es/imagenes/viento-fuerte-cumbres-del-pirineo-entorno-del-bajo-ebro-ampurdan-menorca/1797107120857.jpg",
       "tipo": "imagen"
     }
   ]
