@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Palencia 08:45 15-12-2026",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-palencia-08-45-15-12-2026/17358310/",
+      "imagen": "https://img2.rtve.es/a/17358310/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Burgos 15/12/2026 8:45",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-burgos-15-12-2026-8-45/17358026/",
+      "imagen": "https://img2.rtve.es/a/17358026/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Segovia 8:45 - 15/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-segovia-8-45-15-12-26/17358005/",
+      "imagen": "https://img2.rtve.es/a/17358005/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Soria 8:45 - 15/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-soria-8-45-15-12-26-podcast-rne-radio-nacional/17357995/",
+      "imagen": "https://img2.rtve.es/a/17357995/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo León 08:45 - 15/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-leon-08-45-15-12-2026/17357971/",
       "imagen": "https://img2.rtve.es/a/17357971/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "Informativo Ávila 08:45 15/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-avila-08-45-15-12-2026/17357973/",
       "imagen": "https://img2.rtve.es/a/17357973/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Zamora 8:45 - 15/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-zamora-8-45-15-12-26/17357968/",
-      "imagen": "https://img2.rtve.es/a/17357968/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Ponferrada 08:45 - 15/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-ponferrada-08-45-15-12-26/17357953/",
-      "imagen": "https://img2.rtve.es/a/17357953/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Valladolid 7:25 - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-valladolid-7-25-15-12-2026/17357918/",
-      "imagen": "https://img2.rtve.es/a/17357918/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Castilla y León 7:45 -15/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-castilla-leon-7-45-15-12-2026/17357844/",
-      "imagen": "https://img2.rtve.es/a/17357844/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

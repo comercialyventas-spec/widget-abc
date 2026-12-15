@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El cine que viene - Jaleos / Bailar la muerte - 12/12/26",
+      "link": "https://www.rtve.es/play/audios/el-cine-que-viene/cine-viene-jaleos-bailar-muerte/17358267/",
+      "imagen": "https://img2.rtve.es/a/17358267/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El cine que viene - Los amantes de la noche / Yo también os miro - 05/12/26",
       "link": "https://www.rtve.es/play/audios/el-cine-que-viene/cine-viene-amantes-noche-yo-tambien-miro-05-12-26/17342544/",
       "imagen": "https://img2.rtve.es/a/17342544/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El cine que viene - Tralovento/¿Qué es el cine? - 07/11/26",
       "link": "https://www.rtve.es/play/audios/el-cine-que-viene/cine-viene-tralovento-cine/17301208/",
       "imagen": "https://img2.rtve.es/a/17301208/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El cine que viene - Crónica del cansancio - 31/10/26",
-      "link": "https://www.rtve.es/play/audios/el-cine-que-viene/cine-viene-cronica-del-cansancio/17289774/",
-      "imagen": "https://img2.rtve.es/a/17289774/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

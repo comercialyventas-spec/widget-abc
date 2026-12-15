@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Melómanos - Debate (I)",
+      "link": "https://www.rtve.es/play/videos/melomanos/debate/17309106/",
+      "imagen": "https://img.rtve.es/imagenes/melomanos-debate/01794390960182.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Melómanos - Javier Solana",
       "link": "https://www.rtve.es/play/videos/melomanos/javier-solana/17296046/",
       "imagen": "https://img.rtve.es/imagenes/melomanos-javier-solana/01793616068823.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Melómanos - Joaquín Calvo Sotelo",
       "link": "https://www.rtve.es/play/videos/melomanos/joaquin-calvo-sotelo/17256617/",
       "imagen": "https://img.rtve.es/imagenes/melomanos-joaquin-calvo-sotelo/01791362151276.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Melómanos - José Ramón Álvarez Rendueles",
-      "link": "https://www.rtve.es/play/videos/melomanos/jose-ramon-alvarez-rendueles/17245113/",
-      "imagen": "https://img.rtve.es/imagenes/melomanos-jose-ramon-alvarez-rendueles/01790664170743.jpg",
       "tipo": "imagen"
     }
   ]

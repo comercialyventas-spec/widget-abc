@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Carles Puigdemont",
+      "link": "https://www.elconfidencialdigital.com/politica/carles-puigdemont/202612151200001510803.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/15/2026121511004730853.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Israel",
       "link": "https://www.elconfidencialdigital.com/politica/israel/202612132234241510465.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/13/2026121322310959005.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Ministerio de Sanidad",
       "link": "https://www.elconfidencialdigital.com/politica/ministerio-sanidad/202612041206451508479.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120411593853762.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Vox",
-      "link": "https://www.elconfidencialdigital.com/politica/vox/202612041048121508407.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120410313639021.jpg",
       "tipo": "imagen"
     }
   ]

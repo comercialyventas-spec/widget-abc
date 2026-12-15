@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "¿De dónde surge la expresión ‘¡Así se escribe la historia!’?",
+      "titulo": "¿De dónde procede la frase «El que más tiempo aguarda, más seguro está de vencer»?",
       "link": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/",
       "imagen": "https://www.20minutos.es/uploads/icons/blogs/yaestaellistoquetodolosabe.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El derecho a no dar explicaciones",
+      "link": "https://www.20minutos.es/nacional/blogs/1-de-cada10/",
+      "imagen": "https://www.20minutos.es/uploads/icons/blogs/1-de-cada-10.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Derecho a un medioambiente sano",
+      "link": "https://www.20minutos.es/medio-ambiente/blogs/la-cima2030/",
+      "imagen": "https://www.20minutos.es/uploads/icons/blogs/la-cima-2030.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Demonio, fe y música: Pablo Und Destruktion",
       "link": "https://www.20minutos.es/cultura/blogs/motel-margot/",
       "imagen": "https://www.20minutos.es/uploads/icons/blogs/motel-margot.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Y los agresores? La gran ausencia en las campañas sobre violencia de género",
-      "link": "https://www.20minutos.es/mujer/blogs/el-blog-de-lilih-blue/",
-      "imagen": "https://www.20minutos.es/uploads/icons/blogs/el-blog-de-lilih-blue.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Deseo concedido",
-      "link": "https://www.20minutos.es/nacional/blogs/1-de-cada10/",
-      "imagen": "https://www.20minutos.es/uploads/icons/blogs/1-de-cada-10.jpg",
       "tipo": "imagen"
     }
   ]

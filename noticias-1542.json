@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Ciberataque Redsys",
+      "link": "https://www.eldiario.es/tecnologia/ciberataque-obliga-indra-desconectar-plataforma-pagos-caso-redsys_1_13737226.html",
+      "imagen": "https://static.eldiario.es/clip/76783312-4a06-4d79-9cb5-5e4942f0bdfd_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "AVE Madrid Andalucía",
+      "link": "https://www.eldiario.es/economia/trenes-alta-velocidad-madrid-andalucia-volveran-circular-jueves-17-diciembre_1_13736759.html",
+      "imagen": "https://static.eldiario.es/clip/c568d82f-0c89-4bc8-b78b-93f7d01ded6f_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Huelga profesores",
-      "link": "https://www.eldiario.es/madrid/somos/decenas-profesores-protestan-frente-acto-ayuso-pese-fuerte-despliegue-policial-frenarlos_1_13734849.html",
-      "imagen": "https://static.eldiario.es/clip/e0877fed-060a-410b-8c16-ff0248990f39_facebook-aspect-ratio-1200-675_default_0_x381y186.jpg",
+      "link": "https://www.eldiario.es/sociedad/profesores-huelga-detenidos-pedir-ayuso-negocie-unica-violencia-sufrimos_1_13734379.html",
+      "imagen": "https://static.eldiario.es/clip/e46d8b56-592b-41f9-9e59-b4a58d6b888a_facebook-aspect-ratio-1200-675_default_0_x298y115.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Trivial actualidad",
       "link": "https://www.eldiario.es/juegos/game/trivial-de-actualidad/",
       "imagen": "https://static.eldiario.es/clip/33de2c95-b55f-4708-9006-7be24ad48d4e_facebook-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Lotería de Navidad 2026",
-      "link": "https://www.eldiario.es/loteria-de-navidad/",
-      "imagen": "https://static.eldiario.es/clip/5e4a07ce-fb8a-4ece-b4b9-574c54bc3b78_facebook-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Seguir elDiario.es en Google",
-      "link": "https://www.eldiario.es/redaccion/anade-eldiario-fuente-preferida-google-seguir-actualidad-ver-noticias_132_13200417.html",
-      "imagen": "https://static.eldiario.es/clip/a722182b-6acb-460f-9ef4-ed106cd4b57f_facebook-aspect-ratio-1200-675_default_0.jpg",
       "tipo": "imagen"
     }
   ]

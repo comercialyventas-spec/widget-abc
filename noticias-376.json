@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Bill Gates, sobre el gran riesgo de la IA: \"En 2027 sucederá algo cada semana. El nivel de ciberataques alcanzará un nivel elevado\"",
+      "link": "https://www.elconfidencial.com/tecnologia/2026-12-15/bill-gates-ia-ano-que-viene-sucedera-algo-cada-semana-1qrt_4484616/",
+      "imagen": "https://images.ecestaticos.com/gULBv3NYWe1W3uMZ1dCpJjKsD4s=/0x0:1986x1282/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F629%2Fd46%2F577%2F629d46577ba95cfacaff54a7d294d33f.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un ciberataque en Indra obliga a interrumpir parte de su plataforma de pagos",
+      "link": "https://www.elconfidencial.com/tecnologia/2026-12-15/ciberataque-indra-pasarela-pagos_4484654/",
+      "imagen": "https://images.ecestaticos.com/sQeWnP5OHqNYHlqkMcexSUeyD-0=/0x237:2272x1515/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F566%2F016%2F1e8%2F5660161e8b287b3f5dbe55dc7a0fd94e.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Qué es Skydive y cuándo llegará a España: la nueva aplicación de IA que Sam Altman define como \"el momento iPhone de OpenAI\"",
+      "link": "https://www.elconfidencial.com/tecnologia/2026-12-15/skydive-espana-app-ia-openai-momento-iphone-1qrt_4484544/",
+      "imagen": "https://images.ecestaticos.com/rSQVyaHEXg3TKZ_S1VGeJi-3jl4=/0x0:1600x900/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7be%2F210%2F11c%2F7be21011cd1b322c7a453d6742ba6145.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Una sonda de la NASA explora los confines del sistema solar y encuentra un misterioso filamento protegiendo nuestro vecindario cósmico",
       "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-15/sonda-nasa-filamento-protege-sistema-solar-1qrt_4483819/",
       "imagen": "https://images.ecestaticos.com/YMSx-RVKIVuVdqioxC57yWn0e6k=/0x0:2272x1275/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc18%2F96c%2F2e4%2Fc1896c2e4fba1c7a81c0ef10372d77b7.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Italia perfora la Tierra hasta los 1,4 km de profundidad y descubre qué no mató al gato de Schrödinger",
       "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-15/italia-perfora-que-no-mato-gato-schrodinger-1qrt_4483746/",
       "imagen": "https://images.ecestaticos.com/Ka4Nw7Fw5jGOyC9JuPmMppcjzng=/0x0:2272x1502/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ffcd%2Fcad%2Fb7a%2Ffcdcadb7ac286f7a1f24a11bfa79158c.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Así es la siguiente frontera de la inteligencia artificial: hablar con tu IA sin tener que hablar",
-      "link": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-15/nueva-frontera-inteligencia-artificial-habla-silenciosa_4483427/",
-      "imagen": "https://images.ecestaticos.com/ZXdtNsMkfCdByPcULGJGuXrBNt4=/0x0:1920x1441/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4b6%2F3cc%2Fb7a%2F4b63ccb7a21e3e27f3b3715958c13d58.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Con manchas y colores que varían en cada individuo, la especie invasora que se cuela en las casas españolas cada otoño",
-      "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-15/especie-invasora-cuela-casas-espana-otono-1qrt_4417740/",
-      "imagen": "https://images.ecestaticos.com/bD0OGCoc5RkS7SWpk2dPnb-ApvA=/0x0:2078x1216/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe48%2F388%2F61e%2Fe4838861e6ce53ae3a97541b0b1b64d2.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Preguntar a la inteligencia artificial en español tiene un coste oculto: por qué consume más energía que en inglés",
-      "link": "https://www.elconfidencial.com/tecnologia/2026-12-14/inteligencia-artificial-consumo-espanol-ingles_4483436/",
-      "imagen": "https://images.ecestaticos.com/igUnVbvapVKxV1OwGDI-z6-zpAk=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F48c%2Fdb0%2F827%2F48cdb082713d47b769a7b1d016b06349.jpg",
       "tipo": "imagen"
     }
   ]

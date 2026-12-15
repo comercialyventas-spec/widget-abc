@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "Entrevista",
+      "link": "https://www.eldiario.es/navarra/maria-chivite-hora-desclasifiquen-documentos-gal_128_13735880.html",
+      "imagen": "https://static.eldiario.es/clip/efc0b051-1a34-43a2-bc04-f0ba3d0d8c1a_facebook-aspect-ratio-1200-675_default_0_x987y442.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Navarra reconoce como víctimas de violencia policial a dos asesinados a tiros en la emboscada de Pasaia en 1984",
       "link": "https://www.eldiario.es/navarra/navarra-reconoce-victimas-violencia-policial-asesinados-tiros-emboscada-pasaia-1984_1_13734072.html",
-      "imagen": "https://static.eldiario.es/clip/c3c45984-8fcc-461c-bb3a-7044f9349815_facebook-aspect-ratio-1200-675_default_0_x170y715.jpg",
+      "imagen": "https://static.eldiario.es/clip/c3c45984-8fcc-461c-bb3a-7044f9349815_16-9-discover-aspect-ratio_default_0_x170y715.jpg",
       "tipo": "imagen"
     },
     {
@@ -19,21 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "La Audiencia Nacional cita a declarar al denunciante de Belate y a otros discrepantes",
-      "link": "https://www.eldiario.es/navarra/audiencia-nacional-cita-declarar-testigos-denunciante-belate-vocales-discrepantes_1_13731317.html",
-      "imagen": "https://static.eldiario.es/clip/6f11717d-9ccc-4517-af2f-81596988ecc8_16-9-discover-aspect-ratio_default_0_x1028y590.jpg",
+      "titulo": "Turismo, Comercio y Consumo",
+      "link": "https://www.eldiario.es/contenido_patrocinado/",
+      "imagen": "https://static.eldiario.es/clip/b4d16523-ffbe-4aab-b78f-797f146ae950_16-9-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "Chivite pide en Bruselas no dar pasos atrás en la descarbonización y mantener la apuesta por el vehículo eléctrico",
-      "link": "https://www.eldiario.es/navarra/chivite-pide-bruselas-no-dar-pasos-descarbonizacion-mantener-apuesta-vehiculo-electrico_1_13725148.html",
-      "imagen": "https://static.eldiario.es/clip/eb60d945-e6c4-4bdf-a8ee-92132e0fd7db_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pamplona acogerá en 2027 los primeros CrossFit Games que se celebrarán fuera de Estados Unidos",
-      "link": "https://www.eldiario.es/navarra/pamplona-acogera-2027-primeros-crossfit-games-celebraran-fuera-estados-unidos_1_13723279.html",
-      "imagen": "https://static.eldiario.es/clip/04a712f4-db29-4f40-bea4-3bb16bf7773f_16-9-discover-aspect-ratio_default_0.jpg",
+      "titulo": "El consejero navarro de Educación ve “injusta” la huelga de maestros de Infantil: “Está mejor que nunca”",
+      "link": "https://www.eldiario.es/navarra/consejero-navarro-educacion-ve-injusta-huelga-maestros-infantil-mejor_1_13726556.html",
+      "imagen": "https://static.eldiario.es/clip/8d1c04e1-3c26-472e-bc6e-86b4cc108b75_16-9-discover-aspect-ratio_default_0_x620y621.jpg",
       "tipo": "imagen"
     }
   ]
