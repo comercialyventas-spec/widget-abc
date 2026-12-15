@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mohamed VI nombra por primera vez a una embajadora de Marruecos en Israel",
+      "link": "https://www.rtve.es/noticias/20261215/mohamed-vi-nombra-embajadora-marruecos-israel/17357800.shtml",
+      "imagen": "https://img.rtve.es/imagenes/mohamed-vi-nombra-embajadora-marruecos-israel/01790096282088.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Al menos 13 muertos y siete heridos en el ataque de un grupo armado contra una aldea del suroeste de Colombia",
       "link": "https://www.rtve.es/noticias/20261214/menos-13-muertos-siete-heridos-ataque-grupo-armado-aldea-suroeste-colombia/17356820.shtml",
       "imagen": "https://img.rtve.es/imagenes/menos-13-muertos-siete-heridos-ataque-grupo-armado-aldea-suroeste-colombia/01797258111838.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Senado de EE.UU. aprueba fondos provisionales para evitar el cierre del Gobierno",
       "link": "https://www.rtve.es/noticias/20261212/senado-eeuu-aprueba-fondos-provisionales-para-evitar-cierre-del-gobierno/17354747.shtml",
       "imagen": "https://img.rtve.es/imagenes/senado-eeuu-aprueba-fondos-provisionales-para-evitar-cierre-del-gobierno/01797066768745.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un tiroteo en un centro islámico en Milwaukee, Estados Unidos, deja dos muertos, incluido el atacante y un herido",
-      "link": "https://www.rtve.es/noticias/20261211/tiroteo-centro-islamico-milwaukee-estados-unidos-deja-muerto-herido/17354650.shtml",
-      "imagen": "https://img.rtve.es/imagenes/tiroteo-centro-islamico-milwaukee-estados-unidos-deja-muerto-herido/01797026737595.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Netanyahu se va, pero su legado se queda",
+      "link": "https://elordenmundial.com/netanyahu-legado-israel-oriente-proximo/",
+      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/12/netanyahu-legado-israel-oriente-proximo-480x306.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¿Y si se rompe la seguridad de internet? La tecnología va más rápido que los Estados",
       "link": "https://elordenmundial.com/cifrado-inteligencia-artificial-computacion-cuantica-ciberseguridad/",
       "imagen": "https://elordenmundial.com/wp-content/uploads/2026/12/cifrado-inteligencia-artificial-computacion-cuantica-ciberseguridad-480x306.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Por qué no aprendemos de otras elecciones",
       "link": "https://elordenmundial.com/elecciones-lecciones-midterms-brasil-espana/",
       "imagen": "https://elordenmundial.com/wp-content/uploads/2026/11/elecciones-lecciones-midterms-brasil-espana-480x306.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Trenes en España: de potencia ferroviaria al declive del estado de bienestar",
-      "link": "https://elordenmundial.com/espana-trenes-europa-estado-bienestar/",
-      "imagen": "https://elordenmundial.com/wp-content/uploads/2026/11/espana-trenes-europa-estado-bienestar-480x306.jpg",
       "tipo": "imagen"
     }
   ]
