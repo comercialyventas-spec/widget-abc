@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "BESAIDE 15/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-15-12-2026/17359352/",
+      "imagen": "https://img2.rtve.es/a/17359352/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "MEDIODIA EUSKADI 15/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-15-12-2026/17359349/",
+      "imagen": "https://img2.rtve.es/a/17359349/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Bizkaia 8:45 - 15/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-15-12-2026/17358096/",
       "imagen": "https://img2.rtve.es/a/17358096/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo territorial País Vasco 7:45 - 15/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-7-45-15-12-2026/17358104/",
       "imagen": "https://img2.rtve.es/a/17358104/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "BESAIDE 14/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-14-12-2026/17357377/",
-      "imagen": "https://img2.rtve.es/a/17357377/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODIA EUSKADI 14/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-14-12-2026/17357372/",
-      "imagen": "https://img2.rtve.es/a/17357372/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Asturias Tarde 15/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-tarde-15-12-26/17359320/",
+      "imagen": "https://img2.rtve.es/a/17359320/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Asturias 15/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-15-12-26/17358628/",
       "imagen": "https://img2.rtve.es/a/17358628/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de Asturias 14/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-14-12-26/17357026/",
       "imagen": "https://img2.rtve.es/a/17357026/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Asturias Deportiva 14/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/asturias-deportiva-14-12-26/17357017/",
-      "imagen": "https://img2.rtve.es/a/17357017/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

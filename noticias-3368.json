@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "19.50 Comunidad Valenciana - 15/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1950-comunidad-valenciana-15-12-26/17359343/",
+      "imagen": "https://img2.rtve.es/a/17359343/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "14.10 Comunidad Valenciana - 15/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-15-12-26/17358807/",
       "imagen": "https://img2.rtve.es/a/17358807/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La Comunitat Valenciana afronta el invierno más cálido de la serie histórica",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/comunitat-valenciana-afronta-invierno-mas-calido-serie-historica/17358437/",
       "imagen": "https://img2.rtve.es/a/17358437/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "8.45 Informativo Valencia - 15/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-15-12-26/17358051/",
-      "imagen": "https://img2.rtve.es/a/17358051/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

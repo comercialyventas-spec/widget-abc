@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ejército del Aire",
+      "link": "https://www.elconfidencialdigital.com/defensa/ejercito-del-aire/202612152058191511010.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/15/2026121520571044869.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Generales",
       "link": "https://www.elconfidencialdigital.com/defensa/generales/202612151428131510853.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/15/2026121514245789073.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Ejército del Aire",
       "link": "https://www.elconfidencialdigital.com/defensa/ejercito-del-aire/202612142354351510721.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/08/20/2026082013472671551.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Harrier",
-      "link": "https://www.elconfidencialdigital.com/defensa/harrier/202612141353071510598.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/09/18/2026091815200246743.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las Tardes de RNE. Una merienda diferente",
+      "link": "https://www.rtve.es/play/audios/las-tardes-de-rne/tardes-rne-merienda-diferente/17359067/",
+      "imagen": "https://img2.rtve.es/a/17359067/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las tardes de RNE - La versatilidad de Bru Ferri - 14/12/26",
       "link": "https://www.rtve.es/play/audios/las-tardes-de-rne/versatilidad-bru-ferri-14-12-26/17357598/",
       "imagen": "https://img2.rtve.es/a/17357598/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Las tardes de RNE - La sociedad española frente a la violencia de género - 14/12/26",
       "link": "https://www.rtve.es/play/audios/las-tardes-de-rne/sociedad-espanola-frente-violencia-genero-14-12-26/17357351/",
       "imagen": "https://img2.rtve.es/a/17357351/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las tardes de RNE - El reggae de Ras Kuko - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/las-tardes-de-rne/reggae-ras-kuko-11-12-26/17354503/",
-      "imagen": "https://img2.rtve.es/a/17354503/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

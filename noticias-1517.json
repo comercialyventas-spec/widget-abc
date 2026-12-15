@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "Tomares abre una nueva convocatoria para su programa de emprendimiento y de acceso al Espacio Coworking",
-      "link": "https://eldiario.es/sevilla/la-noticia-de-tomares/",
-      "imagen": "https://static.eldiario.es/clip/d164aaf7-d298-4349-b5ee-37206afcc827_16-9-discover-aspect-ratio_default_0_x250y550.jpg",
+      "titulo": "Hogar, dulce hogar: un libro como una casa",
+      "link": "https://eldiario.es/carnecruda/programas/",
+      "imagen": "https://static.eldiario.es/clip/ca3f746c-e903-4388-a54c-9580c0c3e964_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Ellos aceleran. ¿Y nosotros frenamos?",
+      "link": "https://eldiario.es/blog/el-ojo-izquierdo/",
+      "imagen": "https://static.eldiario.es/clip/2a30da4b-a94b-40c0-ba61-ab3794d15999_16-9-discover-aspect-ratio_default_0_x719y273.jpg",
       "tipo": "imagen"
     },
     {
@@ -16,12 +22,6 @@
       "titulo": "El asesinato de un oso",
       "link": "https://eldiario.es/caballodenietzsche",
       "imagen": "https://static.eldiario.es/clip/daaa94b7-4cd3-4ece-a5fc-7548d94740ff_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "🎙 PODCAST | PSOE, día 1 después de Sánchez: ¿Y ahora quién?",
-      "link": "https://eldiario.es/un-tema-al-dia/",
-      "imagen": "https://static.eldiario.es/clip/efdccd91-711d-4360-be62-7641662ea5b3_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

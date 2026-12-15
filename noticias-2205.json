@@ -1,13 +1,31 @@
 {
   "noticias": [
     {
+      "titulo": "Vídeo Una persona muere de forma violenta de madrugada en Zaragoza",
+      "link": "https://www.elperiodico.com/es/videos/sucesos/video-persona-muere-forma-violenta-madrugada-zaragoza/137527006.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/6013282c-26f3-4116-a1d5-790fb43f1215_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cuatro detenidos en Valencia por su relación con la financiación del grupo terrorista Hamás",
+      "link": "https://www.elperiodico.com/es/videos/sucesos/cuatro-detenidos-valencia-relacion-financiacion/137524650.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/93598cc4-6414-41bb-bdd6-efe9288b3227_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La familia Jubany, ante la fijación de la fecha del juicio contra Santi Laiglesia",
+      "link": "https://www.elperiodico.com/es/videos/sociedad/familia-jubany-fijacion-fecha-juicio/137523742.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/a3ed1353-b889-48b7-b4e2-0dcd20ec2f55_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Teixits la Rosa: más de 185 años de historia y nuevas ideas para el comercio de Vilanova",
       "link": "https://www.elperiodico.com/es/videos/sociedad/teixits-rosa-185-anos-historia/137518194.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/477d36c9-1e3b-4f3a-ab7e-e9e286bd1d09_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "VÍDEO La declaración del presunto asesino de Kimberly ante el juez",
+      "titulo": "VÍDEO La declaración del presunto asesino de Kimberly ante el juez.",
       "link": "https://www.elperiodico.com/es/videos/sucesos/video--la-declaracion-del-presunto-asesino-de-kimberly-ante-el-juez/137518174.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/58a97939-ac50-402c-bf95-f25b9438d1c4_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
@@ -16,24 +34,6 @@
       "titulo": "Los Extremeños: la charcutería de Calella premiada por reinventar el comercio tradicional",
       "link": "https://www.elperiodico.com/es/videos/sociedad/extremenos-charcuteria-calella-premiada-reinventar/137517363.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/7b2d1806-949d-4b5d-8653-f6ca65b7b8c7_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los Mossos reconstruyen la caída de Isak Andic en Montserrat dos años después de su muerte",
-      "link": "https://www.elperiodico.com/es/videos/sucesos/mossos-reconstruyen-caida-isak-andic/137516710.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/de5cc4df-8533-4ec6-8d30-e087cd98a148_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "69 detenidos en operaciones de la Policía Nacional contra la falsificación de productos en Cataluña durante el año 2026",
-      "link": "https://www.elperiodico.com/es/videos/sociedad/video-66-detenidos-operaciones-policia-nacional/137514094.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/123cc656-3c48-4517-9429-00784760f66c_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los Mossos d’Esquadra regresan a Montserrat para ampliar la investigación de la caída de Andic",
-      "link": "https://www.elperiodico.com/es/videos/sociedad/mossos-esquadra-regresan-montserrat-ampliar-investigacion-caida-andic-video/137506994.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/263621ad-b8f1-4ca6-aca1-6d65b814e0ea_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
