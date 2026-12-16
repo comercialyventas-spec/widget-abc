@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Feijóo ya lo avisó",
+      "link": "https://www.eldiario.es/opinion/feijoo-aviso_131_13739452.html",
+      "imagen": "https://static.eldiario.es/clip/38d83b16-d77f-419c-aff0-d7ac57ee134f_16-9-discover-aspect-ratio_default_0_x475y257.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Felipe y los GAL",
       "link": "https://www.eldiario.es/opinion/felipe-gal_131_13733610.html",
       "imagen": "https://static.eldiario.es/clip/272e5935-b4e7-487f-84f2-085040b27ca5_16-9-discover-aspect-ratio_default_0_x492y256.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Escritura creativa",
       "link": "https://www.eldiario.es/opinion/escritura-creativa_131_13720527.html",
       "imagen": "https://static.eldiario.es/clip/6e680fc7-138d-4dc2-97cf-5da8d1b3e9b7_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Qué va a pasar ahora?",
-      "link": "https://www.eldiario.es/opinion/pasar-ahora_131_13719538.html",
-      "imagen": "https://static.eldiario.es/clip/6a56cd39-8976-4c8f-b697-3e80f6e64bf8_16-9-discover-aspect-ratio_default_1157373.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "¡Deprisa, que me gobierno encima!",
+      "link": "https://www.eldiario.es/opinion/zona-critica/deprisa-gobierno_129_13738981.html",
+      "imagen": "https://static.eldiario.es/clip/62efb42b-58e3-4c6a-a823-2ed0a4259aa1_16-9-discover-aspect-ratio_default_0_x1485y334.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La España del Orfidal",
       "link": "https://www.eldiario.es/opinion/zona-critica/espana-orfidal_129_13733465.html",
       "imagen": "https://static.eldiario.es/clip/ec5c5661-1a21-4f9e-8353-74435b7dae1c_16-9-discover-aspect-ratio_default_0_x1624y366.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Prefiero creerme que Sánchez es culpable",
       "link": "https://www.eldiario.es/opinion/zona-critica/prefiero-creerme-sanchez-culpable_129_13715101.html",
       "imagen": "https://static.eldiario.es/clip/d1983439-10bc-46a1-beb5-485c3c09764a_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "En España enterramos muy bien, menos a Pedro Sánchez",
-      "link": "https://www.eldiario.es/opinion/zona-critica/espana-enterramos-pedro-sanchez_129_13709122.html",
-      "imagen": "https://static.eldiario.es/clip/8b6b6a2d-2d86-40e0-a053-ad8d39eac7d2_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

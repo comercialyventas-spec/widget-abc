@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "Zaragoza - Barcelona, en directo hoy en vídeo el partido de la Copa del Rey",
+      "titulo": "El Valencia visita al Sant Andreu en Copa del Rey: un histórico del fútbol modesto con ganas de revancha",
+      "link": "https://www.rtve.es/deportes/20261216/sant-andreu-valencia-copa-rey-previa/17356257.shtml",
+      "imagen": "https://img.rtve.es/imagenes/sant-andreu-valencia-copa-rey-previa/01797250050408.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Antequera y Europa dan la sorpresa y pasan a octavos de Copa tras eliminar a Villarreal y Málaga",
+      "link": "https://www.rtve.es/deportes/20261215/sorpresas-dieciseisavos-copa-del-rey/17359380.shtml",
+      "imagen": "https://img.rtve.es/imagenes/sorpresas-dieciseisavos-copa-del-rey/01797376298422.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Barça tira de cabeza para eliminar al Zaragoza de la Copa pese a la roja a un brillante Cancelo",
       "link": "https://www.rtve.es/deportes/20261215/zaragoza-barcelona-directo-hoy-partido-copa-rey-resumen-resultado-goles/17355511.shtml",
-      "imagen": "https://img.rtve.es/imagenes/zaragoza-barcelona-directo-hoy-partido-copa-rey-resumen-resultado-goles/01797238989488.jpg",
+      "imagen": "https://img.rtve.es/imagenes/zaragoza-barcelona-directo-hoy-partido-copa-rey-resumen-resultado-goles/01797374700663.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Hansi Flick pide \"actitud, mentalidad e intensidad\" para la visita al Zaragoza en Copa del Rey",
       "link": "https://www.rtve.es/deportes/20261214/zaragoza-barcelona-copa-rey-futbol-hansi-flick-rueda-prensa/17356565.shtml",
       "imagen": "https://img.rtve.es/imagenes/zaragoza-barcelona-copa-rey-futbol-hansi-flick-rueda-prensa/01797256182259.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Premio para Ávila y Zaragoza que recibirán a Real Madrid y FC Barcelona en los dieciseisavos de Copa",
-      "link": "https://www.rtve.es/deportes/20261204/sorteo-copa-rey-2026-dieciseisavos-directo-cronica/17343133.shtml",
-      "imagen": "https://img.rtve.es/imagenes/sorteo-copa-rey-2026-dieciseisavos-directo-cronica/01796387962156.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Once 'modestos' esperan el 'gordo' en el sorteo de dieciseisavos de la Copa del Rey",
-      "link": "https://www.rtve.es/deportes/20261203/sorteo-dieciseisavos-final-copa-del-rey-equipos-bombos-fechas/17343791.shtml",
-      "imagen": "https://img.rtve.es/imagenes/sorteo-dieciseisavos-final-copa-del-rey-equipos-bombos-fechas/01796328696116.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "EE. UU. y el reto de impedir que los chips de Nvidia lleguen a China",
+      "link": "https://www.dw.com/es/ee-uu-y-el-reto-de-impedir-que-los-chips-de-nvidia-lleguen-a-china/a-80234538",
+      "imagen": "https://static.dw.com/image/79894268_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rusia y Ucrania concretan primera fase de intercambio de prisioneros",
       "link": "https://www.dw.com/es/rusia-y-ucrania-concretan-primera-fase-de-intercambio-de-prisioneros/a-80234527",
       "imagen": "https://static.dw.com/image/80232049_6.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Alemania: AfD anuncia oficina de \"remigración\" en Sajonia-Anhalt",
       "link": "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigración-en-sajonia-anhalt/a-80230068",
       "imagen": "https://static.dw.com/image/80181952_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Corea del Norte anuncia refuerzo de su arsenal nuclear",
-      "link": "https://www.dw.com/es/corea-del-norte-anuncia-refuerzo-de-su-arsenal-nuclear/a-80228494",
-      "imagen": "https://static.dw.com/image/80055927_6.jpg",
       "tipo": "imagen"
     }
   ]
