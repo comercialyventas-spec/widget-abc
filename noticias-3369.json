@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Extremadura Mañana - 16/12/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-16-12-26/17359606/",
+      "imagen": "https://img2.rtve.es/a/17359606/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Extremadura Tarde - 15/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-tarde-15-12-2026/17359379/",
       "imagen": "https://img2.rtve.es/a/17359379/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mediodía RNE Extremadura - 22/10/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/mediodia-rne-extremadura-22-10-2026/17358375/",
       "imagen": "https://img2.rtve.es/a/17358375/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "LIBROS \"Tan solo al son de la tonada mía\", la trayectoria poética de Benito Acosta - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/libros-tonada-mia-benito-acosta-15-12-2026/17342752/",
-      "imagen": "https://img2.rtve.es/a/17342752/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

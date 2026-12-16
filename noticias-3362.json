@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las Mañanas de RNE, Canarias - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/canarias-informativos/mananas-rne-canarias-16-12-2026/17359737/",
+      "imagen": "https://img2.rtve.es/a/17359737/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Archipiélago Noticias Canarias - 15/12/26",
       "link": "https://www.rtve.es/play/audios/canarias-informativos/archipielago-noticias-canarias-15-12-26/17358989/",
       "imagen": "https://img2.rtve.es/a/17358989/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Entrevista Albino Aneiros - 15/12/26",
       "link": "https://www.rtve.es/play/audios/canarias-informativos/entrevista-albino-aneiros-15-12-26/17358074/",
       "imagen": "https://img2.rtve.es/a/17358074/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Las Palmas - 15/12/26",
-      "link": "https://www.rtve.es/play/audios/canarias-informativos/informativo-palmas-15-12-26/17358083/",
-      "imagen": "https://img2.rtve.es/a/17358083/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

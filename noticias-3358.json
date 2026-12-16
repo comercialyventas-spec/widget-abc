@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Málaga 08:45H 16/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-malaga-08-45h-16-12-26/17359749/",
+      "imagen": "https://img2.rtve.es/a/17359749/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo de Sevilla - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-sevilla-16-12-2026/17359748/",
+      "imagen": "https://img2.rtve.es/a/17359748/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Jaén - 16/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-jaen-16-12-26/17359727/",
+      "imagen": "https://img2.rtve.es/a/17359727/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Las Mañanas de Andalucía - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mananas-andalucia-16-12-2026/17359645/",
+      "imagen": "https://img2.rtve.es/a/17359645/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía Andalucía - 15/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/mediodia-andalucia-15-12-2026/17359030/",
       "imagen": "https://img2.rtve.es/a/17359030/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "Informativo 13.55 Málaga 15/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-1355-malaga-15-12-2026/17358573/",
       "imagen": "https://img2.rtve.es/a/17358573/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Huelva - 15/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-huelva-15-12-26/17358480/",
-      "imagen": "https://img2.rtve.es/a/17358480/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Córdoba 15/12/27",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cordoba-15-12-27/17358353/",
-      "imagen": "https://img2.rtve.es/a/17358353/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Granada - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-granada-15-12-2026/17358040/",
-      "imagen": "https://img2.rtve.es/a/17358040/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Sevilla - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-sevilla-15-12-2026/17358029/",
-      "imagen": "https://img2.rtve.es/a/17358029/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Al menos siete muertos y 12 heridos en un ataque ruso con misiles balísticos contra Kiev",
+      "link": "https://www.rtve.es/noticias/20261216/guerra-ucrania-rusia-ataque-misiles-kiev/17359521.shtml",
+      "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-ataque-misiles-kiev/01797379888176.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rusia y Ucrania llevan a cabo el mayor intercambio de prisioneros de la guerra",
       "link": "https://www.rtve.es/noticias/20261215/rusia-ucrania-llevan-a-cabo-mayor-intercambio-prisioneros-guerra/17357892.shtml",
       "imagen": "https://img.rtve.es/imagenes/rusia-ucrania-llevan-a-cabo-mayor-intercambio-prisioneros-guerra/01797320509743.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La financiación humanitaria mundial cae un 20 %, aunque España y otros países aumentan sus aportaciones",
       "link": "https://www.rtve.es/noticias/20261211/ayuda-humanitaria-desploma-20-mundo-espana-aumenta-25/17353111.shtml",
       "imagen": "https://img.rtve.es/imagenes/ayuda-humanitaria-desploma-20-mundo-espana-aumenta-25/01797021305733.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Von der Leyen confirma que no se presentará a la reelección para un tercer mandato como presidenta de la Comisión Europea",
-      "link": "https://www.rtve.es/noticias/20261211/von-der-leyen-confirma-no-presentara-reeleccion-tercer-mandato-presidenta-comision-europea/17353081.shtml",
-      "imagen": "https://img.rtve.es/imagenes/von-der-leyen-confirma-no-presentara-reeleccion-tercer-mandato-presidenta-comision-europea/01796985083796.jpg",
       "tipo": "imagen"
     }
   ]

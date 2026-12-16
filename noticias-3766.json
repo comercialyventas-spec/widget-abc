@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cuba anuncia el indulto de 709 presos con motivo de la Navidad tras hablar con el papa León XIV",
+      "link": "https://www.rtve.es/noticias/20261216/cuba-indulto-presos-navidad/17359544.shtml",
+      "imagen": "https://img.rtve.es/imagenes/cuba-indulto-presos-navidad/01797395468827.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Al menos siete muertos y 12 heridos en un ataque ruso con misiles balísticos contra Kiev",
       "link": "https://www.rtve.es/noticias/20261216/guerra-ucrania-rusia-ataque-misiles-kiev/17359521.shtml",
       "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-ataque-misiles-kiev/01797379888176.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Rusia y Ucrania llevan a cabo el mayor intercambio de prisioneros de la guerra",
       "link": "https://www.rtve.es/noticias/20261215/rusia-ucrania-llevan-a-cabo-mayor-intercambio-prisioneros-guerra/17357892.shtml",
       "imagen": "https://img.rtve.es/imagenes/rusia-ucrania-llevan-a-cabo-mayor-intercambio-prisioneros-guerra/01797320509743.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Muere un estudiante español en una avalancha de nieve en Bulgaria",
-      "link": "https://www.rtve.es/noticias/20261214/muere-estudiante-espanol-avalancha-nieve-bulgaria/17357711.shtml",
-      "imagen": "https://img.rtve.es/imagenes/muere-estudiante-espanol-avalancha-nieve-bulgaria/01797281574203.jpg",
       "tipo": "imagen"
     }
   ]
