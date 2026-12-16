@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Álava 8:45 - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-alava-8-45-16-12-2026/17359956/",
+      "imagen": "https://img2.rtve.es/a/17359956/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo de Bizkaia 8:45 - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-16-12-2026/17359926/",
+      "imagen": "https://img2.rtve.es/a/17359926/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo de Gipuzkoa 8:45 - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-gipuzkoa-8-45-16-12-2026/17359920/",
+      "imagen": "https://img2.rtve.es/a/17359920/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo territorial País Vasco 7:45 - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-7-45-16-12-2026/17359931/",
+      "imagen": "https://img2.rtve.es/a/17359931/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "BESAIDE 15/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-15-12-2026/17359352/",
       "imagen": "https://img2.rtve.es/a/17359352/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "MEDIODIA EUSKADI 15/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-15-12-2026/17359349/",
       "imagen": "https://img2.rtve.es/a/17359349/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Bizkaia 8:45 - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-15-12-2026/17358096/",
-      "imagen": "https://img2.rtve.es/a/17358096/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Gipuzkoa 8:45 - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-gipuzkoa-8-45-15-12-2026/17358092/",
-      "imagen": "https://img2.rtve.es/a/17358092/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Álava 8:45 - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-alava-8-45-15-12-2026/17358089/",
-      "imagen": "https://img2.rtve.es/a/17358089/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo territorial País Vasco 7:45 - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-7-45-15-12-2026/17358104/",
-      "imagen": "https://img2.rtve.es/a/17358104/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

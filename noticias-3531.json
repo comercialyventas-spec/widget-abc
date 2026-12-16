@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Aviso a ocho comunidades por lluvia, viento y frío",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-16-12-2026/17359554/",
+      "imagen": "https://img.rtve.es/imagenes/aviso-ocho-comunidades-lluvia-viento-frio/01797358434409.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Heladas moderadas en entornos de montaña",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-151226/17359443/",
       "imagen": "https://img.rtve.es/imagenes/heladas-moderadas-entornos-montana/01797369429807.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nieblas con probabilidad de ser densas en la meseta Norte, interiores de Galicia y Extremadura",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-141226/17357093/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-probabilidad-ser-densas-meseta-norte-interiores-galicia-extremadura/01797259384528.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Estabilidad generalizada y nieblas en la mitad norte peninsular",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-14-12-2026/17355937/",
-      "imagen": "https://img.rtve.es/imagenes/estabilidad-generalizada-nieblas-mitad-norte-peninsular/01797227013079.jpg",
       "tipo": "imagen"
     }
   ]

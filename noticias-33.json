@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "Pasqual Maragall, de la higuera al paraíso",
+      "link": "https://www.lavanguardia.com/cultura/20261216/11709848/pasqual-maragall-higuera-paraiso.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/16/6b225d1892608.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tranvía, solución sin problema",
       "link": "https://www.lavanguardia.com/local/barcelona/20261216/11708984/tranvia-solucion-problema.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/05/6aed042f94379.jpeg",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/05/6aed042f94379.r_d.1777-1668-0.jpeg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Vía Abascal o vía Weber",
       "link": "https://www.lavanguardia.com/opinion/20261216/11709316/abascal-weber.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/14/6b1fee916da83.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cortocircuito lector",
-      "link": "https://www.lavanguardia.com/opinion/20261216/11709244/cortocircuito-lector.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2024/11/26/6745fd9c8d754.jpeg",
       "tipo": "imagen"
     }
   ]

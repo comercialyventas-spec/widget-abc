@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Córdoba 16/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cordoba-16-12-26/17360141/",
+      "imagen": "https://img2.rtve.es/a/17360141/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Huelva 16/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-huelva-16-12-26/17359915/",
+      "imagen": "https://img2.rtve.es/a/17359915/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Granada - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-granada-16-12-2026/17359873/",
+      "imagen": "https://img2.rtve.es/a/17359873/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Málaga 08:45H 16/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-malaga-08-45h-16-12-26/17359749/",
       "imagen": "https://img2.rtve.es/a/17359749/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Informativo Jaén - 16/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-jaen-16-12-26/17359727/",
       "imagen": "https://img2.rtve.es/a/17359727/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las Mañanas de Andalucía - 16/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mananas-andalucia-16-12-2026/17359645/",
-      "imagen": "https://img2.rtve.es/a/17359645/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía Andalucía - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mediodia-andalucia-15-12-2026/17359030/",
-      "imagen": "https://img2.rtve.es/a/17359030/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo 13.55 Málaga 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-1355-malaga-15-12-2026/17358573/",
-      "imagen": "https://img2.rtve.es/a/17358573/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

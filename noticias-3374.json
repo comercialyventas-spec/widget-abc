@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Cartagena - 16/12/26",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-16-12-26/17359808/",
+      "imagen": "https://img2.rtve.es/a/17359808/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Murcia - 16/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-16-12-2026/17359802/",
       "imagen": "https://img2.rtve.es/a/17359802/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica Región de Murcia - 15/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-15-12-2026/17358786/",
       "imagen": "https://img2.rtve.es/a/17358786/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Región de Murcia - 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-15-12-2026/17358425/",
-      "imagen": "https://img2.rtve.es/a/17358425/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
