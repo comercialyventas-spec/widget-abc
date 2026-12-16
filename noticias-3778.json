@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Hospital de Cuenca realiza su primer simulacro de incendio desde su inauguración",
+      "link": "https://www.rtve.es/noticias/20261216/hucu-hospital-universitario-de-cuenca/17359007.shtml",
+      "imagen": "https://img.rtve.es/imagenes/hucu-hospital-universitario-cuenca/01797433380777.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "\"Parecía un escenario de guerra\": Serbia busca recuperarse de la tragedia en Baric en plena transición política",
       "link": "https://www.rtve.es/noticias/20261215/parecia-escenario-guerra-serbia-recuperarse-tragedia-baric-transicion-politica/17358100.shtml",
       "imagen": "https://img.rtve.es/imagenes/parecia-escenario-guerra-serbia-recuperarse-tragedia-baric-transicion-politica/01797333250949.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Muere un hombre y una mujer resulta herida en el incendio de una vivienda en León",
       "link": "https://www.rtve.es/noticias/20261208/muere-hombre-incendio-vivienda-leon/17348154.shtml",
       "imagen": "https://img.rtve.es/imagenes/muere-hombre-incendio-vivienda-leon/01796746054352.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Emmanuel Macron inaugura las polémicas seis nuevas vidrieras de Notre-Dame de París",
-      "link": "https://www.rtve.es/noticias/20261207/emmanuel-macron-inaugura-polemicas-seis-nuevas-vidrieras-notre-dame-paris/17347261.shtml",
-      "imagen": "https://img.rtve.es/imagenes/emmanuel-macron-inaugura-polemicas-seis-nuevas-vidrieras-notre-dame-paris/01796640011953.jpg",
       "tipo": "imagen"
     }
   ]

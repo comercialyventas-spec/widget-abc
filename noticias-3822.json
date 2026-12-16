@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los equipos que triunfan con la IA no son los que más IA utilizan",
+      "link": "https://kinsta.com/es/blog/flujos-de-trabajo-con-ia-para-agencias/",
+      "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/the-teams-winning-with-ai-arent-the-ones-using-the-most-ai.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La IA está acelerando la investigación de vulnerabilidades. ¿Podrá seguirle el ritmo la seguridad de WordPress?",
       "link": "https://kinsta.com/es/blog/proteccion-contra-vulnerabilidades-de-wordpress-con-ia/",
       "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/ai-is-accelerating-vulnerability-research-can-wordpress-security-keep-up-1.png",
@@ -10,12 +16,6 @@
       "titulo": "Novedades de WordPress 7.2: Editor mejorado, nuevas herramientas de diseño, nuevas APIS y más actualizaciones para desarrolladores",
       "link": "https://kinsta.com/es/blog/wordpress-7-2/",
       "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/wordpress-7.2.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La IA puede hacer cambios en WordPress en cuestión de segundos. ¿Quién decide qué se publica?",
-      "link": "https://kinsta.com/es/blog/cambios-wordpress-ia/",
-      "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/ai-can-make-wordpress-changes-in-seconds-who-decides-what-goes-live.png",
       "tipo": "imagen"
     }
   ]

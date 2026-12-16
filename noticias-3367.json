@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "INFORMATIVO DE CEUTA - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-16-12-2026/17361008/",
+      "imagen": "https://img2.rtve.es/a/17361008/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "MEDIODÍA RNE CEUTA DEPORTES - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-deportes-16-12-2026/17360983/",
+      "imagen": "https://img2.rtve.es/a/17360983/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "INFORMATIVO DE CEUTA - 15/12/2026",
       "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-15-12-2026/17359144/",
       "imagen": "https://img2.rtve.es/a/17359144/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "MEDIODÍA RNE CEUTA CULTURA - 14/12/2026",
       "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-cultura-14-12-2026/17357300/",
       "imagen": "https://img2.rtve.es/a/17357300/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "INFORMATIVO DE CEUTA - 11/12/26",
-      "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-11-12-26/17353796/",
-      "imagen": "https://img2.rtve.es/a/17353796/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODÍA RNE CEUTA CIENCIA - 11/12/2026",
-      "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-ciencia-11-12-2026/17353785/",
-      "imagen": "https://img2.rtve.es/a/17353785/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

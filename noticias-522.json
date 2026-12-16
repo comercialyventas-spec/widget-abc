@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Militares",
+      "link": "https://www.elconfidencialdigital.com/defensa/militares/202612161753021511335.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/09/29/2026092918000562693.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Brigada «Guzmán el Bueno» X del Ejército de Tierra",
+      "link": "https://www.elconfidencialdigital.com/defensa/brigada-guzman-bueno-x-ejercito-tierra/202612161358111511235.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/16/2026121613565386048.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ejército del Aire",
       "link": "https://www.elconfidencialdigital.com/defensa/ejercito-del-aire/202612152058191511010.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/15/2026121520571044869.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Ejército del Aire",
       "link": "https://www.elconfidencialdigital.com/defensa/ejercito-del-aire/202612142354351510721.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/08/20/2026082013472671551.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Harrier",
-      "link": "https://www.elconfidencialdigital.com/defensa/harrier/202612141353071510598.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/09/18/2026091815200246743.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Salto paracaidista",
-      "link": "https://www.elconfidencialdigital.com/defensa/salto-paracaidista/202612141351271510597.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/14/2026121413503014623.jpg",
       "tipo": "imagen"
     }
   ]

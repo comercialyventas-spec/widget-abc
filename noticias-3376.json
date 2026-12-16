@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "SALDA DAGO 13/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/salda-dago-13-12-2026/17360895/",
+      "imagen": "https://img2.rtve.es/a/17360895/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Álava 8:45 - 16/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-alava-8-45-16-12-2026/17359956/",
       "imagen": "https://img2.rtve.es/a/17359956/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "BESAIDE 15/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-15-12-2026/17359352/",
       "imagen": "https://img2.rtve.es/a/17359352/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "MEDIODIA EUSKADI 15/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-15-12-2026/17359349/",
-      "imagen": "https://img2.rtve.es/a/17359349/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

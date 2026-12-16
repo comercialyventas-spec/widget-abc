@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía Andalucía - 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mediodia-andalucia-16-12-2026/17360788/",
+      "imagen": "https://img2.rtve.es/a/17360788/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Córdoba 16/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cordoba-16-12-26/17360141/",
       "imagen": "https://img2.rtve.es/a/17360141/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo de Sevilla - 16/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-sevilla-16-12-2026/17359748/",
       "imagen": "https://img2.rtve.es/a/17359748/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Jaén - 16/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-jaen-16-12-26/17359727/",
-      "imagen": "https://img2.rtve.es/a/17359727/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
