@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Catalunya fantàstica - La Molsosa",
+      "link": "https://www.rtve.es/play/videos/catalunya-fantastica/catalunya-fantastica-albert-pla-molsosa/17234756/",
+      "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-molsosa/01797196275785.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Catalunya fantàstica - Sirenes",
       "link": "https://www.rtve.es/play/videos/catalunya-fantastica/sirenes-albert-pla/17201644/",
       "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-sirenes/01789644437942.png",
@@ -28,12 +34,6 @@
       "titulo": "Catalunya fantàstica - La vampira del Raval",
       "link": "https://www.rtve.es/play/videos/catalunya-fantastica/vampira-raval-albert-pla/17162698/",
       "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-vampira-del-raval/01789638801546.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Catalunya fantàstica - Les dones d'aigua",
-      "link": "https://www.rtve.es/play/videos/catalunya-fantastica/dones-aigua-albert-pla/17201667/",
-      "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-les-dones-daigua/01789643494705.png",
       "tipo": "imagen"
     }
   ]

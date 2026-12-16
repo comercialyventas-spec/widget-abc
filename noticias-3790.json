@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Educación, pantallas e inteligencia artificial: ¿estamos preparando a los alumnos para el futuro?",
+      "link": "https://www.rtve.es/play/noticias/20261215/educacion-pantallas-inteligencia-artificial-alumnos-futuro/17353929.shtml",
+      "imagen": "https://img.rtve.es/imagenes/educacion-pantallas-inteligencia-artificial-alumnos-futuro/01797346585929.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sueldo, vacaciones y horarios: desinformación sobre la huelga por la educación pública en Madrid",
       "link": "https://www.rtve.es/noticias/20261215/desinformacion-sobre-huelga-por-educacion-publica-madrid-sueldo-vacaciones-horarios/17358696.shtml",
       "imagen": "https://img.rtve.es/imagenes/desinformacion-sobre-huelga-por-educacion-publica-madrid-sueldo-vacaciones-horarios/01797344143981.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Miguel Poveda visita 'La aventura del saber' en La 2",
       "link": "https://www.rtve.es/rtve/20261204/miguel-poveda-visita-aventura-del-saber-2/17345385.shtml",
       "imagen": "https://img.rtve.es/imagenes/miguel-poveda-visita-aventura-del-saber-2/01796397922729.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Comunidad de Madrid negociará con los docentes tras las elecciones sindicales y después de dos meses de huelga",
-      "link": "https://www.rtve.es/noticias/20261204/comunidad-madrid-negociara-profesores-elecciones-sindicales-dos-meses-huelga/17344391.shtml",
-      "imagen": "https://img.rtve.es/imagenes/comunidad-madrid-negociara-profesores-elecciones-sindicales-dos-meses-huelga/01796416014729.jpg",
       "tipo": "imagen"
     }
   ]
