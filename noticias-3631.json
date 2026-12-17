@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El escondite: el lunes, gran final",
+      "link": "https://www.rtve.es/play/videos/el-escondite/lunes-gran-final/17363867/",
+      "imagen": "https://img.rtve.es/imagenes/escondite-lunes-gran-final/01796384020627.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "En El Escondite, encontrar un hueco es solo el principio",
       "link": "https://www.rtve.es/play/videos/el-escondite/escondite-encontrar-hueco-solo-principio/17355798/",
       "imagen": "https://img.rtve.es/imagenes/escondite-encontrar-hueco-solo-principio/01797188897664.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El escondite - Programa 3: Tercera semifinal",
       "link": "https://www.rtve.es/play/videos/el-escondite/programa-3-tercera-semifinal/17353718/",
       "imagen": "https://img.rtve.es/imagenes/escondite-programa-3-tercera-semifinal/01796996246930.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El escondite: lunes, nuevo programa",
-      "link": "https://www.rtve.es/play/videos/el-escondite/lunes-nuevo-programa/17352333/",
-      "imagen": "https://img.rtve.es/imagenes/escondite-lunes-nuevo-programa/01796991327244.jpg",
       "tipo": "imagen"
     }
   ]

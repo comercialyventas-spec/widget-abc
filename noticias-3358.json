@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía Andalucía - 17/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mediodia-andalucia-17-12-2026/17364717/",
+      "imagen": "https://img2.rtve.es/a/17364717/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo 13.55 Málaga 17/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-1355-malaga-17-12-2026/17364258/",
       "imagen": "https://img2.rtve.es/a/17364258/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Huelva 17/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-huelva-17-12-26/17363697/",
       "imagen": "https://img2.rtve.es/a/17363697/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Granada - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-granada-17-12-2026/17363654/",
-      "imagen": "https://img2.rtve.es/a/17363654/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

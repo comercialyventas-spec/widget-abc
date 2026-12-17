@@ -1,15 +1,27 @@
 {
   "noticias": [
     {
+      "titulo": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
+      "link": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c&width=414&height=233&smart=true",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La compraventa de viviendas se desploma un 22,4% en octubre",
+      "link": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ZBWIPOHQRJDQLLSV5IMHERE4DA.jpg?auth=27dacf00871fb8aa7af5f587ec3338c1f43fb347bc64cf71b2597282d5b965c0&width=1200",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los desahucios por alquiler caen un 41%, pero siguen representando dos de cada tres lanzamientos",
       "link": "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/WSFYNGKYOJEALNBD53HBL6QCZA.jpg?auth=a2f6f0f06e95dfa50e57f307e70b19ff4674901a4e6f452413a5683ed3c78e1c&width=414&height=233&focal=2033%2C819",
-      "tipo": "imagen"
+      "imagen": "",
+      "tipo": ""
     },
     {
       "titulo": "La vivienda se encarece un 11,9% en el tercer trimestre de 2026 mientras aumentan las ejecuciones hipotecarias",
       "link": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/NQWBHZSJDFC2DKQSUFQM4YBJHQ.jpg?auth=23cb678601fba50329724949445852a831da8fc11bd139cbb2c7e558abf96888&width=1200",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/NQWBHZSJDFC2DKQSUFQM4YBJHQ.jpg?auth=23cb678601fba50329724949445852a831da8fc11bd139cbb2c7e558abf96888&width=414&height=233&smart=true",
       "tipo": "imagen"
     },
     {
@@ -19,21 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "El Banco Europeo de Inversiones destinará por primera vez créditos de vivienda asequible para la compra de edificios",
-      "link": "https://elpais.com/economia/vivienda/2026-12-01/el-banco-europeo-de-inversiones-destinara-por-primera-vez-creditos-de-vivienda-asequible-para-la-compra-de-edificios.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/WUK3B4SJ2JH5PNFCMTO2C7SMHE.jpg?auth=53b67f866f9acfe6de62a8e29099254e866bd7756ccd8280d62df0c6f495a4eb&width=414&height=233&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Desatascar el suelo, una de las claves contra la crisis de la vivienda",
-      "link": "https://elpais.com/economia/vivienda/2026-11-28/desatascar-el-suelo-una-de-las-claves-contra-la-crisis-de-la-vivienda.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/X5B5TO7AEFOR5PUC6VUZEXJGUE.jpg?auth=a3532fe0b5af2105908d5699d2119c4dcf986e17d0cb5da344e503129a81d19d&width=1200",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Alquilo un piso y una plaza de garaje por un precio global. ¿Puedo actualizar la renta de cada inmueble por separado?",
-      "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-15/alquilo-un-piso-y-una-plaza-de-garaje-por-un-precio-global-puedo-actualizar-la-renta-de-cada-inmueble-por-separado.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/AEULBYLZMVACVA7G4IPPXQNQPE.JPG?auth=6fae3ee04523f23742e7c8057c2c06f596fa0b66ca948819f102122e61a1ff73&width=414&height=233&focal=1555%2C214",
+      "titulo": "Llevo tres años sin actualizar el alquiler de mi inquilino. ¿Puedo aplicar ahora las subidas acumuladas?",
+      "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-17/llevo-tres-anos-sin-actualizar-el-alquiler-de-mi-inquilino-puedo-aplicar-ahora-las-subidas-acumuladas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/M2ALSKBQ7NCCLNGR4XBLMNBYFI.jpg?auth=24b38d968bdfed7246a446cebcfbdf0f40a648336b3b316ca1423f0340c43592&width=414&height=233&smart=true",
       "tipo": "imagen"
     }
   ]

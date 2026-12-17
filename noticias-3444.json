@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La hora azul - Luna, poeta, Sevilla - 17/12/26",
+      "link": "https://www.rtve.es/play/audios/la-hora-azul/luna-poeta-sevilla-17-12-26/17364518/",
+      "imagen": "https://img2.rtve.es/a/17364518/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La hora azul - Los amores oscuros (entrevista con Manuel Francisco Reina) - 16/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/amores-oscuros-entrevista-manuel-francisco-reina-16-12-26/17360611/",
       "imagen": "https://img2.rtve.es/a/17360611/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La hora azul - El árbol sonoro de Manuel de Falla (entrevista) - 09/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/arbol-sonoro-manuel-falla-entrevista-09-12-26/17349908/",
       "imagen": "https://img2.rtve.es/a/17349908/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La hora azul - Habaneras para viajar - 08/12/26",
-      "link": "https://www.rtve.es/play/audios/la-hora-azul/habaneras-para-viajar-08-12-26/17348598/",
-      "imagen": "https://img2.rtve.es/a/17348598/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

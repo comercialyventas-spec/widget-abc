@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Temps - Dinàmica frontal amb pluja, neu i un ambient hivernal",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-dinamica-frontal-amb-pluja-neu-ambient-hivernal/17364243/",
+      "imagen": "https://img.rtve.es/imagenes/temps-dinamica-frontal-amb-pluja-neu-ambient-hivernal/01797513002245.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Temps - Dijous de canvi de temps amb pluja, neu i ambient d'hivern",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-dijous-canvi-temps-amb-pluja-neu-ambient-dhivern/17362706/",
       "imagen": "https://img.rtve.es/imagenes/temps-dijous-canvi-temps-amb-pluja-neu-ambient-dhivern/01797494175212.png",
@@ -28,12 +34,6 @@
       "titulo": "El Temps - La dualitat de temps amb sol i boires te els dies comptats",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-dualitat-temps-sol-boires-dies-comptats/17357924/",
       "imagen": "https://img.rtve.es/imagenes/temps-dualitat-temps-amb-sol-boires-els-dies-comptats/01797322103938.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - Anticicló fins dijous... i després canvis",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-anticiclo-fins-dijous-despres-canvis/17356881/",
-      "imagen": "https://img.rtve.es/imagenes/temps-anticiclo-fins-dijous-despres-canvis/01797256201002.jpg",
       "tipo": "imagen"
     }
   ]

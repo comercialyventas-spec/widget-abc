@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Javi Hoyos",
+      "link": "https://www.rtve.es/play/audios/menudo-cuadro/javi-hoyos/17337102/",
+      "imagen": "https://img2.rtve.es/a/17337102/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¡Menudo cuadro! - Karla Sofía Gascón",
       "link": "https://www.rtve.es/play/audios/menudo-cuadro/karla-sofia-gascon/17352506/",
       "imagen": "https://img2.rtve.es/a/17352506/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "¡Menudo cuadro! - Jacob Petrus",
       "link": "https://www.rtve.es/play/audios/menudo-cuadro/jacob-petrus/17311824/",
       "imagen": "https://img2.rtve.es/a/17311824/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¡Menudo cuadro fresh! - Borja Terán y Juan Sanguino",
-      "link": "https://www.rtve.es/play/audios/menudo-cuadro/borja-teran-juan-sanguino/17288886/",
-      "imagen": "https://img2.rtve.es/a/17288886/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

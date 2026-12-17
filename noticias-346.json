@@ -1,13 +1,31 @@
 {
   "noticias": [
     {
+      "titulo": "Los bots ya generan el 60 % de las visitas a páginas web y superan en presencia a los usuarios humanos en internet",
+      "link": "https://www.abc.es/tecnologia/informatica/bots-generan-visitas-paginas-web-superan-presencia-20261217202847-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/17/ai-robotic-operations-tablet-RQZKeSKEpBykXagFToCzVBN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Google presenta Gemini Titanium, la IA que encuentra más de 100 vulnerabilidades desconocidas en solo 48 horas",
+      "link": "https://www.abc.es/tecnologia/informatica/google-presenta-gemini-titanium-ia-encuentra-100-20261217194250-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/17/pexels-juliolopez-29179700-Rmjv401jTqXg9l0xMxUh8eL-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "John Ternus, CEO de Apple: «Con el equipo que tenemos en Apple podríamos construir lo que quisiéramos, el truco está en elegir las cosas que más nos importan»",
+      "link": "https://www.abc.es/tecnologia/john-ternus-ceo-apple-equipo-apple-podriamos-20261217185721-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/17/john-ternus-apple-RXn6CXbmbR1rUDiUnJKvcyH-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Europa multa a TikTok con 1.910 millones por el impacto de su diseño adictivo en menores y personas vulnerables",
       "link": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/17/andrej-lisakov-kDf0UBTA_CE-unsplash-kZgG-U40923200836HaE-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "Google pagará 1.000 millones para resolver una investigación por ofrecer a los niños chatear directamente con Gemini",
+      "titulo": "Google acepta pagar mil millones de dólares tras una investigación por activar su inteligencia artificial en cuentas infantiles",
       "link": "https://www.abc.es/tecnologia/google-pagara-1000-millones-resolver-investigacion-ofrecer-20261217094543-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/17/1521743022-kxIG-U40919712208DTF-1200x840@diario_abc.jpg",
       "tipo": "imagen"
@@ -16,24 +34,6 @@
       "titulo": "Jack Clark, cofundador de Anthropic: «Dormid algo esta Navidad, la IA en 2027 será diez veces más intensa que este año»",
       "link": "https://www.abc.es/tecnologia/jack-clark-cofundador-anthropic-dormid-navidad-ia-20261216130000-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/16/ia-kzTH-U40899943694pWC-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Por qué tus datos médicos son objeto de deseo para los ciberdelincuentes",
-      "link": "https://www.abc.es/tecnologia/datos-sanitarios-convierten-nuevo-oro-cibercrimen-usan-20261215012049-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/15/europapress-0859873254-Ror2rVhSHZP9e9khnVjBnUI-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "OpenAI lanza GPT-6.3 Astra, una IA capaz de trabajar durante más de 24 horas y con comprensión nativa de vídeo y audio",
-      "link": "https://www.abc.es/tecnologia/informatica/openai-lanza-gpt63-astra-ia-capaz-trabajar-20261214180734-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/14/openai-gpt-6-3-astra-R7GmHNkFFi8FaqzWzLVRZhL-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Bill Gates, cofundador de Microsoft, sobre el desarrollo de la IA: «El próximo año, el nivel de ciberataques será muy elevado, sucederá algo cada semana»",
-      "link": "https://www.abc.es/tecnologia/bill-gates-cofundador-microsoft-sobre-desarrollo-ia-20261214190335-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/10/27/gates-relaciones-R6zMUv05W6QEvBVo5E3hBdO-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

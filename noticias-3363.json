@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Tarde - 17/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/informativo-tarde-17-12-26/17365114/",
+      "imagen": "https://img2.rtve.es/a/17365114/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Cantabria - 17/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-17-12-26/17364413/",
       "imagen": "https://img2.rtve.es/a/17364413/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Tarde - 16/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/informativo-tarde-16-12-26/17361282/",
       "imagen": "https://img2.rtve.es/a/17361282/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Centros de reunión contra la soledad no deseada de los mayores en Cantabria",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/centros-reunion-contra-soledad-no-deseada-mayores-cantabria/17360607/",
-      "imagen": "https://img2.rtve.es/a/17360607/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

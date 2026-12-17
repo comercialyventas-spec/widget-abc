@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Extremadura Tarde - 17/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-tarde-17-12-2026/17365164/",
+      "imagen": "https://img2.rtve.es/a/17365164/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Badajoz Mediodía - 17/12/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-badajoz-mediodia-17-12-26/17364362/",
       "imagen": "https://img2.rtve.es/a/17364362/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Entrevista con Daniel Pertegal (Badajoz), premio a la Mejor Academia de Barbería de España - 17/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/entrevista-daniel-pertegal-badajoz-premio-mejor-academia-barberia-espana-17-12-2026/17363939/",
       "imagen": "https://img2.rtve.es/a/17363939/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Extremadura Mañana - 17/12/26",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-17-12-26/17364144/",
-      "imagen": "https://img2.rtve.es/a/17364144/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

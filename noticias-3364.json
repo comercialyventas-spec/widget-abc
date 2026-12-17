@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Castilla y León 14:10 - 17/12/2026",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/cronica-castilla-leon-14-10-17-12-2026/17364661/",
+      "imagen": "https://img2.rtve.es/a/17364661/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Zamora 13:35 - 17/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-zamora-13-35-17-12-26-informativo-zamora-1335-171226/17364372/",
       "imagen": "https://img2.rtve.es/a/17364372/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo León 13:35 - 17/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-leon-13-35-17-12-2026/17364235/",
       "imagen": "https://img2.rtve.es/a/17364235/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Segovia 13:35 - 17/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-segovia-13-35-17-12-26/17364220/",
-      "imagen": "https://img2.rtve.es/a/17364220/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

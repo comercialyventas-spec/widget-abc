@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Somos Chueca",
+      "link": "https://www.eldiario.es/madrid/somos/chueca/",
+      "imagen": "https://static.eldiario.es/clip/d2df0f34-4059-4c99-a088-69bce9bd4319_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un hotel de lujo quita la placa histórica del fotógrafo Alfonso en Gran Vía y la cambia por decoración de Navidad",
+      "link": "https://www.eldiario.es/madrid/somos/hotel-lujo-quita-placa-historica-fotografo-alfonso-gran-via-cambia-decoracion-navidad_1_13735885.html",
+      "imagen": "https://static.eldiario.es/clip/e6f2c68e-76f2-4ea0-88c5-1c5339f1a631_16-9-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El histórico quiosco de Santa Bárbara en Las Salesas reabre con una nueva generación de libreros al frente",
       "link": "https://www.eldiario.es/madrid/somos/chueca/historico-quiosco-santa-barbara-salesas-reabre-nueva-generacion-libreros-frente_1_13735827.html",
-      "imagen": "https://static.eldiario.es/clip/b70b10e9-9102-41d5-b09f-16c6d8097674_16-9-aspect-ratio_default_0.jpg",
+      "imagen": "https://static.eldiario.es/clip/b70b10e9-9102-41d5-b09f-16c6d8097674_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Almeida despliega una 'policía secreta de la basura' después de que los avisos por limpieza hayan subido un 23% este año",
       "link": "https://www.eldiario.es/madrid/somos/almeida-despliega-policia-secreta-basura-despues-avisos-limpieza-hayan-subido-23-ano_1_13694966.html",
       "imagen": "https://static.eldiario.es/clip/79a0dad0-7f1d-4158-a560-10293c286cb6_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Almeida coloca delante del Tribunal Supremo un árbol de Navidad lleno de corazones",
-      "link": "https://www.eldiario.es/madrid/somos/chueca/almeida-coloca-delante-tribunal-supremo-arbol-navidad-lleno-corazones_1_13686286.html",
-      "imagen": "https://static.eldiario.es/clip/c65c9e24-36ef-4e7c-9082-a05adb6880f2_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los Presupuestos Participativos más apoyados en Centro: climatizar un colegio, convertir un parking en un jardín y poner árboles en Sol",
-      "link": "https://www.eldiario.es/madrid/somos/presupuestos-participativos-apoyados-centro-climatizar-colegio-convertir-parking-jardin-poner-arboles-sol_1_13495538.html",
-      "imagen": "https://static.eldiario.es/clip/b4f6c5f6-bd22-44bf-8678-49a6722bcb56_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

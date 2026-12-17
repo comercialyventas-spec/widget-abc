@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Traslado de Parada: Imagen. Afectadas 3 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261218-TP-1113-Imagen.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Evento deportivo en paseo de Recoletos y paseo de la Castellana. Afectadas 21 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261220-CR-Papa-Noel.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -27,12 +33,6 @@
     {
       "titulo": "Manifestación en zona paseo de Extremadura. Afectadas 8 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261220-M-Alto-Extremadura-Puente-Segovia.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Evento sociocultural en plaza de Santa Ana. Afectadas 3 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261219-Musica-Balcones-Centro.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }
