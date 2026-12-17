@@ -1,9 +1,16 @@
 {
   "noticias": [
     {
+      "titulo": "Maduro defiende ante la juez su inmunidad como jefe de Estado",
+      "link": "https://www.abc.es/internacional/maduro-comparece-ante-nueva-jueza-nueva-york-20261217214249-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/17/maduro2-RSe8vTU3ArAhJ3GnZcYIrZI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Se llega al descanso con el solitario gol de Dumfries",
       "link": "https://www.abc.es/deportes/real-madrid/avila-real-madrid-directo-resultado-ganador-goles-20261217203258-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/17/coparey-16-avila-rmadrid_20261214190757-RvLVqTzgpa6wpTClTF24e8M-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/17/coparey-16-avila-rmadrid_20261214190757-RvLVqTzgpa6wpTClTF24e8M-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Arnau Ortiz, el tetragoleador del Atlético al que despertó Fernando Torres",
@@ -18,17 +25,14 @@
     {
       "titulo": "La Agencia Tributaria admite accesos no autorizados a su plataforma para obtener datos personales",
       "link": "https://www.abc.es/economia/agencia-tributaria-admite-acceso-autorizado-plataforma-obtener-20261217183412-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/17/1492794510-kOk-U40932673213nDF-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/17/1492794510-kOk-U40932673213nDF-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Cuerpo expresó sus dudas sobre la reapertura del AVE cuatro días antes",
       "link": "https://www.abc.es/espana/cuerpo-manifesto-dudas-sobre-reapertura-ave-reunion-20261217212946-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/CuerpoFlorida--758x531.jpg"
-    },
-    {
-      "titulo": "Lista de premios de Lotería Nacional del jueves 17 de diciembre",
-      "link": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261217155839-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/loterias/2026/05/07/loteria-jueves-diciembre-k0B-U40907705511kpH-1200x838@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/CuerpoFlorida--758x531.jpg",
+      "tipo": "imagen"
     }
   ]
 }
