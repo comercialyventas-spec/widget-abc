@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El valor de una corbata",
+      "link": "https://www.elperiodico.com/es/tele/20261217/valor-corbata-maragall-video-sergi-mas-137569849",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/21f441e9-f7b4-411b-83c2-b6547204b4dd_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Gobierno británico obligará a todos los hogares a financiar la BBC, aunque no vean la tele",
       "link": "https://www.elperiodico.com/es/internacional/20261216/gobierno-britanico-obligara-todos-hogares-financiar-bbc-137565597",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/2b74a548-05a4-4832-8f51-4b6e22f57c2b_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Gordo de Navidad que se convirtió en una pesadilla en Villamanín: \"Pensaba que nos iban a matar\"",
       "link": "https://www.elperiodico.com/es/loteria-navidad/20261216/gordo-navidad-villamanin-documental-leon-movistar-137466604",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/e11abee6-f9cd-46d9-8861-c4a55786914f_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "50 años de Ràdio 4",
-      "link": "https://www.elperiodico.com/es/tele/20261216/50-anos-radio-4-137532513",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/7340b6b2-8ba5-452e-a549-af57678fb1ec_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

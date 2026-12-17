@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Cordero entreasado, la receta palentina que no necesita horno",
+      "link": "https://elpais.com/gastronomia/el-comidista/2026-12-17/cordero-entreasado-la-receta-palentina-que-no-necesita-horno.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/MNCOWN5HHZFRFIWYK5N746PUOQ.jpg?auth=785d910ca5484cf02fc065d5879997da5803c13449ae59efc83397fc08d60a55",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Shortbread, la receta de galletas de mantequilla escocesas perfectas para Navidad",
+      "link": "https://elpais.com/gastronomia/el-comidista/2026-12-17/shortbread-la-receta-de-galletas-de-mantequilla-escocesas-perfectas-para-navidad.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elcomidista/multimedia/20261204/1246207_150643_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Pollo con ciruelas, la receta de Navidad para hacer con antelación",
       "link": "https://elpais.com/gastronomia/el-comidista/2026-12-16/pollo-con-ciruelas-la-receta-de-navidad-para-hacer-con-antelacion.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elcomidista/multimedia/20261204/1246220_151737_video_1800.mp4",
@@ -22,18 +34,6 @@
       "titulo": "Los mejores productos del año: conservas, quesos, bebidas o dulces que nos gustaron en 2026",
       "link": "https://elpais.com/gastronomia/el-comidista/2026-12-14/las-mejores-productos-del-ano-conservas-quesos-bebidas-o-dulces-que-nos-gustaron-en-2026.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/VKRIAYQ7MVDV3NWSF7GEXG2DPY.jpg?auth=e4950c85c73def573ff3c77b2a697f45129951c839739cd8f54acde3a0010328",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cocinar para muchos y no morir en el intento: recetas fáciles para Navidad",
-      "link": "https://elpais.com/gastronomia/el-comidista/2026-12-13/cocinar-para-muchos-y-no-morir-en-el-intento-recetas-faciles-para-navidad.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/I723IZGAJZGFPEZHV6KZUDG2PE.jpg?auth=8bf27ea5131c238c82e8928c9c5b5f66d95aee2911f42c932a9b32f92968c42b",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Salpicón de marisco con mango y salsa de aguacate, una receta fresca y colorida para Navidad",
-      "link": "https://elpais.com/gastronomia/el-comidista/2026-12-12/salpicon-de-marisco-con-mango-y-salsa-de-aguacate-una-receta-fresca-y-colorida-para-navidad.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/2PBP72QB4ZGKRNDMHWIRL43YVA.jpeg?auth=0d1a2cce2bf48273a381552c86b853062ff21713fe4a872cdeae72f885a46141",
       "tipo": "imagen"
     }
   ]

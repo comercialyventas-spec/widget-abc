@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sorteo de la Bonoloto del 16/12/2026",
+      "link": "https://www.rtve.es/play/videos/loterias/bonoloto-16-12-2026/17361425/",
+      "imagen": "https://img.rtve.es/imagenes/sorteo-bonoloto-del-16122026/01797455596936.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sorteo de la Bonoloto y Euromillones del 15/12/2026",
       "link": "https://www.rtve.es/play/videos/loterias/bonoloto-euromillones-15-12-2026/17359459/",
       "imagen": "https://img.rtve.es/imagenes/sorteo-bonoloto-euromillones-del-15122026/01797370564138.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La suerte en tus manos - 13/12/2026",
       "link": "https://www.rtve.es/play/videos/loterias/suerte-manos-13-12-2026/17355692/",
       "imagen": "https://img.rtve.es/imagenes/suerte-tus-manos-13122026/01797174920072.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sorteo de la Bonoloto y Primitiva del 12/12/2026",
-      "link": "https://www.rtve.es/play/videos/loterias/bonoloto-primitiva-12-12-2026/17355308/",
-      "imagen": "https://img.rtve.es/imagenes/sorteo-bonoloto-primitiva-del-12122026/1797109790083.jpg",
       "tipo": "imagen"
     }
   ]

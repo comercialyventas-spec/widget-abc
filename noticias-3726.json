@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Menos lobos - Lechugas y lechuguinos",
+      "link": "https://www.rtve.es/play/videos/menos-lobos/lechugas-lechuguinos/17310158/",
+      "imagen": "https://img.rtve.es/imagenes/menos-lobos-lechugas-lechuguinos/01794477030117.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Menos lobos - La sala X",
       "link": "https://www.rtve.es/play/videos/menos-lobos/sala/17307349/",
       "imagen": "https://img.rtve.es/imagenes/menos-lobos-sala/01794299993024.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Menos lobos - Cerca de las estrellas",
       "link": "https://www.rtve.es/play/videos/menos-lobos/cerca-estrellas/17256962/",
       "imagen": "https://img.rtve.es/imagenes/menos-lobos-cerca-estrellas/01791373009271.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Menos lobos - Un cerebro del PC",
-      "link": "https://www.rtve.es/play/videos/menos-lobos/cerebro-del-pc/17245278/",
-      "imagen": "https://img.rtve.es/imagenes/menos-lobos-cerebro-del-pc/01790669387604.jpg",
       "tipo": "imagen"
     }
   ]

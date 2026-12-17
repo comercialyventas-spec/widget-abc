@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "AEMET prevé lluvia y cielos cubiertos en Zaragoza, con un notable descenso de las máximas",
+      "link": "https://okdiario.com/aragon/aemet-preve-lluvia-y-cielos-cubiertos-en-zaragoza-con-un-notable-descenso-de-las-maximas-21418483",
+      "imagen": "https://okdiario.com/img/2026/01/12/niebla-zaragoza-interior.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "AEMET prevé nieblas en Zaragoza, cielos despejados y heladas en una jornada fría",
       "link": "https://okdiario.com/aragon/aemet-preve-nieblas-en-zaragoza-cielos-despejados-y-heladas-en-una-jornada-fria-21401754",
       "imagen": "https://okdiario.com/img/2026/01/12/niebla-zaragoza-interior.jpg",
@@ -28,12 +34,6 @@
       "titulo": "AEMET prevé viento fuerte y cielos nubosos en Zaragoza",
       "link": "https://okdiario.com/aragon/aemet-preve-viento-fuerte-y-cielos-nubosos-en-zaragoza-21378434",
       "imagen": "https://okdiario.com/img/2026/12/11/suben-las-temperaturas.-europa-press.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "AEMET prevé cielos poco nubosos y cierzo con rachas fuertes en Zaragoza",
-      "link": "https://okdiario.com/aragon/aemet-preve-cielos-poco-nubosos-y-cierzo-con-rachas-fuertes-en-zaragoza-21370819",
-      "imagen": "https://okdiario.com/img/2026/01/12/minimas-zaragoza-interior.jpg",
       "tipo": "imagen"
     }
   ]

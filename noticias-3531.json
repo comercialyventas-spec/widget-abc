@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Lluvias generalizadas, con nevadas copiosas en el norte",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-17-12-2026/17361537/",
+      "imagen": "https://img.rtve.es/imagenes/lluvias-generalizadas-nevadas-copiosas-norte/01797439308412.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Nieblas densas en la meseta Norte, Ebro y depresiones del nordeste peninsular",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-161226/17361415/",
+      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-meseta-norte-ebro-depresiones-del-nordeste-peninsular/01797455117408.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Precipitaciones localmente fuertes en el oeste de Galicia y de Andalucía",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-161226/17360748/",
+      "imagen": "https://img.rtve.es/imagenes/precipitaciones-localmente-fuertes-oeste-galicia-andalucia/1797432043666.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Aviso a ocho comunidades por lluvia, viento y frío",
       "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-16-12-2026/17359554/",
       "imagen": "https://img.rtve.es/imagenes/aviso-ocho-comunidades-lluvia-viento-frio/01797358434409.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Nieblas con probabilidad de ser densas y extensas en la meseta Norte, Galicia, Extremadura",
       "link": "https://www.rtve.es/play/videos/el-tiempo/nieblas-probabilidad-ser-densas-extensas-meseta-norte-galicia-extremadura/17358831/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-probabilidad-ser-densas-extensas-meseta-norte-galicia-extremadura/01797345921541.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Altas presiones con nieblas intensas en la meseta Norte",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-15-12-2026/17357824/",
-      "imagen": "https://img.rtve.es/imagenes/altas-presiones-nieblas-intensas-meseta-norte/01797269441904.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Probables chubascos fuertes con tormenta en La Palma",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-141226/17357708/",
-      "imagen": "https://img.rtve.es/imagenes/probables-chubascos-fuertes-tormenta-palma/01797281481493.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nieblas con probabilidad de ser densas en la meseta Norte, interiores de Galicia y Extremadura",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-141226/17357093/",
-      "imagen": "https://img.rtve.es/imagenes/nieblas-probabilidad-ser-densas-meseta-norte-interiores-galicia-extremadura/01797259384528.jpg",
       "tipo": "imagen"
     }
   ]
