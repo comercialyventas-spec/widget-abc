@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "El primer ministro británico pretende sustituir la Cámara de los Lores por un Senado electo",
-      "link": "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/17/1521773663-R5Ss9WmZ6iQg3ZSvAPwWdSJ-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "La fuente de Cibeles descubre su mejor cara",
-      "link": "https://www.abc.es/espana/madrid/fuente-cibeles-descubre-mejor-cara-20261217174129-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/_NK20198-RdrESYQZGAvdoaFS6xkHfhK-1200x840@diario_abc.JPG"
-    },
-    {
       "titulo": "La caída de Óscar Freire: de campeón del mundo a un historial de violencia",
       "link": "https://www.abc.es/deportes/ciclismo/oscar-freire-campeon-mundo-acusado-agresor-20261217170517-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/17/freir-RtpbRSUoGeyc3fJetowaCZK-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/17/freir-RtpbRSUoGeyc3fJetowaCZK-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Tomates y lechugas abonados con orina humana: la ciencia avala su consumo",
       "link": "https://www.abc.es/sociedad/tomates-lechugas-abonados-orina-humana-ciencia-avala-20261217170719-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/17/image-U206099366864AG-RJA8HmieLshOMJNzJ1SkP5L-1200x840@diario_abc.png"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/17/image-U206099366864AG-RJA8HmieLshOMJNzJ1SkP5L-1200x840@diario_abc.png",
+      "tipo": "imagen"
     },
     {
       "titulo": "Primer examen del túnel de Castellana: hasta un 194% más de tráfico por el norte y menos tiempo de trayecto",
       "link": "https://www.abc.es/espana/madrid/primer-examen-tunel-castellana-194-trafico-norte-20261217135653-nt.html",
-      "imagen": ""
+      "imagen": "https://s1.abcstatics.com/narwhal/1.3.72/assets/images/abc-noticias.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "PP y Vox se reúnen por primera vez en Moncloa con el Gobierno saliente para el traspaso de poderes",
       "link": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261216112606-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/2-U202063865108eH-U409012401820kG-1200x840@diario_abc.jpeg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/2-U202063865108eH-U409012401820kG-1200x840@diario_abc.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La mañana que volvimos a pasar por Urda y Adamuz",
+      "link": "https://www.abc.es/espana/manana-volvimos-pasar-urda-adamuz-20261217110230-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/ave--758x531.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Gobierno bloqueó donaciones de material de instalaciones para la Policía en Ceuta",
+      "link": "https://www.abc.es/espana/gobierno-bloqueo-donaciones-material-instalaciones-policia-ceuta-20261217012827-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/1516414994-RXNbOTBs8TfJ1Asu0Tv08RL-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }
