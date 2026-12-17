@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "La unión hace la fuerza",
+      "link": "https://www.abc.es/gastronomia/vinos/union-fuerza-20261217115758-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/17/foto-aerea-bodegas-latue-R1AG7Tg0urTUG5xrTLxZr5O-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Emilio Medina, horticultor y Premio Nacional de Gastronomía 2026: «Están desapareciendo las variedades que nos identifican»",
+      "link": "https://www.abc.es/gastronomia/emilio-medina-horticultor-premio-nacional-gastronomia-2026-20261217114702-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/17/emiliomedina-RBnlkTGaWQJKaAcKehP3M5M-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El dominio de la Monastrell: tres denominaciones, un paisaje",
       "link": "https://www.abc.es/gastronomia/dominio-monastrell-tres-denominaciones-paisaje-20261216153951-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/16/Murcia%20principal--758x531.jpg",
@@ -22,18 +34,6 @@
       "titulo": "La manzana, variedades, mercado y cocina de la fruta más noble",
       "link": "https://www.abc.es/gastronomia/variedades-mercado-cocina-fruta-noble-manzana-20261215114735-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/15/recogida-manzana-roja_20261117123905-RBChgl8rHKEIaSRfETYIL0M-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Vuelta quesera a España",
-      "link": "https://www.abc.es/gastronomia/vuelta-quesera-espana-20261214103251-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/14/Baleares-Mahon-marl_20261112133933-RtloD94axsbGktw4pv0djeO-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Caracoles, de la granja al plato",
-      "link": "https://www.abc.es/gastronomia/caracoles-granja-plato-20261213021223-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/13/foto-puesto-caracoles-Rj1qqw0leNPdHSbL9djDobP-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

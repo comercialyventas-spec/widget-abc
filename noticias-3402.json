@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los conciertos de Radio 3 - Versiones Invierno 3 - 17/12/26",
+      "link": "https://www.rtve.es/play/audios/los-conciertos-de-radio-3/versiones-invierno-3-17-12-26/17361224/",
+      "imagen": "https://img2.rtve.es/a/17361224/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los conciertos de Radio 3 - Versiones Navidad 1 - 15/12/26",
       "link": "https://www.rtve.es/play/audios/los-conciertos-de-radio-3/versiones-navidad-1-15-12-26/17357495/",
       "imagen": "https://img2.rtve.es/a/17357495/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Los conciertos de Radio 3 - Sara Roy - 08/12/26",
       "link": "https://www.rtve.es/play/audios/los-conciertos-de-radio-3/sara-roy-08-12-26/17347982/",
       "imagen": "https://img2.rtve.es/a/17347982/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los conciertos de Radio 3 - La Mare - 04/12/26",
-      "link": "https://www.rtve.es/play/audios/los-conciertos-de-radio-3/3-mare-04-12-26/17344094/",
-      "imagen": "https://img2.rtve.es/a/17344094/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

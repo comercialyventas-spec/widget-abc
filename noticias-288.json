@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "Alerta alimentaria por semillas tóxicas en patés de cuatro marcas distribuidas en España",
+      "titulo": "Alerta alimentaria por semillas venenosas en patés de cuatro marcas distribuidas en España",
       "link": "https://www.abc.es/sociedad/alerta-alimentaria-semillas-toxicas-pates-cuatro-marcas-20261217093751-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/17/pates-semillas-RQfAq0mHRWTS493uxiHMBBI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Una de cada cinco mujeres alcanza el final de su vida fértil sin haber tenido hijos",
+      "link": "https://www.abc.es/sociedad/cinco-mujeres-alcanza-final-vida-fertil-haber-20261217120618-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/17/mujer-embarazada-R0nnnlmccci7VZ3Cx5yX93M-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Constitucional rechaza quitar automáticamente la custodia compartida a los padres investigados por maltrato",
+      "link": "https://www.abc.es/sociedad/constitucional-rechaza-quitar-automaticamente-custodia-compartida-padres-20261217120054-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/17/tc-R02QxjLKiSZjFJeUt7BseOJ-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "La española María Jesús Lamas será la nueva directora ejecutiva de la Agencia Europea del Medicamento",
       "link": "https://www.abc.es/sociedad/espanola-maria-jesus-lamas-nueva-directora-ejecutiva-20261216133334-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/16/lamas-RHyRcsvoGLTw4GfuYfAnE7O-1200x840@diario_abc.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Temperaturas suaves en Navidades y más de 20º en el Levante para el día de Nochebuena: el pronóstico de Aemet para estas fiestas",
-      "link": "https://www.abc.es/sociedad/temperaturas-suaves-navidades-20o-levante-nochebuena-pronostico-20261216122943-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/16/1521505351-kBsC-U40902109708qoD-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Iglesia bate su récord de ingresos por el IRPF, pero el respaldo de los contribuyentes cae por debajo del 30%",
-      "link": "https://www.abc.es/sociedad/iglesia-bate-record-ingresos-irpf-respaldo-contribuyentes-20261215101900-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/15/lado-RPLel8BVGN8r6tXpPSqUZUI-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

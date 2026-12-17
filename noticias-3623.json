@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cuina Brutal - Gofre amb moniato, gall dindi i bescuit de llimona",
+      "link": "https://www.rtve.es/play/videos/cuina-brutal/gofre-amb-moniato-gall-dindi-bescuit-llimona/17154188/",
+      "imagen": "https://img.rtve.es/imagenes/cuina-brutal-gofre-amb-moniato-gall-dindi-bescuit-llimona/01783934869395.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cuina Brutal - Boles de patata, pollastre farcit i mousse de cafè",
       "link": "https://www.rtve.es/play/videos/cuina-brutal/boles-patata-pollastre-farcit-mousse-cafe/17154176/",
       "imagen": "https://img.rtve.es/imagenes/cuina-brutal-boles-patata-pollastre-farcit-mousse-cafe/01783934564200.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cuina Brutal - Galetes de pizza, pollastre i smoothie bowl",
       "link": "https://www.rtve.es/play/videos/cuina-brutal/galetes-pizza-pollastre-smoothie-bowl/17154118/",
       "imagen": "https://img.rtve.es/imagenes/cuina-brutal-galetes-pizza-pollastre-smoothie-bowl/01783933006247.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cuina Brutal - Pastís de formatge, burger d'ànec i piruleta",
-      "link": "https://www.rtve.es/play/videos/cuina-brutal/pastis-formatge-burger-anec-piruleta/17154106/",
-      "imagen": "https://img.rtve.es/imagenes/cuina-brutal-pastis-formatge-burger-danec-piruleta/01783932680623.jpg",
       "tipo": "imagen"
     }
   ]

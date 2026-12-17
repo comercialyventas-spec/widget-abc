@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Borja Sanjuan",
+      "link": "https://www.elconfidencialdigital.com/politica/borja-sanjuan/202612171145001511504.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/17/2026121711414942821.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Carles Puigdemont",
       "link": "https://www.elconfidencialdigital.com/politica/carles-puigdemont/202612151200001510803.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/15/2026121511004730853.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Elma Saiz",
       "link": "https://www.elconfidencialdigital.com/politica/elma-saiz/202612041743401508622.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120417413821701.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ministerio de Sanidad",
-      "link": "https://www.elconfidencialdigital.com/politica/ministerio-sanidad/202612041206451508479.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/04/2026120411593853762.jpg",
       "tipo": "imagen"
     }
   ]
