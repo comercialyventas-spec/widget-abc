@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Castilla y León 19:50 - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-castilla-leon-19-50-18-12-2026/17366890/",
+      "imagen": "https://img2.rtve.es/a/17366890/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Zamora 07:25 - 18/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-zamora-07-25-18-12-26-informativo-zamora-0725-181226/17366191/",
       "imagen": "https://img2.rtve.es/a/17366191/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mediodía Castilla y León 13:40 18/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/mediodia-castilla-leon-13-40-18-12-2026/17366149/",
       "imagen": "https://img2.rtve.es/a/17366149/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Segovia 13:35 - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-segovia-13-35-18-12-26/17366080/",
-      "imagen": "https://img2.rtve.es/a/17366080/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

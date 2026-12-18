@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La Guardia Civil detiene a diez personas por un presunto fraude de 21 millones de euros en el IVA",
+      "link": "https://www.rtve.es/noticias/20261218/operacion-guardia-civil-fraude-millones-iva/17366677.shtml",
+      "imagen": "https://img.rtve.es/imagenes/operacion-guardia-civil-fraude-millones-iva/01797614426989.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los costes laborales y los salarios suben en el tercer trimestre hasta cifras récord en 26 años",
       "link": "https://www.rtve.es/noticias/20261217/costes-laborales-salarios-suben-tercer-trimestre/17362253.shtml",
       "imagen": "https://img.rtve.es/imagenes/costes-laborales-salarios-suben-tercer-trimestre/01797495789234.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Radiografía de las empresas en España: el comercio domina, pero crecen los servicios personales y las inmobiliarias",
       "link": "https://www.rtve.es/noticias/20261211/radiografia-empresas-espana-comercio-servicios-inmobiliarias/17353348.shtml",
       "imagen": "https://img.rtve.es/imagenes/radiografia-empresas-espana-comercio-servicios-inmobiliarias/01796992216081.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028 y lo saca del programa de incentivos",
-      "link": "https://www.rtve.es/noticias/20261210/nvidia-reduce-salario-jensen-huang/17350893.shtml",
-      "imagen": "https://img.rtve.es/imagenes/nvidia-reduce-salario-jensen-huang/01796862359031.jpg",
       "tipo": "imagen"
     }
   ]

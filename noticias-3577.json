@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Temps - La borrasca Diane: pluja, neu, vent i fred",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-borrasca-diane-pluja-neu-vent-fred/17366094/",
+      "imagen": "https://img.rtve.es/imagenes/temps-borrasca-diane-pluja-neu-vent-fred/01797599720933.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Temps - Nou front aquest divendres i cap de setmana marcat per la borrasca Diane",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-nou-front-aquest-divendres-cap-setmana-marcat-borrasca-diane/17365490/",
       "imagen": "https://img.rtve.es/imagenes/temps-nou-front-aquest-divendres-cap-setmana-marcat-per-borrasca-diane/01797581063705.png",
@@ -28,12 +34,6 @@
       "titulo": "El Temps - Úlitm dia de calma, abans d'un canvi de temps amb pluja, neu i vent",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-ulitm-dia-calma-canvi-temps-pluja-neu-vent/17359657/",
       "imagen": "https://img.rtve.es/imagenes/temps-ulitm-dia-calma-abans-dun-canvi-temps-amb-pluja-neu-vent/01797408246622.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - L'anticicló d'hivern marxa i torna la dinàmica altàntica",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-lanticiclo-dhivern-marxa-torna-dinamica-altantica/17358558/",
-      "imagen": "https://img.rtve.es/imagenes/temps-lanticiclo-dhivern-marxa-torna-dinamica-altantica/01797341099436.jpg",
       "tipo": "imagen"
     }
   ]

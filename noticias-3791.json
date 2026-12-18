@@ -2,8 +2,14 @@
   "noticias": [
     {
       "titulo": "La Escuela de Salamanca, origen del pensamiento moderno",
-      "link": "https://www.rtve.es/play/noticias/20261217/escuela-salamanca-origen-del-pensamiento-moderno/17365203.shtml",
-      "imagen": "https://img.rtve.es/imagenes/escuela-salamanca-origen-del-pensamiento-moderno/01797540606360.jpg",
+      "link": "https://www.rtve.es/play/noticias/20261217/escuela-salamanca-pensamiento-moderno/17365203.shtml",
+      "imagen": "https://img.rtve.es/imagenes/escuela-salamanca-pensamiento-moderno/01797540606360.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Casi dos tercios de los vascos ven con preocupación un gobierno PP-Vox, según el Deustobarómetro",
+      "link": "https://www.rtve.es/noticias/20261218/casi-dos-tercios-vascos-preocupacion-gobierno-pp-vox-deustobarometro/17365765.shtml",
+      "imagen": "https://img.rtve.es/imagenes/casi-dos-tercios-vascos-preocupacion-gobierno-pp-vox-deustobarometro/01797606445886.png",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "RTVE Instituto y la Universidad Carlos III de Madrid ofrecen tres microcredenciales sobre Igualdad, Streaming y Pódcast",
       "link": "https://www.rtve.es/rtve/20261209/rtve-instituto-uc3m-ofrecen-tres-microcredenciales-sobre-igualdad-streaming-podcast/17349261.shtml",
       "imagen": "https://img.rtve.es/imagenes/rtve-instituto-uc3m-ofrecen-tres-microcredenciales-sobre-igualdad-streaming-podcast/01796816132840.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un 10% de los hombres de España ha cometido algún abuso sexual infantil: \"Necesitamos prevenir\"",
-      "link": "https://www.rtve.es/noticias/20261206/abuso-sexual-infantil-hombres-espana-prevencion/17332083.shtml",
-      "imagen": "https://img.rtve.es/imagenes/abuso-sexual-infantil-hombres-espana-prevencion/01777896654277.jpg",
       "tipo": "imagen"
     }
   ]

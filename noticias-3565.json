@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
+      "titulo": "El crimen de Manuel Salgado en 'Caso Abierto'",
+      "link": "https://www.rtve.es/play/videos/directo-al-grano/crimen-manuel-salgado-caso-abierto/17366178/",
+      "imagen": "https://img.rtve.es/imagenes/crimen-manuel-salgado-caso-abierto/01797612925290.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La fiebre por el turrón y los turrones de moda en 'Comando DAG'",
+      "link": "https://www.rtve.es/play/videos/directo-al-grano/fiebre-turron-turrones-moda-comando-dag/17366016/",
+      "imagen": "https://img.rtve.es/imagenes/fiebre-turron-turrones-moda-comando-dag/01797612556712.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Elisa Mouliaà niega las acusaciones tras ser denunciada por allanamiento de un piso de lujo en Madrid en 'Directo al grano': \"No soy una ocupa de lujo\"",
       "link": "https://www.rtve.es/play/videos/directo-al-grano/elisa-mouliaa-niega-acusaciones-tras-ser-denunciada-allanamiento-piso-lujo-madrid-directo-grano-no-soy-ocupa-lujo/17366221/",
       "imagen": "https://img.rtve.es/imagenes/elisa-mouliaa-niega-acusaciones-tras-ser-denunciada-allanamiento-piso-lujo-madrid-directo-grano-no-soy-ocupa-lujo/01797609484000.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Directo al grano - Programa 311",
+      "link": "https://www.rtve.es/play/videos/directo-al-grano/programa-311/17366700/",
+      "imagen": "https://img.rtve.es/imagenes/directo-grano-programa-311/01797613455458.jpg",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "La polémica por el ADN de Cristóbal Colón y la dificultad para averiguar su procedencia",
       "link": "https://www.rtve.es/play/videos/directo-al-grano/polemica-adn-cristobal-colon-dificultad-para-averiguar-su-procedencia/17364176/",
       "imagen": "https://img.rtve.es/imagenes/polemica-adn-cristobal-colon-dificultad-para-averiguar-su-procedencia/01797525754001.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Qué hacemos minuto a minuto en nuestro día a día? Desglosamos el estudio del INE en 'Directo al grano'",
-      "link": "https://www.rtve.es/play/videos/directo-al-grano/hacemos-minuto-minuto-nuestro-dia-dia-desglosamos-estudio-del-ine-directo-grano/17364459/",
-      "imagen": "https://img.rtve.es/imagenes/hacemos-minuto-minuto-nuestro-dia-dia-desglosamos-estudio-del-ine-directo-grano/01797523411596.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Directo al grano - Programa 310",
-      "link": "https://www.rtve.es/play/videos/directo-al-grano/programa-310/17364982/",
-      "imagen": "https://img.rtve.es/imagenes/directo-grano-programa-310/01797527887601.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La cara real de los 'Grinch' de la Navidad en 'Comando DAG'",
-      "link": "https://www.rtve.es/play/videos/directo-al-grano/cara-real-grinch-navidad-comando-dag/17360528/",
-      "imagen": "https://img.rtve.es/imagenes/cara-real-grinch-navidad-comando-dag/01797440092069.jpg",
       "tipo": "imagen"
     }
   ]

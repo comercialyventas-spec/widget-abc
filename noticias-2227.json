@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Obras: Ibiza. Afectada línea 2 de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261221-O-Ibiza.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Evento deportivo en Villaverde Alto. Afectadas 4 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261221-Carrera-San-Silvaddis-Villaverde.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -27,12 +33,6 @@
     {
       "titulo": "Evento: Palacio de los Deportes. Afectadas 4 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261221-PD-Evento.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Modificación de servicio. Afectada línea 180 de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261223-Serv-Linea-180-Navidades.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }
