@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Córdoba 18/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cordoba-18-12-26/17365956/",
+      "imagen": "https://img2.rtve.es/a/17365956/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Cádiz 16/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cadiz-16-12-2026/17365770/",
+      "imagen": "https://img2.rtve.es/a/17365770/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Almería - 18/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-almeria-18-12-26/17365678/",
+      "imagen": "https://img2.rtve.es/a/17365678/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo de Sevilla - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-sevilla-18-12-2026/17365601/",
+      "imagen": "https://img2.rtve.es/a/17365601/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las Mañanas de Andalucía - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/mananas-andalucia-18-12-2026/17365584/",
       "imagen": "https://img2.rtve.es/a/17365584/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "Informativo 08.45 Málaga 18/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-0845-malaga-18-12-2026/17365553/",
       "imagen": "https://img2.rtve.es/a/17365553/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Granada - 18/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-granada-18-12-2026/17365586/",
-      "imagen": "https://img2.rtve.es/a/17365586/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Jaén - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-jaen-18-12-26/17365520/",
-      "imagen": "https://img2.rtve.es/a/17365520/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía Andalucía - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mediodia-andalucia-17-12-2026/17364717/",
-      "imagen": "https://img2.rtve.es/a/17364717/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo 13.55 Málaga 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-1355-malaga-17-12-2026/17364258/",
-      "imagen": "https://img2.rtve.es/a/17364258/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Fútbol - Sorteo Copa del Rey Octavos de final",
+      "link": "https://www.rtve.es/play/videos/copa-del-rey/futbol-sorteo-copa-del-rey-octavos-final/17366025/",
+      "imagen": "https://img.rtve.es/imagenes/futbol-sorteo-copa-del-rey-octavos-final/1797597593871.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Fútbol - Copa del Rey. 2ª eliminatoria resúmenes partidos martes y miércoles",
       "link": "https://www.rtve.es/play/videos/copa-del-rey/2a-eliminatoria-resumenes-partidos-martes-miercoles/17365413/",
       "imagen": "https://img.rtve.es/imagenes/futbol-copa-del-rey-2-eliminatoria-resumenes-partidos-martes-miercoles/01797575005133.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Fútbol – Copa del Rey. Encuentro de Dieciseisavos de Final: UE Sant Andreu – Valencia CF",
       "link": "https://www.rtve.es/play/videos/copa-del-rey/futbol-encuentro-dieciseisavos-final-ue-sant-andreu-valencia-cf/17361465/",
       "imagen": "https://img.rtve.es/imagenes/futbol-copa-del-rey-encuentro-dieciseisavos-final-ue-sant-andreu-valencia-cf/01797459447431.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fútbol – Copa del Rey. Resumen Dieciseisavos de Final Real Zaragoza – FC Barcelona",
-      "link": "https://www.rtve.es/play/videos/copa-del-rey/resumen-dieciseisavos-final-real-zaragoza-fc-barcelona/17360687/",
-      "imagen": "https://img.rtve.es/imagenes/futbol-copa-del-rey-resumen-dieciseisavos-final-real-zaragoza-fc-barcelona/01797432361111.jpg",
       "tipo": "imagen"
     }
   ]

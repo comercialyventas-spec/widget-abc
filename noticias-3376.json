@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Álava 8:45 - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-alava-8-45-18-12-2026/17365666/",
+      "imagen": "https://img2.rtve.es/a/17365666/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Bizkaia 8:45 - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-18-12-2026/17365629/",
       "imagen": "https://img2.rtve.es/a/17365629/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Besaide - 16/12/26",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/besaide-16-12-26/17363544/",
       "imagen": "https://img2.rtve.es/a/17363544/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Bizkaia 8:45 - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-17-12-2026/17363735/",
-      "imagen": "https://img2.rtve.es/a/17363735/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

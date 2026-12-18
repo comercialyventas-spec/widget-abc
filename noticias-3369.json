@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Local Cáceres Mediodía - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/local-caceres-mediodia-18-12-2026/17366054/",
+      "imagen": "https://img2.rtve.es/a/17366054/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía RNE Extremadura - 18/12/ 2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/mediodia-rne-extremadura-18-12-2026/17365902/",
+      "imagen": "https://img2.rtve.es/a/17365902/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Entrevista a José Pedro Correa, detective privado - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/entrevista-correa-detective-privado-18-12-2026/17360327/",
+      "imagen": "https://img2.rtve.es/a/17360327/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativos Badajoz Mañana - 18/12/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativos-badajoz-manana-18-12-26/17365574/",
       "imagen": "https://img2.rtve.es/a/17365574/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Informativo Extremadura Mañana - 18/12/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-18-12-26/17365451/",
       "imagen": "https://img2.rtve.es/a/17365451/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Extremadura Tarde - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-tarde-17-12-2026/17365164/",
-      "imagen": "https://img2.rtve.es/a/17365164/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Badajoz Mediodía - 17/12/26",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-badajoz-mediodia-17-12-26/17364362/",
-      "imagen": "https://img2.rtve.es/a/17364362/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cáceres Mañana - 17/12/26",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-caceres-manana-17-12-26/17364227/",
-      "imagen": "https://img2.rtve.es/a/17364227/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
