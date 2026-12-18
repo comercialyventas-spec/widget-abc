@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Fiesta de Navidad de empresa",
+      "link": "https://www.rtve.es/play/videos/aqui-hay-trabajo/fiesta-navidad-empresa/17365618/",
+      "imagen": "https://img.rtve.es/imagenes/fiesta-navidad-empresa/01797585793989.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Aquí hay trabajo - La comida de Navidad y 1854 empleos",
+      "link": "https://www.rtve.es/play/videos/aqui-hay-trabajo/comida-navidad-1854-empleos/17365657/",
+      "imagen": "https://img.rtve.es/imagenes/aqui-hay-trabajo-comida-navidad-1854-empleos/01797586549146.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Permiso de conducir VTC",
       "link": "https://www.rtve.es/play/videos/aqui-hay-trabajo/permiso-conducir-vtc/17363754/",
       "imagen": "https://img.rtve.es/imagenes/permiso-conducir-vtc/01797501799643.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Aquí hay trabajo - Todo sobre el MEI y 6.713 ofertas de empleo",
       "link": "https://www.rtve.es/play/videos/aqui-hay-trabajo/todo-sobre-mei-6713-ofertas-empleo/17363630/",
       "imagen": "https://img.rtve.es/imagenes/aqui-hay-trabajo-todo-sobre-mei-6713-ofertas-empleo/01797498613622.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Historias de inmigración",
-      "link": "https://www.rtve.es/play/videos/aqui-hay-trabajo/historias-inmigracion/17360055/",
-      "imagen": "https://img.rtve.es/imagenes/historias-inmigracion/01797418639252.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ventajas del leasing para emprendedores",
-      "link": "https://www.rtve.es/play/videos/aqui-hay-trabajo/ventajas-del-leasing-para-emprendedores/17360039/",
-      "imagen": "https://img.rtve.es/imagenes/ventajas-del-leasing-para-emprendedores/01797418064330.jpg",
       "tipo": "imagen"
     }
   ]

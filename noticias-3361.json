@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Notícies 8:45 Balears - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-8-45-balears-18-12-2026/17365706/",
+      "imagen": "https://img2.rtve.es/a/17365706/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Notícies Matí Balears - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-18-12-2026/17365701/",
+      "imagen": "https://img2.rtve.es/a/17365701/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informatiu Vespre Balears - 17/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/informatiu-vespre-balears-17-12-2026/17365098/",
       "imagen": "https://img2.rtve.es/a/17365098/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Notícies 8:45 Balears - 17/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-8-45-balears-17-12-2026/17363729/",
       "imagen": "https://img2.rtve.es/a/17363729/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Notícies Matí Balears - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-17-12-2026/17363720/",
-      "imagen": "https://img2.rtve.es/a/17363720/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informatiu Vespre Balears - 16/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/informatiu-vespre-balears-16-12-2026/17361279/",
-      "imagen": "https://img2.rtve.es/a/17361279/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

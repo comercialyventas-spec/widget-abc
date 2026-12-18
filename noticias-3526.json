@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine de barrio - Se armó el belén",
+      "link": "https://www.rtve.es/play/videos/cine-de-barrio/se-armo-belen/17337038/",
+      "imagen": "https://img.rtve.es/imagenes/cine-barrio-se-armo-belen/01796037468431.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine de barrio - El alegre divorciado",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/alegre-divorciado/15931376/",
       "imagen": "https://img.rtve.es/imagenes/cine-barrio-alegre-divorciado/01706277724955.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine de barrio - Me has hecho perder el juicio",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/has-hecho-perder-juicio/17329032/",
       "imagen": "https://img.rtve.es/imagenes/cine-barrio-has-hecho-perder-juicio/01795532970499.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine de barrio - Me has hecho perder el juicio (Presentación)",
-      "link": "https://www.rtve.es/play/videos/cine-de-barrio/has-hecho-perder-juicio-presentacion/17335670/",
-      "imagen": "https://img.rtve.es/imagenes/cine-barrio-has-hecho-perder-juicio-presentacion/01795894785740.jpg",
       "tipo": "imagen"
     }
   ]

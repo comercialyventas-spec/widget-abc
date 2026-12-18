@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "La ampliación de la L11 hasta Leganés echa a andar: creará una nueva estación en Poza del Agua y otra conexión con Metrosur",
+      "titulo": "La ampliación de la L11 hasta Leganés echa a andar: creará una estación en Poza del Agua y otra conexión con Metrosur",
       "link": "https://www.20minutos.es/madrid/ampliacion-l11-hasta-leganes-echa-andar-creara-una-nueva-estacion-poza-agua-otra-conexion-con-metrosur_7075005_0.html",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b242492cd5ca8-15529697.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El PP aprueba en solitario los últimos Presupuestos de Ayuso para esta legislatura",
+      "link": "https://www.20minutos.es/madrid/pp-aprueba-solitario-los-ultimos-presupuestos-ayuso-para-esta-legislatura_7075236_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b250457f28487-30122277.jpeg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Un palacete de 1880 en desuso del barrio de Las Salesas se transformará en un hotel tras recuperar sus detalles arquitectónicos",
       "link": "https://www.20minutos.es/madrid/un-palacete-1880-desuso-barrio-las-salesas-se-transformara-un-hotel-tras-recuperar-sus-detalles-arquitectonicos_7074897_0.html",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b240835bcebd9-65903796.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El túnel de Castellana permite transformar la antesala de Nuevo Norte con un gran parque y la reforma de la Colonia de San Cristóbal",
-      "link": "https://www.20minutos.es/madrid/tunel-castellana-permite-transformar-antesala-nuevo-norte-con-un-gran-parque-reforma-colonia-san-cristobal_7074414_0.html",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/03/17/recreacion-del-resultado-final-del-parque-castellana.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Bizkaia 8:45 - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-18-12-2026/17365629/",
+      "imagen": "https://img2.rtve.es/a/17365629/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo de Gipuzkoa 8:45 - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-gipuzkoa-8-45-18-12-2026/17365621/",
+      "imagen": "https://img2.rtve.es/a/17365621/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo territorial País Vasco 7:45 - 18/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-745-18-12-2026/17365635/",
+      "imagen": "https://img2.rtve.es/a/17365635/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodia Euskadi - 16/12/26",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/mediodia-euskadi-16-12-26/17363548/",
       "imagen": "https://img2.rtve.es/a/17363548/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Informativo de Bizkaia 8:45 - 17/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-17-12-2026/17363735/",
       "imagen": "https://img2.rtve.es/a/17363735/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Gipuzkoa 8:45 - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-gipuzkoa-8-45-17-12-2026/17363660/",
-      "imagen": "https://img2.rtve.es/a/17363660/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Álava 8:45 - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-alava-8-45-17-12-2026/17363657/",
-      "imagen": "https://img2.rtve.es/a/17363657/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo territorial País Vasco 7:45 - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-7-45-17-12-2026/17363674/",
-      "imagen": "https://img2.rtve.es/a/17363674/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

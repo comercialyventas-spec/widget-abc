@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La revista 'Science' elige la transformación de las matemáticas por la IA como Avance del Año 2026",
+      "link": "https://www.publico.es/ciencias/revista-science-elige-transformacion-matematicas-ia-avance-ano-2026.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/18/6b250cb664f00.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Indra sufre un ciberataque en su plataforma de pagos que afecta a varios de sus clientes",
       "link": "https://www.publico.es/ciencias/tecnologia/indra-sufre-ciberataque-plataforma-pagos-afecta-varios-clientes.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/15/6b2128e68dba2.png",
@@ -28,12 +34,6 @@
       "titulo": "¿Qué es el 'Contexto interoperable'? La alianza de Nvidia, Microsoft y OpenAI para unir sus IA",
       "link": "https://www.publico.es/ciencias/tecnologia/contexto-interoperable-alianza-nvidia-microsoft-openai-unir-ia.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/09/6b193af0ab1f4.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "'The New York Times' demanda a SpaceX por infringir derechos de autor para entrenar su IA",
-      "link": "https://www.publico.es/ciencias/tecnologia/the-new-york-times-demanda-spacex-infringir-derechos-autor-entrenar-ia.html",
-      "imagen": "https://www.publico.es/files/listing_square/files/fp/uploads/2026/10/23/6adb40fa1c64e.r_d.1227-452-1406.jpeg",
       "tipo": "imagen"
     }
   ]

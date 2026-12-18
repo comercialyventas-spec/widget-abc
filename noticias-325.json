@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Traspi, un pincho con historia",
+      "link": "https://www.abc.es/gastronomia/traspi-pincho-historia-20261218120608-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/18/Comedor-RE9iQApyinTErcPnCmXJ7EO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La unión hace la fuerza",
       "link": "https://www.abc.es/gastronomia/vinos/union-fuerza-20261217115758-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/17/foto-aerea-bodegas-latue-R1AG7Tg0urTUG5xrTLxZr5O-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nueces, el alimento todoterreno en la dieta mediterránea",
       "link": "https://www.abc.es/gastronomia/alimento-todoterreno-dieta-mediterranea-20261216121711-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/16/nueces-arbol-verde-RbfiqTXYWJ0Xqe9PnulpiFM-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La manzana, variedades, mercado y cocina de la fruta más noble",
-      "link": "https://www.abc.es/gastronomia/variedades-mercado-cocina-fruta-noble-manzana-20261215114735-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gastronomia/2026/12/15/recogida-manzana-roja_20261117123905-RBChgl8rHKEIaSRfETYIL0M-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]
