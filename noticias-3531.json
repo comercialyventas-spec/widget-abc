@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Precipitaciones fuertes y localmente con tormenta en el oeste de Galicia y de Andalucía",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-171226/17365236/",
+      "imagen": "https://img.rtve.es/imagenes/precipitaciones-fuertes-localmente-tormenta-oeste-galicia-andalucia/01797541035315.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nevadas con acumulados significativos en montañas del norte peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-171226/17364622/",
       "imagen": "https://img.rtve.es/imagenes/nevadas-acumulados-significativos-montanas-del-norte-peninsular/01797519047097.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Aviso a ocho comunidades por lluvia, viento y frío",
       "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-16-12-2026/17359554/",
       "imagen": "https://img.rtve.es/imagenes/aviso-ocho-comunidades-lluvia-viento-frio/01797358434409.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Heladas moderadas en entornos de montaña",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-151226/17359443/",
-      "imagen": "https://img.rtve.es/imagenes/heladas-moderadas-entornos-montana/01797369429807.jpg",
       "tipo": "imagen"
     }
   ]
