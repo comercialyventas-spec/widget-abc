@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "¿Kinsta es una buena opción para pequeñas tiendas online? Lo que debes saber",
+      "link": "https://kinsta.com/es/blog/kinsta-pequenas-tiendas-online/",
+      "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/is-kinsta-good-for-small-e-commerce-businesses.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los equipos que triunfan con la IA no son los que más IA utilizan",
       "link": "https://kinsta.com/es/blog/flujos-de-trabajo-con-ia-para-agencias/",
       "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/the-teams-winning-with-ai-arent-the-ones-using-the-most-ai.png",
@@ -10,12 +16,6 @@
       "titulo": "La IA está acelerando la investigación de vulnerabilidades. ¿Podrá seguirle el ritmo la seguridad de WordPress?",
       "link": "https://kinsta.com/es/blog/proteccion-contra-vulnerabilidades-de-wordpress-con-ia/",
       "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/ai-is-accelerating-vulnerability-research-can-wordpress-security-keep-up-1.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Novedades de WordPress 7.2: Editor mejorado, nuevas herramientas de diseño, nuevas APIS y más actualizaciones para desarrolladores",
-      "link": "https://kinsta.com/es/blog/wordpress-7-2/",
-      "imagen": "https://kinsta.com/es/wp-content/uploads/sites/8/2026/12/wordpress-7.2.png",
       "tipo": "imagen"
     }
   ]
