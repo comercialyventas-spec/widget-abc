@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Evento deportivo en Villaverde Alto. Afectadas 4 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261221-Carrera-San-Silvaddis-Villaverde.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Manifestación en zona Gran Vía. Afectadas 18 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261220-M-Pza-España-Pza-Callao.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -27,12 +33,6 @@
     {
       "titulo": "Modificación de servicio. Afectada línea 180 de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261223-Serv-Linea-180-Navidades.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Evento deportivo en Villaverde Alto. Afectadas 5 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261221-Carrera-San-Silvaddis-Villaverde.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }

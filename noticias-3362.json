@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Archipiélago Noticias Canarias - 18/12/26",
+      "link": "https://www.rtve.es/play/audios/canarias-informativos/archipielago-noticias-canarias-18-12-26/17366661/",
+      "imagen": "https://img2.rtve.es/a/17366661/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Especial Las Mañanas de RNE, Canarias desde el MUNA - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/canarias-informativos/especial-mananas-rne-canarias-desde-muna-18-12-2026/17365581/",
       "imagen": "https://img2.rtve.es/a/17365581/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Santa Cruz de Tenerife - 17/12/26",
       "link": "https://www.rtve.es/play/audios/canarias-informativos/informativo-santa-cruz-tenerife-17-12-26/17363576/",
       "imagen": "https://img2.rtve.es/a/17363576/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Las Palmas - 17/12/26",
-      "link": "https://www.rtve.es/play/audios/canarias-informativos/informativo-palmas-17-12-26/17364197/",
-      "imagen": "https://img2.rtve.es/a/17364197/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

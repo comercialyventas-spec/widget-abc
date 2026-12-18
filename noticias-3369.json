@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Extremadura - 18/12/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-18-12-26/17366190/",
+      "imagen": "https://img2.rtve.es/a/17366190/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Badajoz Mediodía - 18/12/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-badajoz-mediodia-18-12-26/17366099/",
+      "imagen": "https://img2.rtve.es/a/17366099/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Local Cáceres Mediodía - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/local-caceres-mediodia-18-12-2026/17366054/",
       "imagen": "https://img2.rtve.es/a/17366054/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativos Badajoz Mañana - 18/12/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativos-badajoz-manana-18-12-26/17365574/",
       "imagen": "https://img2.rtve.es/a/17365574/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cáceres mañana - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-caceres-manana-18-12-26/17365508/",
-      "imagen": "https://img2.rtve.es/a/17365508/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Extremadura Mañana - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-18-12-26/17365451/",
-      "imagen": "https://img2.rtve.es/a/17365451/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
