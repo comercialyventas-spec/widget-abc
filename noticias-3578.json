@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Vespre - 17/12/2026",
+      "link": "https://www.rtve.es/play/videos/el-vespre/vespre-17-12-2026/17365168/",
+      "imagen": "https://img.rtve.es/imagenes/vespre-17122026/1797537420778.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Dos de cada tres joves catalans reben continguts misògins a internet sense buscar-los",
       "link": "https://www.rtve.es/play/videos/el-vespre/save-children/17361355/",
       "imagen": "https://img.rtve.es/imagenes/dos-cada-tres-joves-catalans-reben-continguts-misogins-internet-sense-buscar/1797450728027.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Vespre - 15/12/2026",
       "link": "https://www.rtve.es/play/videos/el-vespre/vespre-15-12-2026/17359393/",
       "imagen": "https://img.rtve.es/imagenes/vespre-15122026/1797364896352.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El llegat de Pasqual Maragall en la lluita contra l'alzheimer",
-      "link": "https://www.rtve.es/play/videos/el-vespre/llegat-pasqual-maragall-lluita-contra-alzheimer/17357639/",
-      "imagen": "https://img.rtve.es/imagenes/llegat-pasqual-maragall-lluita-contra-lalzheimer/1797277445125.jpg",
       "tipo": "imagen"
     }
   ]

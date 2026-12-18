@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mañanas de cine - Fuerte perdido",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/fuerte-perdido/4201228/",
+      "imagen": "https://img.rtve.es/imagenes/mananas-cine-fuerte-perdido/1686564509201.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mañanas de cine - California",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/california/5952485/",
       "imagen": "https://img.rtve.es/imagenes/mananas-cine-california/1695629213578.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine - Indiana Jones y el templo maldito",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/indiana-jones-templo-maldito/16657278/",
       "imagen": "https://img.rtve.es/imagenes/cine-indiana-jones-templo-maldito/01752048474710.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine - En busca del arca perdida",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/indiana-jones-busca-del-arca-perdida/16657259/",
-      "imagen": "https://img.rtve.es/imagenes/cine-busca-del-arca-perdida/01752048067678.jpg",
       "tipo": "imagen"
     }
   ]

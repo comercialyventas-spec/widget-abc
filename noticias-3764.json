@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La Escuela de Salamanca, origen del pensamiento moderno",
+      "link": "https://www.rtve.es/play/noticias/20261217/escuela-salamanca-origen-del-pensamiento-moderno/17365203.shtml",
+      "imagen": "https://img.rtve.es/imagenes/escuela-salamanca-origen-del-pensamiento-moderno/01797540606360.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Frente Amplio ofrece una alianza al PSOE y al resto de la izquierda para tener un puesto en la Mesa del Congreso",
       "link": "https://www.rtve.es/noticias/20261217/frente-amplio-alianza-para-mesa-congreso/17365046.shtml",
       "imagen": "https://img.rtve.es/imagenes/frente-amplio-alianza-para-mesa-congreso/01797531179965.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Hallan una cripta desconocida en la catedral de Burgos al restaurar un sepulcro del siglo XV",
       "link": "https://www.rtve.es/noticias/20261217/hallan-cripta-desconocida-catedral-burgos-restaurar-sepulcro-del-siglo-xv/17364925.shtml",
       "imagen": "https://img.rtve.es/imagenes/hallan-cripta-desconocida-catedral-burgos-restaurar-sepulcro-del-siglo-xv/01797525681341.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "ARDE denuncia presuntos casos de maltrato animal en una granja de cerdo ibérico de Segovia",
-      "link": "https://www.rtve.es/noticias/20261217/arde-denuncia-presuntos-casos-maltrato-animal-granja-segovia/17364862.shtml",
-      "imagen": "https://img.rtve.es/imagenes/arde-denuncia-presuntos-casos-maltrato-animal-granja-segovia/01797524086346.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Palabras cruzadas",
+      "link": "https://www.publico.es/opinion/vinetas/palabras-cruzadas-1.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/15/6b21643a890c2.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El mejor amigo",
       "link": "https://www.publico.es/opinion/vinetas/mejor-amigo.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/13/6b1ea6302c833.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Hipocresía",
       "link": "https://www.publico.es/opinion/vinetas/hipocresia-2.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/03/6b119b11d69fe.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Marca blanca",
-      "link": "https://www.publico.es/opinion/vinetas/marca-blanca.html",
-      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/01/6b0eddd5511d9.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nevadas con acumulados significativos en montañas del norte peninsular",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-171226/17364622/",
+      "imagen": "https://img.rtve.es/imagenes/nevadas-acumulados-significativos-montanas-del-norte-peninsular/01797519047097.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Lluvias generalizadas, con nevadas copiosas en el norte",
       "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-17-12-2026/17361537/",
       "imagen": "https://img.rtve.es/imagenes/lluvias-generalizadas-nevadas-copiosas-norte/01797439308412.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Heladas moderadas en entornos de montaña",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-151226/17359443/",
       "imagen": "https://img.rtve.es/imagenes/heladas-moderadas-entornos-montana/01797369429807.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nieblas con probabilidad de ser densas y extensas en la meseta Norte, Galicia, Extremadura",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/nieblas-probabilidad-ser-densas-extensas-meseta-norte-galicia-extremadura/17358831/",
-      "imagen": "https://img.rtve.es/imagenes/nieblas-probabilidad-ser-densas-extensas-meseta-norte-galicia-extremadura/01797345921541.jpg",
       "tipo": "imagen"
     }
   ]

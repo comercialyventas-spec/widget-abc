@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Telerioja 2 - 17/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-telerioja/informativo-telerioja-2-17-12-26/17364656/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-telerioja-2-171226/1797519241543.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Telerioja - 17/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-telerioja/informativo-telerioja-17-12-26/17364318/",
       "imagen": "https://img.rtve.es/imagenes/informativo-telerioja-171226/1797513701174.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Tiempo en La Rioja - 16/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-telerioja/tiempo-rioja-16-12-26/17360413/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-rioja-161226/1797427507664.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Telerioja - 16/12/26",
-      "link": "https://www.rtve.es/play/videos/informativo-telerioja/informativo-telerioja-16-12-26/17360411/",
-      "imagen": "https://img.rtve.es/imagenes/informativo-telerioja-161226/1797427447061.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Con los deberes hechos",
+      "link": "https://www.eldiario.es/opinion/deberes-hechos_131_13745365.html",
+      "imagen": "https://static.eldiario.es/clip/af7cc559-fb57-43e4-b320-3f5ba8060c66_16-9-discover-aspect-ratio_default_0_x114y242.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Feijóo ya lo avisó",
       "link": "https://www.eldiario.es/opinion/feijoo-aviso_131_13739452.html",
       "imagen": "https://static.eldiario.es/clip/704f7460-7749-42d9-b65b-28576191771d_16-9-discover-aspect-ratio_default_0_x475y257.jpg",
@@ -28,12 +34,6 @@
       "titulo": "¡Más madera!",
       "link": "https://www.eldiario.es/opinion/madera_131_13723052.html",
       "imagen": "https://static.eldiario.es/clip/666fb8b6-ff39-4028-96e3-7d810bad4850_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Escritura creativa",
-      "link": "https://www.eldiario.es/opinion/escritura-creativa_131_13720527.html",
-      "imagen": "https://static.eldiario.es/clip/6e680fc7-138d-4dc2-97cf-5da8d1b3e9b7_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

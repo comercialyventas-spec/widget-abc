@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ala 46",
+      "link": "https://www.elconfidencialdigital.com/defensa/ala-46/202612172337551511834.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/17/2026121723210742315.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ejército de Tierra",
       "link": "https://www.elconfidencialdigital.com/defensa/ejercito-de-tierra/202612171924141511779.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/17/2026121719223485303.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Militares",
       "link": "https://www.elconfidencialdigital.com/defensa/militares/202612161835141511351.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/15/2026121510252415787.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Militares",
-      "link": "https://www.elconfidencialdigital.com/defensa/militares/202612161753021511335.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/09/29/2026092918000562693.jpg",
       "tipo": "imagen"
     }
   ]
