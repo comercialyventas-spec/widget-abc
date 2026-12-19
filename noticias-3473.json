@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La estación azul - 'Munda', con Juan Cárdenas - 19/12/26",
+      "link": "https://www.rtve.es/play/audios/la-estacion-azul/munda-juan-cardenas-19-12-26/17365694/",
+      "imagen": "https://img2.rtve.es/a/17365694/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La estación azul - 'Gramática locura', con Ada Salas - 12/12/26",
       "link": "https://www.rtve.es/play/audios/la-estacion-azul/gramatica-locura-ada-salas-12-12-26/17354294/",
       "imagen": "https://img2.rtve.es/a/17354294/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La estación azul - 'Semiótica nuclear', con Ben Clark - 14/11/26",
       "link": "https://www.rtve.es/play/audios/la-estacion-azul/semiotica-nuclear-ben-clark-14-11-26/17313574/",
       "imagen": "https://img2.rtve.es/a/17313574/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La estación azul - 'Atentamente', con Blanca Lacasa - 31/10/26",
-      "link": "https://www.rtve.es/play/audios/la-estacion-azul/atentamente-blanca-lacasa-31-10-26/17294175/",
-      "imagen": "https://img2.rtve.es/a/17294175/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

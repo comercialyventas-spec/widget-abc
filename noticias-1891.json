@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Santuarios del deporte. Venice Beach Skatepark",
+      "link": "https://www.20minutos.es/deportes/blogs/quefuede/",
+      "imagen": "https://www.20minutos.es/uploads/icons/blogs/quefuede.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Última oportunidad para el desmán de los Pirineos, el ornitorrinco español: un topo acuático con trompa y pies de pato",
       "link": "https://www.20minutos.es/medio-ambiente/blogs/cronicaverde/",
       "imagen": "https://www.20minutos.es/uploads/icons/blogs/cronicaverde.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El gran silencio de Los buenos valedores (Autoeditado, 2026)",
       "link": "https://www.20minutos.es/cultura/blogs/motel-margot/",
       "imagen": "https://www.20minutos.es/uploads/icons/blogs/motel-margot.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Derecho a un medioambiente sano",
-      "link": "https://www.20minutos.es/medio-ambiente/blogs/la-cima2030/",
-      "imagen": "https://www.20minutos.es/uploads/icons/blogs/la-cima-2030.jpg",
       "tipo": "imagen"
     }
   ]

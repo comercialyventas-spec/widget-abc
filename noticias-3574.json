@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Conversatorios en Casa de América - Juan Cruz",
+      "link": "https://www.rtve.es/play/videos/conversatorios-en-casa-de-america/juan-cruz/17367078/",
+      "imagen": "https://img.rtve.es/imagenes/conversatorios-casa-america-juan-cruz/01797639928466.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Conversatorios en Casa de América - Enrique Krauz",
       "link": "https://www.rtve.es/play/videos/conversatorios-en-casa-de-america/enrique-krauz/17354741/",
       "imagen": "https://img.rtve.es/imagenes/conversatorios-casa-america-enrique-krauz/1797034052264.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Conversatorios en Casa de América - Pepe Estupinyà",
       "link": "https://www.rtve.es/play/videos/conversatorios-en-casa-de-america/pepe-estupinya/17313856/",
       "imagen": "https://img.rtve.es/imagenes/conversatorios-casa-america-pepe-estupinya/01794614649096.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Conversatorios en Casa de América - El Recodo",
-      "link": "https://www.rtve.es/play/videos/conversatorios-en-casa-de-america/recodo/17304392/",
-      "imagen": "https://img.rtve.es/imagenes/conversatorios-casa-america-recodo/01794009703285.jpg",
       "tipo": "imagen"
     }
   ]

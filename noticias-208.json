@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Juez declara ilegal plan de Trump para retener migrantes en Guantánamo",
+      "link": "https://www.dw.com/es/juez-declara-ilegal-plan-de-trump-para-retener-migrantes-en-guantánamo/a-80265456",
+      "imagen": "https://static.dw.com/image/79997632_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Francia abre investigación por ciberataque a empresa de inversiones",
       "link": "https://www.dw.com/es/francia-abre-investigación-por-ciberataque-a-empresa-de-inversiones/a-80265404",
       "imagen": "https://static.dw.com/image/79884722_6.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cuba y Venezuela: ¿qué hay detrás de la liberación de presos?",
       "link": "https://www.dw.com/es/cuba-y-venezuela-¿qué-hay-detrás-de-la-liberación-de-presos/a-80264872",
       "imagen": "https://static.dw.com/image/80265150_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La ONU aprueba retirada de cascos azules del Líbano",
-      "link": "https://www.dw.com/es/la-onu-aprueba-retirada-de-cascos-azules-del-líbano/a-80265113",
-      "imagen": "https://static.dw.com/image/80243710_6.jpg",
       "tipo": "imagen"
     }
   ]
