@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cervells mínims - El fred, anar al teatre i ballar",
+      "link": "https://www.rtve.es/play/videos/cervells-minims/fred-teatre-ballar/17360919/",
+      "imagen": "https://img.rtve.es/imagenes/cervells-minims-fred-anar-teatre-ballar/01797436969646.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cervells mínims - Viatjar i mercats de Nadal",
       "link": "https://www.rtve.es/play/videos/cervells-minims/viatjar-mercats-nadal/17347338/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-viatjar-mercats-nadal/01796814664582.png",
@@ -28,12 +34,6 @@
       "titulo": "Cervells mínims - Fenomen fan",
       "link": "https://www.rtve.es/play/videos/cervells-minims/fenomen-fan/17308698/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-fenomen-fan/01794402166921.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cervells mínims - Eleccions del 29N",
-      "link": "https://www.rtve.es/play/videos/cervells-minims/eleccions-29n/17299136/",
-      "imagen": "https://img.rtve.es/imagenes/cervells-minims-eleccions-del-29n/01793806753880.jpg",
       "tipo": "imagen"
     }
   ]

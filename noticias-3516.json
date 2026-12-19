@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Cine - Yo capitán",
+      "link": "https://www.rtve.es/play/videos/cine-internacional/yo-capitan/17359374/",
+      "imagen": "https://img.rtve.es/imagenes/cine-yo-capitan/01797364319675.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cine - Noche de fin de año",
+      "link": "https://www.rtve.es/play/videos/cine-internacional/noche-fin-ano/16874534/",
+      "imagen": "https://img.rtve.es/imagenes/cine-noche-fin-ano/01766747329113.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine - Gaza mon amour",
       "link": "https://www.rtve.es/play/videos/cine-internacional/gaza-mon-amour/17146451/",
       "imagen": "https://img.rtve.es/imagenes/cine-gaza-mon-amour/01783411310844.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Cine - Indiana Jones y el reino de la calavera de cristal",
       "link": "https://www.rtve.es/play/videos/cine-internacional/indiana-jones-reino-calavera-cristal/16663503/",
       "imagen": "https://img.rtve.es/imagenes/cine-indiana-jones-reino-calavera-cristal/01752488816925.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sesión de tarde - Crazy, Stupid, Love",
-      "link": "https://www.rtve.es/play/videos/cine-internacional/crazy-stupid-love/16535303/",
-      "imagen": "https://img.rtve.es/imagenes/sesion-tarde-crazy-stupid-love/01744282281665.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine - Sólo la verdad (Saint Judy)",
-      "link": "https://www.rtve.es/play/videos/cine-internacional/solo-verdad-saint-judy/17014291/",
-      "imagen": "https://img.rtve.es/imagenes/cine-solo-verdad-saint-judy/01775651922976.jpg",
       "tipo": "imagen"
     }
   ]

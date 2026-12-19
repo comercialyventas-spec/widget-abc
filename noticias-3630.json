@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sukha - El viaje de Paco Roca",
+      "link": "https://www.rtve.es/play/videos/sukha/viaje-paco-roca/17366925/",
+      "imagen": "https://img.rtve.es/imagenes/sukha-viaje-paco-roca/01797622869032.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sukha - Salva Reina y Víctor Clavijo",
       "link": "https://www.rtve.es/play/videos/sukha/salva-reina-victor-clavijo/17365166/",
       "imagen": "https://img.rtve.es/imagenes/sukha-salva-reina-victor-clavijo/01797537509002.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Sukha - José Manuel Casañ",
       "link": "https://www.rtve.es/play/videos/sukha/jose-manuel-casan/17354573/",
       "imagen": "https://img.rtve.es/imagenes/sukha-jose-manuel-casan/1797018027980.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hovik Keuchkerian y Sergio Peris-Mencheta",
-      "link": "https://www.rtve.es/play/videos/sukha/hovik-keuchkerian-sergio-peris-mencheta/17354373/",
-      "imagen": "https://img.rtve.es/imagenes/hovik-keuchkerian-sergio-peris-mencheta/01797009013926.png",
       "tipo": "imagen"
     }
   ]
