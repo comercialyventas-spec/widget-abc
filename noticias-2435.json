@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El desarrollo vertiginoso de la IA está detrás de la oleada de ciberataques, pero también es la solución",
+      "link": "https://www.rtve.es/noticias/20261219/desarrollo-ia-oleada-ciberataques/17366808.shtml",
+      "imagen": "https://img.rtve.es/imagenes/desarrollo-ia-oleada-ciberataques/01797618662158.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informes de ciberseguridad alertan de que los ciberataques pisarán el acelerador en 2027 impulsados por la IA",
       "link": "https://www.rtve.es/noticias/20261218/informes-ciberseguridad-ciberataques-acelerador-problemas-ia/17366186.shtml",
       "imagen": "https://img.rtve.es/imagenes/informes-ciberseguridad-ciberataques-acelerador-problemas-ia/01797602767672.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Save the Children alerta sobre la exposición de los menores a discursos misóginos por internet",
       "link": "https://www.rtve.es/noticias/20261216/save-the-children-alerta-exposicion-menores-discursos-misoginos-internet/17360020.shtml",
       "imagen": "https://img.rtve.es/imagenes/save-the-children-alerta-exposicion-menores-discursos-misoginos-internet/01797430000005.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Estados Unidos aprueba el primer test para detectar múltiples tipos de cáncer con una muestra de sangre",
-      "link": "https://www.rtve.es/noticias/20261216/test-detectar-multiples-tipos-cancer-muestra-sangre/17360165.shtml",
-      "imagen": "https://img.rtve.es/imagenes/test-detectar-multiples-tipos-cancer-muestra-sangre/01797518327720.jpg",
       "tipo": "imagen"
     }
   ]
