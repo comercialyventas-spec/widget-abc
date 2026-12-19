@@ -1,21 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "Manuel de la Peña, experto en longevidad: \"Los productos de mayor calidad son los del campo español. Por ejemplo, el aceite de oliva\"",
+      "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-19/experto-longevidad-productos-mayor-calidad-campo-espanol-1qrt_4488396/",
+      "imagen": "https://images.ecestaticos.com/U5l72Fi3mnL-Ull6I2ADzqvxc6c=/0x0:1000x750/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F096%2Fcf5%2F105%2F096cf510569f70c97341a99ae952f0a3.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Isabel Viña, médico: \"Las especias carminativas, como el jengibre, el hinojo, el cardamomo o el laurel, reducen los gases\"",
       "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-19/1qrt-reducir-los-gases-y-la-sensacion-de-hinchazon_4218972/",
       "imagen": "https://images.ecestaticos.com/JYPUNr3NVg7aSIDLzRDwH4FTAIE=/0x0:801x451/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2F429%2Fa47%2F32a%2F429a4732a0a07809d245ae6ff02f5515.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Por qué dejas todo para más tarde y qué tiene que ver el perfeccionismo con ello",
-      "link": "https://www.elconfidencial.com/salud/2026-12-19/procrastinar-investigacion-por-que-dejas-para-luego-tareas_4485964/",
-      "imagen": "https://images.ecestaticos.com/Oq6lWwfb4Zo7tH3EB0R4I0o8V7Y=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F31d%2Fbfe%2Fdfc%2F31dbfedfc74e13d7252ff77eb0bfb6a1.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Por qué sube mi seguro médico? Cuando cambiar de compañía se complica",
-      "link": "https://www.elconfidencial.com/salud/2026-12-19/seguro-medico-subida-prima-renovacion_4487180/",
-      "imagen": "https://images.ecestaticos.com/9_KvR2ydxCmXJggoJK7S1cQdaCs=/0x0:1200x675/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa76%2Fe0c%2Fdc3%2Fa76e0cdc37111105512ddc6cbf19656b.jpg",
       "tipo": "imagen"
     },
     {
@@ -25,15 +19,21 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "China confirma los primeros casos del coronavirus de Oriente Medio en 11 años y notifica una muerte",
-      "link": "https://www.elconfidencial.com/salud/2026-12-18/china-coronavirus-mers-tres-casos-muerte-xinjiang_4488091/",
-      "imagen": "https://images.ecestaticos.com/tM3MObxX4bvbzPx7Q1QQcQquTAk=/0x238:2272x1516/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F76e%2F64e%2F17a%2F76e64e17ae01179d64e54fcde4202f2f.jpg",
+      "titulo": "¿Por qué sube mi seguro médico? Cuando cambiar de compañía se complica",
+      "link": "https://www.elconfidencial.com/salud/2026-12-19/seguro-medico-subida-prima-renovacion_4487180/",
+      "imagen": "https://images.ecestaticos.com/9_KvR2ydxCmXJggoJK7S1cQdaCs=/0x0:1200x675/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa76%2Fe0c%2Fdc3%2Fa76e0cdc37111105512ddc6cbf19656b.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "Alerta alimentaria por semillas tóxicas en pimienta rosa y mezclas de pimientas: marcas y lotes afectados",
-      "link": "https://www.elconfidencial.com/salud/2026-12-18/alerta-alimentaria-pimienta-rosa-semillas-toxicas-marcas-lotes_4487995/",
-      "imagen": "https://images.ecestaticos.com/kbAk4wBUvjLblwcGwz2ehL5hj4I=/0x69:599x406/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7cb%2F46e%2F914%2F7cb46e9140ea84faa0b8bd8bdec58dab.jpg",
+      "titulo": "Por qué dejas todo para más tarde y qué tiene que ver el perfeccionismo con ello",
+      "link": "https://www.elconfidencial.com/salud/2026-12-19/procrastinar-investigacion-por-que-dejas-para-luego-tareas_4485964/",
+      "imagen": "https://images.ecestaticos.com/Oq6lWwfb4Zo7tH3EB0R4I0o8V7Y=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F31d%2Fbfe%2Fdfc%2F31dbfedfc74e13d7252ff77eb0bfb6a1.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Eduard Estivill, médico especializado en sueño: \"Se puede estar 15 días sin comer, 15 días sin beber, pero no más de 4, 5 o 6 sin dormir\"",
+      "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-18/eduard-estivill-medico-especializado-sueno-sin-comer-beber-no-dormir-1qrt_4420489/",
+      "imagen": "https://images.ecestaticos.com/ok6OXJz5RkYMqGyMM4V9jHU_Zk4=/0x78:1440x888/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Fe76%2F2b9%2Fce0%2Fe762b9ce0c708ae97b8f3960d54affd0.png",
       "tipo": "imagen"
     }
   ]

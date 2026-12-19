@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La empresa de mensajería GLS sufre un ciberataque que expone datos personales",
+      "link": "https://www.elperiodico.com/es/videos/economia/empresa-mensajeria-gls-sufre-ciberataque/137673833.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/c0e3f8af-7240-4305-8bcf-a58fa23b97d4_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Hispansion, fundada por dos jóvenes madrileños, recrea el regolito de la Luna",
       "link": "https://www.elperiodico.com/es/videos/economia/hispansion-empresa-regolito-luna/137659809.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/44d5edd2-9839-4205-a97a-2943fd230aa2_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027",
       "link": "https://www.elperiodico.com/es/videos/economia/banco-espana-mantiene-pib-2026-2027/137639323.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/62691582-060c-468f-b09b-1b9a331dbedf_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre",
-      "link": "https://www.elperiodico.com/es/videos/economia/hipotecas-viviendas-desploman-19-6/137629593.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/6882699f-64ec-4dd6-8c58-5102dc473e13_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

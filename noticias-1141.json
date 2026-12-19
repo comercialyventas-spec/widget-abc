@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "El sistema educativo vasco naufraga entre las pantallas, las nuevas pedagogías y la enseñanza en euskera",
+      "link": "https://elpais.com/educacion/2026-12-19/el-sistema-educativo-vasco-naufraga-entre-las-pantallas-las-nuevas-pedagogias-y-la-ensenanza-en-euskera.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/E2IO2SDAGFBA3NS6F7KYUDF4SE.jpg?auth=6572d84d9002c94a43d1032d0c0ca5e8ba57834585dfcd5ba62b839f6a03e032&width=1200",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La competición de poetas en euskera que fascina al cineasta alemán Werner Herzog",
+      "link": "https://elpais.com/espana/2026-12-19/la-competicion-de-poetas-en-euskera-que-fascina-al-cineasta-aleman-werner-herzog.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/5OYL6S2Z7BGZVHY6OQIFCRDMOI.jpg?auth=751e3611681beb8f1e7ee3ef645983c6eeb750cd26ab06609058cc84e174fefc&width=1200",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Consejo Escolar de Euskadi cuestiona la “pertinencia” del Informe PISA tras su desastroso resultado",
+      "link": "https://elpais.com/educacion/2026-12-17/el-consejo-escolar-de-euskadi-cuestiona-la-pertinencia-del-informe-pisa-tras-su-desastroso-resultado.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/QQ3B5F2WAFDB3A4AVSFRKOHJKA.jpg?auth=d28f3c3fafde39ce88f8189969476a68e04d8e92f1e34cb4f3d04d54a7ae7a28&width=414&height=233&smart=true",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Karra Elejalde: “No he llegado a tener nietos ni a desearlo. Esta mierda de mundo no está para traer niños”",
       "link": "https://elpais.com/icon/2026-12-16/karra-elejalde-no-he-llegado-a-tener-nietos-ni-a-desearlo-esta-mierda-de-mundo-no-esta-para-traer-ninos.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/GPGLWPSAG5EFDLPTMQEEMDIY4Y.jpg?auth=25ebd6bb4a912f94b970915c379ecad6eb98c55eb396adbc767a9a15d5f1d166&width=1200",
@@ -15,25 +33,7 @@
     {
       "titulo": "Los jamones que salvaron al cerdo vasco y a todo un valle",
       "link": "https://elpais.com/espana/2026-12-13/los-jamones-que-salvaron-al-cerdo-vasco-y-a-todo-un-valle.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/7KLSABPKPZAPHNUCG4PPW3YA7U.JPG?auth=57aa71dbc401363a0a54853780cc455f3d981039f6103dee5aeebe15e6d5e4f8&width=414&height=233&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mantecados Felipe II: “Somos una empresa familiar vasca y nuestra receta es más secreta que la de Coca-Cola”",
-      "link": "https://elpais.com/gastronomia/2026-12-07/mantecados-felipe-ii-somos-una-empresa-familiar-vasca-y-nuestra-receta-es-mas-secreta-que-la-de-coca-cola.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/YNJUC6TP2NAZRFDQVBIN44LLOE.jpg?auth=ccab1027630d0f289f786eef58d404872f6c5f998a3b71804b83795e8aa9a7a8&width=1200",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Euskadi, una excepción al avance de la derecha: “Hay miedo a Vox y a sus políticas”",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-06/euskadi-una-excepcion-al-avance-de-la-derecha-hay-miedo-a-vox-y-a-sus-politicas.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/FHY5ARUDT5EJFLXITAL6PH22HU.jpg?auth=fab323db1f87667385873010d91a7ea3ba05ddbade675d2736a1f23e79044b24&width=1200",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Memorias de un carcelero: las drogas, los vis a vis y los psicópatas que vuelven a la calle",
-      "link": "https://elpais.com/espana/galicia/2026-12-06/memorias-de-un-carcelero-las-drogas-los-vis-a-vis-y-los-psicopatas-que-vuelven-a-la-calle.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/75EMQH77OFBOVEV2NPS46HWUHU.JPG?auth=74820f9122ffe9c8a0424e4819269228470a48363f6069389b4dcf406fdf5d85&width=414&height=311&smart=true",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/7KLSABPKPZAPHNUCG4PPW3YA7U.JPG?auth=57aa71dbc401363a0a54853780cc455f3d981039f6103dee5aeebe15e6d5e4f8&width=414&height=311&smart=true",
       "tipo": "imagen"
     }
   ]

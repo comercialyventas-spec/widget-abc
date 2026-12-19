@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Extremadura - 19/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-19-12-2026/17367418/",
+      "imagen": "https://img2.rtve.es/a/17367418/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Extremadura Mañana - 19/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-19-12-2026/17367369/",
       "imagen": "https://img2.rtve.es/a/17367369/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Local Cáceres Mediodía - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/local-caceres-mediodia-18-12-2026/17366054/",
       "imagen": "https://img2.rtve.es/a/17366054/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Extremadura - 18/12/ 2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/mediodia-rne-extremadura-18-12-2026/17365902/",
-      "imagen": "https://img2.rtve.es/a/17365902/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
