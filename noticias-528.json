@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Asalto fronterizo a Ceuta",
+      "link": "https://www.elconfidencialdigital.com/seguridad/asalto-fronterizo-ceuta/202612191939021512264.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/09/03/2026090314045083619.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Policía Nacional",
       "link": "https://www.elconfidencialdigital.com/seguridad/policia-nacional/202612161314191511174.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/13/2026111319450281159.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Air Europa",
       "link": "https://www.elconfidencialdigital.com/seguridad/air-europa/202612032119291508355.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/03/2026120321042326517.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Policía Nacional",
-      "link": "https://www.elconfidencialdigital.com/seguridad/policia-nacional/202611302016251507183.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/06/04/2026060423333119730.jpg",
       "tipo": "imagen"
     }
   ]
