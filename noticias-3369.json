@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Extremadura Mañana - 19/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-19-12-2026/17367369/",
+      "imagen": "https://img2.rtve.es/a/17367369/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Extremadura Tarde - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-tarde-18-12-2026/17367161/",
       "imagen": "https://img2.rtve.es/a/17367161/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mediodía RNE Extremadura - 18/12/ 2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/mediodia-rne-extremadura-18-12-2026/17365902/",
       "imagen": "https://img2.rtve.es/a/17365902/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Entrevista a José Pedro Correa, detective privado - 18/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/entrevista-correa-detective-privado-18-12-2026/17360327/",
-      "imagen": "https://img2.rtve.es/a/17360327/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

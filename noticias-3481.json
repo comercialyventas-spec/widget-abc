@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Va de cine en Radio 5 - Pilar Sierra - 19/12/26",
+      "link": "https://www.rtve.es/play/audios/va-de-cine-en-radio-5/va-cine-radio-5-pilar-sierra/17367113/",
+      "imagen": "https://img2.rtve.es/a/17367113/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Va de cine en Radio 5 - 'Salen las lobas' - 12/12/26",
       "link": "https://www.rtve.es/play/audios/va-de-cine-en-radio-5/va-cine-radio-5-salen-lobas/17358517/",
       "imagen": "https://img2.rtve.es/a/17358517/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Va de cine en Radio 5 - Por qué no escribo nada - 07/11/26",
       "link": "https://www.rtve.es/play/audios/va-de-cine-en-radio-5/va-cine-radio-5-no-escribo-nada/17304422/",
       "imagen": "https://img2.rtve.es/a/17304422/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Va de cine en Radio 5 - En la recta final de la SEMINCI - 31/10/26",
-      "link": "https://www.rtve.es/play/audios/va-de-cine-en-radio-5/va-cine-radio-5-recta-final-seminci/17297253/",
-      "imagen": "https://img2.rtve.es/a/17297253/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

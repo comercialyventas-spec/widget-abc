@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Fuerte temporal en Galicia y en el Cantábrico con olas de hasta 15 metros",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/fuerte-temporal-galicia-cantabrico-olas-hasta-15-metros/17367087/",
+      "imagen": "https://img.rtve.es/imagenes/fuerte-temporal-galicia-cantabrico-olas-hasta-15-metros/01797662445052.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nevadas con probables acumulados significativos en montañas del norte y centro peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-181226/17367003/",
       "imagen": "https://img.rtve.es/imagenes/nevadas-probables-acumulados-significativos-montanas-del-norte-centro-peninsular/01797627558707.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nevadas con acumulados significativos en montañas del norte peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-171226/17364622/",
       "imagen": "https://img.rtve.es/imagenes/nevadas-acumulados-significativos-montanas-del-norte-peninsular/01797519047097.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Lluvias generalizadas, con nevadas copiosas en el norte",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-17-12-2026/17361537/",
-      "imagen": "https://img.rtve.es/imagenes/lluvias-generalizadas-nevadas-copiosas-norte/01797439308412.jpg",
       "tipo": "imagen"
     }
   ]
