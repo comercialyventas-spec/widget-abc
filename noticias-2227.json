@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Obras: Camino de Valderribas. Afectadas 2 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261222-O-Valderribas.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Obras: Ibiza. Afectada línea 2 de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261221-O-Ibiza.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -27,12 +33,6 @@
     {
       "titulo": "Obras: Francisco Silvela. Afectada línea NC1 de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261219-Grua-Francisco-Silvela.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Evento: Palacio de los Deportes. Afectadas 4 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261221-PD-Evento.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }

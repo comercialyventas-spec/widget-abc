@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Detenido en Alicante a un hombre buscado en Reino Unido por 15 delitos de abuso y agresión sexual",
+      "link": "https://www.lavanguardia.com/local/valencia/20261219/11712741/detenido-alicante-hombre-buscado-reino-unido-15-delitos-abuso-agresion-sexual.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/19/6b264e4a43b86.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Juzgan a un hombre en Valencia por estafar a una mujer 43.600 € tras fingir una relación sentimental",
+      "link": "https://www.lavanguardia.com/local/valencia/20261219/11712731/juzgan-hombre-valencia-estafar-43-600-mujer-fingir-relacion-sentimental.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/05/16/68267aea4120b.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cinco detenidos y 15 investigados por tráfico de drogas y blanqueo de capitales en Granada y Málaga",
+      "link": "https://www.lavanguardia.com/sucesos/20261219/11712709/cinco-detenidos-15-investigados-trafico-drogas-blanqueo-capitales-granada-malaga.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/19/6b26420f8c0b9.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mueren dos jóvenes y tres menores resultan heridas en un accidente de tráfico en Mallorca",
+      "link": "https://www.lavanguardia.com/sucesos/20261219/11712697/mueren-dos-jovenes-tres-menores-resultan-heridas-accidente-trafico-mallorca.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2020/03/13/5fa906f3a3fdf.r_d.496-279-0.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Un vehículo cae por un precipicio en el Alt Urgell y uno de sus ocupantes queda atrapado dentro",
       "link": "https://www.lavanguardia.com/sucesos/20261218/11712289/vehiculo-cae-precipicio-alt-urgell-ocupantes-queda-atrapado.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b256b6c2240a.r_d.555-901-4342.jpeg",
@@ -10,30 +34,6 @@
       "titulo": "Muere un hombre y otro resulta herido grave tras el ataque de un perro en O Corgo, Lugo",
       "link": "https://www.lavanguardia.com/local/galicia/20261218/11712138/muerto-herido-grave-ataque-perro-corgo-lugo.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/06/04/6840701bdfd53.r_d.650-347-0.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Policía Nacional interviene en Barcelona 51 kilos de heroína, la mayor incautación del año en España",
-      "link": "https://www.lavanguardia.com/sucesos/20261218/11712010/policia-nacional-interviene-barcelona-51-kilos-heroina-mayor-incautacion-ano-espana.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mueren 14 migrantes, seis de ellos niños, al chocar su barca hinchable con unas rocas en Lampedusa",
-      "link": "https://www.lavanguardia.com/sucesos/20261218/11711975/migrantes-fallecidos-lampedusa-ninos.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/18/6b251862b3e92.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Detenido un hombre en Bilbao por una estafa piramidal de casi cuatro millones de euros",
-      "link": "https://www.lavanguardia.com/sucesos/20261218/11711993/detenido-hombre-bilbao-estafa-piramidal-cuatro-millones-euros.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/01/09/6960f9f297053.r_d.508-112-0.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dos detenidos por transportar 4.750 paquetes de tabaco de contrabando en l'Espluga de Francolí",
-      "link": "https://www.lavanguardia.com/sucesos/20261218/11711982/dos-detenidos-transportar-4750-paquetes-tabaco-contrabando-l-espluga-francoli.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/02/11/67ab7feb080d1.r_d.2328-442-0.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Navarra 09:05 horas - 19/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-09-05-horas-19-12-2026/17367168/",
+      "imagen": "https://img2.rtve.es/a/17367168/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Navarra 19:50 horas - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-19-50-horas-18-12-2026/17366878/",
       "imagen": "https://img2.rtve.es/a/17366878/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Gutarra vuelve a unirse al proyecto del Xota de fútbol sala. El Vestuario Navarra 18/12",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/gutarra-vuelve-unirse-proyecto-del-xota-futbol-sala-vestuario-navarra-18-12/17365616/",
       "imagen": "https://img2.rtve.es/a/17365616/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Navarra 07:45 horas - 18/12/2026",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-07-45-horas-18-12-2026/17366308/",
-      "imagen": "https://img2.rtve.es/a/17366308/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

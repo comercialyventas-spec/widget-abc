@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La lira de Apolo - 'Museo de los relámpagos'",
+      "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/museo-relampagos/17365324/",
+      "imagen": "https://img2.rtve.es/a/17365324/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La lira de Apolo - 'Memoria de un país'. El nuevo dramawalker del CDN",
       "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/memoria-pais-nuevo-dramawalker-del-cdn/17353229/",
       "imagen": "https://img2.rtve.es/a/17353229/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La lira de Apolo - Pedro Yagüe, o el camino hacia la luz",
       "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/pedro-yaguee-camino-hacia-luz/17312404/",
       "imagen": "https://img2.rtve.es/a/17312404/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La lira de Apolo - Jornadas Profesionales de Danza",
-      "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/jornadas-profesionales-danza/17299461/",
-      "imagen": "https://img2.rtve.es/a/17299461/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

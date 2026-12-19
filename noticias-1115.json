@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "AEMET: la lluvia remite en Zaragoza, con viento intenso y temperaturas al alza",
+      "link": "https://okdiario.com/aragon/aemet-la-lluvia-remite-en-zaragoza-con-viento-intenso-y-temperaturas-al-alza-21433698",
+      "imagen": "https://okdiario.com/img/2026/12/19/lluvia-en-zaragoza.-europa-press.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "AEMET prevé menos lluvias en Zaragoza, con viento fuerte y heladas en el sistema Ibérico",
       "link": "https://okdiario.com/aragon/aemet-preve-menos-lluvias-en-zaragoza-con-viento-fuerte-y-heladas-en-el-sistema-iberico-21426611",
       "imagen": "https://okdiario.com/img/2026/12/18/lluvia-en-zaragoza.-europa-press.jpg",
@@ -28,12 +34,6 @@
       "titulo": "AEMET prevé nieblas matinales, sol y cierzo en Zaragoza",
       "link": "https://okdiario.com/aragon/aemet-preve-nieblas-matinales-sol-y-cierzo-en-zaragoza-21390268",
       "imagen": "https://okdiario.com/img/2026/12/13/mujer-se-tapa-con-un-abanico-ante-la-mejora-de-temperatuas.-europa-press.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "AEMET prevé viento fuerte y nubes bajas en Zaragoza",
-      "link": "https://okdiario.com/aragon/aemet-preve-viento-fuerte-y-nubes-bajas-en-zaragoza-21386078",
-      "imagen": "https://okdiario.com/img/2026/12/12/mujer-se-tapa-con-un-abanico-ante-la-mejora-de-temperatuas.-europa-press-1.jpg",
       "tipo": "imagen"
     }
   ]
