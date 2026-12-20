@@ -2,8 +2,20 @@
   "noticias": [
     {
       "titulo": "Última hora de los ciberataques en España: empresas afectadas, robo de datos e inteligencia artificial, en directo",
-      "link": "https://www.elperiodico.com/es/tecnologia/20261219/ciberataques-espana-ultima-hora-directo-137660590",
+      "link": "https://www.elperiodico.com/es/tecnologia/20261220/ciberataques-espana-ultima-hora-directo-137660590",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ef3be6cf-142b-4cc6-a8d2-eadb77840784_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un controlador aéreo denuncia riesgos en los vuelos por una nueva herramienta de IA en EEUU",
+      "link": "https://www.elperiodico.com/es/internacional/20261220/controlador-aereo-denuncia-riesgos-vuelos-ia-eeuu-137680736",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/06fea827-400c-4252-b779-7ad0a70de295_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Precios según tu salario, barrio o sexo: la IA dicta cada vez más el coste de tu próxima compra",
+      "link": "https://www.elperiodico.com/es/tecnologia/20261220/precio-compra-algoritmo-ia-supermercado-salario-pagas-mas-137630851",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/fb748ac6-db52-42e1-8713-18ecef267738_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "El altavoz que parece una ola, un gancho o un signo de interrogación",
       "link": "https://www.elperiodico.com/es/tecnologia/20261219/altavoz-ola-gancho-ikea-precio-137661982",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/077bf111-c762-4fec-aa6a-e8137d587ebf_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Reolink OMVI X16 PoE: una sola cámara para vigilar lo que antes necesitaba tres",
-      "link": "https://www.elperiodico.com/es/tecnologia/20261218/reolink-omvi-x16-poe-precio-137642057",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/c6857fe8-a9bc-40d7-b3c0-e4b8f1978e0b_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Haier lanza su primera cafetera para el mercado español",
-      "link": "https://www.elperiodico.com/es/tecnologia/20261218/haier-lanza-primera-cafetera-espana-137636161",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/56607ed7-c09e-478f-9bea-d0e1e0c3d41c_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

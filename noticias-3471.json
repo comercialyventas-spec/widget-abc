@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mediterráneo - Mediterráneo a 8 grados - 20/12/26",
+      "link": "https://www.rtve.es/play/audios/mediterraneo/mediterraneo-8-grados-20-12-26/17367152/",
+      "imagen": "https://img2.rtve.es/a/17367152/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediterráneo - Del guembri al sintetizador - 13/12/26",
       "link": "https://www.rtve.es/play/audios/mediterraneo/guembri-sintetizador-13-12-26/17355236/",
       "imagen": "https://img2.rtve.es/a/17355236/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mediterráneo - A pulmón y a contraluz - 15/11/26",
       "link": "https://www.rtve.es/play/audios/mediterraneo/pulmon-contraluz-15-11-26/17314324/",
       "imagen": "https://img2.rtve.es/a/17314324/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediterráneo - Planeta mar, planeta conectado - 08/11/26",
-      "link": "https://www.rtve.es/play/audios/mediterraneo/planeta-mar-planeta-conectado-08-11-26/17304433/",
-      "imagen": "https://img2.rtve.es/a/17304433/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
