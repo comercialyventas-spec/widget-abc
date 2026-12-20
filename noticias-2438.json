@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Clara Grima, matemática: \"La inteligencia artificial no te puede ayudar a ganar la Lotería de Navidad\"",
+      "link": "https://www.rtve.es/noticias/20261220/inteligencia-artificial-no-puede-ayudar-ganar-loteria-navidad/17367890.shtml",
+      "imagen": "https://img.rtve.es/imagenes/inteligencia-artificial-no-puede-ayudar-ganar-loteria-navidad/01797762941127.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La ilusión de la Lotería de Navidad: cómo disfrutar del sorteo sin perder el control",
       "link": "https://www.rtve.es/rtve/20261220/loteria-navidad-disfrutar-sorteo/17316902.shtml",
       "imagen": "https://img.rtve.es/imagenes/loteria-navidad-disfrutar-sorteo/01795534072800.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cuidado con el bulo de que las bolas con números altos pesan y tocan más en la lotería de Navidad",
       "link": "https://www.rtve.es/noticias/20261218/bulo-peso-bolas-numeros-altos-toca-loteria-navidad/17366747.shtml",
       "imagen": "https://img.rtve.es/imagenes/bulo-peso-bolas-numeros-altos-toca-loteria-navidad/01797616050799.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sorteo de la BonoLoto, Primitiva y Lotería Nacional del jueves 17 de diciembre",
-      "link": "https://www.rtve.es/rtve/20261218/sorteo-bonoloto-primitiva-loteria-nacional-del-jueves-17-diciembre/17365417.shtml",
-      "imagen": "https://img.rtve.es/imagenes/sorteo-bonoloto-primitiva-loteria-nacional-del-jueves-17-diciembre/01797541795752.jpg",
       "tipo": "imagen"
     }
   ]
