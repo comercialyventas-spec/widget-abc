@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine en familia - Locas por Brady",
+      "link": "https://www.rtve.es/play/videos/cine-internacional/locas-brady/17353577/",
+      "imagen": "https://img.rtve.es/imagenes/cine-familia-locas-brady/01796994986291.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine - El príncipe y yo",
       "link": "https://www.rtve.es/play/videos/cine-internacional/principe-yo/16878519/",
       "imagen": "https://img.rtve.es/imagenes/cine-principe-yo/01767107628793.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine - Gaza mon amour",
       "link": "https://www.rtve.es/play/videos/cine-internacional/gaza-mon-amour/17146451/",
       "imagen": "https://img.rtve.es/imagenes/cine-gaza-mon-amour/01783411310844.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine - Bad boys. Ride or die",
-      "link": "https://www.rtve.es/play/videos/cine-internacional/bad-boys-ride-or-die/16885702/",
-      "imagen": "https://img.rtve.es/imagenes/cine-bad-boys-ride-or-die/01767815313006.jpg",
       "tipo": "imagen"
     }
   ]

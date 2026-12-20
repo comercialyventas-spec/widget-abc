@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
+      "link": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
+      "imagen": "https://static.eldiario.es/clip/f3377236-a53b-4b22-b100-c99f18035480_16-9-discover-aspect-ratio_default_0_x1296y460.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La Fundación Jiménez Díaz pide a sus pacientes cambiar contraseñas tras el ciberataque con IA a Quirónsalud",
       "link": "https://www.eldiario.es/tecnologia/fundacion-jimenez-diaz-pide-pacientes-cambiar-contrasena-ciberataque-ia-quironsalud_1_13746004.html",
       "imagen": "https://static.eldiario.es/clip/794b15f3-d190-4a52-9cb6-18a3b78a4f55_16-9-discover-aspect-ratio_default_0_x450y64.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Silvio Lorusso: “En LinkedIn se utiliza hasta la muerte de tu abuela para conseguir un trabajo”",
       "link": "https://www.eldiario.es/catalunya/silvio-lorusso-linkedin-utiliza-muerte-abuela-trabajo_1_13723945.html",
       "imagen": "https://static.eldiario.es/clip/e12650c3-b93e-4cd6-8763-af0ea9c3e433_16-9-discover-aspect-ratio_default_0_x3174y2471.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La IA conquista el día a día pero se atasca en el trabajo, según la OCDE",
-      "link": "https://www.eldiario.es/tecnologia/ia-conquista-dia-dia-atasca-trabajo-ocde_1_13730754.html",
-      "imagen": "https://static.eldiario.es/clip/30c110b7-93b4-4c66-a6c2-b252764b88e5_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
