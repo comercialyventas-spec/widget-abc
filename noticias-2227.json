@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Finalización Servicio Especial SE2 entre Plaza Elíptica y Cuatro Vientos.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261223-Fin-SE2-Plaza-Eliptica-Cuatro-Vientos.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Obras: Camino de Valderribas. Afectadas 2 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261222-O-Valderribas.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -27,12 +33,6 @@
     {
       "titulo": "Manifestación en avenida Monasterio de El Escorial. Afectadas 3 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261222-M-Av-Monasterio-El-Escorial.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Obras: Francisco Silvela. Afectada línea NC1 de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261219-Grua-Francisco-Silvela.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "'La bola negra' triunfa en los Premios Forqué",
+      "link": "https://www.rtve.es/play/videos/fin-de-semana-24h/bola-negra-triunfa-premios-forque/17367814/",
+      "imagen": "https://img.rtve.es/imagenes/bola-negra-triunfa-premios-forque/01797754496339.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo 24 horas - 20h - 19/12/26",
       "link": "https://www.rtve.es/play/videos/fin-de-semana-24h/20h-19-12-26/17367639/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-20h-191226/01797710728621.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Informativo 24 horas - 20h - 13/12/26",
       "link": "https://www.rtve.es/play/videos/fin-de-semana-24h/20h-13-12-26/17355808/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-20h-131226/1797190294509.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo 24 horas - 14h - 13/12/26",
-      "link": "https://www.rtve.es/play/videos/fin-de-semana-24h/14h-13-12-26/17355589/",
-      "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-131226/01797169698350.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El escarabajo verde - La paradoja del jilguero",
+      "link": "https://www.rtve.es/play/videos/el-escarabajo-verde/paradoja-del-jilguero/17368075/",
+      "imagen": "https://img.rtve.es/imagenes/escarabajo-verde-paradoja-del-jilguero/01797772431483.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El escarabajo verde - Detrás de la postal",
       "link": "https://www.rtve.es/play/videos/el-escarabajo-verde/detras-postal/17355559/",
       "imagen": "https://img.rtve.es/imagenes/escarabajo-verde-detras-postal/01797167513997.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El escarabajo verde - Divulgación ambiental",
       "link": "https://www.rtve.es/play/videos/el-escarabajo-verde/divulgacion-ambiental/17314870/",
       "imagen": "https://img.rtve.es/imagenes/escarabajo-verde-divulgacion-ambiental/01794748583749.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El escarabajo verde - Por eso existes, aire",
-      "link": "https://www.rtve.es/play/videos/el-escarabajo-verde/eso-existes-aire/17305292/",
-      "imagen": "https://img.rtve.es/imagenes/escarabajo-verde-eso-existes-aire/01794143730192.jpg",
       "tipo": "imagen"
     }
   ]

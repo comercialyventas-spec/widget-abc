@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El viento y el oleaje da paso este domingo a la nieve",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/viento-oleaje-da-paso-este-domingo-nieve/17367754/",
+      "imagen": "https://img.rtve.es/imagenes/viento-oleaje-da-paso-este-domingo-nieve/01797749064234.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Lluvias abundantes y persistentes en Galicia y Grazalema",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-191226/17367665/",
       "imagen": "https://img.rtve.es/imagenes/lluvias-abundantes-persistentes-galicia-grazalema/01797712772190.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Precipitaciones abundantes en el Cantábrico, el entorno del Estrecho y Grazalema",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-181226/17366420/",
       "imagen": "https://img.rtve.es/imagenes/precipitaciones-abundantes-cantabrico-entorno-del-estrecho-grazalema/1797605376341.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El tiempo: Lluvias generalizadas y descenso de la cota de nieve, antesala de la borrasca Diane",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-lluvias-generalizadas-descenso-cota-nieve-antesala-borrasca-diane/17365399/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-lluvias-generalizadas-descenso-cota-nieve-antesala-borrasca-diane/01797535062910.jpg",
       "tipo": "imagen"
     }
   ]

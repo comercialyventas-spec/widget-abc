@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Castilla-La Mancha - 20/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cronica-castilla-mancha-20-12-26/17368073/",
+      "imagen": "https://img2.rtve.es/a/17368073/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Castilla-La Mancha - 19/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cronica-castilla-mancha-19-12-26/17367443/",
       "imagen": "https://img2.rtve.es/a/17367443/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de Castilla- La Mancha - 18/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cronica-castilla-mancha-18-12-26/17366197/",
       "imagen": "https://img2.rtve.es/a/17366197/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Toledo Mediodía - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-toledo-mediodia-18-12-26/17366177/",
-      "imagen": "https://img2.rtve.es/a/17366177/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
