@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Lluvias abundantes y persistentes en Galicia y Grazalema",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-191226/17367665/",
+      "imagen": "https://img.rtve.es/imagenes/lluvias-abundantes-persistentes-galicia-grazalema/01797712772190.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rachas de viento muy fuertes en Galicia, el Cantábrico, Ceuta, Melilla y Baleares",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-191226/17367493/",
       "imagen": "https://img.rtve.es/imagenes/rachas-viento-muy-fuertes-galicia-cantabrico-ceuta-melilla-baleares/01797693299212.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El tiempo: Lluvias generalizadas y descenso de la cota de nieve, antesala de la borrasca Diane",
       "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-lluvias-generalizadas-descenso-cota-nieve-antesala-borrasca-diane/17365399/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-lluvias-generalizadas-descenso-cota-nieve-antesala-borrasca-diane/01797535062910.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Precipitaciones fuertes y localmente con tormenta en el oeste de Galicia y de Andalucía",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-171226/17365236/",
-      "imagen": "https://img.rtve.es/imagenes/precipitaciones-fuertes-localmente-tormenta-oeste-galicia-andalucia/01797541035315.jpg",
       "tipo": "imagen"
     }
   ]
