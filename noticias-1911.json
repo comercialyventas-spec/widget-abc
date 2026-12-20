@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Esa cloaca",
+      "link": "https://www.eldiario.es/opinion/cloaca_131_13749912.html",
+      "imagen": "https://static.eldiario.es/clip/ea6d0e55-f435-4635-b8fe-20d9ef3816c5_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Feijóo tiene un problema",
       "link": "https://www.eldiario.es/opinion/feijoo-problema_131_13748984.html",
       "imagen": "https://static.eldiario.es/clip/95943187-7ec6-48fa-b26b-bf6c3dc0227e_16-9-discover-aspect-ratio_default_1158321.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Líneas de Gobierno",
       "link": "https://www.eldiario.es/opinion/lineas-gobierno_131_13732575.html",
       "imagen": "https://static.eldiario.es/clip/c6deaee7-032b-479b-818d-7a0f45391a0b_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los que han ganado",
-      "link": "https://www.eldiario.es/opinion/han-ganado_131_13728744.html",
-      "imagen": "https://static.eldiario.es/clip/c6303ff6-dc44-4e3b-9c9a-e3b6b83e03ae_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

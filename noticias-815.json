@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ese señor del que ustedes hablan",
+      "link": "https://www.eldiario.es/andalucia/desdeelsur/senor-hablan_132_13749619.html",
+      "imagen": "https://static.eldiario.es/clip/6c5fe437-31aa-4b04-8c9d-2f3eab60a69c_16-9-discover-aspect-ratio_default_1140160.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Gobernar es explicarse",
       "link": "https://www.eldiario.es/andalucia/desdeelsur/gobernar-explicarse_132_13733437.html",
       "imagen": "https://static.eldiario.es/clip/b20ca803-7f71-4a81-a201-1b07530f294c_16-9-discover-aspect-ratio_default_0_x828y382.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La gracia de las plumas",
       "link": "https://www.eldiario.es/andalucia/desdeelsur/gracia-plumas_132_13665569.html",
       "imagen": "https://static.eldiario.es/clip/ca9c500b-4978-47d8-b753-0d84c9a8d617_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La próxima semana hablaremos del gobierno",
-      "link": "https://www.eldiario.es/andalucia/desdeelsur/proxima-semana-hablaremos-gobierno_132_13648636.html",
-      "imagen": "https://static.eldiario.es/clip/03d21c29-4973-44b2-919d-79540d9f3b07_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

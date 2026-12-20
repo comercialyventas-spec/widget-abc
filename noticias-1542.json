@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Burela planeadora",
+      "link": "https://www.eldiario.es/galicia/muerto-volcar-costa-lugo-planeadora-huia-guardia-civil_1_13749587.html",
+      "imagen": "https://static.eldiario.es/clip/deff1f5f-54a3-45e5-83cb-573ab34cb43b_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Protestas Francia",
       "link": "https://www.eldiario.es/internacional/francia-frena-nuevo-sabado-negro-600-detenidos-menor-movilizacion-calles_1_13749142.html",
       "imagen": "https://static.eldiario.es/clip/05c27d7d-1627-444d-a29c-0dfa20a18b48_facebook-aspect-ratio-1200-675_default_0_x1205y1174.jpg",
@@ -25,15 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Ángel Almazán Luna",
-      "link": "https://www.eldiario.es/sociedad/policia-mato-paliza-nadie-hizo-justicia-asesinato-antifascista-angel-almazan-luna-50-anos-despues_1_13745859.html",
-      "imagen": "https://static.eldiario.es/clip/d5237cc9-9f2c-4751-879f-f9c46bb919e7_facebook-aspect-ratio-1200-675_default_0_x2150y1226.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pasqual Maragall",
-      "link": "https://www.eldiario.es/catalunya/pasqual-maragall-legado-alcalde-urbanista_129_13745319.html",
-      "imagen": "https://static.eldiario.es/clip/5ca3e4c4-d2e6-4e9c-b73c-a123ae74ebfd_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "titulo": "Miguel Ángel Revilla",
+      "link": "https://www.eldiario.es/vertele/noticias/revilla-critica-penoso-papelon-canal-sur-entrevista-feijoo-hacerle-pelota-senor_1_13749545.html",
+      "imagen": "https://static.eldiario.es/clip/d35cb533-8fe5-423d-a911-887d54ca843f_facebook-vertele-watermarked-aspect-ratio-1200-675_default_0.jpg",
       "tipo": "imagen"
     }
   ]

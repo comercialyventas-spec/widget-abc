@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La batalla cinematográfica de 'Dunesday' bate un récord en Hollywood",
+      "link": "https://www.lavanguardia.com/cultura/20261220/11713456/batalla-cinematografica-dunesday-bate-record-hollywood.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/20/6b2826fd254a6.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La mejor Barcelona resucita con escudella",
       "link": "https://www.lavanguardia.com/cultura/20261220/11712891/mejor-barcelona-resucita-escudella.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/19/6b26bde0a26db.jpeg",
@@ -27,12 +33,6 @@
     {
       "titulo": "¿Cómo te engañó Agatha Christie?",
       "link": "https://www.lavanguardia.com/cultura/20261220/11712360/agatha-christie-misterio-novelas-trucos-giros-poirot.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Vanguardia escoge los libros del 2026",
-      "link": "https://www.lavanguardia.com/cultura/20261220/11712259/vanguardia-escoge-libros-2026.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
       "tipo": "imagen"
     }

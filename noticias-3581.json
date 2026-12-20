@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Somos documentales - Sonidos de la Naturaleza",
+      "link": "https://www.rtve.es/play/videos/somos-documentales/sonidos-naturaleza/5813275/",
+      "imagen": "https://img.rtve.es/imagenes/somos-documentales-sonidos-naturaleza/1633521964384.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Somos documentales - Bandidos enmascarados",
       "link": "https://www.rtve.es/play/videos/somos-documentales/bandidos-enmascarados/17021931/",
       "imagen": "https://img.rtve.es/imagenes/somos-documentales-bandidos-enmascarados/01776099404104.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Somos Documentales - El río de los hipopótamos",
       "link": "https://www.rtve.es/play/videos/somos-documentales/rio-hipopotamos/16445920/",
       "imagen": "https://img.rtve.es/imagenes/somos-documentales-rio-hipopotamos/01739291060484.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos documentales - El cazador silencioso (El cazador sigiloso)",
-      "link": "https://www.rtve.es/play/videos/somos-documentales/cazador-silencioso-cazador-sigiloso/16597566/",
-      "imagen": "https://img.rtve.es/imagenes/somos-documentales-cazador-silencioso-cazador-sigiloso/01748273634227.jpg",
       "tipo": "imagen"
     }
   ]

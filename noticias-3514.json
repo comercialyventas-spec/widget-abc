@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "L'Informatiu Comunitat Valenciana - 20/12/26",
+      "link": "https://www.rtve.es/play/videos/linformatiu-comunitat-valenciana/linformatiu-comunitat-valenciana-20-12-26/17368091/",
+      "imagen": "https://img.rtve.es/imagenes/linformatiu-comunitat-valenciana-201226/01797774401314.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "L'Informatiu Comunitat Valenciana - 19/12/26",
       "link": "https://www.rtve.es/play/videos/linformatiu-comunitat-valenciana/linformatiu-comunitat-valenciana-19-12-26/17367416/",
       "imagen": "https://img.rtve.es/imagenes/linformatiu-comunitat-valenciana-191226/01797688552262.jpg",
@@ -28,12 +34,6 @@
       "titulo": "L'informatiu Comunitat Valenciana 1 - 17/12/26",
       "link": "https://www.rtve.es/play/videos/linformatiu-comunitat-valenciana/linformatiu-comunitat-valenciana-1-17-12-26/17364398/",
       "imagen": "https://img.rtve.es/imagenes/linformatiu-comunitat-valenciana-1-171226/1797515196727.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "L'Informatiu Comunitat Valenciana 2 - 16/12/26",
-      "link": "https://www.rtve.es/play/videos/linformatiu-comunitat-valenciana/linformatiu-comunitat-valenciana-2-16-12-26/17360745/",
-      "imagen": "https://img.rtve.es/imagenes/linformatiu-comunitat-valenciana-2-161226/01797433047865.jpg",
       "tipo": "imagen"
     }
   ]

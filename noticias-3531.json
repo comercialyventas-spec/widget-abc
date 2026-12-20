@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Rachas de viento muy fuertes del noroeste en amplias zonas de Galicia, del Cantábrico",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-131226/17368133/",
+      "imagen": "https://img.rtve.es/imagenes/rachas-viento-muy-fuertes-del-noroeste-amplias-zonas-galicia-del-cantabrico/1797777729321.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El viento y el oleaje da paso este domingo a la nieve",
       "link": "https://www.rtve.es/play/videos/el-tiempo/viento-oleaje-da-paso-este-domingo-nieve/17367754/",
       "imagen": "https://img.rtve.es/imagenes/viento-oleaje-da-paso-este-domingo-nieve/01797749064234.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nevadas con probables acumulados significativos en montañas del norte y centro peninsular",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-181226/17367003/",
       "imagen": "https://img.rtve.es/imagenes/nevadas-probables-acumulados-significativos-montanas-del-norte-centro-peninsular/01797627558707.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Precipitaciones abundantes en el Cantábrico, el entorno del Estrecho y Grazalema",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-181226/17366420/",
-      "imagen": "https://img.rtve.es/imagenes/precipitaciones-abundantes-cantabrico-entorno-del-estrecho-grazalema/1797605376341.jpg",
       "tipo": "imagen"
     }
   ]

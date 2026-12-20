@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Muere una mujer de 82 años en Pamplona a causa de un incendio en su vivienda",
+      "link": "https://www.rtve.es/noticias/20261220/muere-mujer-pamplona-incendio-vivienda/17368032.shtml",
+      "imagen": "https://img.rtve.es/imagenes/muere-mujer-pamplona-incendio-vivienda/01797770581251.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los vecinos de Campanar, en Valencia, vuelven a sus casas tres años después del incendio: \"Hemos tenido mucha incertidumbre\"",
       "link": "https://www.rtve.es/noticias/20261219/vecinos-campanar-valencia-vuelven-a-casas-tres-anos-despues-del-incendio/17367243.shtml",
       "imagen": "https://img.rtve.es/imagenes/vecinos-campanar-valencia-vuelven-a-casas-tres-anos-despues-del-incendio/01797712555127.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Al menos 11 muertos y más de 1.700 heridos tras una enorme explosión en una fábrica de explosivos en Serbia",
       "link": "https://www.rtve.es/noticias/20261212/menos-700-heridos-tras-enorme-explosion-fabrica-explosivos-serbia/17354779.shtml",
       "imagen": "https://img.rtve.es/imagenes/menos-700-heridos-tras-enorme-explosion-fabrica-explosivos-serbia/01797108095052.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La saca de madera del incendio de La Mierla: motor económico y de rehabilitación forestal",
-      "link": "https://www.rtve.es/noticias/20261209/madera-incendio-la-mierla-guadalajara-subasta/17347241.shtml",
-      "imagen": "https://img.rtve.es/imagenes/madera-incendio-mierla-guadalajara-subasta/01796639242368.jpg",
       "tipo": "imagen"
     }
   ]

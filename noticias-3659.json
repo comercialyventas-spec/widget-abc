@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Día del Señor - Iglesia de Nuestra Señora de Los Ángeles, Madrid",
+      "link": "https://www.rtve.es/play/videos/el-dia-del-senor/iglesia-nuestra-senora-angeles-madrid/17367936/",
+      "imagen": "https://img.rtve.es/imagenes/dia-del-senor-iglesia-nuestra-senora-angeles-madrid/1797764188002.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Día del Señor - Capilla de Ntra. Sra. y San Juan de Letrán, Madrid",
       "link": "https://www.rtve.es/play/videos/el-dia-del-senor/capilla-ntra-sra-san-juan-letran-madrid/17355456/",
       "imagen": "https://img.rtve.es/imagenes/dia-del-senor-capilla-ntra-sra-san-juan-letran-madrid/01797157988229.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Día del Señor - Colegio Jesús Maestro, Madrid",
       "link": "https://www.rtve.es/play/videos/el-dia-del-senor/colegio-jesus-maestro-madrid/17325393/",
       "imagen": "https://img.rtve.es/imagenes/dia-del-senor-colegio-jesus-maestro-madrid/01795344904149.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Día del Señor - Capilla San Pablo Ceu, Madrid",
-      "link": "https://www.rtve.es/play/videos/el-dia-del-senor/capilla-san-pablo-ceu-madrid/17314745/",
-      "imagen": "https://img.rtve.es/imagenes/dia-del-senor-capilla-san-pablo-ceu-madrid/1794739662517.jpg",
       "tipo": "imagen"
     }
   ]
