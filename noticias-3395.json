@@ -1,12 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Sinfonía de la mañana - Antonio Salieri y La Música de Ernesto Monsalve - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/antonio-salieri-musica-ernesto-monsalve-18-12-26/17365603/",
-      "imagen": "https://img2.rtve.es/a/17365603/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Sinfonía de la mañana - El viaje de Benjamín de Tudela y el \"mar de músicas\" de Sephardica - 17/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/viaje-benjamin-tudela-mar-musicas-sephardica-17-12-26/17363567/",
       "imagen": "https://img2.rtve.es/a/17363567/?imgProgApi=imgBackground&w=800",
@@ -34,6 +28,12 @@
       "titulo": "Sinfonía de la mañana - El café de Vivaldi y La Música de Sara San Gregorio - 11/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/cafe-vivaldi-musica-sara-san-gregorio-11-12-26/17352934/",
       "imagen": "https://img2.rtve.es/a/17352934/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Sinfonía de la mañana - Verdi y lo español - 10/12/26",
+      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/verdi-espanol-10-12-26/17351052/",
+      "imagen": "https://img2.rtve.es/a/17351052/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
