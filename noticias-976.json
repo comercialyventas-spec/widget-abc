@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Mercedes, BMW y VW: la oferta de indemnizaciones para reducir personal",
+      "link": "https://www.dw.com/es/mercedes-bmw-y-vw-la-oferta-de-indemnizaciones-para-reducir-personal/a-80271653",
+      "imagen": "https://static.dw.com/image/80028768_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Condena a cadena perpetua en el primer caso 'Pelicot' británico",
+      "link": "https://www.dw.com/es/condena-a-cadena-perpetua-en-el-primer-caso-pelicot-británico/a-80272354",
+      "imagen": "https://static.dw.com/image/80272313_605.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Papa insta al Vaticano a combatir los abusos \"con determinación\"",
+      "link": "https://www.dw.com/es/el-papa-insta-al-vaticano-a-combatir-los-abusos-con-determinación/a-80272052",
+      "imagen": "https://static.dw.com/image/80271969_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "¿Sabotaje ruso? Investigadores de la UE tratan de esclarecer explosión",
+      "link": "https://www.dw.com/es/¿sabotaje-ruso-investigadores-de-la-ue-tratan-de-esclarecer-explosión/a-80271172",
+      "imagen": "https://static.dw.com/image/80216903_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Alemania registra aumento de suicidios, sobre todo entre las mujeres",
       "link": "https://www.dw.com/es/alemania-registra-aumento-de-suicidios-sobre-todo-entre-las-mujeres/a-80271035",
       "imagen": "https://static.dw.com/image/79656276_6.jpg",
@@ -10,30 +34,6 @@
       "titulo": "Rusia restablece el tráfico ferroviario por el puente de Crimea",
       "link": "https://www.dw.com/es/rusia-restablece-el-tráfico-ferroviario-por-el-puente-de-crimea/a-80270000",
       "imagen": "https://static.dw.com/image/80268379_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Muere a los 92 Frankie Valli, la legendaria voz de The Four Seasons",
-      "link": "https://www.dw.com/es/muere-a-los-92-frankie-valli-la-legendaria-voz-de-the-four-seasons/a-80269478",
-      "imagen": "https://static.dw.com/image/80268775_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Adolescente salta a campo de fútbol en Irán y se convierte en símbolo",
-      "link": "https://www.dw.com/es/adolescente-salta-a-campo-de-fútbol-en-irán-y-se-convierte-en-símbolo/a-80268966",
-      "imagen": "https://static.dw.com/image/80268899_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rescatan a 250 migrantes, incluidos rohinyás, en islas de Tailandia",
-      "link": "https://www.dw.com/es/rescatan-a-250-migrantes-incluidos-rohinyás-en-islas-de-tailandia/a-80268791",
-      "imagen": "https://static.dw.com/image/80163319_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "OpenAI suspende experimento porque agentes organizaron boda virtual",
-      "link": "https://www.dw.com/es/openai-suspende-experimento-porque-agentes-organizaron-boda-virtual/a-80268704",
-      "imagen": "https://static.dw.com/image/79668271_6.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "Correr para descubrir",
+      "link": "https://elpais.com/autor/pedro-zuazua/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/IU2FPWNYGBDZDPDMGEWI6Q4WVY.jpg?auth=a7d364b3f93bea4cf314c0dfe1662860c64da0e172f0b0d148220b70b872b241&width=414&height=233&smart=true",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Rodrigue Kwizera debuta con España con una medalla de plata en el Europeo de cross",
       "link": "https://elpais.com/noticias/atletismo/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/FH3XNOGR7RL57MVT3FGUVZKYFA.jpg?auth=4e17d09883b46f183a8cfec5933a49a7f5e4f3b57b3b541226bb8b3a751a355f&width=414&height=233&focal=864%2C393",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/FH3XNOGR7RL57MVT3FGUVZKYFA.jpg?auth=4e17d09883b46f183a8cfec5933a49a7f5e4f3b57b3b541226bb8b3a751a355f&width=414&height=311&focal=864%2C393",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Tara Davis-Woodhall, medallista olímpica: “Hay gente a la que no le parece ‘sexy’ tener músculos, pero no podría hacer lo que hago sin estas formas”",
       "link": "https://elpais.com/noticias/belleza/",
       "imagen": "https://imagenes.elpais.com/resizer/v2/NUWLUWGZLFGJLI6ADJ5EANY5BQ.jpg?auth=c25a87e66677deaf9f75c471934d47ded96c6a9abe36ac3482f7a77a68d19119&width=414&height=311&focal=1093%2C383",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Muere Martín ‘Sonrisas’ Santana, joven atleta chileno: “Era el más carismático, el mejor de nosotros”",
-      "link": "https://elpais.com/ https://elpais.com/noticias/deportistas/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/XYZSGKR2DZBFLLIKA3EIVCU6CM.jpg?auth=df3606aa8f486db7f7a8a986a5388f3a0de78aca8b3769ef085495d312bbd0f3&width=414&height=311&smart=true",
       "tipo": "imagen"
     }
   ]

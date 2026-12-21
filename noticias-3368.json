@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "14.10 Comunidad Valenciana - 21/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-21-12-26/17369471/",
+      "imagen": "https://img2.rtve.es/a/17369471/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Así se fraguó el bulo del Bar España.",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/asi-se-fraguo-bulo-del-bar-espana/17369050/",
       "imagen": "https://img2.rtve.es/a/17369050/?imgProgApi=imgBackground&w=800",
@@ -21,19 +27,13 @@
     {
       "titulo": "8.45 Informativo Valencia - 21/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-21-12-26/17369185/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://img2.rtve.es/a/17369185/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
     },
     {
       "titulo": "7.45 Comunidad Valenciana - 21/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-21-12-26/17368479/",
       "imagen": "https://img2.rtve.es/a/17368479/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Comunidad Valenciana - 20/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/mediodia-rne-comunidad-valenciana-20-12-26/17368064/",
-      "imagen": "https://img2.rtve.es/a/17368064/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

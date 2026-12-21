@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las lluvias de la borrasca Diane normalizan los ríos de Cantabria",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/lluvias-borrasca-diane-normalizan-rios-cantabria/17369276/",
+      "imagen": "https://img2.rtve.es/a/17369276/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Cantabria - 21/12/2026",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-21-12-2026/17369232/",
       "imagen": "https://img2.rtve.es/a/17369232/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Tarde - 18/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/informativo-tarde-18-12-26/17366906/",
       "imagen": "https://img2.rtve.es/a/17366906/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Cantabria - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-18-12-26/17366176/",
-      "imagen": "https://img2.rtve.es/a/17366176/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
