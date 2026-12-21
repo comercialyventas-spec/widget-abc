@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "¿Cuánto cuesta llenar el depósito hoy, lunes 21 de diciembre? La gasolina sube a 1,465 euros el litro y el diésel sube a 1,641",
+      "link": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-lunes-21-de-diciembre-la-gasolina-sube-a-1465-euros-el-litro-y-el-diesel-sube-a-1641.html",
+      "imagen": "https://cdn.vozpopuli.com/cdn/posts/4245966/hombre-repostando-2909926-580-340.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Precio de la luz hoy, lunes 21 de diciembre: 0,217 euros el kWh de media y el máximo, de 20 a 21 h, a 0,298",
+      "link": "https://www.vozpopuli.com/economia/energia/precio-de-la-luz-hoy-lunes-21-de-diciembre-0217-euros-el-kwh-de-media-y-el-maximo-de-20-a-21-h-a-0298.html",
+      "imagen": "https://cdn.vozpopuli.com/cdn/posts/4245965/factura-luz-2909925-580-340.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Naturgy afronta una demanda por una deuda de 160 millones ligada a la crisis de su negocio en Colombia",
+      "link": "https://www.vozpopuli.com/economia/energia/naturgy-afronta-una-demanda-por-una-deuda-de-160-millones-ligada-a-la-crisis-de-su-negocio-en-colombia.html",
+      "imagen": "https://cdn.vozpopuli.com/cdn/posts/4245891/naturgy-2909928-580-340.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Precio de la gasolina y el diésel hoy, domingo 20 de diciembre: la gasolina se mantiene en 1,433 euros y el diésel baja a 1,607",
       "link": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-domingo-20-de-diciembre-la-gasolina-se-mantiene-en-1433-euros-y-el-diesel-baja-a-1607.html",
       "imagen": "https://cdn.vozpopuli.com/cdn/posts/4245923/gasolinera-2909871-580-340.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Precio de la luz hoy, sábado 19 de diciembre: 0,114 euros el kWh de media y el máximo, de 20 a 21 h, a 0,163",
       "link": "https://www.vozpopuli.com/economia/energia/precio-de-la-luz-hoy-sabado-19-de-diciembre-0114-euros-el-kwh-de-media-y-el-maximo-de-20-a-21-h-a-0163.html",
       "imagen": "https://cdn.vozpopuli.com/cdn/posts/4245882/bombilla-facturas-luz-2909827-580-340.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las tecnológicas buscan en el gas un 'plan B' para alimentar sus centros de datos en España",
-      "link": "https://www.vozpopuli.com/economia/energia/las-tecnologicas-buscan-en-el-gas-un-plan-b-para-alimentar-sus-centros-de-datos-en-espana.html",
-      "imagen": "https://cdn.vozpopuli.com/cdn/posts/4245826/centro-datos-2909685-580-340.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Precio de la gasolina y el diésel hoy, viernes 18 de diciembre: la gasolina baja a 1,434 euros y el diésel baja a 1,611",
-      "link": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-viernes-18-de-diciembre-la-gasolina-baja-a-1434-euros-y-el-diesel-baja-a-1611.html",
-      "imagen": "https://cdn.vozpopuli.com/cdn/posts/4245720/gasolinera-repsol-2909502-580-340.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Precio de la luz hoy, viernes 18 de diciembre: la hora más barata, de 4 a 5 h, a 0,138 euros el kWh",
-      "link": "https://www.vozpopuli.com/economia/energia/precio-de-la-luz-hoy-viernes-18-de-diciembre-la-hora-mas-barata-de-4-a-5-h-a-0138-euros-el-kwh.html",
-      "imagen": "https://cdn.vozpopuli.com/cdn/posts/4245719/bombilla-sobre-facturas-luz-2909500-580-340.jpg",
       "tipo": "imagen"
     }
   ]

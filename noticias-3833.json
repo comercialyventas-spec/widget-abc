@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Hidalgo registra segundo mayor aumento en el precio de la canasta básica; sube 8.24% durante diciembre",
+      "link": "https://www.eluniversal.com.mx/estados/hidalgo-registra-segundo-mayor-aumento-en-el-precio-de-la-canasta-basica-sube-824-durante-diciembre/",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/WWAWYTJ3RNCTTDELVQRBID6QXE.jpg?auth=a2d6116e2e5d72f7358ee313d92096eae809191085d4e475f9e56caa2f5520cc&smart=true&width=500",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Investigan dos muertes violentas de mujeres en Baja California Sur; víctimas tenían 18 y 87 años",
+      "link": "https://www.eluniversal.com.mx/estados/investigan-dos-muertes-violentas-de-mujeres-en-baja-california-sur-victimas-tenian-18-y-87-anos/",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/E7MI6WYUTBCBNAM5FEPIXHQEV4.jpg?auth=e0247d49b315850a36844afcf5485fb0c4cc3c1a6290d45e25387e5c5e605121&smart=true&width=500",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Accidentes viales dejan cinco muertos en Baja California Sur; tres víctimas eran menores de edad",
+      "link": "https://www.eluniversal.com.mx/estados/accidentes-viales-dejan-cinco-muertos-en-baja-california-sur-tres-victimas-eran-menores-de-edad/",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/UZRQS2Z2MNGIZNXGVJU6H6YE3Y.jpg?auth=1bbe405a39552a6edb1bb02fa03582052d04c09bf99b9f2b23eb65180c309739&smart=true&width=500",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Choque entre autobús y tráiler deja un muerto y 28 lesionados en Chiapas; siete menores están entre los heridos",
       "link": "https://www.eluniversal.com.mx/estados/choque-entre-autobus-y-trailer-deja-un-muerto-y-28-lesionados-en-chiapas-siete-menores-estan-entre-los-heridos/",
       "imagen": "https://www.eluniversal.com.mx/resizer/v2/HJ4HWPNZJZG23MK7K7RGX5OKWI.jpeg?auth=b4f455898a57680bb8042816b2377a6fcd5c2433be1b2ed72ded96203755b798&smart=true&width=500",
@@ -16,24 +34,6 @@
       "titulo": "Reportan tercer interno muerto en penales de Sinaloa en diez días; investigan posible complicación por tuberculosis",
       "link": "https://www.eluniversal.com.mx/estados/reportan-tercer-interno-muerto-en-penales-de-sinaloa-en-diez-dias-investigan-posible-complicacion-por-tuberculosis/",
       "imagen": "https://www.eluniversal.com.mx/resizer/v2/ZQWUAECEMBFEROD4WAACMGOAC4.jpg?auth=78d4c992051abb5671de878f4f707ad3b174cc6f85aee79412d383df0bb39aa0&smart=true&width=500",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mazatlán rescata mil 274 nidos de tortuga marina en 2025 y 2026; liberan crías en 91 eventos públicos",
-      "link": "https://www.eluniversal.com.mx/estados/mazatlan-rescata-mil-274-nidos-de-tortuga-marina-en-2025-y-2026-liberan-crias-en-91-eventos-publicos/",
-      "imagen": "https://www.eluniversal.com.mx/resizer/v2/RXTLAMBFHFEKTAAX2KSCLOD6DY.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Accidente del Tuzobús deja siete lesionados en Pachuca; unidad Exprés choca contra estación Centro de Justicia Poniente",
-      "link": "https://www.eluniversal.com.mx/estados/accidente-del-tuzobus-deja-siete-lesionados-en-pachuca-unidad-expres-choca-contra-estacion-centro-de-justicia-poniente/",
-      "imagen": "https://www.eluniversal.com.mx/resizer/v2/Z5MLH7OTWJDT5KNOCWL66S7H24.png?auth=7b9c9db272dbfd13083e4e295c97b6c86b14e7cf6e39d20e7be1b59c47821f64&smart=true&width=500",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Verbena de Culiacán acerca a policías, Ejército y Guardia Nacional con las familias; realizan actividades para promover la cultura de la paz",
-      "link": "https://www.eluniversal.com.mx/estados/verbena-de-culiacan-acerca-a-policias-ejercito-y-guardia-nacional-con-las-familias-realizan-actividades-para-promover-la-cultura-de-la-paz/",
-      "imagen": "https://www.eluniversal.com.mx/resizer/v2/WHAL3BTW7NBANAW4LH7XFD5W2A.jpg?auth=12968e5d914cec3529248a3c330536cbad9e2a07026542c03f700d3109e2dab0&smart=true&width=500",
       "tipo": "imagen"
     }
   ]

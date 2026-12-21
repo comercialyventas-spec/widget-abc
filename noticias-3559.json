@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Telenavarra 2 - 21/12/2026",
+      "link": "https://www.rtve.es/play/videos/telenavarra/telenavarra-2-21-12-2026/17369447/",
+      "imagen": "https://img.rtve.es/imagenes/telenavarra-2-21122026/1797864616485.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Tiempo en la Comunidad de Navarra - 21/12/2026",
       "link": "https://www.rtve.es/play/videos/telenavarra/tiempo-comunidad-navarra-21-12-2026/17369282/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-comunidad-navarra-21122026/1797861163492.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Los mercadillos navideños toman Pamplona",
       "link": "https://www.rtve.es/play/videos/telenavarra/mercadillos-navidenos-toman-pamplona/17369205/",
       "imagen": "https://img.rtve.es/imagenes/mercadillos-navidenos-toman-pamplona/01797860592734.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Bares y restaurantes a rebosar por las comidas de empresa",
-      "link": "https://www.rtve.es/play/videos/telenavarra/bares-restaurantes-rebosar-comidas-empresa/17366224/",
-      "imagen": "https://img.rtve.es/imagenes/bares-restaurantes-rebosar-comidas-empresa/01797602771018.png",
       "tipo": "imagen"
     }
   ]

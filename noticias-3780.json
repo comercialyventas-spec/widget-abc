@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un ciberataque contra la DGT obliga a interrumpir varios de sus servicios durante los próximos días",
+      "link": "https://www.rtve.es/noticias/20261221/ciberataque-dgt-interrumpe-varios-servicios/17369599.shtml",
+      "imagen": "https://img.rtve.es/imagenes/ciberataque-dgt-interrumpe-varios-servicios/01797870433438.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La DGT activa la operación salida de Navidad con una previsión de casi 24 millones de desplazamientos",
       "link": "https://www.rtve.es/noticias/20261218/dgt-activa-operacion-salida-navidad-24-millones-desplazamientos/17364788.shtml",
       "imagen": "https://img.rtve.es/imagenes/dgt-activa-operacion-salida-navidad-24-millones-desplazamientos/01797524929586.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Centros de regulación y control del tráfico ferroviario: cómo y quiénes gestionan la circulación de los trenes en España",
       "link": "https://www.rtve.es/noticias/20261029/centros-control-circulacion-trafico-trenes-crc/17288548.shtml",
       "imagen": "https://img.rtve.es/imagenes/centros-control-circulacion-trafico-trenes-crc/01793274543595.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los Mossos investigan si había demasiados pasajeros de pie en el autobús siniestrado en Fogars con decenas de heridos",
-      "link": "https://www.rtve.es/noticias/20261026/mossos-investigan-pasajeros-pie-autobus-fogars-heridos/17283473.shtml",
-      "imagen": "https://img.rtve.es/imagenes/mossos-investigan-pasajeros-pie-autobus-fogars-heridos/01793046558283.jpg",
       "tipo": "imagen"
     }
   ]

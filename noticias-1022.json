@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Delcy Rodríguez excluye a María Corina Machado y Edmundo González de los indultos",
-      "link": "https://www.abc.es/internacional/delcy-rodriguez-excluye-maria-corina-machado-edmundo-20261221210900-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/21/corina-perkins-rocha-RdPdS53ErvrZdzje40ySVvL-1200x840@diario_abc.jpg"
-    },
-    {
       "titulo": "El agresor de Carlos Mazón se entrega en una comisaría de Alicante",
       "link": "https://www.abc.es/espana/comunidad-valenciana/agresor-carlos-mazon-entrega-comisaria-alicante-20261221213721-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/WhatsApp%20Image%202026-12-21%20at%2020.12.52-kUaF-U40999089368nKG-1200x840@diario_abc.jpeg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/WhatsApp%20Image%202026-12-21%20at%2020.12.52-kUaF-U40999089368nKG-1200x840@diario_abc.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Delcy Rodríguez excluye a María Corina Machado y Edmundo González de los indultos",
+      "link": "https://www.abc.es/internacional/delcy-rodriguez-excluye-maria-corina-machado-edmundo-20261221210900-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/21/corina-perkins-rocha-RdPdS53ErvrZdzje40ySVvL-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Cuánto dinero se reparte y cuáles son los premios",
       "link": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-sorteo-horario-premios-dia-20261220085500-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/loteria-de-navidad/2026/12/20/ltltlt-U4094419908896-U40944447064sd-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/loteria-de-navidad/2026/12/20/ltltlt-U4094419908896-U40944447064sd-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "«Sánchez de fugitivo de película»",
       "link": "https://www.abc.es/espana/sanchez-fugitivo-pelicula-20261221210013-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/foto%20chapu-Rd5Dq9eqNt8N8J6Q4FRCS0J-1200x672@diario_abc.png"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/foto%20chapu-Rd5Dq9eqNt8N8J6Q4FRCS0J-1200x672@diario_abc.png",
+      "tipo": "imagen"
     },
     {
       "titulo": "Técnicas Reunidas vuelve al Ibex 35 siete años después para sustituir a Acciona Energía",
       "link": "https://www.abc.es/economia/tecnicas-reunidas-vuelve-ibex-siete-anos-despues-20261221102448-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/21/1521790292-kk8H-U409843555234HF-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/21/1521790292-kk8H-U409843555234HF-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Un juzgado imputa al Barça, Bartomeu y al hermano de Messi por delito fiscal tras la querella de la Fiscalía",
       "link": "https://www.abc.es/deportes/juzgado-imputa-barca-bartomeu-delito-fiscal-tras-20261221165048-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/21/bartomeu-abc-RAfejOgkbPlXwDSxvuElO5N-1200x840@diario_abc.jpeg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/21/bartomeu-abc-RAfejOgkbPlXwDSxvuElO5N-1200x840@diario_abc.jpeg",
+      "tipo": "imagen"
     }
   ]
 }

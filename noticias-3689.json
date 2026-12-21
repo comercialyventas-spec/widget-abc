@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Marta Verona",
+      "link": "https://www.rtve.es/play/audios/menudo-cuadro/marta-verona/17345896/",
+      "imagen": "https://img2.rtve.es/a/17345896/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¡Menudo cuadro! Fresh - Javi Hoyos",
       "link": "https://www.rtve.es/play/audios/menudo-cuadro/javi-hoyos/17337102/",
       "imagen": "https://img2.rtve.es/a/17337102/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Jau Fornés y Félix Sabroso",
       "link": "https://www.rtve.es/play/audios/menudo-cuadro/jau-fornes-felix-sabroso/17312984/",
       "imagen": "https://img2.rtve.es/a/17312984/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¡Menudo cuadro! - Jacob Petrus",
-      "link": "https://www.rtve.es/play/audios/menudo-cuadro/jacob-petrus/17311824/",
-      "imagen": "https://img2.rtve.es/a/17311824/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

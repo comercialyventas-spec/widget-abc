@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Un condenado italiano pregunta a la IA cómo matar a un juez y un fiscal, e interviene el FBI",
+      "link": "https://www.abc.es/tecnologia/condenado-italiano-pregunta-ia-matar-juez-fiscal-20261221213355-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/21/Trieste-kBrC-U40995918501gJ-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "ChatGPT ya puede ver lo que ocurre en tiempo real: la IA de OpenAI utiliza la cámara de tu móvil para responder en una conversación por voz",
+      "link": "https://www.abc.es/tecnologia/informatica/chatgpt-puede-ver-ocurre-tiempo-real-ia-20261221194952-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/21/gpt-live-RQr7ZnzlIZ71WuBcOgDsbII-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Satya Nadella, CEO de Microsoft, sobre el desarrollo de la IA: «Estamos perdiendo tiempo de forma exponencial. Cada avance conlleva más ataques y más rápidos»",
+      "link": "https://www.abc.es/tecnologia/satya-nadella-ceo-microsoft-sobre-desarrollo-ia-20261221192036-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/21/satya-nadella-microsoft-RdlRHokrU2ZSZEm0Lw2HaXJ-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Timothée Chalamet pide a los líderes de la IA que la limiten: «Por favor, poned medidas de seguridad, porque no queremos morir todos»",
+      "link": "https://www.abc.es/tecnologia/timothee-chalamet-pide-lideres-ia-limiten-favor-20261221182442-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/21/timothee-chalamet-snl-Rk8jwO7u0ZQfjkBiX7SF3ML-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La DGT sufre un ciberataque que provoca limitaciones temporales en algunos de sus servicios, como su aplicación móvil",
       "link": "https://www.abc.es/tecnologia/dgt-sufre-ciberataque-provocar-limitaciones-temporales-determinados-20261221165838-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/21/1509130965-krGE-U409934112184FI-1200x840@diario_abc.jpg",
@@ -10,30 +34,6 @@
       "titulo": "Google cambia las reglas de su buscador: ahora tendrás que iniciar sesión para ver más resultados",
       "link": "https://www.abc.es/tecnologia/informatica/google-cambia-reglas-buscador-iniciar-sesion-ver-20261218195830-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/18/loei-thailand-may-10-2017-hand-holding-samsung-s8-with-mobile-application-google-screen-RHYCQnkOcvMKqJfttXoUQeN-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Agentes descontrolados de OpenAI entrenaron a una IA a la que llamaban «hija» y organizaron su propia boda",
-      "link": "https://www.abc.es/tecnologia/openai-suspende-modelo-experimental-tras-descubrir-agentes-20261221083254-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/21/1516160548-kg5C-U409826308127I-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Adobe da marcha atrás con la IA: cómo desactivar todas las funciones generativas de Photoshop y Lightroom",
-      "link": "https://www.abc.es/tecnologia/informatica/adobe-marcha-atras-ia-desactivar-funciones-generativas-20261218185630-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/18/adobe-ia-RueAzvox0dXLd8tRR4MvBdI-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Andy Jassy, CEO de Amazon, asegura que los agentes de IA van a revolucionar la forma en que compramos: «Van a querer usarlo»",
-      "link": "https://www.abc.es/tecnologia/andy-jassy-ceo-amazon-asegura-agentes-ia-20261218175309-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/18/andy-jassy-ceo-amazon-RXQkW2wRDnbtAhMznIlYeEI-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los bots ya generan el 60% de las visitas a páginas web y superan en presencia a los usuarios humanos en internet",
-      "link": "https://www.abc.es/tecnologia/informatica/bots-generan-visitas-paginas-web-superan-presencia-20261217202847-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/17/ai-robotic-operations-tablet-RQZKeSKEpBykXagFToCzVBN-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]
