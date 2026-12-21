@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Alemania registra aumento de suicidios, sobre todo entre las mujeres",
+      "link": "https://www.dw.com/es/alemania-registra-aumento-de-suicidios-sobre-todo-entre-las-mujeres/a-80271035",
+      "imagen": "https://static.dw.com/image/79656276_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Rusia restablece el tráfico ferroviario por el puente de Crimea",
+      "link": "https://www.dw.com/es/rusia-restablece-el-tráfico-ferroviario-por-el-puente-de-crimea/a-80270000",
+      "imagen": "https://static.dw.com/image/80268379_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Muere a los 92 Frankie Valli, la legendaria voz de The Four Seasons",
       "link": "https://www.dw.com/es/muere-a-los-92-frankie-valli-la-legendaria-voz-de-the-four-seasons/a-80269478",
       "imagen": "https://static.dw.com/image/80268775_6.jpg",
@@ -22,18 +34,6 @@
       "titulo": "OpenAI suspende experimento porque agentes organizaron boda virtual",
       "link": "https://www.dw.com/es/openai-suspende-experimento-porque-agentes-organizaron-boda-virtual/a-80268704",
       "imagen": "https://static.dw.com/image/79668271_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dos buques se incendian tras ataques en el estrecho de Ormuz",
-      "link": "https://www.dw.com/es/dos-buques-se-incendian-tras-ataques-en-el-estrecho-de-ormuz/a-80268690",
-      "imagen": "https://static.dw.com/image/80263287_605.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Primer ministro de Líbano llama a unidad para evitar \"sedición\"",
-      "link": "https://www.dw.com/es/primer-ministro-de-líbano-llama-a-unidad-para-evitar-sedición/a-80268644",
-      "imagen": "https://static.dw.com/image/80176441_6.jpg",
       "tipo": "imagen"
     }
   ]

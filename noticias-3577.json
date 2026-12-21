@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "El Temps - Canvi d'estació amb neu, vent fort i fred",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-canvi-destacio-amb-neu-vent-fort-fred/17369245/",
+      "imagen": "https://img.rtve.es/imagenes/temps-canvi-destacio-amb-neu-vent-fort-fred/01797861546015.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Temps - Neu, vent i fred per començar l'hivern astronòmic",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-neu-vent-fred-per-comencar-lhivern-astronomic/17368560/",
+      "imagen": "https://img.rtve.es/imagenes/temps-neu-vent-fred-per-comencar-lhivern-astronomic/01797842267936.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Temps - La borrasca Diane: pluja, neu, vent i fred",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-borrasca-diane-pluja-neu-vent-fred/17366094/",
       "imagen": "https://img.rtve.es/imagenes/temps-borrasca-diane-pluja-neu-vent-fred/01797599720933.jpg",
@@ -22,18 +34,6 @@
       "titulo": "El Temps - Dijous de canvi de temps amb pluja, neu i ambient d'hivern",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-dijous-canvi-temps-amb-pluja-neu-ambient-dhivern/17362706/",
       "imagen": "https://img.rtve.es/imagenes/temps-dijous-canvi-temps-amb-pluja-neu-ambient-dhivern/01797494175212.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - Canvi de temps: tornen la pluja, la neu i el vent",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-canvi-temps-tornen-pluja-neu-vent/17360409/",
-      "imagen": "https://img.rtve.es/imagenes/temps-canvi-temps-tornen-pluja-neu-vent/01797428005803.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - Úlitm dia de calma, abans d'un canvi de temps amb pluja, neu i vent",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-ulitm-dia-calma-canvi-temps-pluja-neu-vent/17359657/",
-      "imagen": "https://img.rtve.es/imagenes/temps-ulitm-dia-calma-abans-dun-canvi-temps-amb-pluja-neu-vent/01797408246622.png",
       "tipo": "imagen"
     }
   ]

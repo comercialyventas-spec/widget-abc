@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Alerta",
+      "link": "https://www.abc.es/espana/cataluna/alerta-20261221123413-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/salvador-illa--U16753121353pxk-1200x630@diario_abc.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un herido grave tras un incendio en un aparcamiento subterráneo de Cornellà",
+      "link": "https://www.abc.es/espana/cataluna/herido-grave-tras-incendio-aparcamiento-subterraneo-cornella-20261221121558-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/indencio-garaje-cornella-RMWH04ujle1pZoDHVoXaX5N-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Club de Fans de Daniel Cardona",
       "link": "https://www.abc.es/espana/cataluna/club-fans-daniel-cardona-20261221104637-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/illaaaaa-RfKTI0a0skvaUEEiN4C5nPM-1200x840@diario_abc.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Al menos un herido y siete detenidos, seis de ellos menores, en una pelea multitudinaria en el metro de Barcelona",
       "link": "https://www.abc.es/espana/cataluna/herido-siete-detenidos-seis-menores-pelea-multitudinaria-20261220114412-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/20/EuropaPress_6092889_vehiculo_mossos_desquadra_16_julio_2024_barcelona_catalunya_espana_mossos-kyzB-U40972365291opF-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Josep Casas, empresario catalán que se hizo rico a los 35 años: «Yo creo que invertir en alimentación es seguro porque todo el mundo tiene que comer»",
-      "link": "https://www.abc.es/espana/cataluna/josep-casas-empresario-catalan-hizo-rico-anos-20261220100000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/20/1-RMBnNAYW7NKjdPjled1YXJN-1200x840@diario_abc.PNG",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Aliança Catalana propone 18 años de arraigo y conocimiento «exhaustivo» del catalán para acceso a vivienda y Metro a mitad de precio",
-      "link": "https://www.abc.es/espana/cataluna/alianca-catalana-propone-anos-arraigo-conocimiento-exhaustivo-20261220094944-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/20/Captura-RQiWYjOHDF2DYTvFIhFmHwI-1200x840@diario_abc.PNG",
       "tipo": "imagen"
     }
   ]

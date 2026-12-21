@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "OpenAI anuncia una solución a la conjetura de Birch, tercer enigma matemático de un millón de dólares en tres meses",
+      "link": "https://www.abc.es/ciencia/openai-anuncia-solucion-conjetura-birch-tercer-enigma-20261221123127-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/21/altman-RZicAoUY9adSS06AARWCp9O-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los gusanos de Dune existen, tienen forma de pene y guardan el ADN del Cámbrico",
       "link": "https://www.abc.es/ciencia/gusanos-dune-existen-forma-pene-guardan-adn-20261221101428-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/21/dune1-RnrTHJjZ4ZfwOF5dnHoQGGL-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Ponen en duda el canibalismo de los neandertales",
       "link": "https://www.abc.es/ciencia/ponen-duda-canibalismo-neandertales-20261219013019-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/19/neandertal-kwZBiu-RVFiW9fVaicQVaTmUnlDMMI-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Anthropic ofrece cien millones de dólares para investigar cientos de posibles hallazgos genéticos de su IA",
-      "link": "https://www.abc.es/ciencia/anthropic-ofrece-cien-millones-dolares-investigar-cientos-20261219011019-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/18/amodei-RafA1wZWpqB5jnMmN7pybMI-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

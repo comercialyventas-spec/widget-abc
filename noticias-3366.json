@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Edició Matí Catalunya 7.45h - 21/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-catalunya-745h-21-12-2026/17369072/",
+      "imagen": "https://img2.rtve.es/a/17369072/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Edició Matí Catalunya 8.45h - 21/12/2026",
       "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-catalunya-845h-21-12-2026/17368688/",
       "imagen": "https://img2.rtve.es/a/17368688/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Edició Matí Barcelona - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-barcelona-18-12-2026/17366023/",
       "imagen": "https://img2.rtve.es/a/17366023/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Matí Girona - 18/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/girona/17366017/",
-      "imagen": "https://img2.rtve.es/a/17366017/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

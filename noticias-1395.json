@@ -2,6 +2,12 @@
   "noticias": [
     {
       "titulo": "Noticias de Los Ahijones",
+      "link": "https://nuevosureste.es/anuario-nuevo-sureste-2026/",
+      "imagen": "https://nuevosureste.es/wp-content/uploads/2026/12/Nuevo-Sureste-Anuario-2026-800x500-1-400x250.jpg.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Adjudicada por 780.450 euros la redacción del proyecto de la estación de Metro de Los Ahijones y Los Berrocales",
       "link": "https://nuevosureste.es/adjudicado-proyecto-estacion-metro-ahijones-berrocales/",
       "imagen": "https://nuevosureste.es/wp-content/uploads/2024/06/Diseno-sin-titulo-2024-06-06T115250.704-400x250.jpg.webp",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "Vicálvaro aprueba dedicar una calle de Los Ahijones a Luis Miguel Aparisi Laporta",
       "link": "https://nuevosureste.es/calle-luis-miguel-aparisi-laporta-los-ahijones/",
       "imagen": "https://nuevosureste.es/wp-content/uploads/2026/05/etapa-2-los-ahijones-2-400x250.jpg.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los Berrocales será el primer desarrollo de Madrid en probar el nuevo sistema de licencias urbanísticas automatizadas",
-      "link": "https://nuevosureste.es/licencias-berrocales-madriddbp/",
-      "imagen": "https://nuevosureste.es/wp-content/uploads/2026/06/Los-Berrocales-foto-Nuevo-Sureste-1-400x250.jpg.webp",
       "tipo": "imagen"
     }
   ]

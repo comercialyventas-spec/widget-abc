@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ascenso de la cota de nieve",
+      "link": "https://www.rtve.es/play/videos/aqui-la-tierra/ascenso-cota-nieve/17369142/",
+      "imagen": "https://img.rtve.es/imagenes/ascenso-cota-nieve/01797859189060.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Aquí la Tierra - 20/12/26",
       "link": "https://www.rtve.es/play/videos/aqui-la-tierra/20-12-26/17368330/",
       "imagen": "https://img.rtve.es/imagenes/aqui-tierra-201226/01797800461973.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Aquí la Tierra - 18/12/26",
       "link": "https://www.rtve.es/play/videos/aqui-la-tierra/18-12-26/17366995/",
       "imagen": "https://img.rtve.es/imagenes/aqui-tierra-181226/01797627432142.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Sabes qué es el marrón glacé?",
-      "link": "https://www.rtve.es/play/videos/aqui-la-tierra/sabes-marron-glace/17364911/",
-      "imagen": "https://img.rtve.es/imagenes/sabes-marron-glace/01797525370399.png",
       "tipo": "imagen"
     }
   ]

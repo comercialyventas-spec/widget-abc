@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Qué grande es el cine - Duelo de titanes",
+      "link": "https://www.rtve.es/play/videos/que-grande-es-el-cine/duelo-titanes/17337771/",
+      "imagen": "https://img.rtve.es/imagenes/grande-cine-duelo-titanes/01796050224488.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Qué grande es el cine - El fuego y la palabra",
       "link": "https://www.rtve.es/play/videos/que-grande-es-el-cine/fuego-palabra/17336902/",
       "imagen": "https://img.rtve.es/imagenes/grande-cine-fuego-palabra/01796033024329.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Qué grande es el cine - Con él llegó el escándalo",
       "link": "https://www.rtve.es/play/videos/que-grande-es-el-cine/llego-escandalo/17288438/",
       "imagen": "https://img.rtve.es/imagenes/grande-cine-llego-escandalo/01793276174285.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Qué grande es el cine - Los vikingos",
-      "link": "https://www.rtve.es/play/videos/que-grande-es-el-cine/vikingos/17288203/",
-      "imagen": "https://img.rtve.es/imagenes/grande-cine-vikingos/01793269520414.jpg",
       "tipo": "imagen"
     }
   ]

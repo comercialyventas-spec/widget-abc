@@ -2,6 +2,12 @@
   "noticias": [
     {
       "titulo": "Noticias de El Cañaveral",
+      "link": "https://nuevosureste.es/anuario-nuevo-sureste-2026/",
+      "imagen": "https://nuevosureste.es/wp-content/uploads/2026/12/Nuevo-Sureste-Anuario-2026-800x500-1-400x250.jpg.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Asociación Vecinal El Cañaveral organiza una ruta de senderismo por el entorno de la batalla del Jarama en Arganda",
       "link": "https://nuevosureste.es/ruta-senderismo-arganda-batalla-jarama/",
       "imagen": "https://nuevosureste.es/wp-content/uploads/2026/12/Ruta-historica-AV-El-Canaveral-1-400x250.jpg.webp",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "Emera Cañaveral: nueve meses construyendo un hogar en el sureste de Madrid",
       "link": "https://nuevosureste.es/emera-canaveral-2/",
       "imagen": "https://nuevosureste.es/wp-content/uploads/2026/11/ANUARIO-Profesionales-de-Emera-Canaveral-1-400x250.jpg.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El PP gana las elecciones generales del 29N en El Cañaveral, seguido de Vox y PSOE",
-      "link": "https://nuevosureste.es/resultados-elecciones-generales-el-canaveral/",
-      "imagen": "https://nuevosureste.es/wp-content/uploads/2026/11/Elecciones-El-Canaveral-2026-400x250.jpg.webp",
       "tipo": "imagen"
     }
   ]

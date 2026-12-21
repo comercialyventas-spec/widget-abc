@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Viento muy fuerte en el Cantábrico, Mediterráneo y Melilla y nevadas en Pirineos",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-21-12-2026/17368417/",
+      "imagen": "https://img.rtve.es/imagenes/viento-muy-fuerte-cantabrico-mediterraneo-melilla-nevadas-pirineos/01797828836603.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Lluvias abundantes en el Cantábrico y el Pirineo occidental, localmente fuertes",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-131226/17368317/",
       "imagen": "https://img.rtve.es/imagenes/lluvias-abundantes-cantabrico-pirineo-occidental-localmente-fuertes/01797800004023.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Rachas de viento muy fuertes en Galicia, el Cantábrico, Ceuta, Melilla y Baleares",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-191226/17367493/",
       "imagen": "https://img.rtve.es/imagenes/rachas-viento-muy-fuertes-galicia-cantabrico-ceuta-melilla-baleares/01797693299212.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fuerte temporal en Galicia y en el Cantábrico con olas de hasta 15 metros",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/fuerte-temporal-galicia-cantabrico-olas-hasta-15-metros/17367087/",
-      "imagen": "https://img.rtve.es/imagenes/fuerte-temporal-galicia-cantabrico-olas-hasta-15-metros/01797662445052.jpg",
       "tipo": "imagen"
     }
   ]
