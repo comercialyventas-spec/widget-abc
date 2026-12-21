@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Kiko Hernández",
+      "link": "https://www.elconfidencialdigital.com/medios/kiko-hernandez/202612210500001511997.html",
+      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/18/2026121813483462638.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Pancarta de Joan Laporta",
       "link": "https://www.elconfidencialdigital.com/medios/pancarta-joan-laporta/202612172306021511831.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/12/17/2026121722595517138.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Feijóo con Jordi Wild",
       "link": "https://www.elconfidencialdigital.com/medios/feijoo-jordi-wild/202611121900001501940.html",
       "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/11/12/2026111217033772138.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Plató de La Séptima",
-      "link": "https://www.elconfidencialdigital.com/medios/plato-de-la-septima/202611030500001498415.html",
-      "imagen": "https://www.elconfidencialdigital.com//media/elconfidencialdigital/images/2026/10/30/2026103019282738093.jpg",
       "tipo": "imagen"
     }
   ]

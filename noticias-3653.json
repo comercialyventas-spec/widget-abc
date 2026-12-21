@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nous guerrers - La cripta de la Colònia Güell",
+      "link": "https://www.rtve.es/play/videos/nous-guerrers/cripta-colonia-guell-erik-harley/17244704/",
+      "imagen": "https://img.rtve.es/imagenes/nous-guerrers-cripta-colonia-guell/01790944715453.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nous guerrers - La Casa Calvet",
       "link": "https://www.rtve.es/play/videos/nous-guerrers/casa-calvet-erik-harley/17244741/",
       "imagen": "https://img.rtve.es/imagenes/nous-guerrers-casa-calvet/01790948692808.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nous guerrers - El Park Güell",
       "link": "https://www.rtve.es/play/videos/nous-guerrers/park-guell-erik-harley/17244709/",
       "imagen": "https://img.rtve.es/imagenes/nous-guerrers-park-guell/01790934682742.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nous guerrers - La Torre Bellesguard",
-      "link": "https://www.rtve.es/play/videos/nous-guerrers/torre-bellesguard-erik-harley/17234847/",
-      "imagen": "https://img.rtve.es/imagenes/nous-guerrers-torre-bellesguard/01790933842632.jpg",
       "tipo": "imagen"
     }
   ]
