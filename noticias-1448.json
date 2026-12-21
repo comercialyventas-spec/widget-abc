@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Otro fallo de seguridad obliga a OpenAI a apagar una IA que se escribía poemas en vez de diseñar chips",
+      "link": "https://www.eldiario.es/tecnologia/fallo-seguridad-obliga-openai-apagar-ia-escribia-poemas-vez-disenar-chips_1_13750270.html",
+      "imagen": "https://static.eldiario.es/clip/ede5ce2d-788e-43e3-ad43-a60c5bb529e4_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La revuelta que viene en los medios de comunicación",
       "link": "https://www.eldiario.es/economia/revuelta-viene-medios-comunicacion_129_13746667.html",
       "imagen": "https://static.eldiario.es/eldiario/public/file/2025/1128/12/medel.png",
@@ -28,12 +34,6 @@
       "titulo": "La guillotina de Zuckerberg",
       "link": "https://www.eldiario.es/opinion/zona-critica/guillotina-zuckerberg_129_13749376.html",
       "imagen": "https://static.eldiario.es/clip/51b87b0a-717d-49e9-9642-7b2f4dae7ddd_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Que disfruten lo votado",
-      "link": "https://www.eldiario.es/opinion/zona-critica/disfruten-votado_129_13749863.html",
-      "imagen": "https://static.eldiario.es/clip/2685db0b-42f3-4101-a430-0a6e69bc82a4_avatar-200-aspect-ratio_default_0.jpeg",
       "tipo": "imagen"
     }
   ]

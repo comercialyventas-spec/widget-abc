@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "OpenAI detiene un experimento de IA después de que los agentes comenzaran a perseguir sus propios objetivos",
+      "link": "https://www.rtve.es/noticias/20261221/openai-detiene-experimento-ia/17368405.shtml",
+      "imagen": "https://img.rtve.es/imagenes/openai-detiene-experimento-ia/01797826656253.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La Guardia Civil detiene a diez personas por un presunto fraude de 21 millones de euros en el IVA",
       "link": "https://www.rtve.es/noticias/20261218/operacion-guardia-civil-fraude-millones-iva/17366677.shtml",
       "imagen": "https://img.rtve.es/imagenes/operacion-guardia-civil-fraude-millones-iva/01797614426989.jpg",
@@ -28,12 +34,6 @@
       "titulo": "De la cesta de Navidad a las experiencias: cómo han cambiado los regalos de empresa",
       "link": "https://www.rtve.es/noticias/20261212/cesta-navidad-experiencias-cambios-regalos-empresa/17327429.shtml",
       "imagen": "https://img.rtve.es/imagenes/cesta-navidad-experiencias-cambios-regalos-empresa/1701794127441.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Radiografía de las empresas en España: el comercio domina, pero crecen los servicios personales y las inmobiliarias",
-      "link": "https://www.rtve.es/noticias/20261211/radiografia-empresas-espana-comercio-servicios-inmobiliarias/17353348.shtml",
-      "imagen": "https://img.rtve.es/imagenes/radiografia-empresas-espana-comercio-servicios-inmobiliarias/01796992216081.jpg",
       "tipo": "imagen"
     }
   ]

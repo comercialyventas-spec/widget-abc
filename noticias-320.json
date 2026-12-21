@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "ABC te invita a ver en cines 'Licántropo'",
+      "link": "https://www.abc.es/play/cine/abc-invita-ver-cines-licantropo-20261221113937-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/21/WER_Teaser_Quad_digital-R260ZlhMoSjfI3NmqS7VkrO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Llega 'La bola negra' a Movistar Plus: cuándo se podrá ver la película de Los Javis candidata al Oscar en las plataformas",
+      "link": "https://www.abc.es/play/cine/noticias/llega-bola-negra-movistar-plus-podra-ver-20261221070000-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/07/newspaint-1797602086280-1200x840-kLjH-U40948886358BNI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "20 años de 'The Holiday', el clásico navideño que nunca quiso serlo",
       "link": "https://www.abc.es/play/cine/noticias/anos-the-holiday-clasico-navideno-nunca-quiso-20261219011011-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/19/1200_900-RoLibMGM2YbXOpnm4SLTXEL-1200x840@diario_abc.jpeg",
@@ -22,18 +34,6 @@
       "titulo": "'La bola negra' ya tiene fecha de estreno en España: cuándo se podrá ver la película de Los Javis candidata al Oscar en las plataformas",
       "link": "https://www.abc.es/play/cine/noticias/bola-negra-fecha-estreno-espana-podra-ver-20261207131438-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/07/labolanegra-kb5-U40755339962w5B-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crítica de 'Vengadores: Doomsday' (**): Sin tregua, como Peter Sellers en la fiesta de 'El guateque'",
-      "link": "https://www.abc.es/play/cine/criticas/critica-vengadores-doomsday-tregua-peter-sellers-fiesta-20261217102216-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/17/vengadores-cuatro-fantasticos-RrDG5T3pgCwUU6siOdWXSPP-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "'Vengadores: Doomsday', la última bala de Marvel para resucitar el universo de los superhéroes",
-      "link": "https://www.abc.es/play/cine/noticias/vengadores-doomsday-ultima-gran-bala-marvel-20261214011622-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/14/vengadores-doomsday-downey-RJQnVrIXy0wfGG6PxsGFW8K-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

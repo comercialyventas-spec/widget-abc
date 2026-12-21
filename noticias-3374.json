@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Murcia - 21/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-21-12-2026/17368575/",
+      "imagen": "https://img2.rtve.es/a/17368575/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Región de Murcia mañana - 21/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-manana-21-12-2026/17368480/",
+      "imagen": "https://img2.rtve.es/a/17368480/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica de la Región de Murcia - 20/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-20-12-2026/17368413/",
+      "imagen": "https://img2.rtve.es/a/17368413/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica Región de Murcia - 19/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-19-12-2026/17367759/",
       "imagen": "https://img2.rtve.es/a/17367759/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Crónica Región de Murcia - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-18-12-2026/17366268/",
       "imagen": "https://img2.rtve.es/a/17366268/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cartagena Mediodía - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-mediodia-18-12-26/17366153/",
-      "imagen": "https://img2.rtve.es/a/17366153/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía RNE Región de Murcia - 18/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/mediodia-rne-region-murcia-18-12-2026/17365976/",
-      "imagen": "https://img2.rtve.es/a/17365976/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Murcia - 18/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-18-12-2026/17366036/",
-      "imagen": "https://img2.rtve.es/a/17366036/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Muere a los 92 Frankie Valli, la legendaria voz de The Four Seasons",
+      "link": "https://www.dw.com/es/muere-a-los-92-frankie-valli-la-legendaria-voz-de-the-four-seasons/a-80269478",
+      "imagen": "https://static.dw.com/image/80268775_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Adolescente salta a campo de fútbol en Irán y se convierte en símbolo",
+      "link": "https://www.dw.com/es/adolescente-salta-a-campo-de-fútbol-en-irán-y-se-convierte-en-símbolo/a-80268966",
+      "imagen": "https://static.dw.com/image/80268899_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Rescatan a 250 migrantes, incluidos rohinyás, en islas de Tailandia",
+      "link": "https://www.dw.com/es/rescatan-a-250-migrantes-incluidos-rohinyás-en-islas-de-tailandia/a-80268791",
+      "imagen": "https://static.dw.com/image/80163319_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "OpenAI suspende experimento porque agentes organizaron boda virtual",
       "link": "https://www.dw.com/es/openai-suspende-experimento-porque-agentes-organizaron-boda-virtual/a-80268704",
       "imagen": "https://static.dw.com/image/79668271_6.jpg",
@@ -9,31 +27,13 @@
     {
       "titulo": "Dos buques se incendian tras ataques en el estrecho de Ormuz",
       "link": "https://www.dw.com/es/dos-buques-se-incendian-tras-ataques-en-el-estrecho-de-ormuz/a-80268690",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://static.dw.com/image/80263287_605.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Primer ministro de Líbano llama a unidad para evitar \"sedición\"",
       "link": "https://www.dw.com/es/primer-ministro-de-líbano-llama-a-unidad-para-evitar-sedición/a-80268644",
       "imagen": "https://static.dw.com/image/80176441_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "SpaceX aplaza recuperación de cohete Starship",
-      "link": "https://www.dw.com/es/spacex-aplaza-recuperación-de-cohete-starship/a-80268615",
-      "imagen": "https://static.dw.com/image/79951823_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "EEUU: Senado aprueba control a venta de chips tras escándalo de Nvidia",
-      "link": "https://www.dw.com/es/eeuu-senado-aprueba-control-a-venta-de-chips-tras-escándalo-de-nvidia/a-80268587",
-      "imagen": "https://static.dw.com/image/79894268_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hutíes reivindican ataques contra puertos e instalaciones sauditas",
-      "link": "https://www.dw.com/es/hutíes-reivindican-ataques-contra-puertos-e-instalaciones-sauditas/a-80268479",
-      "imagen": "https://static.dw.com/image/79676384_6.jpg",
       "tipo": "imagen"
     }
   ]
