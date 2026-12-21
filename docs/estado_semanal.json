@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14T20:22:47.611Z",
+ "fecha": "2026-12-21T11:28:25.553Z",
  "items": {
   "catalogo:https://0not1.ru/catalog/kurtki/#categoria": {
    "sev": 0,
@@ -11,7 +11,7 @@
   "catalogo:https://24segons.es/es/2-inicio": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (446 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (605 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2025/01/tienda-24-segons.html"
@@ -29,7 +29,7 @@
   "catalogo:https://a-marcomplementos.es/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (447 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (606 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2025/08/a-mar-complementos.html"
@@ -45,7 +45,7 @@
   "catalogo:https://abaco-eshop.com/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (447 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (606 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/abaco.html"
@@ -75,7 +75,7 @@
   "catalogo:https://ageridisleather.gr/sitemap.xml": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (447 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (606 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/ageridis-leather.html"
@@ -89,8 +89,10 @@
    ]
   },
   "catalogo:https://alexamoda.es/1_index_sitemap.xml": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (205 h; el motor la da por caducada a las 72 h)"
+   ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/alexamoda.html"
    ]
@@ -98,7 +100,7 @@
   "catalogo:https://alexandrebirman.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (410 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (569 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/12/alexandre-birman.html"
@@ -135,7 +137,7 @@
   "catalogo:https://androidhomme.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (410 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (569 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/12/android-homme.html"
@@ -151,7 +153,7 @@
   "catalogo:https://ariamoda.com/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (456 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (615 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/ariamoda.html"
@@ -160,7 +162,7 @@
   "catalogo:https://aspesi.com/es-es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (433 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/aspesi.html"
@@ -169,17 +171,15 @@
   "catalogo:https://aunoir.shop/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (433 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (592 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/aunoir.html"
    ]
   },
   "catalogo:https://australialuxeco.com/collections/all": {
-   "sev": 2,
-   "problemas": [
-    "copia de GitHub antigua (410 h; el motor la da por caducada a las 72 h)"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/australia-luxe-collective.html"
    ]
@@ -187,43 +187,61 @@
   "catalogo:https://balardi.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/balardi.html"
    ]
   },
+  "catalogo:https://bambooclothing.co.uk/collections/all": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/bam.html"
+   ]
+  },
   "catalogo:https://bareishop.com/100-calzado": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (213 h; el motor la da por caducada a las 72 h)"
+   ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bareishop.html"
    ]
   },
   "catalogo:https://bareishop.com/101-complemento": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (213 h; el motor la da por caducada a las 72 h)"
+   ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bareishop.html"
    ]
   },
   "catalogo:https://bareishop.com/102-hombre": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (213 h; el motor la da por caducada a las 72 h)"
+   ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bareishop.html"
    ]
   },
   "catalogo:https://bareishop.com/103-mujer": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (213 h; el motor la da por caducada a las 72 h)"
+   ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bareishop.html"
    ]
   },
   "catalogo:https://bareishop.com/144-unisex": {
-   "sev": 1,
+   "sev": 2,
    "problemas": [
+    "copia de GitHub antigua (213 h; el motor la da por caducada a las 72 h)",
     "solo 2 productos"
    ],
    "posts": [
@@ -338,11 +356,18 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/basyco-studio.html"
    ]
   },
-  "catalogo:https://belleyou.com/": {
-   "sev": 2,
+  "catalogo:https://becksondergaard.com/collections/all": {
+   "sev": 3,
    "problemas": [
-    "copia de GitHub antigua (435 h; el motor la da por caducada a las 72 h)"
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
    ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/becksondergaard.html"
+   ]
+  },
+  "catalogo:https://belleyou.com/": {
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/belleyou.html"
    ]
@@ -350,10 +375,19 @@
   "catalogo:https://berkeleysupply.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (433 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/berkeleysupply.html"
+   ]
+  },
+  "catalogo:https://beurbanrunning.com/collections/all": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/be-urban-running.html"
    ]
   },
   "catalogo:https://bevava.com/collections/all": {
@@ -366,7 +400,7 @@
   "catalogo:https://bevava.com/sitemap.xml": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (434 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bevava.html"
@@ -375,7 +409,7 @@
   "catalogo:https://bevava.com/sitemap_products_11.xml?from=9030203244771&to=9131266277603": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (434 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bevava.html"
@@ -384,7 +418,7 @@
   "catalogo:https://bevava.com/sitemap_products_12.xml?from=9131266310371&to=9173541748963": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (434 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bevava.html"
@@ -393,7 +427,7 @@
   "catalogo:https://bevava.com/sitemap_products_13.xml?from=9173541781731&to=9278370021603": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (434 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bevava.html"
@@ -402,7 +436,7 @@
   "catalogo:https://bevava.com/sitemap_products_14.xml?from=9278370054371&to=9674312646883": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (434 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bevava.html"
@@ -411,7 +445,7 @@
   "catalogo:https://bevava.com/sitemap_products_15.xml?from=9674312843491&to=15400754905315": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (434 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bevava.html"
@@ -420,7 +454,7 @@
   "catalogo:https://bevava.com/sitemap_products_16.xml?from=15400755527907&to=15470145306851": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (434 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bevava.html"
@@ -429,16 +463,25 @@
   "catalogo:https://bevava.com/sitemap_products_17.xml?from=15470145405155&to=15501069123811": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (434 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (593 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bevava.html"
    ]
   },
+  "catalogo:https://bialcon.pl/en/sitemap.xml": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (124 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/bialcon.html"
+   ]
+  },
   "catalogo:https://bicosdefio.com/sitemap.xml": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bicosdefio.html"
@@ -447,7 +490,7 @@
   "catalogo:https://bijoya.com/sitemap.xml": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bijoya.html"
@@ -456,7 +499,7 @@
   "catalogo:https://binario09.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (433 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (592 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/binario09.html"
@@ -465,7 +508,7 @@
   "catalogo:https://blackmilkclothing.com/sitemap.xml": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (433 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (592 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/blackmilkclothing.html"
@@ -474,7 +517,7 @@
   "catalogo:https://bluebananabrand.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bluebananabrand.html"
@@ -483,16 +526,25 @@
   "catalogo:https://bold.cl/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bold.html"
    ]
   },
+  "catalogo:https://bonairegijon.es/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (194 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/bonairegijon.html"
+   ]
+  },
   "catalogo:https://bornlivingyoga.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bornlivingyoga.html"
@@ -501,7 +553,7 @@
   "catalogo:https://borow.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/borow.html"
@@ -514,10 +566,28 @@
     "https://farmaciasaliazon.blogspot.com/2026/07/proteccion-solar-labial.html"
    ]
   },
+  "catalogo:https://bridalspain.com/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (194 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/bridalspain.html"
+   ]
+  },
+  "catalogo:https://brookvilleshop.com/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (194 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/brookvilleshop.html"
+   ]
+  },
   "catalogo:https://browniespain.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/browniespain.html"
@@ -526,16 +596,25 @@
   "catalogo:https://bruna.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bruna.html"
    ]
   },
+  "catalogo:https://buganco.es/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (194 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/buganco.html"
+   ]
+  },
   "catalogo:https://byblosofficial.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/byblosofficial.html"
@@ -769,16 +848,25 @@
   "catalogo:https://capriche.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (581 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/capriche.html"
    ]
   },
+  "catalogo:https://cardiemoda.com/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (192 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/cardiemoda.html"
+   ]
+  },
   "catalogo:https://carel-paris.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/carel-paris.html"
@@ -787,10 +875,19 @@
   "catalogo:https://caribustudio.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/caribustudio.html"
+   ]
+  },
+  "catalogo:https://carmenhorneros.com/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (192 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/carmen-horneros.html"
    ]
   },
   "catalogo:https://catchalot.es/index.php?fc=module&module=lgsitemaps&controller=sitemap&name=product_1_1#paginas": {
@@ -812,7 +909,7 @@
   "catalogo:https://charlottesparre.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/charlottesparre.html"
@@ -821,7 +918,7 @@
   "catalogo:https://charoruiz.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/charoruiz.html"
@@ -834,10 +931,19 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/chernimcherno.html"
    ]
   },
+  "catalogo:https://chrisbotti.es/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (192 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/chrisbotti.html"
+   ]
+  },
   "catalogo:https://cloytilde.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/cloytilde.html"
@@ -846,7 +952,7 @@
   "catalogo:https://companiafantastica.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/compania-fantastica.html"
@@ -855,7 +961,7 @@
   "catalogo:https://conguitos.shop/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (410 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (570 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/conguitos.html"
@@ -864,7 +970,7 @@
   "catalogo:https://coosy.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/coosy.html"
@@ -873,7 +979,7 @@
   "catalogo:https://cordeliajames.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/cordeliajames.html"
@@ -882,7 +988,7 @@
   "catalogo:https://cortana.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/cortana.html"
@@ -891,7 +997,7 @@
   "catalogo:https://cultgaia.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/cultgaia.html"
@@ -900,7 +1006,7 @@
   "catalogo:https://curviesmoda.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/curviesmoda.html"
@@ -909,7 +1015,7 @@
   "catalogo:https://cynthiarowley.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/cynthiarowley.html"
@@ -929,6 +1035,33 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/04/if-i-8-const-titulo-item.html"
    ]
   },
+  "catalogo:https://danielleguiziony.com/collections/black-dresses": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/black-dresses-danielleguiziony.html"
+   ]
+  },
+  "catalogo:https://danielleguiziony.com/collections/blazers": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/blazers-danielleguiziony.html"
+   ]
+  },
+  "catalogo:https://danielleguiziony.com/collections/denim": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/denim-danielleguiziony.html"
+   ]
+  },
   "catalogo:https://danielleguiziony.com/collections/guizio-x-puma/": {
    "sev": 1,
    "problemas": [
@@ -938,11 +1071,30 @@
     "https://calzadoaliazon.blogspot.com/2026/06/zapatillas-guizio.html"
    ]
   },
+  "catalogo:https://danielleguiziony.com/collections/halter-tops": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/halter-tops-danielleguiziony.html"
+   ]
+  },
   "catalogo:https://danielleguiziony.com/collections/intimates": {
    "sev": 0,
    "problemas": [],
    "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/intimates-danielleguiziony.html",
     "https://ropaycomplementosaliazon.blogspot.com/2026/06/intimo-guizio.html"
+   ]
+  },
+  "catalogo:https://danielleguiziony.com/collections/knitwear": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/knitwear-danielleguiziony.html"
    ]
   },
   "catalogo:https://danielleguiziony.com/collections/new-arrivals/": {
@@ -960,10 +1112,8 @@
    ]
   },
   "catalogo:https://dannanicole.com/collections/all": {
-   "sev": 2,
-   "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/dannanicole.html"
    ]
@@ -971,7 +1121,7 @@
   "catalogo:https://dawndenim.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (421 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (580 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/dawndenim.html"
@@ -980,10 +1130,28 @@
   "catalogo:https://divisionroadinc.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (420 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (579 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/divisionroadinc.html"
+   ]
+  },
+  "catalogo:https://donacarmen.com/collections/all": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (579 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/donacarmen.html"
+   ]
+  },
+  "catalogo:https://eden-park.com/collections/all": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (578 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/eden-park.html"
    ]
   },
   "catalogo:https://elenebron.es/tienda/": {
@@ -991,6 +1159,24 @@
    "problemas": [],
    "posts": [
     "https://supermercadoaliazon.blogspot.com/2026/05/el-enebron.html"
+   ]
+  },
+  "catalogo:https://elisechalmin.com/collections/all": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/elisechalmin.html"
+   ]
+  },
+  "catalogo:https://es-fascinante.com/collections/all": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (578 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/es-fascinante.html"
    ]
   },
   "catalogo:https://es.benetton.com/collections/all": {
@@ -1001,10 +1187,17 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/cargando-catalogo_6.html"
    ]
   },
+  "catalogo:https://es.churchoflabels.com/store-products-sitemap.xml": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/church-of-labels.html"
+   ]
+  },
   "catalogo:https://esskashoes.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/esska-shoes.html"
@@ -1017,10 +1210,28 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/alysi.html"
    ]
   },
+  "catalogo:https://eu.brandymelville.com/collections/all": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (578 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/eubrandymelville.html"
+   ]
+  },
+  "catalogo:https://evisu.com/collections/all": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (578 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/evisu.html"
+   ]
+  },
   "catalogo:https://farettishoes.co.uk/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/faretti.html"
@@ -1033,9 +1244,20 @@
     "https://supermercadoaliazon.blogspot.com/2026/11/frutos-secos-el-turronero.html"
    ]
   },
+  "catalogo:https://genevieve-avril.fr/1_index_sitemap.xml": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (183 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/genevieve-avril.html"
+   ]
+  },
   "catalogo:https://glusshop.com/": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (213 h; el motor la da por caducada a las 72 h)"
+   ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2025/01/tienda-gluss.html"
    ]
@@ -1050,7 +1272,7 @@
   "catalogo:https://juangomezseleccion.com/23-embutidos": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (657 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (816 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://supermercadoaliazon.blogspot.com/2026/06/embutidos.html"
@@ -1059,7 +1281,7 @@
   "catalogo:https://juangomezseleccion.com/frutas": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (657 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (816 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://supermercadoaliazon.blogspot.com/2026/05/manzanas-fugi.html",
@@ -1070,7 +1292,7 @@
   "catalogo:https://kapl.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (410 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (570 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/kaples-shoes.html"
@@ -1107,7 +1329,7 @@
   "catalogo:https://lambitelli.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/lambitelli.html"
@@ -1120,10 +1342,19 @@
     "https://supermercadoaliazon.blogspot.com/2026/05/la-tienda-del-recreo.html"
    ]
   },
+  "catalogo:https://lifeisporno.com/collections/all": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/life-is-porno.html"
+   ]
+  },
   "catalogo:https://loxuno.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/loxuno.html"
@@ -1132,7 +1363,7 @@
   "catalogo:https://luc.pt/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/luc.html"
@@ -1141,7 +1372,7 @@
   "catalogo:https://marianoshoes.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/mariano-shoes.html"
@@ -1150,7 +1381,7 @@
   "catalogo:https://mewmews.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/mewmews.html"
@@ -1159,7 +1390,7 @@
   "catalogo:https://mimao.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/mimao.html"
@@ -1176,10 +1407,19 @@
   "catalogo:https://mooyius.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (414 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (574 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/mooyius.html"
+   ]
+  },
+  "catalogo:https://nakedcph.com/collections/all?tipo=ropa": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (¿?; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/naked-copenhagen.html"
    ]
   },
   "catalogo:https://naturaselection.com/collections/all": {
@@ -1194,7 +1434,7 @@
   "catalogo:https://nugnes1920.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/nugnes-1920.html"
@@ -1203,7 +1443,7 @@
   "catalogo:https://ottodisanpietro.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (397 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/ottodisanpietro.html"
@@ -1212,7 +1452,7 @@
   "catalogo:https://pablosky.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (410 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (569 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/pablosky.html"
@@ -1228,7 +1468,7 @@
   "catalogo:https://sanddollardubai.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/sand-dollar-dubai.html"
@@ -1237,7 +1477,7 @@
   "catalogo:https://seliarichwood.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (414 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (573 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/seliarichwood.html"
@@ -1246,7 +1486,7 @@
   "catalogo:https://shopdennys.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (397 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/shopdennys.html"
@@ -1255,10 +1495,19 @@
   "catalogo:https://skelliggiftstore.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (397 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/skellig-gift-store.html"
+   ]
+  },
+  "catalogo:https://slamjam.com/collections/all?tipo=ropa": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (¿?; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/slam-jam.html"
    ]
   },
   "catalogo:https://soleramoda.com/collections/all": {
@@ -1271,10 +1520,19 @@
   "catalogo:https://sorrentinoshop.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/12/sorrentino-shop.html"
+   ]
+  },
+  "catalogo:https://starcowparis.com/collections/all?tipo=ropa": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (¿?; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/starcow-paris.html"
    ]
   },
   "catalogo:https://statevenice.com/": {
@@ -1287,17 +1545,15 @@
   "catalogo:https://tiendaevadorca.com/2-INICIO": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (447 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (606 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/a-de-eva.html"
    ]
   },
   "catalogo:https://tierrasafari.com/": {
-   "sev": 2,
-   "problemas": [
-    "copia de GitHub antigua (1091 h; el motor la da por caducada a las 72 h)"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/tierra-safari.html"
    ]
@@ -1305,7 +1561,7 @@
   "catalogo:https://tluxy.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/tluxy.html"
@@ -1314,10 +1570,19 @@
   "catalogo:https://totamona.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (413 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (572 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/totamona.html"
+   ]
+  },
+  "catalogo:https://tres-bien.com/collections/all-clothing": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/tres-bien.html"
    ]
   },
   "catalogo:https://www.11degrees.com/collections/all": {
@@ -1337,7 +1602,7 @@
   "catalogo:https://www.365rider.com/1_es_0_sitemap.xml": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (447 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (606 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/365rider.html"
@@ -1350,6 +1615,13 @@
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/3elfen.html"
+   ]
+  },
+  "catalogo:https://www.3elfen.de/en/collections/shirts": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/shirts-3elfen.html"
    ]
   },
   "catalogo:https://www.3paradis.com/collections/all": {
@@ -1383,7 +1655,7 @@
   "catalogo:https://www.allbirds.eu/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/allbirds.html"
@@ -1411,8 +1683,10 @@
    ]
   },
   "catalogo:https://www.anaisa.es/tienda/#categoria": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (96 h; el motor la da por caducada a las 72 h)"
+   ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/04/ultimas-unidades-annaisa.html"
    ]
@@ -1420,10 +1694,19 @@
   "catalogo:https://www.anandaboutique.es/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (456 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (615 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/ananda-boutique.html"
+   ]
+  },
+  "catalogo:https://www.annefontaine.com/sitemap-en-eu.xml": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (195 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/annefontaine.html"
    ]
   },
   "catalogo:https://www.antonelle.fr": {
@@ -1432,6 +1715,15 @@
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/espera-unos-segundos-cargando-productos_9.html",
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/antonelle.html"
+   ]
+  },
+  "catalogo:https://www.antonymorato.com/media/sitemap/es/sitemap.xml": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (195 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/antonymorato.html"
    ]
   },
   "catalogo:https://www.arabalez.com": {
@@ -1449,6 +1741,15 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/cargando-catalogo_51.html"
    ]
   },
+  "catalogo:https://www.attitude-morlaix.com/2-accueil": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (195 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/attitude-morlaix.html"
+   ]
+  },
   "catalogo:https://www.azzhoteles.com/es/azz-guadacorte/habitaciones/#categoria": {
    "sev": 0,
    "problemas": [],
@@ -1463,6 +1764,24 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/beelionstore.html"
    ]
   },
+  "catalogo:https://www.bestmoda.cz/sitemap.xml": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (159 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/bestmoda.html"
+   ]
+  },
+  "catalogo:https://www.bidibadu.com/collections/all": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/bidi-badu.html"
+   ]
+  },
   "catalogo:https://www.bimbaylola.com/es_es/sitemap_index.xml": {
    "sev": 0,
    "problemas": [],
@@ -1470,10 +1789,19 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/05/alvaro-moreno-es-una-marca-andaluza-de.html"
    ]
   },
+  "catalogo:https://www.bimbaylola.com/es_es/sitemap_index.xml#filtro=/es_es/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (187 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/bimba-y-lola.html"
+   ]
+  },
   "catalogo:https://www.blacklimba.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/blacklimba.html"
@@ -1482,7 +1810,7 @@
   "catalogo:https://www.bonissima.es/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (432 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (591 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bonissima.html"
@@ -1491,7 +1819,7 @@
   "catalogo:https://www.bowsboutiques.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/bows-boutiques.html"
@@ -1511,6 +1839,78 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/06/faldas-brownie-spain.html"
    ]
   },
+  "catalogo:https://www.browniespain.com/es-es/collections/party-and-events": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/party-and-events-browniespain.html"
+   ]
+  },
+  "catalogo:https://www.browniespain.com/es-es/collections/pendientes": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/pendientes-browniespain.html"
+   ]
+  },
+  "catalogo:https://www.browniespain.com/es-es/collections/pulseras": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/pulseras-browniespain.html"
+   ]
+  },
+  "catalogo:https://www.browniespain.com/es-es/collections/relojes": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/relojes-browniespain.html"
+   ]
+  },
+  "catalogo:https://www.browniespain.com/es-es/collections/ropa": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/ropa-browniespain.html"
+   ]
+  },
+  "catalogo:https://www.browniespain.com/es-es/collections/ropa-de-lino": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/ropa-de-lino-browniespain.html"
+   ]
+  },
+  "catalogo:https://www.brunotti.com/collections/all": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/brunotti.html"
+   ]
+  },
+  "catalogo:https://www.bugatti-fashion.com/collections/all": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/bugatti.html"
+   ]
+  },
   "catalogo:https://www.cafesoquendo.com/product-sitemap.xml": {
    "sev": 0,
    "problemas": [],
@@ -1519,10 +1919,8 @@
    ]
   },
   "catalogo:https://www.callashoes.co.uk/collections/all": {
-   "sev": 2,
-   "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/calla-shoes.html"
    ]
@@ -1548,6 +1946,15 @@
     "https://videojuegosaliazon.blogspot.com/2026/11/chollo-games.html"
    ]
   },
+  "catalogo:https://www.cks-fashion.com/nl-be/sitemap_index.xml#filtro=/nl-be/": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (187 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/cks-fashion.html"
+   ]
+  },
   "catalogo:https://www.comprafrutaonline.com/#categoria": {
    "sev": 0,
    "problemas": [],
@@ -1563,10 +1970,8 @@
    ]
   },
   "catalogo:https://www.cristianzerotre.com/collections/all": {
-   "sev": 2,
-   "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/cristian-zerotre.html"
    ]
@@ -1574,9 +1979,10 @@
   "catalogo:https://www.dodo.club/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (420 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (579 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/dodoclub_01148861976.html",
     "https://ropaycomplementosaliazon.blogspot.com/2026/12/dodoclub.html"
    ]
   },
@@ -1594,31 +2000,83 @@
     "https://ropaycomplementosaliazon.blogspot.com/2026/06/faldas-mujer-el-ganso.html"
    ]
   },
+  "catalogo:https://www.elpelut.com/collections/all": {
+   "sev": 3,
+   "problemas": [
+    "sin copia en GitHub: depende del NAS (sale «Ver productos» hasta que el lector toca la página)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/elpelut.html"
+   ]
+  },
   "catalogo:https://www.emmylondon.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/emmy-london.html"
    ]
   },
+  "catalogo:https://www.etam.es/sitemap_1-image.xml": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/etam.html"
+   ]
+  },
+  "catalogo:https://www.falke.com/es_es/sitemap/product/?index=2": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (187 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/falke.html"
+   ]
+  },
+  "catalogo:https://www.filson.eu/collections/all": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (575 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/filson.html"
+   ]
+  },
   "catalogo:https://www.game.es/ofertas": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (419 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (578 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://videojuegosaliazon.blogspot.com/2026/11/game.html"
    ]
   },
+  "catalogo:https://www.guineachic.com/sitemap_images.xml": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (183 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/guineachic.html"
+   ]
+  },
   "catalogo:https://www.heavenlyfeet.co.uk/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/heavenly-feet.html"
+   ]
+  },
+  "catalogo:https://www.instintobcn.com/1_index_sitemap.xml": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (183 h; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/instintobcn.html"
    ]
   },
   "catalogo:https://www.joselito.com/collections/all": {
@@ -1631,7 +2089,7 @@
   "catalogo:https://www.ladyros.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/lady-ros.html"
@@ -1640,7 +2098,7 @@
   "catalogo:https://www.lexception.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/lexception.html"
@@ -1649,7 +2107,7 @@
   "catalogo:https://www.linzi.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/12/linzi.html"
@@ -1683,7 +2141,7 @@
   "catalogo:https://www.manida.it/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/manida.html"
@@ -1692,7 +2150,7 @@
   "catalogo:https://www.mc2saintbarth.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (397 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/mc2-saint-barth.html"
@@ -1701,7 +2159,7 @@
   "catalogo:https://www.merkal.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (410 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (569 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/12/merkal.html"
@@ -1724,7 +2182,7 @@
   "catalogo:https://www.mmoga.es/Nintendo/Switch/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (415 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (574 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://videojuegosaliazon.blogspot.com/2026/11/mmoga.html"
@@ -1733,7 +2191,7 @@
   "catalogo:https://www.mmoga.es/Playstation-Network/Claves-de-juego-Playstation-5/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (415 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (574 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://videojuegosaliazon.blogspot.com/2026/11/mmoga.html"
@@ -1742,7 +2200,7 @@
   "catalogo:https://www.mmoga.es/Playstation-Network/Playstation-4-Game-Keys/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (414 h; el motor la da por caducada a las 72 h)",
+    "copia de GitHub antigua (574 h; el motor la da por caducada a las 72 h)",
     "solo 3 productos"
    ],
    "posts": [
@@ -1752,7 +2210,7 @@
   "catalogo:https://www.mmoga.es/Steam-Juegos/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (415 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (574 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://videojuegosaliazon.blogspot.com/2026/11/mmoga.html"
@@ -1761,7 +2219,7 @@
   "catalogo:https://www.mmoga.es/Xbox-Live/Xbox-Series-XS-Game-Keys/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (415 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (574 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://videojuegosaliazon.blogspot.com/2026/11/mmoga.html"
@@ -1802,7 +2260,7 @@
   "catalogo:https://www.pjbyiannuzzi.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/pj-iannuzzi.html"
@@ -1811,7 +2269,7 @@
   "catalogo:https://www.pottersofbuxton.co.uk/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (399 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (558 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/potters-of-buxton.html"
@@ -1857,7 +2315,7 @@
   "catalogo:https://www.sisteronline.co.uk/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (397 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/sisteronline.html"
@@ -1873,7 +2331,7 @@
   "catalogo:https://www.sommerswim.eu/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (413 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (572 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/sommerswim.html"
@@ -1882,10 +2340,19 @@
   "catalogo:https://www.soyoaxaca.com/sitemap.xml": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (538 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (697 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://supermercadoaliazon.blogspot.com/2026/06/soy-oaxaca-es-una-plataforma-de.html"
+   ]
+  },
+  "catalogo:https://www.thenextdoor.fr/collections/all?tipo=ropa": {
+   "sev": 2,
+   "problemas": [
+    "copia de GitHub antigua (¿?; el motor la da por caducada a las 72 h)"
+   ],
+   "posts": [
+    "https://ropaycomplementosaliazon.blogspot.com/2026/12/the-next-door.html"
    ]
   },
   "catalogo:https://www.todoconsolas.com/1_es_1_sitemap.xml": {
@@ -1900,7 +2367,7 @@
   "catalogo:https://www.viamonteshop.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://ropaycomplementosaliazon.blogspot.com/2026/11/via-monte-shop.html"
@@ -1909,7 +2376,7 @@
   "catalogo:https://www.xtralife.com/": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (419 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (578 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://videojuegosaliazon.blogspot.com/2026/11/xtralife.html"
@@ -1939,7 +2406,7 @@
   "catalogo:https://xtistore.com/collections/all": {
    "sev": 2,
    "problemas": [
-    "copia de GitHub antigua (398 h; el motor la da por caducada a las 72 h)"
+    "copia de GitHub antigua (557 h; el motor la da por caducada a las 72 h)"
    ],
    "posts": [
     "https://calzadoaliazon.blogspot.com/2026/11/xtistore.html"
@@ -1990,7 +2457,7 @@
   "noticias-10": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 11.1 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/07/argentina-newtral.html"
@@ -2038,10 +2505,8 @@
    ]
   },
   "noticias-1029": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 9.7 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/07/andalucia-el-debate.html"
    ]
@@ -2068,24 +2533,26 @@
    ]
   },
   "noticias-1038": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/vivienda-el-debate.html"
    ]
   },
   "noticias-1039": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.7 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/opinion-el-debate.html"
    ]
   },
   "noticias-104": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.8 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/magazine-moda-la-vanguardia.html"
    ]
@@ -2164,19 +2631,15 @@
    ]
   },
   "noticias-1056": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 11.1 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/restaurantes-el-debate.html"
    ]
   },
   "noticias-106": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/mascotas-la-vanguardia_01064471051.html"
    ]
@@ -2184,7 +2647,7 @@
   "noticias-1061": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días",
+    "sin cambios desde hace 3.6 días",
     "solo 2 noticias"
    ],
    "posts": [
@@ -2246,7 +2709,7 @@
   "noticias-1071": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días",
+    "sin cambios desde hace 3.6 días",
     "enlaces de otras webs (eldebatedehoy.es)"
    ],
    "posts": [
@@ -2298,7 +2761,7 @@
   "noticias-1084": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.0 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/el-tiempo-abc.html"
@@ -2307,7 +2770,7 @@
   "noticias-1086": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.6 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/hemeroteca-abc.html"
@@ -2328,10 +2791,8 @@
    ]
   },
   "noticias-109": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/narrativas-visuales-la-vanguardia.html"
    ]
@@ -2344,16 +2805,19 @@
    ]
   },
   "noticias-1091": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.7 días",
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/comunicacion-el-confidencial_02053302004.html"
    ]
   },
   "noticias-1092": {
-   "sev": 0,
+   "sev": 2,
    "problemas": [
-    "el feed responde sin noticias"
+    "sin cambios desde hace 3.3 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/sociedad-el-confidencial_0344866593.html"
@@ -2361,14 +2825,18 @@
   },
   "noticias-1093": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/blogs-el-confidencial.html"
    ]
   },
   "noticias-1098": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/mercados-el-confidencial_01435886550.html"
    ]
@@ -2384,7 +2852,7 @@
   "noticias-110": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 6.5 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/natural-la-vanguardia_0701247390.html"
@@ -2407,7 +2875,8 @@
   "noticias-1102": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.6 días"
+    "sin cambios en más de 15 días",
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/finanzas-personales-el-confidencial_01535614634.html"
@@ -2430,10 +2899,8 @@
    ]
   },
   "noticias-1109": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 9.3 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/ciencias-publicoes.html"
    ]
@@ -2476,16 +2943,17 @@
   "noticias-1122": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.6 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/04/mexico-el-pais.html"
    ]
   },
   "noticias-1128": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 9.7 días"
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/internacional-el-pais.html"
@@ -2494,7 +2962,7 @@
   "noticias-113": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.7 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/participacion-la-vanguardia_0714106325.html"
@@ -2503,7 +2971,8 @@
   "noticias-1136": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.4 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/09/andalucia-el-pais.html"
@@ -2517,9 +2986,9 @@
    ]
   },
   "noticias-1148": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 10.0 días"
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://educacionaliazon.blogspot.com/2026/10/el-pais-educacion.html"
@@ -2533,16 +3002,19 @@
    ]
   },
   "noticias-1150": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.6 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/ciencia-el-pais.html"
    ]
   },
   "noticias-1153": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 10.0 días"
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/cultura-el-pais.html"
@@ -2551,16 +3023,17 @@
   "noticias-1154": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.0 días"
+    "sin cambios en más de 15 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/deportes-el-pais.html"
    ]
   },
   "noticias-1155": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/futbol-el-pais.html"
@@ -2569,7 +3042,8 @@
   "noticias-1156": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.7 días"
+    "sin cambios desde hace 6.5 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/baloncesto-el-pais.html"
@@ -2578,17 +3052,16 @@
   "noticias-1165": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/gente-el-pais_0596579814.html"
    ]
   },
   "noticias-117": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.7 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/pop-la-vanguardia.html"
    ]
@@ -2622,8 +3095,10 @@
    ]
   },
   "noticias-1190": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.9 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/motor-ok-diario.html"
    ]
@@ -2662,42 +3137,38 @@
   "noticias-1216": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 9.8 días"
+    "sin cambios desde hace 3.4 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/feminismo-newtral_02109394168.html"
    ]
   },
   "noticias-1217": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/datos-inflacion-newtral.html"
    ]
   },
   "noticias-122": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/series-la-vanguardia_0449931441.html"
    ]
   },
   "noticias-1220": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/mundo-efe.html"
    ]
   },
   "noticias-1221": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/economia-efe.html"
    ]
@@ -2705,7 +3176,8 @@
   "noticias-1223": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 6.4 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/cultura-efe.html"
@@ -2722,66 +3194,69 @@
    ]
   },
   "noticias-1235": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días",
-    "feed: HTTP 503"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/08/cataluna-efe.html"
    ]
   },
   "noticias-1236": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/ultima-hora-voz-populi.html"
    ]
   },
   "noticias-1237": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/espana-voz-populi.html"
    ]
   },
   "noticias-1238": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 10.3 días"
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/politica-voz-populi.html"
    ]
   },
   "noticias-1239": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 10.0 días"
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/defensa-voz-populi.html"
    ]
   },
   "noticias-124": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/suscriptores-la-vanguardia.html"
    ]
   },
   "noticias-1240": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/tribunales-voz-populi.html"
    ]
   },
   "noticias-1241": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/sucesos-voz-populi.html"
    ]
@@ -2789,7 +3264,8 @@
   "noticias-1242": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/casa-real-voz-populi.html"
@@ -2798,7 +3274,7 @@
   "noticias-125": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 9.8 días"
+    "sin cambios desde hace 3.4 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/la-vanguardia-programacion-tv.html"
@@ -2806,28 +3282,36 @@
   },
   "noticias-1254": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/economia-voz-populi.html"
    ]
   },
   "noticias-1255": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/empresas-voz-populi.html"
    ]
   },
   "noticias-1256": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/banca-voz-populi.html"
    ]
   },
   "noticias-1257": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/distribucion-voz-populi.html"
    ]
@@ -2836,7 +3320,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/fiscal-voz-populi.html"
@@ -2844,7 +3329,9 @@
   },
   "noticias-1259": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/macroeconomia-voz-populi.html"
    ]
@@ -2858,43 +3345,56 @@
   },
   "noticias-1260": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/inmobiliario-voz-populi.html"
    ]
   },
   "noticias-1261": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/transporte-voz-populi.html"
    ]
   },
   "noticias-1262": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/energia-voz-populi_0276198643.html",
     "https://periodicosaliazon.blogspot.com/2026/09/energia-voz-populi.html"
    ]
   },
   "noticias-1263": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.6 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/internacional-voz-populi.html"
    ]
   },
   "noticias-1264": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/opinion-voz-populi.html"
    ]
   },
   "noticias-1265": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/actualidad-voz-populi.html"
    ]
@@ -2902,7 +3402,7 @@
   "noticias-127": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.3 días"
+    "sin cambios desde hace 3.4 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/eventos-la-vanguardia.html"
@@ -2911,7 +3411,8 @@
   "noticias-1272": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 12.0 días"
+    "sin cambios en más de 15 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/ciencia-voz-populi.html"
@@ -2920,7 +3421,7 @@
   "noticias-128": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.7 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/foros-de-vanguardia.html"
@@ -2936,10 +3437,8 @@
    ]
   },
   "noticias-13": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/turismo-el-plural.html"
    ]
@@ -2947,36 +3446,44 @@
   "noticias-130": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 12.0 días"
+    "sin cambios desde hace 3.4 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/dossier-la-vanguardia.html"
    ]
   },
   "noticias-1300": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.9 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/casinos-mediterraneo-digital.html"
    ]
   },
   "noticias-1301": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/sexo-mediterraneo-digital.html"
    ]
   },
   "noticias-1302": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.3 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/opinion-mediterraneo-digital.html"
    ]
   },
   "noticias-132": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.2 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/junior-report-la-vanguardia.html"
    ]
@@ -2984,7 +3491,7 @@
   "noticias-1329": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.3 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/politica-mediterraneo-digital.html"
@@ -3047,7 +3554,7 @@
   "noticias-137": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 9.3 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/cultura-y-deportes-el-orden-mundial.html"
@@ -3091,8 +3598,10 @@
    ]
   },
   "noticias-1390": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.6 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/motor-el-pais.html"
    ]
@@ -3115,7 +3624,7 @@
   "noticias-140": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 11.8 días"
+    "sin cambios desde hace 5.1 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/en-profundidad-el-orden-mundial.html"
@@ -3123,21 +3632,27 @@
   },
   "noticias-1403": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/emprendedores-el-confidencial.html"
    ]
   },
   "noticias-141": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/entrevistas-el-orden-mundial.html"
    ]
   },
   "noticias-1412": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/formula-1-el-confidencial.html"
    ]
@@ -3145,7 +3660,7 @@
   "noticias-142": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 12.0 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/relaciones-internacionales-el-orden.html"
@@ -3167,7 +3682,9 @@
   },
   "noticias-1440": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/bienestar-el-confidencial.html"
    ]
@@ -3203,7 +3720,7 @@
   "noticias-145": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 11.4 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/libros-peliculas-y-series-el-orden.html"
@@ -3226,24 +3743,26 @@
    ]
   },
   "noticias-147": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.9 días"
+   ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/08/estados-unidos-el-orden-mundial.html"
    ]
   },
   "noticias-148": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/mapas-y-graficos-el-orden-mundial.html"
    ]
   },
   "noticias-149": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/nuevas-fronteras-el-orden-mundial.html"
    ]
@@ -3251,7 +3770,7 @@
   "noticias-150": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días",
+    "sin cambios desde hace 4.0 días",
     "solo 1 noticias"
    ],
    "posts": [
@@ -3259,10 +3778,8 @@
    ]
   },
   "noticias-151": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.9 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/politica-y-elecciones-el-orden-mundial.html"
    ]
@@ -3305,8 +3822,10 @@
    ]
   },
   "noticias-155": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.0 días"
+   ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/08/africa-el-orden-mundial.html"
    ]
@@ -3319,10 +3838,8 @@
    ]
   },
   "noticias-156": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/08/america-latina-caribe-el-orden-mundial.html"
    ]
@@ -3347,34 +3864,42 @@
    "sev": 0,
    "problemas": [],
    "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/08/mundo-el-orden-mundial.html",
-    "https://prensainternacionalaliazon.blogspot.com/2026/08/mundo-el-orden-mundial.html"
+    "https://prensainternacionalaliazon.blogspot.com/2026/08/mundo-el-orden-mundial.html",
+    "https://periodicosaliazon.blogspot.com/2026/08/mundo-el-orden-mundial.html"
    ]
   },
   "noticias-160": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.5 días"
+   ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/08/oriente-proximo-magreg-el-orden-mundial.html"
    ]
   },
   "noticias-161": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días"
+   ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/08/rusia-y-espacio-postsovietico-el-orden.html"
    ]
   },
   "noticias-162": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.2 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/sociedad-el-orden-mundial.html"
    ]
   },
   "noticias-163": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.3 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/tecnologia-y-ciencia-el-orden-mundial.html"
    ]
@@ -3422,9 +3947,9 @@
    "sev": 0,
    "problemas": [],
    "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/07/internacional-la-voz-de-galicia.html",
     "https://periodicosaliazon.blogspot.com/2026/07/internacional-la-voz-de-galicia_0906515791.html",
-    "https://periodicosaliazon.blogspot.com/2026/07/internacional-la-voz-de-galicia.html",
-    "https://prensainternacionalaliazon.blogspot.com/2026/07/internacional-la-voz-de-galicia.html"
+    "https://periodicosaliazon.blogspot.com/2026/07/internacional-la-voz-de-galicia.html"
    ]
   },
   "noticias-170": {
@@ -3445,7 +3970,7 @@
   "noticias-1701": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.0 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/internacional-zamora-news.html"
@@ -3468,10 +3993,8 @@
    ]
   },
   "noticias-1721": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.0 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/politica-hispanidad.html"
    ]
@@ -3498,10 +4021,8 @@
    ]
   },
   "noticias-1725": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 11.2 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/hemeroteca-hispanidad.html",
     "https://periodicosaliazon.blogspot.com/2026/08/hemeroteca-hispanidad.html"
@@ -3583,10 +4104,8 @@
    ]
   },
   "noticias-1749": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/sociedad-publico.html"
    ]
@@ -3780,10 +4299,8 @@
    ]
   },
   "noticias-1881": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 5.1 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/vivienda-20-minutos.html"
    ]
@@ -3798,8 +4315,7 @@
   "noticias-19": {
    "sev": 1,
    "problemas": [
-    "solo 1 noticias",
-    "el feed responde sin noticias"
+    "solo 1 noticias"
    ],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/09/andalucia-el-plural.html",
@@ -3837,7 +4353,7 @@
   "noticias-1915": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 4.0 días",
+    "sin cambios desde hace 4.9 días",
     "sin fotos"
    ],
    "posts": [
@@ -3998,16 +4514,14 @@
    ]
   },
   "noticias-194": {
-   "sev": 0,
+   "sev": 3,
    "problemas": [
-    "OK por respaldo: el post carga 6 noticias en el navegador aunque no hay copia en GitHub",
     "no existe noticias-194.json (el widget sale en blanco)",
     "feed: HTTP 404"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/futbol-galego-la-voz-de-galicia.html"
-   ],
-   "respaldo": 6
+   ]
   },
   "noticias-1940": {
    "sev": 2,
@@ -4034,8 +4548,10 @@
    ]
   },
   "noticias-198": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.1 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/reto-digital-la-voz-de-galicia.html"
    ]
@@ -4073,8 +4589,10 @@
    ]
   },
   "noticias-2": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/06/economia-el-orden-mundial_0630142511.html",
     "https://periodicosaliazon.blogspot.com/2026/07/economia-el-orden-mundial.html"
@@ -4137,8 +4655,10 @@
    ]
   },
   "noticias-2014": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/estilo-esdiario_0720372883.html"
    ]
@@ -4158,10 +4678,8 @@
    ]
   },
   "noticias-2017": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 4.0 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/internacional-esdiario_0392050536.html"
    ]
@@ -4169,7 +4687,7 @@
   "noticias-2018": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 4.0 días"
+    "sin cambios desde hace 10.6 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/recetas-esdiario.html"
@@ -4183,10 +4701,8 @@
    ]
   },
   "noticias-2020": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 5.1 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/viajes-esdiario.html"
    ]
@@ -4213,10 +4729,8 @@
    ]
   },
   "noticias-2024": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.3 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/internacional-esdiario.html"
    ]
@@ -4236,10 +4750,8 @@
    ]
   },
   "noticias-2027": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/chismografo-esdiario.html"
    ]
@@ -4252,10 +4764,8 @@
    ]
   },
   "noticias-2029": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.0 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/medios-esdiario.html"
    ]
@@ -4263,15 +4773,17 @@
   "noticias-2030": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 6.5 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/estilo-esdiario.html"
    ]
   },
   "noticias-2031": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.8 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/recetas-esdiario.html"
    ]
@@ -4284,24 +4796,26 @@
    ]
   },
   "noticias-2041": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 9.7 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/motor-es-diario.html"
    ]
   },
   "noticias-2050": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.2 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/cine-lo-que-somos.html"
    ]
   },
   "noticias-2051": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.7 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/musica-lo-que-somos.html"
    ]
@@ -4321,10 +4835,8 @@
    ]
   },
   "noticias-2054": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.0 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/diana-lo-que-somos.html"
    ]
@@ -4332,7 +4844,7 @@
   "noticias-2055": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.9 días"
+    "sin cambios desde hace 4.0 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/nosotras-lo-que-somos.html"
@@ -4341,7 +4853,7 @@
   "noticias-2056": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 9.5 días"
+    "sin cambios desde hace 3.1 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/otros-lo-que-somos.html"
@@ -4355,10 +4867,8 @@
    ]
   },
   "noticias-2059": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 11.2 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/sapiens-lo-que-somos.html"
    ]
@@ -4368,7 +4878,7 @@
    "problemas": [
     "OK por respaldo: el post carga 6 noticias en el navegador aunque no hay copia en GitHub",
     "no existe noticias-206.json (el widget sale en blanco)",
-    "feed: HTTP 403"
+    "feed: HTTP 500"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/espana-efe.html"
@@ -4390,22 +4900,28 @@
    ]
   },
   "noticias-2062": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.1 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/africa-lo-que-somos.html"
    ]
   },
   "noticias-2063": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/asia-lo-que-somos.html"
    ]
   },
   "noticias-2064": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.8 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/brasil-lo-que-somos.html"
    ]
@@ -4432,8 +4948,10 @@
    ]
   },
   "noticias-2068": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.6 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/europa-lo-que-somos.html"
    ]
@@ -4450,23 +4968,25 @@
   "noticias-2070": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.9 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/09/andalucia-lo-que-somos.html"
    ]
   },
   "noticias-2071": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.8 días"
+   ],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/09/cantabria-lo-que-somos.html"
    ]
   },
   "noticias-209": {
-   "sev": 0,
+   "sev": 1,
    "problemas": [
-    "el feed responde sin noticias"
+    "solo 1 noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/portada-el-confidencial_01482304645.html",
@@ -4476,15 +4996,17 @@
   "noticias-2098": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 5.3 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/lucha-de-clases-lo-que-somos.html"
    ]
   },
   "noticias-2100": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.6 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/podcast-lo-que-somos.html"
    ]
@@ -4518,8 +5040,10 @@
    ]
   },
   "noticias-2107": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/cultura-infolibre_090346359.html"
    ]
@@ -4541,7 +5065,7 @@
   "noticias-2110": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 11.1 días"
+    "sin cambios desde hace 3.1 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/union-europea-infolibre.html"
@@ -4569,8 +5093,10 @@
    ]
   },
   "noticias-2114": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/continuara-infolibre.html"
    ]
@@ -4590,9 +5116,8 @@
    ]
   },
   "noticias-215": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 9.1 días",
     "feed: HTTP 406"
    ],
    "posts": [
@@ -4616,7 +5141,7 @@
   "noticias-2170": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 11.1 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/club-infolibre.html"
@@ -4725,7 +5250,7 @@
   "noticias-2204": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.4 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/tecnologia-infolibre.html"
@@ -4748,8 +5273,9 @@
    ]
   },
   "noticias-2216": {
-   "sev": 1,
+   "sev": 2,
    "problemas": [
+    "sin cambios desde hace 7.0 días",
     "enlaces de otras webs (dsca.gob.es)"
    ],
    "posts": [
@@ -4766,7 +5292,7 @@
   "noticias-2222": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 6.5 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/vuelta-ciclista-espana-la-vuelta.html"
@@ -4775,17 +5301,15 @@
   "noticias-2225": {
    "sev": 0,
    "problemas": [
-    "feed: HTTP 503"
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/las-ultimas-noticias-de-sevillafc.html"
    ]
   },
   "noticias-2226": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/notas-de-prensa-la-moncloa.html"
    ]
@@ -4793,7 +5317,7 @@
   "noticias-2230": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.4 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/prensa-poder-judicial.html"
@@ -4802,7 +5326,7 @@
   "noticias-2231": {
    "sev": 0,
    "problemas": [
-    "feed: HTTP 503"
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/sala-de-prensa-renfe.html"
@@ -4811,15 +5335,17 @@
   "noticias-2232": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 11.1 días"
+    "sin cambios desde hace 4.0 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/las-ultimas-noticias-de-ofertas.html"
    ]
   },
   "noticias-2233": {
-   "sev": 1,
+   "sev": 2,
    "problemas": [
+    "sin cambios desde hace 3.8 días",
     "enlaces de otras webs (aepd.es, microsoft.com)"
    ],
    "posts": [
@@ -4838,7 +5364,7 @@
   "noticias-2238": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.3 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/las-ultimas-noticias-de-miteco.html"
@@ -4849,7 +5375,7 @@
    "problemas": [
     "sin cambios en más de 15 días",
     "enlaces de otras webs (efe.com)",
-    "feed: HTTP 503"
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/espana-efe.html",
@@ -4875,7 +5401,9 @@
   },
   "noticias-225": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/10/portada-amnesty-international.html"
    ]
@@ -4884,8 +5412,8 @@
    "sev": 0,
    "problemas": [],
    "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/10/portada-el-periodic.html",
-    "https://prensainternacionalaliazon.blogspot.com/2026/10/portada-el-periodic.html"
+    "https://prensainternacionalaliazon.blogspot.com/2026/10/portada-el-periodic.html",
+    "https://periodicosaliazon.blogspot.com/2026/10/portada-el-periodic.html"
    ]
   },
   "noticias-2296": {
@@ -4933,7 +5461,9 @@
   },
   "noticias-237": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/portada-el-espanol.html"
    ]
@@ -4957,20 +5487,18 @@
    "sev": 0,
    "problemas": [],
    "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/10/feed-objective.html",
-    "https://prensainternacionalaliazon.blogspot.com/2026/10/feed-objective.html"
+    "https://prensainternacionalaliazon.blogspot.com/2026/10/feed-objective.html",
+    "https://periodicosaliazon.blogspot.com/2026/10/feed-objective.html"
    ]
   },
   "noticias-2419": {
-   "sev": 0,
+   "sev": 2,
    "problemas": [
-    "OK por respaldo: el post carga 6 noticias en el navegador aunque no hay copia en GitHub",
-    "no existe noticias-2419.json (el widget sale en blanco)"
+    "sin cambios desde hace 6.5 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/05/videojuegos-diario-critico.html"
-   ],
-   "respaldo": 6
+   ]
   },
   "noticias-242": {
    "sev": 0,
@@ -4982,26 +5510,22 @@
    ]
   },
   "noticias-2420": {
-   "sev": 0,
+   "sev": 2,
    "problemas": [
-    "OK por respaldo: el post carga 6 noticias en el navegador aunque no hay copia en GitHub",
-    "no existe noticias-2420.json (el widget sale en blanco)"
+    "sin cambios desde hace 6.5 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/05/cargando-ultimas-noticias_01439270691.html"
-   ],
-   "respaldo": 6
+   ]
   },
   "noticias-2421": {
-   "sev": 0,
+   "sev": 2,
    "problemas": [
-    "OK por respaldo: el post carga 6 noticias en el navegador aunque no hay copia en GitHub",
-    "no existe noticias-2421.json (el widget sale en blanco)"
+    "sin cambios desde hace 6.5 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/05/arte-y-cultura-diario-critico.html"
-   ],
-   "respaldo": 6
+   ]
   },
   "noticias-2422": {
    "sev": 2,
@@ -5092,10 +5616,8 @@
    ]
   },
   "noticias-2433": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/05/deportes-rtve.html",
     "https://periodicosaliazon.blogspot.com/2026/05/cargando-noticias-de-deportes.html"
@@ -5245,8 +5767,10 @@
    ]
   },
   "noticias-2484": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/el-chivato-el-confidencial-digital.html"
    ]
@@ -5254,16 +5778,17 @@
   "noticias-2485": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.9 días"
+    "sin cambios desde hace 6.0 días"
    ],
    "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/12/castilla-leon-el-plural.html",
     "https://noticiasautonomicas.blogspot.com/2026/10/castilla-y-leon-el-plural.html"
    ]
   },
   "noticias-2488": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/castilla-la-mancha-el-plural.html",
     "https://noticiasautonomicas.blogspot.com/2026/10/castilla-la-mancha-el-plural.html"
@@ -5300,16 +5825,20 @@
    ]
   },
   "noticias-2502": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.0 días"
+   ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/12/portada-leo.html",
     "https://prensainternacionalaliazon.blogspot.com/2025/05/la-estrella-del-oriente-bolivia.html"
    ]
   },
   "noticias-2503": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://prensainternacionalaliazon.blogspot.com/2026/12/economia-leo.html",
     "https://prensainternacionalaliazon.blogspot.com/2025/05/para-enlazar-desde-nuestro-blog-tus.html"
@@ -5351,8 +5880,10 @@
    ]
   },
   "noticias-2515": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/deportes-el-confidencial-digital.html"
    ]
@@ -5489,8 +6020,10 @@
    ]
   },
   "noticias-2551": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.2 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/farmasalud-el-confidencial-digital.html"
    ]
@@ -5505,7 +6038,7 @@
   "noticias-2553": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.2 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/fintech-el-confidencial-digital.html"
@@ -5535,15 +6068,17 @@
   "noticias-2557": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.3 días"
+    "sin cambios desde hace 3.3 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/rumor-de-togas-el-confidencial-digital.html"
    ]
   },
   "noticias-2558": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/punos-y-punetas-el-confidencial-digital.html"
    ]
@@ -5556,8 +6091,10 @@
    ]
   },
   "noticias-2561": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/lifestyle-el-plural.html"
    ]
@@ -5572,8 +6109,10 @@
    ]
   },
   "noticias-2563": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/entrevistas-xmag-el-plural.html"
    ]
@@ -5731,7 +6270,9 @@
   },
   "noticias-258": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/cuentas-corrientes-abc.html"
    ]
@@ -5855,17 +6396,6 @@
     "https://periodicosaliazon.blogspot.com/2026/10/el-marques-telecinco.html"
    ]
   },
-  "noticias-2591": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días",
-    "solo 2 noticias",
-    "feed: HTTP 403"
-   ],
-   "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/10/asesina-sueldo-telecinco.html"
-   ]
-  },
   "noticias-2592": {
    "sev": 2,
    "problemas": [
@@ -5948,8 +6478,10 @@
    ]
   },
   "noticias-260": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/casa-real-abc.html",
     "https://periodicosaliazon.blogspot.com/2026/07/casa-real-abc.html"
@@ -6057,10 +6589,8 @@
    ]
   },
   "noticias-261": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 4.0 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/07/asturias-abc.html"
    ]
@@ -6255,7 +6785,7 @@
   "noticias-263": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "sin cambios desde hace 3.6 días"
    ],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/07/cantabria-abc.html"
@@ -6416,8 +6946,10 @@
    ]
   },
   "noticias-2658": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/market-el-plural.html"
    ]
@@ -6432,7 +6964,7 @@
   "noticias-2660": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.4 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/vpn-el-confidencial-digital.html"
@@ -6455,15 +6987,19 @@
    ]
   },
   "noticias-2665": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/blogs-el-confidencial-digital.html"
    ]
   },
   "noticias-267": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.0 días"
+   ],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/07/murcia-abc.html"
    ]
@@ -6485,7 +7021,7 @@
   "noticias-2682": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.9 días",
+    "sin cambios en más de 15 días",
     "solo 2 noticias"
    ],
    "posts": [
@@ -6556,6 +7092,23 @@
     "https://noticiasautonomicas.blogspot.com/2026/07/castilla-la-mancha-abc.html"
    ]
   },
+  "noticias-2721": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/portada-aristeguinoticias.html"
+   ]
+  },
+  "noticias-2722": {
+   "sev": 1,
+   "problemas": [
+    "solo 1 noticias",
+    "enlaces de otras webs (cloudflare.com)"
+   ],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/portada-jornada.html"
+   ]
+  },
   "noticias-273": {
    "sev": 0,
    "problemas": [],
@@ -6563,13 +7116,30 @@
     "https://noticiasautonomicas.blogspot.com/2026/07/extremadura-abc.html"
    ]
   },
-  "noticias-274": {
-   "sev": 2,
+  "noticias-2734": {
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 13.3 días"
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/portada-kmib.html"
+   ]
+  },
+  "noticias-274": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/07/navarra-abc.html"
+   ]
+  },
+  "noticias-2743": {
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.6 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/top50-kmib.html"
    ]
   },
   "noticias-275": {
@@ -6577,6 +7147,36 @@
    "problemas": [],
    "posts": [
     "https://noticiasautonomicas.blogspot.com/2026/07/pais-vasco-abc.html"
+   ]
+  },
+  "noticias-2752": {
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.6 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/index-kmib.html"
+   ]
+  },
+  "noticias-2760": {
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/forum-kmib.html"
+   ]
+  },
+  "noticias-2768": {
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/serial-kmib.html"
    ]
   },
   "noticias-2773": {
@@ -6587,6 +7187,15 @@
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/una-guerra-europea-en-el-hindu-kush.html"
+   ]
+  },
+  "noticias-2776": {
+   "sev": 0,
+   "problemas": [
+    "el NAS sirve una copia vieja (la web no le da noticias)"
+   ],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/ending-kmib.html"
    ]
   },
   "noticias-279": {
@@ -6601,16 +7210,16 @@
    "sev": 0,
    "problemas": [],
    "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/09/internacional-la-vanguardia.html",
-    "https://prensainternacionalaliazon.blogspot.com/2026/07/internacional-la-vanguardia.html"
+    "https://prensainternacionalaliazon.blogspot.com/2026/07/internacional-la-vanguardia.html",
+    "https://periodicosaliazon.blogspot.com/2026/09/internacional-la-vanguardia.html"
    ]
   },
   "noticias-281": {
    "sev": 0,
    "problemas": [],
    "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/07/internacional-abc.html",
-    "https://prensainternacionalaliazon.blogspot.com/2026/07/internacional-abc.html"
+    "https://prensainternacionalaliazon.blogspot.com/2026/07/internacional-abc.html",
+    "https://periodicosaliazon.blogspot.com/2026/07/internacional-abc.html"
    ]
   },
   "noticias-282": {
@@ -6624,7 +7233,8 @@
   "noticias-284": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/inmobiliario-abc.html"
@@ -6691,8 +7301,10 @@
    ]
   },
   "noticias-294": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.1 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/libros-abc_01743771683.html",
     "https://periodicosaliazon.blogspot.com/2026/07/libros-abc.html"
@@ -6714,24 +7326,26 @@
    ]
   },
   "noticias-297": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 3.6 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/arte-abc.html"
    ]
   },
   "noticias-298": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/toros-abc.html"
    ]
   },
   "noticias-3": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.8 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/ciencia-newtral.html"
    ]
@@ -6768,7 +7382,9 @@
   },
   "noticias-303": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/baloncesto-abc_01843219387.html",
     "https://periodicosaliazon.blogspot.com/2026/09/baloncesto-abc.html"
@@ -6785,7 +7401,8 @@
   "noticias-306": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/caza-abc.html"
@@ -6806,8 +7423,10 @@
    ]
   },
   "noticias-309": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.7 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/tenis-abc.html"
    ]
@@ -6821,10 +7440,8 @@
    ]
   },
   "noticias-310": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 12.0 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/ciclismo-abc.html"
    ]
@@ -6845,14 +7462,18 @@
   },
   "noticias-316": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/play-abc_01227065856.html"
    ]
   },
   "noticias-317": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/television-abc.html"
    ]
@@ -6867,15 +7488,18 @@
   "noticias-319": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/eurovision-abc.html"
    ]
   },
   "noticias-32": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.8 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/vivo-la-vanguardia.html"
    ]
@@ -6889,7 +7513,9 @@
   },
   "noticias-321": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/estilo-abc.html"
    ]
@@ -6911,7 +7537,8 @@
   "noticias-324": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/decoracion-abc.html"
@@ -6925,8 +7552,10 @@
    ]
   },
   "noticias-326": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.9 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/belleza-abc.html"
    ]
@@ -6939,8 +7568,11 @@
    ]
   },
   "noticias-328": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 5.5 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/padres-hijos-abc.html"
    ]
@@ -6948,7 +7580,8 @@
   "noticias-329": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 12.8 días"
+    "sin cambios desde hace 6.4 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/educacion-abc.html"
@@ -6978,15 +7611,17 @@
   },
   "noticias-336": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/psicologia-sexo-abc.html"
    ]
   },
   "noticias-337": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/fitness-abc.html"
@@ -6994,14 +7629,18 @@
   },
   "noticias-338": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/summum-abc.html"
    ]
   },
   "noticias-339": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.6 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/estilo-abc.html"
    ]
@@ -7016,7 +7655,8 @@
   "noticias-340": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 4.4 días"
+    "sin cambios desde hace 11.0 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/gente-vip-abc.html"
@@ -7025,24 +7665,28 @@
   "noticias-341": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 14.4 días"
+    "sin cambios desde hace 3.1 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/motor-abc_01547557878.html"
    ]
   },
   "noticias-342": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 3.4 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/gastronomia-gourmet-abc.html"
    ]
   },
   "noticias-343": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.0 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/living-abc.html"
    ]
@@ -7072,7 +7716,7 @@
   "noticias-350": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 6.1 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/pasatiempos-abc.html"
@@ -7111,7 +7755,7 @@
   "noticias-355": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 9.8 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/eltiempo-abc.html"
@@ -7120,7 +7764,7 @@
   "noticias-356": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 12.0 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/esquelas-abc.html"
@@ -7129,7 +7773,7 @@
   "noticias-357": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.6 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/hemeroteca-abc.html"
@@ -7161,7 +7805,9 @@
   },
   "noticias-360": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/espana-el-confidencial.html"
    ]
@@ -7175,17 +7821,20 @@
    ]
   },
   "noticias-362": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.7 días",
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/comunicacion-el-confidencial.html",
     "https://periodicosaliazon.blogspot.com/2026/07/comunicacion-el-confidencial.html"
    ]
   },
   "noticias-363": {
-   "sev": 0,
+   "sev": 2,
    "problemas": [
-    "el feed responde sin noticias"
+    "sin cambios desde hace 3.3 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/sociedad-el-confidencial.html",
@@ -7194,14 +7843,18 @@
   },
   "noticias-364": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/blogs-el-confidencial.html"
    ]
   },
   "noticias-369": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/mercados-el-confidencial.html"
    ]
@@ -7215,7 +7868,9 @@
   },
   "noticias-370": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/mercados-el-confidencial.html"
    ]
@@ -7237,7 +7892,8 @@
   "noticias-373": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.6 días"
+    "sin cambios en más de 15 días",
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/finanzas-personales-el-confidencial.html"
@@ -7245,7 +7901,9 @@
   },
   "noticias-374": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/vivienda-el-confidencial.html"
    ]
@@ -7261,21 +7919,28 @@
   },
   "noticias-376": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/tecnologia-el-confidencial.html"
    ]
   },
   "noticias-377": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.7 días",
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/apps-el-confidencial.html"
    ]
   },
   "noticias-378": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/emprendedores-el-confidencial.html"
    ]
@@ -7283,7 +7948,8 @@
   "noticias-379": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/gadgets-el-confidencial.html"
@@ -7307,8 +7973,11 @@
    ]
   },
   "noticias-381": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días",
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/internet-el-confidencial.html"
    ]
@@ -7316,7 +7985,8 @@
   "noticias-382": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 9.7 días"
+    "sin cambios en más de 15 días",
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/moviles-el-confidencial.html"
@@ -7369,6 +8039,55 @@
     "https://prensainternacionalaliazon.blogspot.com/2026/12/nacion-el-universal.html"
    ]
   },
+  "noticias-3832": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/mundo-el-universal.html"
+   ]
+  },
+  "noticias-3833": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/estados-el-universal.html"
+   ]
+  },
+  "noticias-3834": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/espectaculos-el-universal.html"
+   ]
+  },
+  "noticias-3835": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/destinos-el-universal.html"
+   ]
+  },
+  "noticias-3836": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/cultura-el-universal.html"
+   ]
+  },
+  "noticias-3837": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/cartera-el-universal.html"
+   ]
+  },
+  "noticias-3838": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://prensainternacionalaliazon.blogspot.com/2026/12/autopistas-el-universal.html"
+   ]
+  },
   "noticias-384": {
    "sev": 0,
    "problemas": [],
@@ -7398,7 +8117,8 @@
   "noticias-388": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "sin cambios desde hace 5.1 días",
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/motociclismo-el-confidencial.html"
@@ -7406,7 +8126,9 @@
   },
   "noticias-389": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/tenis-el-confidencial.html"
    ]
@@ -7420,9 +8142,8 @@
    ]
   },
   "noticias-391": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 13.3 días",
     "el feed responde sin noticias"
    ],
    "posts": [
@@ -7431,7 +8152,9 @@
   },
   "noticias-398": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/salud-el-confidencial.html"
    ]
@@ -7439,7 +8162,8 @@
   "noticias-399": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.6 días"
+    "sin cambios en más de 15 días",
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/sexualidad-el-confidencial.html"
@@ -7448,7 +8172,7 @@
   "noticias-4": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.6 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/feminismo-newtral.html"
@@ -7464,14 +8188,18 @@
   },
   "noticias-400": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/trabajo-el-confidencial.html"
    ]
   },
   "noticias-401": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/cultura-el-confidencial.html"
    ]
@@ -7485,7 +8213,9 @@
   },
   "noticias-403": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/arte-el-confidencial.html"
    ]
@@ -7507,7 +8237,8 @@
   "noticias-406": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/noticias-vanitatis-el-confidencial.html"
@@ -7522,7 +8253,9 @@
   },
   "noticias-408": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/television-el-confidencial.html"
    ]
@@ -7547,7 +8280,8 @@
   "noticias-413": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 4.6 días"
+    "sin cambios desde hace 3.3 días",
+    "el feed responde sin noticias"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/consumo-el-confidencial.html"
@@ -7555,7 +8289,9 @@
   },
   "noticias-415": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "el feed responde sin noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/bienestar-el-confidencial.html",
     "https://periodicosaliazon.blogspot.com/2026/07/bienestar-el-confidencial.html"
@@ -7574,7 +8310,9 @@
   },
   "noticias-418": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/rss-el-confidencial-digital.html",
     "https://periodicosaliazon.blogspot.com/2026/10/el-confidencial-digital.html"
@@ -7582,7 +8320,9 @@
   },
   "noticias-419": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/opinion-el-confidencial-digital.html"
    ]
@@ -7597,7 +8337,9 @@
   },
   "noticias-421": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/albumes-el-confidencial-digital.html"
    ]
@@ -7605,7 +8347,8 @@
   "noticias-423": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/portadas-el-confidencial-digital.html"
@@ -7614,7 +8357,8 @@
   "noticias-425": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/videonoticias-ecd-el-confidencial.html"
@@ -7623,7 +8367,8 @@
   "noticias-429": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 4.4 días"
+    "sin cambios desde hace 11.0 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/negocios-el-confidencial-digital.html"
@@ -7639,22 +8384,26 @@
   },
   "noticias-430": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/motor-el-confidencial.html"
    ]
   },
   "noticias-431": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/gourmet-el-confidencial-digital.html"
    ]
   },
   "noticias-432": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 4.9 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/cuidate-el-confidencial-digital.html"
@@ -7663,7 +8412,8 @@
   "noticias-434": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 11.3 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/educacion-formacion-el-confidencial.html"
@@ -7671,21 +8421,28 @@
   },
   "noticias-435": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/medios-el-confidencial-digital.html"
    ]
   },
   "noticias-436": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/defensa-el-confidencial-digital.html"
    ]
   },
   "noticias-437": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.6 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/dinero-el-confidencial-digital.html"
    ]
@@ -7693,15 +8450,19 @@
   "noticias-438": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 14.0 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/casas-reales-el-confidencial-digital.html"
    ]
   },
   "noticias-439": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 9.5 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/religion-el-confidencial-digital_02061491928.html"
    ]
@@ -7716,28 +8477,36 @@
   },
   "noticias-440": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/vivir-el-confidencial-digital.html"
    ]
   },
   "noticias-441": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/politica-el-confidencial-digital.html"
    ]
   },
   "noticias-442": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/seguridad-el-confidencial-digital.html"
    ]
   },
   "noticias-443": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/opinion-el-confidencial.html"
    ]
@@ -7745,7 +8514,8 @@
   "noticias-449": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 9.8 días"
+    "sin cambios desde hace 3.9 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/la-voz-del-lector-el-confidencial.html"
@@ -7762,18 +8532,18 @@
    ]
   },
   "noticias-450": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 10.7 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/tribuna-libre-el-confidencial-digital.html"
    ]
   },
   "noticias-451": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/el-criticon-el-confidencial-digital.html"
@@ -7781,14 +8551,18 @@
   },
   "noticias-453": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/mercadona-el-confidencial-digital.html"
    ]
   },
   "noticias-454": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/guardia-civil-el-confidencial-digital.html"
    ]
@@ -7796,16 +8570,17 @@
   "noticias-455": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/juridico-el-confidencial-digital.html"
    ]
   },
   "noticias-456": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/muy-confidencial-el-confidencial-digital.html"
@@ -7813,7 +8588,9 @@
   },
   "noticias-457": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/el-chau-chau-el-confidencial-digital.html"
    ]
@@ -7829,7 +8606,8 @@
   "noticias-460": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/perfil-el-confidencial-digital.html"
@@ -7838,7 +8616,8 @@
   "noticias-461": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/innovacion-el-confidencial-digital.html"
@@ -7847,7 +8626,8 @@
   "noticias-462": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/otros-el-confidencial-digital.html"
@@ -7855,14 +8635,19 @@
   },
   "noticias-464": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/ideas-cooltura-el-confidencial-digital.html"
    ]
   },
   "noticias-465": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.0 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/opinan-socios-ecd-el-confidencial.html"
    ]
@@ -7870,16 +8655,17 @@
   "noticias-466": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/podcast-el-confidencial-digital.html"
    ]
   },
   "noticias-467": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 3.4 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/actualidad-el-confidencial.html"
@@ -7888,7 +8674,8 @@
   "noticias-469": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/curiosidades-el-confidencial-digital.html"
@@ -7904,7 +8691,9 @@
   },
   "noticias-470": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/famosos-el-confidencial-digital.html"
    ]
@@ -7912,15 +8701,19 @@
   "noticias-471": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/pueblos-con-encanto-el-confidencial.html"
    ]
   },
   "noticias-472": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.7 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/consumo-el-confidencial-digital.html"
    ]
@@ -7928,7 +8721,8 @@
   "noticias-473": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/tiempo-el-confidencial-digital.html"
@@ -7937,7 +8731,8 @@
   "noticias-474": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/cotilleo-el-confidencial-digital.html"
@@ -7946,7 +8741,8 @@
   "noticias-475": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/belleza-el-confidencial-digital.html"
@@ -7955,7 +8751,8 @@
   "noticias-476": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/moda-el-confidencial-digital.html"
@@ -7964,15 +8761,19 @@
   "noticias-477": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/cine-el-confidencial-digital.html"
    ]
   },
   "noticias-478": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.8 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/hogar-el-confidencial-digital.html"
    ]
@@ -7980,7 +8781,8 @@
   "noticias-479": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.9 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/electrodomesticos-el-confidencial.html"
@@ -7995,22 +8797,31 @@
    ]
   },
   "noticias-480": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/tecnologia-el-confidencial-digital.html"
    ]
   },
   "noticias-481": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.8 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/viajes-el-confidencial-digital.html"
    ]
   },
   "noticias-482": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.7 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/regalos-el-confidencial-digital.html"
    ]
@@ -8018,7 +8829,8 @@
   "noticias-483": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/fitness-el-confidencial-digital.html"
@@ -8026,14 +8838,19 @@
   },
   "noticias-484": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/que-leer-el-confidencial-digital.html"
    ]
   },
   "noticias-485": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.1 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/hablemos-de-futuro-el-confidencial.html"
    ]
@@ -8042,7 +8859,7 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "feed: HTTP 404"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/ikea-el-confidencial-digital.html"
@@ -8052,15 +8869,18 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "feed: HTTP 404"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/aprovecha-el-verano-el-confidencial.html"
    ]
   },
   "noticias-488": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 9.5 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/legal-el-confidencial-digital.html"
    ]
@@ -8068,7 +8888,8 @@
   "noticias-489": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "sin cambios desde hace 11.7 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/negocio-inversion-el-confidencial.html"
@@ -8086,7 +8907,8 @@
   "noticias-490": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/promociones-descuentos-el-confidencial.html"
@@ -8095,7 +8917,8 @@
   "noticias-491": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/semana-santa-el-confidencial-digital.html"
@@ -8104,7 +8927,8 @@
   "noticias-492": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/cultura-el-confidencial.html",
@@ -8114,7 +8938,8 @@
   "noticias-493": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/estilo-de-vida-el-confidencial-digital.html"
@@ -8123,7 +8948,8 @@
   "noticias-494": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 12.3 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/apuestas-el-confidencial-digital.html"
@@ -8131,7 +8957,9 @@
   },
   "noticias-495": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/series-el-confidencial-digital.html"
    ]
@@ -8139,7 +8967,8 @@
   "noticias-496": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/videos-de-ecd-videos-el-confidencial.html"
@@ -8148,7 +8977,8 @@
   "noticias-497": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/videonoticias-ecd-videos-el.html"
@@ -8157,7 +8987,8 @@
   "noticias-498": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/videoblog-jose-apezarena-el.html"
@@ -8167,7 +8998,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/deportes-videos-el-confidencial-digital.html"
@@ -8195,7 +9027,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/la-buena-vida-el-confidencial-digital.html"
@@ -8205,7 +9038,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 2 noticias"
+    "solo 2 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/motor-videos-el-confidencial-digital.html"
@@ -8215,7 +9049,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 2 noticias"
+    "solo 2 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/cuidate-el-confidencial-digital.html"
@@ -8224,7 +9059,8 @@
   "noticias-503": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/defensa-videos-el-confidencial-digital.html"
@@ -8234,7 +9070,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 2 noticias"
+    "solo 2 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/dinero-videos-el-confidencial-digital.html"
@@ -8243,7 +9080,8 @@
   "noticias-505": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/casas-reales-videos-el-confidencial.html"
@@ -8253,7 +9091,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/religion-videos-el-confidencial-digital.html"
@@ -8262,7 +9101,8 @@
   "noticias-507": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/vivir-videos-el-confidencial-digital.html"
@@ -8271,7 +9111,8 @@
   "noticias-508": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/politica-videos-el-confidencial-digital.html"
@@ -8280,7 +9121,8 @@
   "noticias-509": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/seguridad-videos-el-confidencial-digital.html"
@@ -8298,7 +9140,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/la-voz-del-lector-videos-el.html"
@@ -8307,7 +9150,8 @@
   "noticias-511": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/videos-el-confidencial-digital.html"
@@ -8317,7 +9161,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/el-chivato-videos-el-confidencial.html"
@@ -8327,7 +9172,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/actualidad-el-confidencial-digital.html"
@@ -8336,7 +9182,8 @@
   "noticias-514": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/videos-copa-mundial-fifa-catar-2022-el.html"
@@ -8346,7 +9193,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 2 noticias"
+    "solo 2 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/viajes-videos-el-confidencial-digital.html"
@@ -8356,7 +9204,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/videonoticias-ecd-albumes-el.html"
@@ -8365,7 +9214,8 @@
   "noticias-517": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/deportes-albumes-el-confidencial-digital.html"
@@ -8373,7 +9223,9 @@
   },
   "noticias-518": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/motor-albumes-el-confidencial-digital.html"
    ]
@@ -8381,7 +9233,8 @@
   "noticias-519": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/gourmet-el-confidencial-digital.html"
@@ -8398,16 +9251,17 @@
   "noticias-520": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/tendencias-albumes-el-confidencial.html"
    ]
   },
   "noticias-521": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/medios-albumes-el-confidencial-digital.html"
@@ -8415,7 +9269,9 @@
   },
   "noticias-522": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/defensa-albumes-el-confidencial-digital.html"
    ]
@@ -8423,7 +9279,8 @@
   "noticias-523": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "sin cambios desde hace 11.7 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/dinero-albumes-el-confidencial-digital.html"
@@ -8432,15 +9289,19 @@
   "noticias-524": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/casas-reales-albumes-el-confidencial.html"
    ]
   },
   "noticias-525": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 5.3 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/religion-albumes-el-confidencial-digital.html"
    ]
@@ -8448,22 +9309,28 @@
   "noticias-526": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 12.0 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/vivir-albumes-el-confidencial-digital.html"
    ]
   },
   "noticias-527": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.9 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/politica-albumes-el-confidencial-digital.html"
    ]
   },
   "noticias-528": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/seguridad-albumes-el-confidencial.html"
    ]
@@ -8472,7 +9339,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/la-voz-del-lector-albumes-el.html"
@@ -8490,7 +9358,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/tribuna-libre-albumes-el-confidencial.html"
@@ -8499,7 +9368,8 @@
   "noticias-531": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/mercadona-albumes-el-confidencial.html"
@@ -8509,7 +9379,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/juridico-albumes-el-confidencial-digital.html"
@@ -8518,7 +9389,8 @@
   "noticias-533": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.6 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/el-chau-chau-albumes-el-confidencial.html"
@@ -8527,7 +9399,8 @@
   "noticias-534": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/el-chivato-albumes-el-confidencial.html"
@@ -8537,7 +9410,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/otros-albumes-el-confidencial-digital.html"
@@ -8546,7 +9420,8 @@
   "noticias-536": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/famosos-albumes-el-confidencial-digital.html"
@@ -8556,7 +9431,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/consumo-albumes-el-confidencial-digital.html"
@@ -8565,7 +9441,8 @@
   "noticias-538": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/cotilleo-albumes-el-confidencial-digital.html"
@@ -8574,7 +9451,8 @@
   "noticias-539": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/tecnologia-albumes-el-confidencial.html"
@@ -8590,7 +9468,8 @@
   "noticias-540": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/viajes-albumes-el-confidencial-digital.html"
@@ -8599,120 +9478,123 @@
   "noticias-541": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/series-albumes-el-confidencial-digital.html"
    ]
   },
   "noticias-542": {
-   "sev": 2,
+   "sev": 1,
    "problemas": [
-    "sin cambios en más de 15 días",
-    "solo 2 noticias"
+    "solo 2 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/videos-de-ecd-encuestas-el-confidencial.html"
    ]
   },
   "noticias-543": {
-   "sev": 2,
+   "sev": 1,
    "problemas": [
-    "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/videonoticias-ecd-encuestas-el.html"
    ]
   },
   "noticias-544": {
-   "sev": 2,
+   "sev": 1,
    "problemas": [
-    "sin cambios en más de 15 días",
-    "solo 2 noticias"
+    "solo 2 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/deportes-encuestas-el-confidencial.html"
    ]
   },
   "noticias-545": {
-   "sev": 2,
+   "sev": 1,
    "problemas": [
-    "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/medios-encuestas-el-confidencial-digital.html"
    ]
   },
   "noticias-546": {
-   "sev": 2,
+   "sev": 1,
    "problemas": [
-    "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/dinero-encuestas-el-confidencial-digital.html"
    ]
   },
   "noticias-547": {
-   "sev": 2,
+   "sev": 1,
    "problemas": [
-    "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/casas-reales-encuestas-el-confidencial.html"
    ]
   },
   "noticias-548": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/vivir-encuestas-el-confidencial-digital.html"
    ]
   },
   "noticias-549": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/politica-encuestas-el-confidencial.html"
    ]
   },
   "noticias-55": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.3 días"
+   ],
    "posts": [
     "https://osyrisalba.blogspot.com/2026/07/girona-la-vanguardia.html"
    ]
   },
   "noticias-550": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/seguridad-encuestas-el-confidencial.html"
    ]
   },
   "noticias-551": {
-   "sev": 2,
+   "sev": 0,
    "problemas": [
-    "sin cambios desde hace 12.8 días"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/encuestas-el-confidencial-digital.html"
    ]
   },
   "noticias-552": {
-   "sev": 2,
+   "sev": 1,
    "problemas": [
-    "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/otros-encuestas-el-confidencial-digital.html",
@@ -8723,7 +9605,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/actualidad-encuestas-el-confidencial.html"
@@ -8732,7 +9615,8 @@
   "noticias-554": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/andrea-ortega-rubio-el-confidencial.html"
@@ -8741,7 +9625,8 @@
   "noticias-555": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/atenea-el-confidencial-digital.html"
@@ -8749,7 +9634,9 @@
   },
   "noticias-556": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/aurelio-ruiz-enebral-el-confidencial.html"
    ]
@@ -8757,7 +9644,8 @@
   "noticias-557": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/oscar-beltran-izquierdo-el-confidencial.html"
@@ -8766,7 +9654,8 @@
   "noticias-558": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/blanca-gonzalez-haz-el-confidencial.html"
@@ -8774,7 +9663,9 @@
   },
   "noticias-559": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/11/diego-jesus-torres-duarte-el.html"
    ]
@@ -8782,7 +9673,8 @@
   "noticias-560": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/editor-el-confidencial-digital.html"
@@ -8791,7 +9683,8 @@
   "noticias-561": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/juan-el-confidencial-digital.html"
@@ -8800,7 +9693,8 @@
   "noticias-562": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/javier-del-pozo-el-confidencial-digital.html"
@@ -8809,7 +9703,8 @@
   "noticias-563": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "sin cambios desde hace 5.3 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/javier-fumero-el-confidencial-digital.html"
@@ -8817,7 +9712,9 @@
   },
   "noticias-564": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/javier-tubio-el-confidencial-digital.html"
    ]
@@ -8825,15 +9722,19 @@
   "noticias-565": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "sin cambios desde hace 11.7 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/jose-antonio-frauca-el-confidencial.html"
    ]
   },
   "noticias-566": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.1 días",
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/jose-apezarena-el-confidencial-digital.html"
    ]
@@ -8841,7 +9742,8 @@
   "noticias-567": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/jose-maria-martinez-el-confidencial.html"
@@ -8849,7 +9751,9 @@
   },
   "noticias-568": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/luis-ramoneda-el-confidencial-digital.html"
    ]
@@ -8857,7 +9761,8 @@
   "noticias-569": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios en más de 15 días",
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/manuel-alvarez-plaza-el-confidencial.html"
@@ -8872,14 +9777,18 @@
   },
   "noticias-570": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/mariel-el-confidencial-digital.html"
    ]
   },
   "noticias-571": {
    "sev": 0,
-   "problemas": [],
+   "problemas": [
+    "feed: HTTP 403"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/natalia-cordero-paredes-el-confidencial.html"
    ]
@@ -8889,7 +9798,7 @@
    "problemas": [
     "OK por respaldo: el post carga 3 noticias en el navegador aunque no hay copia en GitHub",
     "no existe noticias-572.json (el widget sale en blanco)",
-    "feed: HTTP 404"
+    "feed: HTTP 403"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/victor-hernandez-saavedra-el.html"
@@ -8941,8 +9850,10 @@
    ]
   },
   "noticias-613": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.8 días"
+   ],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/07/albacete-20-minutos.html",
     "https://osyrisalba.blogspot.com/2026/07/albacete-20-minutos.html"
@@ -9006,8 +9917,10 @@
    ]
   },
   "noticias-622": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.7 días"
+   ],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/avila-20-minutos.html"
    ]
@@ -9049,7 +9962,7 @@
   "noticias-627": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.9 días"
+    "sin cambios desde hace 3.6 días"
    ],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/burgos-20-minutos.html"
@@ -9087,8 +10000,10 @@
    "respaldo": 1
   },
   "noticias-631": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.0 días"
+   ],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/castellon-20-minutos.html"
    ]
@@ -9097,6 +10012,7 @@
    "sev": 0,
    "problemas": [],
    "posts": [
+    "https://periodicosaliazon.blogspot.com/2026/12/castilla-y-leon-20-minutos.html",
     "https://noticiasautonomicas.blogspot.com/2026/10/castilla-y-leon-20-minutos.html"
    ]
   },
@@ -9131,7 +10047,7 @@
   "noticias-638": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.9 días"
+    "sin cambios desde hace 3.1 días"
    ],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/cuenca-20-minutos.html"
@@ -9161,7 +10077,7 @@
   "noticias-641": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 11.8 días"
+    "sin cambios en más de 15 días"
    ],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/elche-20-minutos.html"
@@ -9194,19 +10110,15 @@
    ]
   },
   "noticias-645": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/gijon-20-minutos.html"
    ]
   },
   "noticias-646": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 3.4 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/girona-20-minutos.html"
    ]
@@ -9224,8 +10136,10 @@
    "respaldo": 6
   },
   "noticias-648": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.7 días"
+   ],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/guadalajara-20-minutos.html"
    ]
@@ -9238,17 +10152,17 @@
    ]
   },
   "noticias-65": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios en más de 15 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/loteria-la-vanguardia.html"
    ]
   },
   "noticias-650": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 5.8 días"
+   ],
    "posts": [
     "https://abelardolinares.blogspot.com/2026/10/huesca-20-minutos.html"
    ]
@@ -9261,10 +10175,8 @@
    ]
   },
   "noticias-652": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 11.3 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/10/jaen-20-minutos.html"
    ]
@@ -9315,8 +10227,9 @@
    ]
   },
   "noticias-66": {
-   "sev": 1,
+   "sev": 2,
    "problemas": [
+    "sin cambios desde hace 3.3 días",
     "solo 2 noticias"
    ],
    "posts": [
@@ -9340,7 +10253,7 @@
   "noticias-664": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 5.1 días"
+    "sin cambios desde hace 5.6 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/melilla-20-minutos.html"
@@ -9353,6 +10266,13 @@
     "https://periodicosaliazon.blogspot.com/2026/12/motor-20-minutos.html"
    ]
   },
+  "noticias-666": {
+   "sev": 0,
+   "problemas": [],
+   "posts": [
+    "https://periodicosaliazon.blogspot.com/2026/12/murcia-20-minutos.html"
+   ]
+  },
   "noticias-667": {
    "sev": 0,
    "problemas": [],
@@ -9363,7 +10283,8 @@
   "noticias-67": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.0 días"
+    "sin cambios desde hace 3.3 días",
+    "enlaces de otras webs (n9.cl)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/hemeroteca-la-vanguardia.html"
@@ -9377,8 +10298,10 @@
    ]
   },
   "noticias-68": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.0 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/a-fondo-la-vanguardia.html"
    ]
@@ -9399,10 +10322,8 @@
    ]
   },
   "noticias-699": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 5.1 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/vivienda-20-minutos.html"
    ]
@@ -9448,8 +10369,8 @@
    "sev": 0,
    "problemas": [],
    "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/08/internacional-el-diarioes.html",
-    "https://prensainternacionalaliazon.blogspot.com/2026/08/internacional-el-diarioes.html"
+    "https://prensainternacionalaliazon.blogspot.com/2026/08/internacional-el-diarioes.html",
+    "https://periodicosaliazon.blogspot.com/2026/08/internacional-el-diarioes.html"
    ]
   },
   "noticias-708": {
@@ -9475,8 +10396,10 @@
    ]
   },
   "noticias-719": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/08/viajes-el-diarioes.html"
    ]
@@ -9496,17 +10419,17 @@
    ]
   },
   "noticias-727": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.8 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/blog-edcreativo-el-diarioes.html"
    ]
   },
   "noticias-73": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.3 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/comprar-la-vanguardia.html",
     "https://periodicosaliazon.blogspot.com/2026/07/comprar-la-vanguardia.html"
@@ -9613,6 +10536,7 @@
    "sev": 0,
    "problemas": [],
    "posts": [
+    "https://periodicosaliazon.blogspot.com/2026/12/catalunya-el-diarioes.html",
     "https://noticiasautonomicas.blogspot.com/2026/10/catalunya-el-diarioes.html"
    ]
   },
@@ -9620,7 +10544,6 @@
    "sev": 0,
    "problemas": [],
    "posts": [
-    "https://periodicosaliazon.blogspot.com/2026/12/comunitat-valenciana-el-diarioes.html",
     "https://noticiasautonomicas.blogspot.com/2026/11/comunitat-valenciana-el-diarioes.html"
    ]
   },
@@ -9688,8 +10611,10 @@
    ]
   },
   "noticias-753": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 6.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/chamberi-el-diarioes.html"
    ]
@@ -9697,17 +10622,15 @@
   "noticias-754": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 12.0 días"
+    "sin cambios desde hace 3.6 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/chueca-el-diarioes.html"
    ]
   },
   "noticias-755": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.6 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/lavapies-el-diarioes.html"
    ]
@@ -9715,15 +10638,17 @@
   "noticias-756": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 4.0 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/malasana-el-diarioes.html"
    ]
   },
   "noticias-757": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.6 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/tetuan-el-diarioes.html"
    ]
@@ -9766,7 +10691,7 @@
   "noticias-763": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 9.3 días"
+    "sin cambios desde hace 3.6 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/ignacio-escolar-el-diarioes.html"
@@ -9801,15 +10726,19 @@
    ]
   },
   "noticias-768": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.9 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/piedras-de-papel-el-diarioes.html"
    ]
   },
   "noticias-769": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 3.4 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/caballo-de-nietzsche-el-diarioes.html"
    ]
@@ -9831,17 +10760,17 @@
    ]
   },
   "noticias-771": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 5.5 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/el-ojo-izquierdo-el-diarioes.html"
    ]
   },
   "noticias-78": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 10.0 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/deportes-la-vanguardia_01683444113.html"
    ]
@@ -9856,15 +10785,17 @@
   "noticias-786": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.4 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/racismo-el-diarioes.html"
    ]
   },
   "noticias-788": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.5 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/vivienda-el-diarioes.html"
    ]
@@ -10000,8 +10931,10 @@
    ]
   },
   "noticias-837": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 8.7 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/09/solidaridad-el-mundo.html"
    ]
@@ -10031,8 +10964,10 @@
    ]
   },
   "noticias-87": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 7.6 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/gourmet-la-vanguardia.html"
    ]
@@ -10121,8 +11056,11 @@
    ]
   },
   "noticias-91": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 4.8 días",
+    "solo 2 noticias"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/juegos-la-vanguardia.html"
    ]
@@ -10240,8 +11178,10 @@
    ]
   },
   "noticias-93": {
-   "sev": 0,
-   "problemas": [],
+   "sev": 2,
+   "problemas": [
+    "sin cambios desde hace 5.8 días"
+   ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/la-uni-la-vanguardia.html"
    ]
@@ -10316,7 +11256,7 @@
   "noticias-946": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.6 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/especiales-ranking-universidades-el.html"
@@ -10325,7 +11265,7 @@
   "noticias-947": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.6 días"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/12/especiales-mejores-masteres-el-mundo.html"
@@ -10366,10 +11306,8 @@
    ]
   },
   "noticias-965": {
-   "sev": 2,
-   "problemas": [
-    "sin cambios desde hace 3.4 días"
-   ],
+   "sev": 0,
+   "problemas": [],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/educacion-el-pais_01477111969.html",
     "https://periodicosaliazon.blogspot.com/2026/07/educacion-el-pais.html",
@@ -10387,7 +11325,8 @@
    "sev": 2,
    "problemas": [
     "sin cambios en más de 15 días",
-    "solo 1 noticias"
+    "solo 1 noticias",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/aaron-favila-autores-el-pais.html"
@@ -10396,7 +11335,8 @@
   "noticias-968": {
    "sev": 2,
    "problemas": [
-    "sin cambios en más de 15 días"
+    "sin cambios desde hace 3.6 días",
+    "el NAS sirve una copia vieja (la web no le da noticias)"
    ],
    "posts": [
     "https://periodicosaliazon.blogspot.com/2026/07/aaron-peirsol-autores-el-pais.html"
@@ -10412,7 +11352,7 @@
   "noticias-98": {
    "sev": 2,
    "problemas": [
-    "sin cambios desde hace 10.2 días"
+    "sin cambios desde hace 3.6 días"
    ],
    "posts": [
     "https://osyrisalba.blogspot.com/2026/07/madrid-la-vanguardia_0182200744.html"
