@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Todo controlado",
+      "link": "https://loquesomos.es/todo-controlado/",
+      "imagen": "https://loquesomos.es/wp-content/uploads/2025/11/video-control-camaras-seguridad-cagada-paloma-lqsomos.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Deepin 25.3.0: el Linux que quiere ser tu alternativa a Windows 11",
       "link": "https://loquesomos.es/deepin-25-3-0-el-linux-que-quiere-ser-tu-alternativa-a-windows-11/",
       "imagen": "https://loquesomos.es/wp-content/uploads/2026/12/Deepin4.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La subasta de tu atención: 200 milisegundos",
       "link": "https://loquesomos.es/la-subasta-de-tu-atencion-200-milisegundos/",
       "imagen": "https://loquesomos.es/wp-content/uploads/2026/09/Si_No_Pagas.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Uviéu responde al fascismo: más de 6.000 personas gritan «No pasarán» tras la agresión a dos activistas",
-      "link": "https://loquesomos.es/uvieu-responde-al-fascismo-mas-de-6-000-personas-gritan-no-pasaran-tras-la-agresion-a-dos-activistas/",
-      "imagen": "https://loquesomos.es/wp-content/uploads/2026/09/uvieu-concentracion-antifascista-lqsomos-777x450.jpg",
       "tipo": "imagen"
     }
   ]

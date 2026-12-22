@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Vespre - 21/12/2026",
+      "link": "https://www.rtve.es/play/videos/el-vespre/vespre-21-12-2026/17369783/",
+      "imagen": "https://img.rtve.es/v/vespre-21-12-2026_17369783.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La Generalitat reforça la ciberseguretat davant l'augment dels atacs",
       "link": "https://www.rtve.es/play/videos/el-vespre/generalitat-reforca-ciberseguretat-davant-augment-atacs/17366957/",
       "imagen": "https://img.rtve.es/imagenes/generalitat-reforca-ciberseguretat-davant-laugment-dels-atacs/1797623154150.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La Comissió Europea multa 'TikTok' pel seu disseny addictiu",
       "link": "https://www.rtve.es/play/videos/el-vespre/comissio-europea-multa-tiktok-disseny-addictiu/17365189/",
       "imagen": "https://img.rtve.es/imagenes/comissio-europea-multa-tiktok-pel-seu-disseny-addictiu/1797537023566.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Vespre - 17/12/2026",
-      "link": "https://www.rtve.es/play/videos/el-vespre/vespre-17-12-2026/17365168/",
-      "imagen": "https://img.rtve.es/imagenes/vespre-17122026/1797537420778.jpg",
       "tipo": "imagen"
     }
   ]

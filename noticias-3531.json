@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las temperaturas máximas aumentarán en el área cantábrica y los sistemas béticos",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-21-12-26/17369898/",
+      "imagen": "https://img.rtve.es/imagenes/temperaturas-maximas-aumentaran-area-cantabrica-sistemas-beticos/01797886747797.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Viento muy fuerte en Cantábrico, Baleares, mediterráneo, Pirineos y montañas del interior y Melilla",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-211226/17369406/",
       "imagen": "https://img.rtve.es/imagenes/viento-muy-fuerte-cantabrico-baleares-mediterraneo-pirineos-montanas-del-interior-melilla/1797864063687.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El viento y el oleaje da paso este domingo a la nieve",
       "link": "https://www.rtve.es/play/videos/el-tiempo/viento-oleaje-da-paso-este-domingo-nieve/17367754/",
       "imagen": "https://img.rtve.es/imagenes/viento-oleaje-da-paso-este-domingo-nieve/01797749064234.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Lluvias abundantes y persistentes en Galicia y Grazalema",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-191226/17367665/",
-      "imagen": "https://img.rtve.es/imagenes/lluvias-abundantes-persistentes-galicia-grazalema/01797712772190.jpg",
       "tipo": "imagen"
     }
   ]
