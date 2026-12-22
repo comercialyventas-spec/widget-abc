@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nintendo estrena el tráiler de la película ‘The legend of Zelda’",
+      "link": "https://elpais.com/videos/2026-12-22/nintendo-estrena-el-trailer-de-la-pelicula-the-legend-of-zelda.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261222/1252344_165421_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ann Droid",
       "link": "https://elpais.com/television/series/ann-droid/",
       "imagen": "https://imagenes.elpais.com/resizer/v2/HJVA4XNP7NDEHNDDCLXS3PKKYY.jpg?auth=4a315ce87447b8ae9a4fe162625af18a3e54d21939885224290e13d292ffa4d1",
@@ -28,12 +34,6 @@
       "titulo": "La vida después de ganar ‘Pasapalabra’",
       "link": "https://elpais.com/television/2026-12-22/la-vida-despues-de-ganar-pasapalabra.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/3W5DJSV3PNHC3DHE3GRYN2EWCA.webp?auth=b2fa9b23d155b2d3ff706b6861226a6d0dd10d3d0d837192f92bab9d32544456",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "NCIS: Origins",
-      "link": "https://elpais.com/television/series/ncis-origins/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/D6R52LWLSFAI3PJ3SPC5AUW64U.webp?auth=e563922e0f6bc6eabcbe1eb730dfb4221a85e8d56b0d6a086fc4c382e2818337",
       "tipo": "imagen"
     }
   ]

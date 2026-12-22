@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La película de 'The Legend of Zelda' ya cuenta con su primer tráiler",
+      "link": "https://www.lavanguardia.com/neo/20261222/11715065/videojuegos-primer-trailer-pelicula-the-legend-of-zelda.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2a8e914d76c.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Protección de Datos publica un documento con ocho medidas por el auge de los ciberataques",
       "link": "https://www.lavanguardia.com/tecnologia/20261221/11714125/proteccion-datos-publica-documento-ocho-medidas-auge-ciberataques.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2023/05/25/646f37c301c52.r_d.3032-2043-0.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Mark Zuckerberg espera su cuarto hijo: “Priscilla embarazada es una monada”",
       "link": "https://www.lavanguardia.com/gente/20261211/11705689/mark-zuckerberg-espera-cuarto-hijo-priscilla-embarazada-monada.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/10/31/69048324ea788.r_d.3525-1532-665.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Robots humanoides compiten contra personas y tocan música en Hong Kong",
-      "link": "https://www.lavanguardia.com/tecnologia/20261211/11705192/robots-humanoides-compiten-personas-tocan-musica-hong-kong.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
       "tipo": "imagen"
     }
   ]

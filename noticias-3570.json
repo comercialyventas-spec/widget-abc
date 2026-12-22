@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "¿Conoces las truchas navideñas?",
+      "link": "https://www.rtve.es/play/videos/aqui-la-tierra/conoces-truchas-navidenas/17370748/",
+      "imagen": "https://img.rtve.es/imagenes/conoces-truchas-navidenas/01797944765204.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El abeto perfecto",
       "link": "https://www.rtve.es/play/videos/aqui-la-tierra/abeto-perfecto/17369872/",
       "imagen": "https://img.rtve.es/imagenes/abeto-perfecto/01797885747812.png",
@@ -28,12 +34,6 @@
       "titulo": "Ascenso de la cota de nieve",
       "link": "https://www.rtve.es/play/videos/aqui-la-tierra/ascenso-cota-nieve/17369142/",
       "imagen": "https://img.rtve.es/imagenes/ascenso-cota-nieve/01797859189060.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Aquí la Tierra - 20/12/26",
-      "link": "https://www.rtve.es/play/videos/aqui-la-tierra/20-12-26/17368330/",
-      "imagen": "https://img.rtve.es/imagenes/aqui-tierra-201226/01797800461973.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "14.10 Comunidad Valenciana - 22/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-22-12-26/17371116/",
+      "imagen": "https://img2.rtve.es/a/17371116/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "8.45 Informativo Valencia - 22/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-22-12-26/17370260/",
       "imagen": "https://img2.rtve.es/a/17370260/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Así se fraguó el bulo del Bar España.",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/asi-se-fraguo-bulo-del-bar-espana/17369050/",
       "imagen": "https://img2.rtve.es/a/17369050/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "08:55 Informatiu Castelló - 21/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/08-55-informatiu-castello-21-12-26/17368636/",
-      "imagen": "https://img2.rtve.es/a/17368636/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

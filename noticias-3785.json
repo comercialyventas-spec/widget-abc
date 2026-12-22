@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un terremoto de magnitud 4,8 hace temblar de nuevo la provincia de Granada",
+      "link": "https://www.rtve.es/noticias/20261222/terremoto-temblores-provincia-granada/17371354.shtml",
+      "imagen": "https://img.rtve.es/imagenes/terremoto-temblores-provincia-granada/01796300394808.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Hace 20 años ganaron el gordo. ¿Cómo les cambió la vida? En Santiponce recomiendan \"gastar sin prisa\"",
       "link": "https://www.rtve.es/noticias/20261221/hace-20-anos-ganaron-gordo-como-les-cambio-vida-vecinos-santiponce-recomiendan-no-gastar-con-prisa/17366100.shtml",
       "imagen": "https://img.rtve.es/imagenes/hace-20-anos-ganaron-gordo-como-les-cambio-vida-vecinos-santiponce-recomiendan-no-gastar-con-prisa/01797600209764.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La castaña de otoño ayuda a la economía rural pero su transformación daría riqueza todo el año",
       "link": "https://www.rtve.es/noticias/20261211/castana-otono-ayuda-a-economia-rural-pero-su-transformacion-daria-riqueza-todo-ano/17343054.shtml",
       "imagen": "https://img.rtve.es/imagenes/castana-otono-ayuda-a-economia-rural-pero-su-transformacion-daria-riqueza-todo-ano/01796220260700.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La agresión a un Guardia Civil en Jabugo reaviva la reclamación de ser considerados profesión de riesgo",
-      "link": "https://www.rtve.es/noticias/20261209/agresion-a-guardia-civil-jabugo-reaviva-reclamacion-ser-considerados-profesion-riesgo/17349360.shtml",
-      "imagen": "https://img.rtve.es/imagenes/agresion-a-guardia-civil-jabugo-reaviva-reclamacion-ser-considerados-profesion-riesgo/01796823761943.jpg",
       "tipo": "imagen"
     }
   ]
