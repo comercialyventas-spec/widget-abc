@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Cantabria - 22/12/26",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-22-12-26/17370909/",
+      "imagen": "https://img2.rtve.es/a/17370909/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Buenos Días Cantabria - 22/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-22-12-26/17370241/",
       "imagen": "https://img2.rtve.es/a/17370241/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de Cantabria - 20/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-20-12-26/17368082/",
       "imagen": "https://img2.rtve.es/a/17368082/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Comer de Oído - 19/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/comer-oido-19-12-26/17367415/",
-      "imagen": "https://img2.rtve.es/a/17367415/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

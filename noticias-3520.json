@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine de siempre - Tomates verdes fritos",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/tomates-verdes-fritos/16004746/",
+      "imagen": "https://img.rtve.es/imagenes/cine-siempre-tomates-verdes-fritos/01709913337847.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine - Qué bello es vivir",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/bello-vivir/6760703/",
       "imagen": "https://img.rtve.es/imagenes/cine-bello-vivir/1671805139916.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Mañanas de cine - Fuerte perdido",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/fuerte-perdido/4201228/",
       "imagen": "https://img.rtve.es/imagenes/mananas-cine-fuerte-perdido/1686564509201.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mañanas de cine - California",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/california/5952485/",
-      "imagen": "https://img.rtve.es/imagenes/mananas-cine-california/1695629213578.jpg",
       "tipo": "imagen"
     }
   ]

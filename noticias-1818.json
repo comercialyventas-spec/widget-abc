@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Una brecha de seguridad en la Universidad de Córdoba expone datos de unos 2.000 alumnos y profesores",
+      "link": "https://www.20minutos.es/andalucia/cordoba/una-brecha-seguridad-universidad-cordoba-expone-datos-unos-2-000-alumnos-profesores_7076567_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2021/10/04/la-universidad-de-cordoba-organiza-el-congreso-tecnologico-salmorejotech.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tres detenidos e inmovilizados 300 jamones y 189 paletas en Córdoba por falta de trazabilidad",
       "link": "https://www.20minutos.es/andalucia/cordoba/tres-detenidos-inmovilizados-300-jamones-189-paletas-cordoba-por-falta-trazabilidad_7075679_0.html",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/19/6b267b6f7a0f44-92192513.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Muere el conductor de un camión, de 48 años de edad, al salirse de la vía en la A-305 en Baena (Córdoba)",
       "link": "https://www.20minutos.es/andalucia/cordoba/muere-conductor-camion-48-anos-edad-salirse-via-305-baena-cordoba-andalucia-sucesos_7072980_0.html",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b1fa5d77ea724-19093582.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Adif prevé inspeccionar este lunes los vagones más afectados del tren Iryo siniestrado en Adamuz",
-      "link": "https://www.20minutos.es/andalucia/cordoba/adif-preve-inspeccionar-este-lunes-los-vagones-mas-afectados-tren-iryo-siniestrado-adamuz_7072770_0.html",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1e79ff95acd0-01010109.jpeg",
       "tipo": "imagen"
     }
   ]

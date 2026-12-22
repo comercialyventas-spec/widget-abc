@@ -1,12 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Cómo nos lo montamos - E7 - Siempre de viaje",
-      "link": "https://www.rtve.es/play/audios/como-nos-lo-montamos/como-montamos-e7-siempre-viaje/17358855/",
-      "imagen": "https://img2.rtve.es/a/17358855/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Cómo nos lo montamos - E6 - Nos lo montamos de cine",
       "link": "https://www.rtve.es/play/audios/como-nos-lo-montamos/como-montamos-e6-montamos-cine/17349962/",
       "imagen": "https://img2.rtve.es/a/17349962/?imgProgApi=imgBackground&w=800",
@@ -34,6 +28,12 @@
       "titulo": "Cómo nos lo montamos - E2 - Nos lo montamos en comunidad",
       "link": "https://www.rtve.es/play/audios/como-nos-lo-montamos/como-montamos-e2-montamos-comunidad/17309832/",
       "imagen": "https://img2.rtve.es/a/17309832/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cómo nos lo montamos - T1 - Mudanza a ciegas",
+      "link": "https://www.rtve.es/play/audios/como-nos-lo-montamos/como-montamos-t1-mudanza-ciegas/17294176/",
+      "imagen": "https://img2.rtve.es/a/17294176/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Somos Chamberí",
+      "link": "https://www.eldiario.es/madrid/somos/chamberi/",
+      "imagen": "https://static.eldiario.es/clip/d265e3a8-9a9f-414c-92c8-cfa6f4987fb2_16-9-discover-aspect-ratio_default_0_x1124y280.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Decenas de profesores protestan frente a un acto de Ayuso pese a un fuerte despliegue policial para frenarlos",
+      "link": "https://www.eldiario.es/madrid/somos/decenas-profesores-protestan-frente-acto-ayuso-pese-fuerte-despliegue-policial-frenarlos_1_13734849.html",
+      "imagen": "https://static.eldiario.es/clip/e0877fed-060a-410b-8c16-ff0248990f39_16-9-aspect-ratio_default_0_x381y186.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Canal prescinde de la polémica pista de hielo en la nueva tematización por Navidad del Parque Santander",
       "link": "https://www.eldiario.es/madrid/somos/chamberi/canal-prescinde-polemica-pista-hielo-nueva-tematizacion-navidad-parque-santander_1_13729028.html",
-      "imagen": "https://static.eldiario.es/clip/a3dbffcc-a1ed-43bf-8214-4de1e7500561_16-9-aspect-ratio_default_0_x493y615.jpg",
+      "imagen": "https://static.eldiario.es/clip/a3dbffcc-a1ed-43bf-8214-4de1e7500561_16-9-discover-aspect-ratio_default_0_x493y615.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Un anuncio de venta y dos citas con el Gobierno de Ayuso para intentar cerrar un colegio centenario que “está lleno”",
       "link": "https://www.eldiario.es/madrid/somos/chamberi/anuncio-venta-citas-gobierno-ayuso-cerrar-colegio-centenario-lleno_1_13688384.html",
       "imagen": "https://static.eldiario.es/clip/7e958dd8-93ea-4689-a9ed-8312971dc1cd_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La amenaza de cierre del histórico colegio Decroly golpea a cientos de familias en Chamberí",
-      "link": "https://www.eldiario.es/madrid/somos/chamberi/amenaza-cierre-historico-colegio-decroly-golpea-cientos-familias-chamberi_1_13687798.html",
-      "imagen": "https://static.eldiario.es/clip/6467305b-3491-470b-9b28-69da1a7d52b2_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Problemas “logísticos” con Ara Malikian o “falsa información”: por qué se canceló su concierto gratuito en Chamberí",
-      "link": "https://www.eldiario.es/madrid/somos/chamberi/problemas-logisticos-ara-malikian-falsa-informacion-cancelado-concierto-gratuito-chamberi_1_13685803.html",
-      "imagen": "https://static.eldiario.es/clip/88ed359d-5422-4494-adb3-7ae0d08a6c77_16-9-discover-aspect-ratio_default_0_x650y234.jpg",
       "tipo": "imagen"
     }
   ]

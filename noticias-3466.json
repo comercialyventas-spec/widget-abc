@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "50 años de Curro Jiménez en el archivo de RNE",
+      "link": "https://www.rtve.es/play/audios/tirando-de-archivo-en-radio-5/50-anos-curro-jimenez-archivo-rne/17318692/",
+      "imagen": "https://img2.rtve.es/a/17318692/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Alcalá 20, en el archivo de RNE",
       "link": "https://www.rtve.es/play/audios/tirando-de-archivo-en-radio-5/alcala-20-archivo-rne/17308361/",
       "imagen": "https://img2.rtve.es/a/17308361/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "María Zambrano hace su última entrevista en el exilio en RNE",
       "link": "https://www.rtve.es/play/audios/tirando-de-archivo-en-radio-5/maria-zambrano-hace-su-ultima-entrevista-exilio-rne/17279261/",
       "imagen": "https://img2.rtve.es/a/17279261/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El archivo de RNE y las huelgas generales",
-      "link": "https://www.rtve.es/play/audios/tirando-de-archivo-en-radio-5/archivo-rne-huelgas-generales/17264999/",
-      "imagen": "https://img2.rtve.es/a/17264999/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
