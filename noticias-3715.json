@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mi persona favorita - Programa 8 - Pablo Lluch",
+      "link": "https://www.rtve.es/play/videos/mi-persona-favorita/temporada-2-programa-8/17368598/",
+      "imagen": "https://img.rtve.es/imagenes/persona-favorita-programa-8-pablo-lluch/01797843790880.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mi persona favorita - Temporada 2 - Programa 7 - Diego Fortea",
       "link": "https://www.rtve.es/play/videos/mi-persona-favorita/temporada-2-programa-7/17364603/",
       "imagen": "https://img.rtve.es/imagenes/persona-favorita-temporada-2-programa-7-diego-fortea/01797518832632.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Mi persona favorita - Temporada 2 - Programa 3: Carla Chachi",
       "link": "https://www.rtve.es/play/videos/mi-persona-favorita/temporada-2-programa-3/17304101/",
       "imagen": "https://img.rtve.es/imagenes/persona-favorita-temporada-2-programa-3-carla-chachi/01793986958847.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mi persona favorita - Temporada 2 - Programa 2: Pablo Álvarez",
-      "link": "https://www.rtve.es/play/videos/mi-persona-favorita/temporada-2-programa-2/17283542/",
-      "imagen": "https://img.rtve.es/imagenes/persona-favorita-temporada-2-programa-2-pablo-alvarez/01793016960480.jpg",
       "tipo": "imagen"
     }
   ]
