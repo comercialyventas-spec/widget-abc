@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "8.45 Informativo Valencia - 22/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-22-12-26/17370260/",
+      "imagen": "https://img2.rtve.es/a/17370260/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "8.55 Informativo Alicante - 22/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/855-informativo-alicante-22-12-26/17370143/",
+      "imagen": "https://img2.rtve.es/a/17370143/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "7.45 Comunidad Valenciana - 22/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-22-12-26/17370059/",
+      "imagen": "https://img2.rtve.es/a/17370059/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "14.10 Comunidad Valenciana - 21/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-21-12-26/17369471/",
       "imagen": "https://img2.rtve.es/a/17369471/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "08:55 Informatiu Castelló - 21/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/08-55-informatiu-castello-21-12-26/17368636/",
       "imagen": "https://img2.rtve.es/a/17368636/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "8.55 Informativo Alicante - 21/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/855-informativo-alicante-21-12-26/17368559/",
-      "imagen": "https://img2.rtve.es/a/17368559/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "8.45 Informativo Valencia - 21/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-21-12-26/17369185/",
-      "imagen": "https://img2.rtve.es/a/17369185/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "7.45 Comunidad Valenciana - 21/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-21-12-26/17368479/",
-      "imagen": "https://img2.rtve.es/a/17368479/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

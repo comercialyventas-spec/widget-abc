@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Los chefs coinciden: \"Para que las tortitas queden esponjosas, no hay que mezclar demasiado la masa\"",
+      "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/chefs-coinciden-tortitas-esponjosas_4489898/",
+      "imagen": "https://images.ecestaticos.com/uq5LIVIuhLMu9g_8IpWieTbi97M=/0x0:1080x1303/746x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb3b%2F83f%2Fd6d%2Fb3b83fd6dbeb9cf925946fe579e5c603.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tecnio multiplica por diez sus cursos y suma 5.000 alumnos desde 2025",
+      "link": "https://www.elconfidencial.com/alma-corazon-vida/educacion/2026-12-22/tecnio-formacion-tecnica-avanzada-1hms-1svm_4489906/",
+      "imagen": "https://images.ecestaticos.com/pv6tSgOfNjrH9LWc9R8pmfbhT1A=/0x0:900x599/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F591%2F33c%2F2c4%2F59133c2c4262986d289cdb9a39e17471.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tres productos de Mercadona que harán que tu salón siempre huela bien: \"Empapa un algodón\"",
+      "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/3-productos-mercadona-salon-siempre-huela-bien-1qrt_4489602/",
+      "imagen": "https://images.ecestaticos.com/lTla7S-fvncazYJBM6kqNRorAtU=/0x0:1600x900/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F717%2F84c%2F063%2F71784c063ac31c4c755c81cc8f269ca6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mary Shelley, escritora: \"Ningún hombre elige el mal porque es malo; solo lo confunde con la felicidad, el bien que busca\"",
       "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/escritora-ningun-hombre-elige-mal-confunde-felicidad-1qrt_4484103/",
       "imagen": "https://images.ecestaticos.com/3cC_uOgmjadU_RgqA-uLOMfV88I=/0x0:2272x2741/746x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F50c%2Fbb7%2F518%2F50cbb75184a1a38706861c352e66515b.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Antonio Gala, poeta y dramaturgo español: \"Esta sociedad nos da facilidades para hacer el amor, pero no para enamorarnos\"",
       "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/antonio-gala-amor-enamorarnos-1qrt_4488936/",
       "imagen": "https://images.ecestaticos.com/mkxVVgTKLBQFRbpEYgq3C9A1iY8=/0x0:2272x1572/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F727%2F8a6%2Ffbe%2F7278a6fbedb863897d290df921fb7d36.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Aythami Soto, químico: \"Si no somos extractivistas nos comen la tostada. Es como si hubieramos renunciado a la pólvora en el siglo X\"",
-      "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/aythami-soto-quimico-extractivistas-comen-tostada-polvora-1qrt_4484673/",
-      "imagen": "https://images.ecestaticos.com/rpcna0St-kUzkdmleo8DMU2-_Ts=/0x0:1349x759/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6eb%2F7a5%2F610%2F6eb7a5610fcfab0377f2378832f88885.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pearl S. Buck, Premio Nobel de Literatura: \"El propio crecimiento contiene el germen de la felicidad, porque avanzar y transformarse también forma parte de una vida plena\"",
-      "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/pearl-s-buck-premio-nobel-de-literatura_4488954/",
-      "imagen": "https://images.ecestaticos.com/v9gQ1gWD9LNFtK_4xXEmz8aS9ms=/0x0:612x408/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb18%2F900%2Fc93%2Fb18900c93545f266f28adccceba2d494.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "José Manuel Felices, médico y profesor: \"Los tres trucos para no resfriarte más\"",
-      "link": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/doctor-felices-medico-trucos-no-resfriarse-frio-1qrt_4481707/",
-      "imagen": "https://images.ecestaticos.com/L5dAECw7WnMogZiWhY6Uz38lc4k=/0x24:512x312/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2F6e7%2F57b%2F6f1%2F6e757b6f1e57b447770ee525b28654eb.png",
       "tipo": "imagen"
     }
   ]

@@ -1,18 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Un nuevo test genético detecta el riesgo oculto de recaída en un agresivo linfoma antes de que fallen las pruebas actuales",
-      "link": "https://www.elconfidencial.com/salud/2026-12-22/test-genetico-predice-recaida-linfoma-celulas-t_4489685/",
-      "imagen": "https://images.ecestaticos.com/0PybwmoD2RlHddezxeHgiRv-kB8=/0x0:1254x705/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F393%2F9b0%2F8a7%2F3939b08a7611b8784ad54da26a48bdf8.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "EEUU autoriza un ensayo con un blanqueante usado para fabricar papel en pacientes con cáncer avanzado",
-      "link": "https://www.elconfidencial.com/salud/2026-12-22/eeuu-autoriza-ensayo-blanqueante-fabricar-papel-cancer-avanzado_4489810/",
-      "imagen": "https://images.ecestaticos.com/yYYENGbbeQ8GUFw60p7TqOSO08A=/0x158:2272x1436/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F64c%2Fcfb%2F2d6%2F64ccfb2d6b50d0a53b5e053e6538a527.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Varias hospitalizaciones y retirada en Francia: ¿qué le falta a España para acabar con estos fármacos?",
       "link": "https://www.elconfidencial.com/salud/2026-12-22/francia-retirada-inyectable-peptidos_4489312/",
       "imagen": "https://images.ecestaticos.com/j5NpgDplfmWTtGJO8DcGTt6Iznk=/0x74:2272x1352/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd83%2F5e9%2F506%2Fd835e95067ec1bb05f2584e11808e1b7.jpg",
@@ -22,6 +10,18 @@
       "titulo": "Identifican una huella cerebral asociada al riesgo de autismo profundo en niños de uno a tres años",
       "link": "https://www.elconfidencial.com/salud/2026-12-22/autismo-profundo-deteccion-precoz-cerebro-ninos_4489101/",
       "imagen": "https://images.ecestaticos.com/n66kqCRfuVQ4i1c9uL0Ldl_jpNM=/0x179:2272x1457/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb72%2F5c9%2F87f%2Fb725c987ff58486083480c1f026bde50.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un nuevo test genético detecta el riesgo oculto de recaída en un agresivo linfoma antes de que fallen las pruebas actuales",
+      "link": "https://www.elconfidencial.com/salud/2026-12-22/test-genetico-predice-recaida-linfoma-celulas-t_4489685/",
+      "imagen": "https://images.ecestaticos.com/0PybwmoD2RlHddezxeHgiRv-kB8=/0x0:1254x705/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F393%2F9b0%2F8a7%2F3939b08a7611b8784ad54da26a48bdf8.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "EEUU autoriza un ensayo con un blanqueante usado para fabricar papel en pacientes con cáncer avanzado",
+      "link": "https://www.elconfidencial.com/salud/2026-12-22/eeuu-autoriza-ensayo-blanqueante-fabricar-papel-cancer-avanzado_4489810/",
+      "imagen": "https://images.ecestaticos.com/yYYENGbbeQ8GUFw60p7TqOSO08A=/0x158:2272x1436/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F64c%2Fcfb%2F2d6%2F64ccfb2d6b50d0a53b5e053e6538a527.jpg",
       "tipo": "imagen"
     },
     {

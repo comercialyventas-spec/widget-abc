@@ -1,7 +1,13 @@
 {
   "noticias": [
     {
-      "titulo": "‘La Marea’ cumple hoy 14 años",
+      "titulo": "La bolsa amarilla",
+      "link": "https://www.lamarea.com/2026/12/22/bolsa-amarilla/",
+      "imagen": "https://www.lamarea.com/wp-content/uploads/2026/12/bskycard-bolsa-amarilla.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "‘La Marea’ cumple 14 años",
       "link": "https://www.lamarea.com/2026/12/21/la-marea-cumple-hoy-14-anos/",
       "imagen": "https://www.lamarea.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-a-las-13.49.39.png",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "Del “drama” a quién responde por ello: la investigación de ‘La Marea’ sobre las nuevas rutas de la gestación subrogada tiene gran repercusión en Albania y en Colombia",
       "link": "https://www.lamarea.com/2026/12/18/mpacto-investigacion-gestacion-subrogada/",
       "imagen": "https://www.lamarea.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-18-a-las-12.40.26.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine y comunidad en Córdoba: más allá de la mercancía-ficción",
-      "link": "https://www.lamarea.com/2026/12/18/cines-verano-cordoba/",
-      "imagen": "https://www.lamarea.com/wp-content/uploads/2026/12/bskycard-cine-cordoba.jpg",
       "tipo": "imagen"
     }
   ]

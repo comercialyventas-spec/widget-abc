@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "COMPRAMOS tuPISO.COM",
+      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/2572015/eritage-solutions-sociedad-limitada.html",
+      "imagen": "https://edv-static.lavanguardia.com/assets/img/2572015/banner-1722593400.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "ENTRE COMPAS",
       "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/2033143/in-vino-veritas-representaciones-sl.html",
       "imagen": "https://edv-static.lavanguardia.com/assets/img/2033143/banner-1773926698000.png",
@@ -28,12 +34,6 @@
       "titulo": "Bookaris.com",
       "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/2331999/bookariscom-channelbook-slu.html",
       "imagen": "https://edv-static.lavanguardia.com/assets/img/2331999/banner-1797596708000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ignifugaciones Ignitor",
-      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/3267549/ignitor-productos-ignifugos-sl.html",
-      "imagen": "https://edv-static.lavanguardia.com/assets/img/3267549/banner-1797594786000.jpeg",
       "tipo": "imagen"
     }
   ]
