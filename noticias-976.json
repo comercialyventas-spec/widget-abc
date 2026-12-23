@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Afganistán denuncia muerte de ocho personas en ataques de Pakistán",
+      "link": "https://www.dw.com/es/afganistán-denuncia-muerte-de-ocho-personas-en-ataques-de-pakistán/a-80283044",
+      "imagen": "https://static.dw.com/image/78275200_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Demócratas convocan a Hegseth para responder sobre guerra contra Irán",
       "link": "https://www.dw.com/es/demócratas-convocan-a-hegseth-para-responder-sobre-guerra-contra-irán/a-80282973",
       "imagen": "https://static.dw.com/image/80276234_6.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Corea del Norte amenaza atacar Japón por su fortalecimiento militar",
       "link": "https://www.dw.com/es/corea-del-norte-amenaza-atacar-japón-por-su-fortalecimiento-militar/a-80282675",
       "imagen": "https://static.dw.com/image/76221924_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los indicios de una escalada de sabotajes rusos en Europa",
-      "link": "https://www.dw.com/es/los-indicios-de-una-escalada-de-sabotajes-rusos-en-europa/a-80282022",
-      "imagen": "https://static.dw.com/image/80216918_6.jpg",
       "tipo": "imagen"
     }
   ]

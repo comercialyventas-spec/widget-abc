@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Región de Murcia - 23/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-23-12-2026/17371744/",
+      "imagen": "https://img2.rtve.es/a/17371744/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica Región de Murcia - 22/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-22-12-2026/17370944/",
       "imagen": "https://img2.rtve.es/a/17370944/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Región de Murcia - 22/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-22-12-2026/17370051/",
       "imagen": "https://img2.rtve.es/a/17370051/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica Región de Murcia - 21/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-21-12-2026/17369244/",
-      "imagen": "https://img2.rtve.es/a/17369244/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

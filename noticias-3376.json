@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo territorial País Vasco 7:45 - 23/12/2026",
+      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-territorial-pais-vasco-7-45-23-12-2026/17371968/",
+      "imagen": "https://img2.rtve.es/a/17371968/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de Bizkaia 8:45 - 22/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-22-12-2026/17370547/",
       "imagen": "https://img2.rtve.es/a/17370547/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo de Bizkaia 8:45 - 21/12/2026",
       "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-bizkaia-8-45-21-12-2026/17368731/",
       "imagen": "https://img2.rtve.es/a/17368731/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Gipuzkoa 8:45 - 21/12/2026",
-      "link": "https://www.rtve.es/play/audios/pais-vasco-informativos/informativo-gipuzkoa-8-45-21-12-2026/17368720/",
-      "imagen": "https://img2.rtve.es/a/17368720/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "Fernando Suárez, presidente de los ingenieros informáticos, sobre la oleada de ciberataques en España: \"Hemos digitalizado sin bases sólidas\"",
-      "link": "https://www.20minutos.es/tecnologia/ciberseguridad/entrevista-fernando-suarez-inteligencia-artificial-oleada-ciberataques-espana_7076340_0.html",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/21/6b295403e67981-92284278.jpeg",
+      "titulo": "Cómo saber si un SMS es una estafa aunque parezca que te lo envía tu banco, Correos o incluso tu hijo",
+      "link": "https://www.20minutos.es/tecnologia/ciberseguridad/como-saber-si-sms-es-estafa-detectar-mensajes-falsos_5140696_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/04/6b12ad14117e61-96605902.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La NASA prepara dos caminatas espaciales para solucionar el fallo de refrigeración de la Estación Espacial Internacional",
+      "link": "https://www.20minutos.es/tecnologia/actualidad/nasa-prepara-caminatas-espaciales-solucionar-fallo-refrigeracion-estacion-espacial-internacional_7077001_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2b82cee441f6-22987845.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "SpaceX cumple un hito aeroespacial y recupera por primera vez las dos partes de su megacohete Starship",
+      "link": "https://www.20minutos.es/tecnologia/actualidad/spacex-cumple-un-hito-aeroespacial-recupera-por-primera-vez-las-dos-partes-su-megacohete-starship_7076916_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2ad9e852d184-53584884.jpeg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "SpaceX ya tiene medio hito conseguido: a qué hora intentará hoy recuperar Starship y completar su primera doble captura",
       "link": "https://www.20minutos.es/tecnologia/actualidad/spacex-ya-tiene-medio-hito-conseguido-que-hora-intentara-recuperar-starship-completar-primera-doble-captura_7076551_0.html",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2a401e84cd28-00900917.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Starship de SpaceX alcanza la órbita y despliega 24 satélites en su decimosexto vuelo de prueba",
-      "link": "https://www.20minutos.es/tecnologia/actualidad/starship-spacex-alcanza-orbita-despliega-24-satelites-su-decimosexto-vuelo-prueba_7076457_0.html",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b29dfaa2b8cd2-44812901.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Europa se prepara para lanzar un satélite con tecnología española que permitirá detectar el hielo de las nubes y mejorar las predicciones del tiempo",
-      "link": "https://www.20minutos.es/tecnologia/actualidad/europa-lanzara-satelite-tecnologia-espanola-permitira-mejorar-predicciones-tiempo_7076194_0.html",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/21/6b2916ed2bb9e9-08646780.jpeg",
       "tipo": "imagen"
     }
   ]

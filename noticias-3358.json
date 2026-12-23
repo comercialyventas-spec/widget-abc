@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Las Mañanas de Andalucía - 23/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mananas-andalucia-23-12-2026/17371823/",
+      "imagen": "https://img2.rtve.es/a/17371823/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Málaga 07:25H 23/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-malaga-07-25h-23-12-26/17371711/",
+      "imagen": "https://img2.rtve.es/a/17371711/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Córdoba 22/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cordoba-22-12-26/17371701/",
+      "imagen": "https://img2.rtve.es/a/17371701/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Huelva 22/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-huelva-22-12-26/17370338/",
       "imagen": "https://img2.rtve.es/a/17370338/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Informativo Cádiz 22/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cadiz-22-12-2026/17370249/",
       "imagen": "https://img2.rtve.es/a/17370249/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Huelva 21/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-huelva-21-12-26/17370251/",
-      "imagen": "https://img2.rtve.es/a/17370251/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Huelva 18/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-huelva-18-12-26/17370247/",
-      "imagen": "https://img2.rtve.es/a/17370247/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Málaga 08:55H 22/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-malaga-08-55h-22-12-26/17370108/",
-      "imagen": "https://img2.rtve.es/a/17370108/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

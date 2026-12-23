@@ -1,13 +1,25 @@
 {
   "noticias": [
     {
+      "titulo": "Trump apoyaría una intervención de Israel en Gaza si Hamás no entrega las armas",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-23/hamas-desarme-gaza-trump-israel-1tps_4492704/",
+      "imagen": "https://images.ecestaticos.com/8aDH0A74xkwPgI5k-hN2u6mV4Dk=/0x0:2272x1658/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5a4%2F399%2F7e7%2F5a43997e7aefac39a42c8e9028b7ea07.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Trump nombra a Jarrod Agen nuevo director de Comunicaciones de la Casa Blanca tras la dimisión de Steven Cheung",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-23/jarrod-agen-director-comunicaciones-casa-blanca-1tps_4492711/",
+      "imagen": "https://images.ecestaticos.com/AamQ7uXHNx8642A7GKWCXcI5NlA=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F789%2Fd8e%2F7da%2F789d8e7da4e3d278c389d017c6e85e1d.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Problema a las puertas: por qué Europa no debería dejar de jugar con lo que está pasando en Libia",
       "link": "https://www.elconfidencial.com/mundo/2026-12-23/libia-crisis-diplomatica-europa-1hms_4489254/",
       "imagen": "https://images.ecestaticos.com/h6yZOLjp1bSif9DrtirFN1Px_Ik=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F233%2F110%2Ff1d%2F233110f1d951dc88ad180a3bac2a38e5.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "Chicas 'anime' armadas hasta los dientes: viaje al Taiwán del 'simulacro' de guerra permanente",
+      "titulo": "La guerra de Schrödinger: en Taiwán, China ya ha movido ficha, pero una invasión tendrá que esperar",
       "link": "https://www.elconfidencial.com/mundo/2026-12-23/chicas-anime-armadas-viaje-taiwan-simulacro-guerra-permanente_4492244/",
       "imagen": "https://images.ecestaticos.com/v2Nb6g41krHWClcM03kihKEG6tg=/0x0:1920x864/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd5d%2F0b4%2Fe8b%2Fd5d0b4e8bb562540fba34604abe63990.jpg",
       "tipo": "imagen"
@@ -22,18 +34,6 @@
       "titulo": "Merz da (otra) patada hacia adelante en los planes para ilegalizar AfD: \"No habrá un grupo de trabajo\"",
       "link": "https://www.elconfidencial.com/mundo/2026-12-22/merz-otra-patada-adelante-planes-ilegalizar-afd-no-habra-grupo-trabajo_4492432/",
       "imagen": "https://images.ecestaticos.com/eREEjOzrs7W5YB2pn6yFCgSvqLA=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F655%2F2b5%2F970%2F6552b59708a6a368476e099fb2a342a5.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Contengan sus aplausos: el nuevo Israel busca su 'borrón y cuenta nueva', pero la UE debe ser más firme",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-22/nuevo-gobierno-israel-eisenkot-1hms_4489250/",
-      "imagen": "https://images.ecestaticos.com/DqwSNOhqzhf3O8ql9lc6PdvsVKg=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd0f%2F110%2F7ed%2Fd0f1107ed74678fd209bf692f79e2d32.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Consejo de Seguridad de la ONU propone a Catherine Pollard como secretaria general interina ante la falta de consenso",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-21/el-consejo-de-seguridad-de-la-onu-propone_4489776/",
-      "imagen": "https://images.ecestaticos.com/W90xDxBONYPLWi1PcVlnkbxyOtw=/0x234:2272x1512/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F078%2F539%2Fd00%2F078539d00539bf249d8fcdd756ef3b87.jpg",
       "tipo": "imagen"
     }
   ]

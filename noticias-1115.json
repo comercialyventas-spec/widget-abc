@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "AEMET prevé viento fuerte y posibles nevadas débiles en Zaragoza",
+      "link": "https://okdiario.com/aragon/aemet-preve-viento-fuerte-y-posibles-nevadas-debiles-en-zaragoza-21456971",
+      "imagen": "https://okdiario.com/img/2026/01/12/viento-zaragoza-interior.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "AEMET prevé lluvia y viento fuerte en Zaragoza, con nieve a cotas más bajas",
       "link": "https://okdiario.com/aragon/aemet-preve-lluvia-y-viento-fuerte-en-zaragoza-con-nieve-a-cotas-mas-bajas-21448673",
       "imagen": "https://okdiario.com/img/2026/01/12/viento-zaragoza-interior.jpg",
@@ -28,12 +34,6 @@
       "titulo": "AEMET prevé menos lluvias en Zaragoza, con viento fuerte y heladas en el sistema Ibérico",
       "link": "https://okdiario.com/aragon/aemet-preve-menos-lluvias-en-zaragoza-con-viento-fuerte-y-heladas-en-el-sistema-iberico-21426611",
       "imagen": "https://okdiario.com/img/2026/12/18/lluvia-en-zaragoza.-europa-press.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "AEMET prevé lluvia y cielos cubiertos en Zaragoza, con un notable descenso de las máximas",
-      "link": "https://okdiario.com/aragon/aemet-preve-lluvia-y-cielos-cubiertos-en-zaragoza-con-un-notable-descenso-de-las-maximas-21418483",
-      "imagen": "https://okdiario.com/img/2026/01/12/niebla-zaragoza-interior.jpg",
       "tipo": "imagen"
     }
   ]

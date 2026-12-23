@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Un helicóptero de control de aludes se estrella con tres personas a bordo en el Port de la Bonaigua (Lérida)",
+      "titulo": "Mueren los tres ocupantes del helicóptero que se ha estrellado en el Port de la Bonaigua (Lérida)",
       "link": "https://www.abc.es/espana/cataluna/estrella-helicoptero-control-aludes-port-bonaigua-lerida-20261223104459-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/EuropaPress_6974434_helicoptero_bombers_generalitat_cataluna_peina_zona_despues_haya_hallado-kVdC-U4010300900850yE-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/EuropaPress_6974434_helicoptero_bombers_generalitat_cataluna_peina_zona_despues_haya_hallado-kVdC-U4010300900850yE-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "RTVE vuelve a plantar a Eurovisión por la participación de Israel y no irá al festival",
+      "link": "https://www.abc.es/play/television/eurovision/rtve-vuelve-plantar-eurovision-participacion-israel-ira-20261223111806-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/josepablo_20261223111454-RvDnUrWiP20tFvUVdmRLETJ-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
+      "link": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/IgnacioGonzalezMestre-RhMSDSJI7fKvuYwRjGNtvKN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "La Fiscalía Europea pide al Supremo un juez que supervise la investigación sobre Vox por presunto fraude",
       "link": "https://www.abc.es/espana/fiscalia-europea-pide-supremo-juez-supervise-investigacion-20261223105922-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/vox-ksDF-U401030322929ovF-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/vox-ksDF-U401030322929ovF-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Ramoncín, contundente con Page: «Ha sido desleal porque ha hablado peor de Pedro Sánchez que de Santiago Abascal»",
+      "link": "https://www.abc.es/play/television/noticias/ramoncin-sale-defensa-pedro-sanchez-dice-page-20261223112559-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/ramoncin-page-k5dB-U4010293427486rG-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "El PSOE pide el ingreso provisional en prisión de Fernández Díaz y otros condenados en 'Kitchen'",
       "link": "https://www.abc.es/espana/psoe-pide-ingreso-provisional-prision-fernandez-diaz-20261223102759-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/DIAZ-kMcG-U401029681748ybE-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Jenny Erpenbeck: «La rabia, el miedo, la decepción y el aburrimiento han ocupado el lugar del compromiso político»",
-      "link": "https://www.abc.es/cultura/libros/jenny-erpenbeck-rabia-miedo-decepcion-aburrimiento-ocupado-20261201012217-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/01/a45b9903-9bd1-4b6e-8efc-84c14dd0f6de-ReavIkjhJPaHiaSedcelzQK-1200x840@diario_abc.jpeg"
-    },
-    {
-      "titulo": "El PIB crece un 0,7% en el tercer trimestre, apoyado en el consumo y las exportaciones",
-      "link": "https://www.abc.es/economia/pib-crece-tercer-trimestre-apoyado-consumo-exportaciones-20261223090234-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/23/sevilla-Rjaolb6MWnQzxxZaBYaUIQJ-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Blanca Romero desvela su romance de juventud con Fran Rivera y su último mensaje a Quique Sánchez Flores: «Luego, nos casamos»",
-      "link": "https://www.abc.es/gente/blanca-romero-desvela-romance-juventud-fran-rivera-20261223101114-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/23/U620697_156-RYdlOVqV06vZJUuN5Roo3kJ-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/DIAZ-kMcG-U401029681748ybE-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }
