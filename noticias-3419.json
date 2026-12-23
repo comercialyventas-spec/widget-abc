@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "La vuelta al mundo en 8 años",
+      "link": "https://www.rtve.es/play/audios/reportajes-5-continentes/vuelta-mundo-8-anos/17371444/",
+      "imagen": "https://img2.rtve.es/a/17371444/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "2026: El día que la tierra tembló en Venezuela",
+      "link": "https://www.rtve.es/play/audios/reportajes-5-continentes/2026-dia-tierra-temblo-venezuela/17371441/",
+      "imagen": "https://img2.rtve.es/a/17371441/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Reportajes 5 continentes - 2026: La guerra contra Irán",
       "link": "https://www.rtve.es/play/audios/reportajes-5-continentes/reportajes-5-continentes-2026-guerra-contra-iran/17370921/",
       "imagen": "https://img2.rtve.es/a/17370921/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Reportajes 5 continentes - 2026: El cambio electoral en EEUU",
       "link": "https://www.rtve.es/play/audios/reportajes-5-continentes/reportajes-5-continentes-2026-cambio-electoral-eeuu/17369081/",
       "imagen": "https://img2.rtve.es/a/17369081/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Reportajes 5 Continentes - 2026: Europa ante el fuego",
-      "link": "https://www.rtve.es/play/audios/reportajes-5-continentes/reportajes-5-continentes-2026-europa-ante-fuego/17361157/",
-      "imagen": "https://img2.rtve.es/a/17361157/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Reportajes 5 continentes - 2026: Ataques a la justicia internacional",
-      "link": "https://www.rtve.es/play/audios/reportajes-5-continentes/reportajes-5-continentes-2026-ataques-justicia-internacional/17356405/",
-      "imagen": "https://img2.rtve.es/a/17356405/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informatiu Balear 2 - 22/12/26",
+      "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-2-22-12-26/17371118/",
+      "imagen": "https://img.rtve.es/imagenes/informatiu-balear-2-221226/1797951298865.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Palma, destinació de Nadal",
+      "link": "https://www.rtve.es/play/videos/informatiu-balear/palma-destinacio-nadal/17370977/",
+      "imagen": "https://img.rtve.es/imagenes/palma-destinacio-nadal/01797949313015.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El temps a les Illes Balears",
       "link": "https://www.rtve.es/play/videos/informatiu-balear/temps-les-illes-balears/17370806/",
       "imagen": "https://img.rtve.es/imagenes/temps-les-illes-balears/1797945818169.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Informatiu Balear 2 - 21/12/26",
       "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-2-21-12-26/17369441/",
       "imagen": "https://img.rtve.es/imagenes/informatiu-balear-2-211226/1797864771664.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Darreres hores abans del sorteig de la Grossa de Nadal",
-      "link": "https://www.rtve.es/play/videos/informatiu-balear/darreres-hores-abans-del-sorteig-grossa-nadal/17369174/",
-      "imagen": "https://img.rtve.es/imagenes/darreres-hores-abans-del-sorteig-grossa-nadal/1797859804864.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El temps a les Illes Balears - 21/12/26",
-      "link": "https://www.rtve.es/play/videos/informatiu-balear/temps-les-illes-balears-21-12-26/17369157/",
-      "imagen": "https://img.rtve.es/imagenes/temps-les-illes-balears-211226/1797859365861.jpg",
       "tipo": "imagen"
     }
   ]

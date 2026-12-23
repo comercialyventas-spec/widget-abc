@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un camionero muere en un accidente al salirse su vehículo de la vía en Vidreres",
+      "link": "https://www.lavanguardia.com/local/girona/20261222/11715220/camionero-muere-accidente-salirse-vehiculo-vidreres.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2abdb24ba0a.r_d.345-200-6497.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Prisión sin fianza para las dos hermanas detenidas por la muerte de un ganadero en Cuevas",
       "link": "https://www.lavanguardia.com/sucesos/20261222/11715091/prision-fianza-dos-hermanas-detenidas-muerte-ganadero-cuevas.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2a134d8a58b.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "El temporal de viento deja más de 600 incidencias y casi 900 llamadas al 112 en Catalunya",
       "link": "https://www.lavanguardia.com/natural/20261221/11713964/temporal-viento-deja-mas-600-incidencias-900-llamadas-112-catalunya.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b2910f84bfc7.r_d.2136-1424-1051.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Brutal agresión contra un concejal de Llers (Lleida) en un bar de Bellver de Cerdenya",
-      "link": "https://www.lavanguardia.com/local/lleida/20261221/11713939/brutal-agresion-concejal-llers-lleida-bar-bellver-cerdenya.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2023/03/19/6416e359e7eb5.r_d.547-313-0.jpeg",
       "tipo": "imagen"
     }
   ]

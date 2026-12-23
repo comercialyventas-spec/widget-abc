@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Viento muy fuerte en el tercio este peninsular, Baleares, Melilla, Cantábrico y montañas del centro y norte",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-221226/17371052/",
+      "imagen": "https://img.rtve.es/imagenes/viento-muy-fuerte-tercio-este-peninsular-baleares-melilla-cantabrico-montanas-del-centro-norte/1797950452506.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Toda España, salvo Canarias, en aviso por lluvia, viento, nieve y temporal marítimo",
       "link": "https://www.rtve.es/play/videos/el-tiempo/matinal-22-12-2026/17370001/",
       "imagen": "https://img.rtve.es/imagenes/toda-espana-salvo-canarias-aviso-lluvia-viento-nieve-temporal-maritimo/01797868837670.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Lluvias abundantes en el Cantábrico y el Pirineo occidental, localmente fuertes",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-131226/17368317/",
       "imagen": "https://img.rtve.es/imagenes/lluvias-abundantes-cantabrico-pirineo-occidental-localmente-fuertes/01797800004023.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rachas de viento muy fuertes del noroeste en amplias zonas de Galicia, del Cantábrico",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-131226/17368133/",
-      "imagen": "https://img.rtve.es/imagenes/rachas-viento-muy-fuertes-del-noroeste-amplias-zonas-galicia-del-cantabrico/1797777729321.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo y abre una nueva era espacial",
+      "link": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
+      "imagen": "https://i.blogs.es/929c76/exito-vuelo-16-starship/1024_2000.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
+      "link": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
+      "imagen": "https://i.blogs.es/66f381/crater-marte/1024_2000.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
       "link": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
       "imagen": "https://i.blogs.es/945eb2/xataka-opinion-ia-enshitificarse-robot-vacio/1024_2000.jpeg",
@@ -22,18 +34,6 @@
       "titulo": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
       "link": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
       "imagen": "https://i.blogs.es/e26886/proyector-de-xiaomi/1024_2000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
-      "link": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
-      "imagen": "https://i.blogs.es/871bab/intel-china-gpu-ia/1024_2000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Xbox Live sufre una caída que afecta al inicio de sesión y al juego online",
-      "link": "https://www.xataka.com/videojuegos/xbox-live-sufre-caida-que-afecta-al-inicio-sesion-al-juego-online",
-      "imagen": "https://i.blogs.es/134460/xbox-live/1024_2000.jpeg",
       "tipo": "imagen"
     }
   ]

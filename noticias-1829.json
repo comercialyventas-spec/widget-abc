@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "Terremoto en Granada de magnitud 4,5 que se ha sentido gran parte de la provincia con epicentro en Alhama de Granada",
+      "titulo": "El terremoto en Granada provoca nueve réplicas, dos de ellas de magnitud 2,5 y 2,1",
+      "link": "https://www.20minutos.es/andalucia/granada/terremoto-granada-provoca-nueve-replicas-dos-ellas-magnitud-2-5-2-1_7076928_0.html",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2abaf7cd9405-62607045.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Terremoto en Granada de magnitud 4,7: se ha sentido en seis provincias y el epicentro se sitúa en Cacín",
       "link": "https://www.20minutos.es/andalucia/granada/registrado-un-terremoto-magnitud-4-5-con-epicentro-alhama-granada_7076863_0.html",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/22/6b2aaa4110a328-39943610.r_d.741-662-0.jpeg",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/22/6b2abaf7cd9405-62607045.r_d.265-172-1.png",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "La Asociación contra el Cáncer de Granada alerta de un error en sus participaciones de la Lotería de Navidad",
       "link": "https://www.20minutos.es/andalucia/granada/asociacion-contra-cancer-granada-alerta-un-error-sus-participaciones-loteria-navidad_7075448_0.html",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b254f2e57c246-87946069.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los bomberos extinguen un incendio forestal en un paraje de la localidad granadina de Lecrín",
-      "link": "https://www.20minutos.es/andalucia/granada/los-bomberos-extinguen-un-incendio-forestal-un-paraje-localidad-granadina-lecrin_7075186_0.html",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b24fc0b83bd81-99129626.jpeg",
       "tipo": "imagen"
     }
   ]

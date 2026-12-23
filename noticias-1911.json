@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Buena jugada",
+      "link": "https://www.eldiario.es/opinion/buena-jugada_131_13754866.html",
+      "imagen": "https://static.eldiario.es/clip/3fbeb070-bf7b-4cc6-aa7c-1e0f98611d05_16-9-discover-aspect-ratio_default_0_x262y335.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Esa cloaca",
       "link": "https://www.eldiario.es/opinion/cloaca_131_13749912.html",
       "imagen": "https://static.eldiario.es/clip/ea6d0e55-f435-4635-b8fe-20d9ef3816c5_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Felipe y los GAL",
       "link": "https://www.eldiario.es/opinion/felipe-gal_131_13733610.html",
       "imagen": "https://static.eldiario.es/clip/272e5935-b4e7-487f-84f2-085040b27ca5_16-9-discover-aspect-ratio_default_0_x492y256.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Líneas de Gobierno",
-      "link": "https://www.eldiario.es/opinion/lineas-gobierno_131_13732575.html",
-      "imagen": "https://static.eldiario.es/clip/c6deaee7-032b-479b-818d-7a0f45391a0b_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
