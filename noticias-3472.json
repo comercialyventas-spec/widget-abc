@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Celebrando España - Torrejón de Ardoz, la ciudad de las Mágicas Navidades - 23/12/26",
+      "link": "https://www.rtve.es/play/audios/celebrando-espana/torrejon-ardoz-ciudad-magicas-navidades/17372252/",
+      "imagen": "https://img2.rtve.es/a/17372252/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Celebrando España - El Rancho de Ánimas, siglos de historia en Valsequillo - 16/12/2026",
       "link": "https://www.rtve.es/play/audios/celebrando-espana/rancho-animas-historia-valsequillo/17360164/",
       "imagen": "https://img2.rtve.es/a/17360164/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Celebrando España - El Dijous Bo de Inca, el jueves más esperado de Mallorca - 18/11/26",
       "link": "https://www.rtve.es/play/audios/celebrando-espana/espana-dijous-bo-inca-mallorca/17319646/",
       "imagen": "https://img2.rtve.es/a/17319646/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Celebrando España - De las castañas a las hogueras: noviembre está de fiesta - 13/11/2026",
-      "link": "https://www.rtve.es/play/audios/celebrando-espana/castanas-hogueras-noviembre-fiesta/17312458/",
-      "imagen": "https://img2.rtve.es/a/17312458/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

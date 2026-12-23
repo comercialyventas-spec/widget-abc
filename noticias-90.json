@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "Mueren al menos 23 personas y cien resultan heridas por un desplazamiento de tierras en Perú",
+      "titulo": "Trump descarta un “plan inmediato” sobre Irán tras reunirse con Eisenkot",
+      "link": "https://www.lavanguardia.com/internacional/20261223/11715386/trump-descarta-plan-inmediato-sobre-iran-reunirse-eisenkot.html",
+      "imagen": "https://www.lavanguardia.com/files/image_449_464/files/fp/uploads/2026/12/23/6b2b0e69e5f2b.r_d.2643-1702-838.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Trump dice que ha adquirido el edificio de la Cruz Roja para ampliar la Casa Blanca",
+      "link": "https://www.lavanguardia.com/internacional/20261222/11715215/trump-dice-adquirido-edificio-cruz-roja-ampliar-casa-blanca.html",
+      "imagen": "https://www.lavanguardia.com/files/image_449_221/files/fp/uploads/2026/12/22/6b2abc35e9743.r_d.2865-2048-791.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Al menos 23 muertos y cien heridos por un desplazamiento de tierras en Perú",
       "link": "https://www.lavanguardia.com/internacional/20261222/11715157/mueren-23-personas-desplazamiento-tierras-peru.html",
-      "imagen": "https://www.lavanguardia.com/files/image_449_464/uploads/2026/12/22/6b2ab7ad3a1c8.jpeg",
+      "imagen": "https://www.lavanguardia.com/files/image_449_221/uploads/2026/12/22/6b2ab7ad3a1c8.jpeg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Italia desactiva el impuesto que inquietaba a los grandes patrimonios extranjeros",
       "link": "https://www.lavanguardia.com/internacional/20261222/11715036/italia-desactiva-impuesto-inquietaba-grandes-patrimonios-extranjeros.html",
       "imagen": "https://www.lavanguardia.com/files/image_449_221/uploads/2026/11/22/6b0371c4b3b71.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rusia: la única política en la que no influye la extrema derecha europea",
-      "link": "https://www.lavanguardia.com/internacional/20261222/11714832/rusia-parlamento-europeo-smr.html",
-      "imagen": "https://www.lavanguardia.com/files/image_449_221/files/fp/uploads/2026/12/17/6b232ab18ce1a.r_d.4098-3352-0.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mueren cuatro combatientes proiraníes en Irak en un ataque con dron atribuido a EE.UU.",
-      "link": "https://www.lavanguardia.com/internacional/20261222/11714826/mueren-cuatro-militantes-proiranies-irak-ataque-dron-atribuido-ee-uu.html",
-      "imagen": "https://www.lavanguardia.com/files/image_449_221/files/fp/uploads/2026/12/22/6b2a5edb74aaf.r_d.2705-1621-816.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las Tardes de RNE. Cuento de Navidad",
+      "link": "https://www.rtve.es/play/audios/las-tardes-de-rne/tardes-rne-cuento-navidad/17372080/",
+      "imagen": "https://img2.rtve.es/a/17372080/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las tardes de RNE - Concurso de los pueblos - 22/12/26",
       "link": "https://www.rtve.es/play/audios/las-tardes-de-rne/concurso-pueblos-22-12-26/17371474/",
       "imagen": "https://img2.rtve.es/a/17371474/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Las tardes de RNE - Coronel Zurita también son navideños - 21/12/26",
       "link": "https://www.rtve.es/play/audios/las-tardes-de-rne/coronel-zurita-tambien-son-navidenos-21-12-26/17369735/",
       "imagen": "https://img2.rtve.es/a/17369735/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las tardes de RNE - La primera niña en cantar el Gordo de Navidad - 21/12/26",
-      "link": "https://www.rtve.es/play/audios/las-tardes-de-rne/primera-nina-cantar-gordo-navidad-21-12-26/17369708/",
-      "imagen": "https://img2.rtve.es/a/17369708/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
