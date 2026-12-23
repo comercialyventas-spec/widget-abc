@@ -178,6 +178,9 @@
   function pareceShopify(w, url) { return w.plataforma === "shopify" || /\/collections\/|\/products\.json|sitemap_products_\d/i.test(url); }
   function desdeShopifyJson(d, url) {
     var o = origenDe(url);
+    // idioma en la direccion (p. ej. /es-es/collections/...): se conserva en la ficha del producto
+    var idioma = String(url).match(/^https?:\/\/[^\/]+(\/[a-z]{2}(?:-[a-z]{2})?)\/collections\//i);
+    if (o && idioma) o += idioma[1];
     return (d && d.products || []).map(function (p) {
       var v = (p.variants || [])[0] || {};
       return { titulo: p.title, url: o + "/products/" + p.handle, imagen: ((p.images || [])[0] || {}).src || "", precio: v.price, precio_antes: v.compare_at_price && Number(v.compare_at_price) > Number(v.price) ? v.compare_at_price : "" };
