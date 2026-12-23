@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Que tengamos salud",
+      "link": "https://www.lavanguardia.com/local/valencia/20261223/11715090/tengamos-salud.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2a969f75b6b.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La sobremesa de Navidad",
       "link": "https://www.lavanguardia.com/opinion/20261223/11715218/sobremesa-navidad.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2abdd5bdb49.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "La verdadera fortuna",
       "link": "https://www.lavanguardia.com/opinion/20261223/11714717/verdadera-fortuna.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2a49b2c837b.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La XVI legislatura echa a andar",
-      "link": "https://www.lavanguardia.com/opinion/20261223/11715289/xvi-legislatura-echa-andar.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
       "tipo": "imagen"
     }
   ]

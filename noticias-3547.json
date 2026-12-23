@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "La Promesa: La liberación de Curro",
+      "link": "https://www.rtve.es/play/videos/la-promesa/promesa-liberacion-curro/17370374/",
+      "imagen": "https://img.rtve.es/imagenes/promesa-liberacion-curro/01797934186053.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Promesa: Curro tiene coartada",
+      "link": "https://www.rtve.es/play/videos/la-promesa/promesa-curro-tiene-coartada/17370358/",
+      "imagen": "https://img.rtve.es/imagenes/promesa-curro-tiene-coartada/01797933880389.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Promesa: La dolorosa visita de Ángela a Curro",
+      "link": "https://www.rtve.es/play/videos/la-promesa/promesa-dolorosa-visita-angela-curro/17370349/",
+      "imagen": "https://img.rtve.es/imagenes/promesa-dolorosa-visita-angela-curro/01797933663367.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La Promesa - Temporada 5 - Episodio 974",
       "link": "https://www.rtve.es/play/videos/la-promesa/temporada-5-episodio-974/17368642/",
       "imagen": "https://img.rtve.es/imagenes/promesa-temporada-5-episodio-974/01797845633530.jpg",
@@ -16,24 +34,6 @@
       "titulo": "La Promesa - Temporada 5 - Episodio 973",
       "link": "https://www.rtve.es/play/videos/la-promesa/temporada-5-episodio-973/17368453/",
       "imagen": "https://img.rtve.es/imagenes/promesa-temporada-5-episodio-973/01797836459318.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Promesa - Avance semanal del 21 al 24 de diciembre",
-      "link": "https://www.rtve.es/play/videos/la-promesa/promesa-avance-semanal-del-21-24-diciembre/17365304/",
-      "imagen": "https://img.rtve.es/imagenes/promesa-avance-semanal-del-21-24-diciembre/01797602722401.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Promesa: Alonso expulsa a Lorenzo del palacio",
-      "link": "https://www.rtve.es/play/videos/la-promesa/promesa-alonso-expulsa-lorenzo-del-palacio/17364466/",
-      "imagen": "https://img.rtve.es/imagenes/promesa-alonso-expulsa-lorenzo-del-palacio/01797516287117.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Promesa: Lorenzo visita a Curro",
-      "link": "https://www.rtve.es/play/videos/la-promesa/promesa-lorenzo-visita-curro/17364448/",
-      "imagen": "https://img.rtve.es/imagenes/promesa-lorenzo-visita-curro/01797516101947.jpg",
       "tipo": "imagen"
     }
   ]

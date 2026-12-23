@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Catalunya fantàstica - El dimoni",
+      "link": "https://www.rtve.es/play/videos/catalunya-fantastica/dimoni-albert-pla/17274365/",
+      "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-dimoni/01797805965231.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Catalunya fantàstica - La Molsosa",
       "link": "https://www.rtve.es/play/videos/catalunya-fantastica/catalunya-fantastica-albert-pla-molsosa/17234756/",
       "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-molsosa/01797196275785.png",
@@ -28,12 +34,6 @@
       "titulo": "Catalunya fantàstica - Els minairons",
       "link": "https://www.rtve.es/play/videos/catalunya-fantastica/minairons-albert-pla/17201653/",
       "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-els-minairons/01789639846897.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Catalunya fantàstica - La vampira del Raval",
-      "link": "https://www.rtve.es/play/videos/catalunya-fantastica/vampira-raval-albert-pla/17162698/",
-      "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-vampira-del-raval/01789638801546.png",
       "tipo": "imagen"
     }
   ]

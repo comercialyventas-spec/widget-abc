@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "SpaceX recupera por primera vez las dos partes de la Starship en un hito que abre \"el camino de la humanidad hacia las estrellas\"",
+      "link": "https://www.rtve.es/noticias/20261223/spacex-recupera-primera-vez-dos-partes-starship/17371655.shtml",
+      "imagen": "https://img.rtve.es/imagenes/spacex-recupera-primera-vez-dos-partes-starship/01797982926491.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La nave Starship de SpaceX supera con éxito la primera fase de su decimosexto vuelo de prueba",
       "link": "https://www.rtve.es/noticias/20261222/starship-spacex-supera-decimosexto-vuelo-prueba/17369986.shtml",
       "imagen": "https://img.rtve.es/imagenes/starship-spacex-supera-decimosexto-vuelo-prueba/01797905388350.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La NASA revela las primeras imágenes captadas por el telescopio Roman: una \"mina de oro\" para explorar el universo",
       "link": "https://www.rtve.es/noticias/20261208/nasa-primeras-imagenes-telescopio-roman-universo/17348142.shtml",
       "imagen": "https://img.rtve.es/imagenes/nasa-primeras-imagenes-telescopio-roman-universo/01796693388694.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Millones de estrellas, exoplanetas y agujeros negros: un proyecto europeo revela el mapa más detallado de la galaxia",
-      "link": "https://www.rtve.es/noticias/20261202/proyecto-gaia-nuevo-mapa-galaxia-estrellas-exoplanetas/17339837.shtml",
-      "imagen": "https://img.rtve.es/imagenes/proyecto-gaia-nuevo-mapa-galaxia-estrellas-exoplanetas/01796147314059.jpg",
       "tipo": "imagen"
     }
   ]
