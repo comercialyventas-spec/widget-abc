@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "El temps a les Illes Balears - 23/12/26",
+      "link": "https://www.rtve.es/play/videos/informatiu-balear/temps-les-illes-balears-23-12-26/17372496/",
+      "imagen": "https://img.rtve.es/imagenes/temps-les-illes-balears-231226/1798037660876.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informatiu Balear 2 - 23/12/26",
+      "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-2-23-12-26/17372488/",
+      "imagen": "https://img.rtve.es/imagenes/informatiu-balear-2-231226/1798037624474.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Salsa de Nadal, un plat singular i laboriós",
       "link": "https://www.rtve.es/play/videos/informatiu-balear/salsa-nadal-plat-singular-laborios/17371993/",
       "imagen": "https://img.rtve.es/imagenes/salsa-nadal-plat-singular-laborios/1798020778566.jpg",
@@ -22,18 +34,6 @@
       "titulo": "El temps a les Illes Balears",
       "link": "https://www.rtve.es/play/videos/informatiu-balear/temps-les-illes-balears/17370806/",
       "imagen": "https://img.rtve.es/imagenes/temps-les-illes-balears/1797945818169.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informatiu Balear 1 - 22/12/26",
-      "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-1-22-12-26/17370794/",
-      "imagen": "https://img.rtve.es/imagenes/informatiu-balear-1-221226/1797945690318.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informatiu Balear en 2' - 22/12/26",
-      "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-2-22-12-26/17370753/",
-      "imagen": "https://img.rtve.es/imagenes/informatiu-balear-2-221226/1797944721241.jpg",
       "tipo": "imagen"
     }
   ]

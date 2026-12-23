@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "Anthropic lanza un catálogo de hipótesis de Claude y ofrece 100 millones para que los científicos las prueben",
-      "link": "https://www.eldiario.es/tecnologia/anthropic-lanza-catalogo-hipotesis-claude-ofrece-100-millones-cientificos-prueben_1_13754642.html",
-      "imagen": "https://static.eldiario.es/clip/ff5624c7-cee7-466c-9637-5d431dbf25d4_16-9-discover-aspect-ratio_default_0.jpg",
+      "titulo": "La primera gran evaluación externa de Anthropic desvela que sus modelos de IA sabotean y mienten a sus creadores más de lo que pensaban",
+      "link": "https://www.eldiario.es/tecnologia/primera-gran-evaluacion-externa-anthropic-desvela-modelos-ia-sabotean-mienten-creadores-pensaban_1_13757029.html",
+      "imagen": "https://static.eldiario.es/clip/b4f61d83-743e-4fb4-9daa-d478f345cacd_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Por qué este 2026 ha sido el mejor año para Internet",
+      "link": "https://www.eldiario.es/tecnologia/2026-sido-mejor-ano-internet_129_13753281.html",
+      "imagen": "https://static.eldiario.es/clip/1e5e3a8f-6312-44c2-b73c-b385a8534ebb_avatar-200-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "LaLiga sufre el robo de datos personales de sus aficionados y tarda cuatro semanas en avisar a los afectados",
       "link": "https://www.eldiario.es/tecnologia/laliga-sufre-robo-datos-personales-aficionados-tarda-cuatro-semanas-avisar_1_13741832.html",
       "imagen": "https://static.eldiario.es/clip/3d88bc50-14f0-43e4-9e1f-c2ca386b1741_16-9-discover-aspect-ratio_default_1135267.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un juez obliga a bloquear webs a petición de LaLiga pese a reconocer que sus listas “pueden contener errores”",
-      "link": "https://www.eldiario.es/tecnologia/juez-obliga-bloquear-webs-peticion-laliga-pese-reconocer-listas-contener-errores_1_13739259.html",
-      "imagen": "https://static.eldiario.es/clip/2bbb7bf3-4b59-4c90-9651-4313a134f367_16-9-discover-aspect-ratio_default_0_x1315y576.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo 24 horas - 14h - 23/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-24h/14h-23-12-26/17372379/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-231226/01798034232570.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo 24 horas - 20h - 22/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-24h/20h-22-12-26/17371491/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-20h-221226/01797967827703.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz",
       "link": "https://www.rtve.es/play/videos/informativo-24h/gobierno-indulta-ex-fiscal-general-del-estado-alvaro-garcia-ortiz/17368985/",
       "imagen": "https://img.rtve.es/imagenes/gobierno-indulta-ex-fiscal-general-del-estado-alvaro-garcia-ortiz/01797854395527.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La matemática Clara Grima, sobre la Lotería: \"Puede salir el mismo número que el año pasado, el sorteo no tiene memoria\"",
-      "link": "https://www.rtve.es/play/videos/informativo-24h/matematica-loteria-puede-salir-mismo-numero-ano-pasado-sorteo-memoria/17367891/",
-      "imagen": "https://img.rtve.es/imagenes/matematica-clara-grima-sobre-loteria-puede-salir-mismo-numero-ano-pasado-sorteo-no-tiene-memoria/01797762941127.jpg",
       "tipo": "imagen"
     }
   ]

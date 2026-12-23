@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Viento muy fuerte en Baleares, Ampurdán, Pirineos, bajo Ebro y otros puntos de la fachada oriental",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-231226/17372459/",
+      "imagen": "https://img.rtve.es/imagenes/viento-muy-fuerte-baleares-ampurdan-pirineos-bajo-ebro-otros-puntos-fachada-oriental/1798036820431.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Viento fuerte y olas de hasta 9 metros, a las puertas de la operación salida por Navidad",
       "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-espana-23-diciembre-viento-olas/17371705/",
       "imagen": "https://img.rtve.es/imagenes/viento-fuerte-olas-hasta-9-metros-puertas-operacion-salida-navidad/01798007861465.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Las temperaturas máximas aumentarán en el área cantábrica y los sistemas béticos",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-21-12-26/17369898/",
       "imagen": "https://img.rtve.es/imagenes/temperaturas-maximas-aumentaran-area-cantabrica-sistemas-beticos/01797886747797.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Viento muy fuerte en Cantábrico, Baleares, mediterráneo, Pirineos y montañas del interior y Melilla",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-211226/17369406/",
-      "imagen": "https://img.rtve.es/imagenes/viento-muy-fuerte-cantabrico-baleares-mediterraneo-pirineos-montanas-del-interior-melilla/1797864063687.jpg",
       "tipo": "imagen"
     }
   ]

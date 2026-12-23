@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "La IA de Anthropic era la más segura, un estudio demuestra que es más mentirosa y tramposa de lo que se creía",
+      "titulo": "La IA de Anthropic era la más segura, ahora una auditoría demuestra que es más mentirosa y tramposa de lo que se creía",
       "link": "https://www.abc.es/tecnologia/ia-anthropic-era-segura-estudio-demuestra-mentirosa-20261223134946-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/23/1521980619-RUAmCjKi9eG9td7dJvdt4HM-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Países Bajos plantea prohibir las gafas inteligentes de Meta por temor a que graben a personas sin su consentimiento",
+      "link": "https://www.abc.es/tecnologia/electronica/paises-bajos-plantea-prohibir-gafas-inteligentes-meta-20261223192950-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/23/RB_META_SUN_1080x1080PX_NIKON-RhUSF68Jqo6rV3M1rcDir3O-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Más de la mitad de los españoles ya usa la IA de forma regular",
+      "link": "https://www.abc.es/tecnologia/espanoles-usa-herramientas-ia-chatgpt-20261223191051-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/23/1517486989-RCtcsknXwTYiflnnYqA70vN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Sam Altman, CEO de OpenAI, sobre los límites de la inteligencia artificial: «No le pediría consejo a la IA para decisiones importantes, una abuela es mejor opción»",
+      "link": "https://www.abc.es/tecnologia/sam-altman-ceo-openai-sobre-limites-inteligencia-20261223183525-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/23/sam-altman-ceo-openai-RZXPsvELzRKTRXcFG6HzY8K-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "Anthropic estrena Claude Opus 5.6 y Sonnet 5.6, dos modelos de IA más capaces para programar, analizar y crear en 3D",
       "link": "https://www.abc.es/tecnologia/informatica/anthropic-estrena-claude-opus-sonnet-dos-modelos-20261222191044-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/22/anthropic-claude-opus-5-6-sonnet-5-6-RPiCZKA7EXgI56bjW8R1qZO-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Probamos el Xiaomi 18 Pro Max: dos pantallas, dos cámaras de 200 megapíxeles y una batería que por fin dura dos días",
-      "link": "https://www.abc.es/tecnologia/probamos-xiaomi-pro-max-dos-pantallas-dos-20261222133258-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/22/Xiaomoi%2018%20Pro%20Max-R9ao8CqFnWEINfHkvVDJOJO-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Anthropic actualiza sus normas para controlar mejor los grupos de agentes de IA",
-      "link": "https://www.abc.es/tecnologia/anthropic-actualiza-normas-controlar-mejor-grupos-agentes-20261222102332-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/22/anthropic-kGmB-U401005034552HxF-1200x840@diario_abc.JPG",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La DGT sufre un ciberataque que provoca limitaciones temporales en algunos de sus servicios, como su aplicación móvil",
-      "link": "https://www.abc.es/tecnologia/dgt-sufre-ciberataque-provocar-limitaciones-temporales-determinados-20261221165838-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/tecnologia/2026/12/21/1509130965-krGE-U409934112184FI-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

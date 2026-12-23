@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "Hollywood despide a Clint Eastwood: «Era pura magia en todos los sentidos»",
-      "link": "https://www.abc.es/play/cine/hollywood-despide-clint-eastwood-era-pura-magia-20261223093651-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/eastwood-reuters-RT4SxZMEKv6aCvkK3m31J7O-1200x840@diario_abc.jpg",
+      "titulo": "Eastwood, un jinete solitario",
+      "link": "https://www.abc.es/play/cine/noticias/eduardo-torres-dulce-lifante-jinete-solitario-20261223175548-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/1522005223-R2awFeVyAVfdNU9pQiJlabO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Pedro Ruiz va al cine a ver 'Dune: Parte 3' y sentencia la nueva película de Timothée Chalamet: «Me fui a los 15 minutos. La extinción nos la merecemos»",
+      "link": "https://www.abc.es/play/cine/noticias/pedro-ruiz-cine-ver-dune-parte-sentencia-20261222180000-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/22/dune3-pedro-ruiz-kdkB-U40984720586WMB-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "García-Margallo, sobre las negociaciones para formar Gobierno: «Antes de ser coherente, tienes que saber a qué te estás comprometiendo»",
+      "link": "https://www.abc.es/play/television/noticias/garciamargallo-sobre-negociaciones-formar-gobierno-coherente-saber-20261223173337-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/tem-garcia-margallo-261223-RxUPrMGxOxKklvUFVFOykVI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Loles León, 76 años: «En Navidad, siempre he llenado mi casa de gente que no tenía adónde ir ni podía estar con la familia. Algunos se quedaban a dormir»",
+      "link": "https://www.abc.es/play/television/noticias/loles-leon-anos-navidad-siempre-llenado-casa-20261223170353-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/loles-leon-RDCjnCEt9zyPevySwDVsYqJ-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     },
     {
@@ -13,27 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Tomás Gómez, exsecretario general del PSOE en Madrid, sobre la elección de Cayetana Álvarez de Toledo como presidenta del Congreso: «Es una jugada maestra, tiene pensamiento crítico»",
-      "link": "https://www.abc.es/play/television/noticias/tomas-gomez-exsecretario-general-psoe-madrid-sobre-20261223130353-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/tomas-gomez-cayetana-alvarez-de-toledo-RhkfscbDwLRr0JzMPTGYgBM-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ángel Martín cuenta el dinero que ganó con su informativo diario: «No lo moneticé jamás. Hicimos una colaboración con Amazon»",
-      "link": "https://www.abc.es/play/television/noticias/angel-martin-cuenta-dinero-gano-informativo-diario-20261223110058-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/angel-martin-RnWFsUon2btl1049nW0aQPM-1200x840@diario_abc.PNG",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ramoncín sale en defensa de Pedro Sánchez y dice esto de Page: «Ha sido desleal porque ha hablado peor del expresidente del Gobierno que de Santiago Abascal. Eso no es de ley»",
-      "link": "https://www.abc.es/play/television/noticias/ramoncin-sale-defensa-pedro-sanchez-dice-page-20261223112559-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/ramoncin-page-k5dB-U4010293427486rG-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Clint Eastwood, el genio tras la leyenda: siete obras maestras para honrar su legado",
-      "link": "https://www.abc.es/play/cine/noticias/clint-eastwood-genio-tras-leyenda-siete-obras-20261223102052-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/1521998202-RAxdxUK7otwt49UuHvWxloL-1200x840@diario_abc.JPG",
+      "titulo": "Convertir el Evangelio en un 'thriller' y otras formas de hacer taquilla con la Biblia",
+      "link": "https://www.abc.es/play/cine/noticias/convertir-evangelio-thriller-formas-taquilla-biblia-20261223012224-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/23/didddd-RnrEShpEOjiIFr8RVh0SxzI-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]
