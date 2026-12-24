@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo 24 horas - 20h - 23/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-24h/20h-23-12-26/17372989/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-20h-231226/01798055595046.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo 24 horas - 14h - 23/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-24h/14h-23-12-26/17372379/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-231226/01798034232570.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Informativo 24 horas - 14h - 21/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-24h/14h-21-12-26/17369289/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-211226/1797861793402.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz",
-      "link": "https://www.rtve.es/play/videos/informativo-24h/gobierno-indulta-ex-fiscal-general-del-estado-alvaro-garcia-ortiz/17368985/",
-      "imagen": "https://img.rtve.es/imagenes/gobierno-indulta-ex-fiscal-general-del-estado-alvaro-garcia-ortiz/01797854395527.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cervells mínims - Nadal",
+      "link": "https://www.rtve.es/play/videos/cervells-minims/nadal/17371742/",
+      "imagen": "https://img.rtve.es/imagenes/cervells-minims-nadal/01798020875305.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cervells mínims - El fred, anar al teatre i ballar",
       "link": "https://www.rtve.es/play/videos/cervells-minims/fred-teatre-ballar/17360919/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-fred-anar-teatre-ballar/01797436969646.png",
@@ -28,12 +34,6 @@
       "titulo": "Cervells mínims - El Dia de la Televisió i la loteria",
       "link": "https://www.rtve.es/play/videos/cervells-minims/dia-televisio-loteria/17320149/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-dia-televisio-loteria/01795017113506.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cervells mínims - Fenomen fan",
-      "link": "https://www.rtve.es/play/videos/cervells-minims/fenomen-fan/17308698/",
-      "imagen": "https://img.rtve.es/imagenes/cervells-minims-fenomen-fan/01794402166921.png",
       "tipo": "imagen"
     }
   ]

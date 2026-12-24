@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Clint Eastwood murió por causas naturales",
+      "link": "https://www.metro.pr/entretenimiento/2026/12/23/clint-eastwood-murio-por-causas-naturales/",
+      "imagen": "https://www.metro.pr/api/image/ELWQ7JOGRZBABGI5ZQ7YYSPL5U.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Gobernadora decreta el 24 de diciembre feriado sin cargo a licencia",
       "link": "https://www.metro.pr/noticias/2026/12/23/gobernadora-decreta-el-24-de-diciembre-feriado-sin-cargo-a-licencia/",
       "imagen": "https://www.metro.pr/api/image/36YVXBTFTREOXE4GBQDMUZUG2U.jpg?w=640",
@@ -28,12 +34,6 @@
       "titulo": "Con nuevo presidente el BSNF",
       "link": "https://www.metro.pr/deportes/2026/12/23/con-nuevo-presidente-el-bsnf/",
       "imagen": "https://www.metro.pr/api/image/64TSBLZTJBCC7HHG5H2VZS5A5Q.jpg?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Exgrandesligas encabezan lista de aspirantes al sorteo de la Doble A",
-      "link": "https://www.metro.pr/deportes/2026/12/23/exgrandesligas-encabezan-lista-de-aspirantes-al-sorteo-de-la-doble-a/",
-      "imagen": "https://www.metro.pr/api/image/TAANDJVUI5DHPAQNYTVZLNPLAY.jpg?w=640",
       "tipo": "imagen"
     }
   ]

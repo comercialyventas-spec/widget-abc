@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Alavés, una amenaza sobre la bocina",
+      "link": "https://www.marca.com/futbol/alaves/2026/12/23/alaves-amenaza-sobre-bocina.html",
+      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/23/6b2be6ea8073f.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El plan sin fisuras de Quique",
       "link": "https://www.marca.com/futbol/alaves/2026/12/22/plan-fisuras-quique.html",
       "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/22/6b2a9d933a3bc.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Alavés 2-0 Elche | Resumen",
       "link": "https://www.marca.com/futbol/2026/12/20/alaves-2-0-elche-resumen-video.html",
       "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/20/6b282fc31a81f.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Alavés se sube al trampolín de los sueños",
-      "link": "https://www.marca.com/futbol/alaves/2026/12/20/alaves-sube-trampolin-suenos.html",
-      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/20/6b2830d541b03.jpeg",
       "tipo": "imagen"
     }
   ]
