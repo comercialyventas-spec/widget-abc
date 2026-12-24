@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Asturias 24/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-24-12-26/17373744/",
+      "imagen": "https://img2.rtve.es/a/17373744/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Asturias Mañana 24/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-24-12-26/17373734/",
+      "imagen": "https://img2.rtve.es/a/17373734/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Asturias Mañana 23/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-23-12-26/17371740/",
       "imagen": "https://img2.rtve.es/a/17371740/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Crónica de Asturias 21/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-21-12-26/17369247/",
       "imagen": "https://img2.rtve.es/a/17369247/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Asturias Mañana 21/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-21-12-26/17368519/",
-      "imagen": "https://img2.rtve.es/a/17368519/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Asturias Tarde 18/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-tarde-18-12-26/17366880/",
-      "imagen": "https://img2.rtve.es/a/17366880/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

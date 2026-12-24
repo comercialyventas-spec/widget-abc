@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Fin de mes - Trabajo y Navidad II",
+      "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-trabajo-navidad/17374078/",
+      "imagen": "https://img2.rtve.es/a/17374078/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Fin de mes - La tecnología que no triunfó en 2026",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-tecnologia-no-triunfo-2026/17372894/",
       "imagen": "https://img2.rtve.es/a/17372894/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Fin de mes - Nuevos tiempos para el negocio de la noche",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-nuevos-tiempos-negocio-noche/17365047/",
       "imagen": "https://img2.rtve.es/a/17365047/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fin de mes - Europa define las normas del mar",
-      "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-europa-define-normas-mar/17361163/",
-      "imagen": "https://img2.rtve.es/a/17361163/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

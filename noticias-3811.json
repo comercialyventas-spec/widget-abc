@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Jamón ibérico puro de bellota, estrella en los menús de Navidad",
+      "link": "https://www.rtve.es/noticias/20261224/iberico-puro-bellota-estrella-navidad/17373690.shtml",
+      "imagen": "https://img.rtve.es/imagenes/iberico-puro-bellota-estrella-navidad/01798118312993.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ratatouille de verdures, una recepta saludable i plena de color",
       "link": "https://www.rtve.es/play/noticies/20261223/recepta-ratatouille-verdures-saludable/17331991.shtml",
       "imagen": "https://img.rtve.es/imagenes/recepta-ratatouille-verdures-saludable/01795695957781.png",
@@ -28,12 +34,6 @@
       "titulo": "La millor recepta de pastís de poma amb neules d’arròs",
       "link": "https://www.rtve.es/play/noticies/20261218/recepta-pastis-poma-neules-arros/17349640.shtml",
       "imagen": "https://img.rtve.es/imagenes/recepta-pastis-poma-neules-arros/01796821181771.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La xef Carme Ruscalleda sobre la cuina d'elit: \"Les dones s'ho han guanyat formant-se\"",
-      "link": "https://www.rtve.es/play/noticies/20261217/carme-ruscalleda-xef-dones-cuina/17193131.shtml",
-      "imagen": "https://img.rtve.es/imagenes/carme-ruscalleda-xef-dones-cuina/01786962659752.jpg",
       "tipo": "imagen"
     }
   ]

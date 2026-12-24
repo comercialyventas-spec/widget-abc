@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Europa Abierta - En los márgenes: La charca de los patos cojos",
+      "link": "https://www.rtve.es/play/audios/europa-abierta/europa-abierta-margenes-charca-patos-cojos/17372672/",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
+      "titulo": "Europa Abierta - Barcelona, Capital Europea de la Navidad 2026",
+      "link": "https://www.rtve.es/play/audios/europa-abierta/europa-abierta-barcelona-capital-europea-navidad-2026/17365653/",
+      "imagen": "https://img2.rtve.es/a/17365653/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Europa abierta - Arranca la legislatura del cambio a la derecha en España - 23/12/2026",
       "link": "https://www.rtve.es/play/audios/europa-abierta/arranca-legislatura-cambio-derecha-espana/17372195/",
       "imagen": "https://img2.rtve.es/a/17372195/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Europa abierta - La pertenencia a la UE compensa por su valor social - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/europa-abierta/pertenencia-ue-valor-social/17365833/",
       "imagen": "https://img2.rtve.es/a/17365833/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Europa abierta - Valladares: \"España está pasando por un pico de odio\" - 17/12/2026",
-      "link": "https://www.rtve.es/play/audios/europa-abierta/valladares-espana-pico-odio/17363696/",
-      "imagen": "https://img2.rtve.es/a/17363696/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Europa Abierta - En los márgenes: La gripe española",
-      "link": "https://www.rtve.es/play/audios/europa-abierta/europa-abierta-gripe-espanola/17364060/",
-      "imagen": "https://img2.rtve.es/a/17364060/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

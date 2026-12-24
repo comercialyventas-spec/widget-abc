@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Portada Diario TodoSport (24/12/2026)",
+      "link": "https://todosport.pe/portada-diario-todosport-24-12-2026/",
+      "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/26bd.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¡SE PONEN LA CREMA!",
       "link": "https://todosport.pe/se-ponen-la-crema/",
       "imagen": "https://todosport.pe/wp-content/uploads/2026/12/image-fotor-2026122220948-scaled.png",
@@ -28,12 +34,6 @@
       "titulo": "¡SUPER LAZIO!",
       "link": "https://todosport.pe/super-lazio/",
       "imagen": "https://todosport.pe/wp-content/uploads/2026/12/image-fotor-20261222194931.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¡FINAL DE ALTO VOLTAJE!",
-      "link": "https://todosport.pe/final-de-alto-voltaje/",
-      "imagen": "https://todosport.pe/wp-content/uploads/2026/12/image-fotor-2026122219436.jpg",
       "tipo": "imagen"
     }
   ]

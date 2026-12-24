@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "És el moment de posar ordre",
+      "link": "https://totlleida.cat/es-el-moment-de-posar-ordre/",
+      "imagen": "https://totlleida.cat/wp-content/uploads/2026/06/260-VIOLANT-CERVERA-750x430-2.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Buscant la millor companyia.",
+      "link": "https://totlleida.cat/buscant-la-millor-companyia/",
+      "imagen": "https://totlleida.cat/wp-content/uploads/2018/07/joan-ramon-buixadera-1.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Entendre el malestar emocional per cuidar millor la salut mental",
       "link": "https://totlleida.cat/malestar-emocional-salut-mental/",
       "imagen": "https://totlleida.cat/wp-content/uploads/2026/12/Cartells-169_TOC.webp",
@@ -9,8 +21,8 @@
     {
       "titulo": "La diputada lleidatana Inés Granollers representarà Esquerra Republicana i el conjunt de les forces sobiranistes d’esquerres com a 3a secretària de la Mesa del Congrés",
       "link": "https://totlleida.cat/la-diputada-lleidatana-ines-granollers-representara-esquerra-republicana-i-el-conjunt-de-les-forces-sobiranistes-desquerres-com-a-3a-secretaria-de-la-mesa-del-congres/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://totlleida.cat/wp-content/uploads/2026/12/261223-GRANOLLERS-2.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "La Generalitat avança en el desplegament del Pla de barris i viles per millorar la vida del veïnat a les zones més vulnerables",
@@ -22,18 +34,6 @@
       "titulo": "Cortinas de PVC para camiones, cámaras frigoríficas e instalaciones industriales",
       "link": "https://totlleida.cat/cortinas-de-pvc-para-camiones-camaras-frigorificas-e-instalaciones-industriales/",
       "imagen": "https://totlleida.cat/wp-content/uploads/2026/12/PRENSALINK-23.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tot pot començar amb un ‘bon dia’",
-      "link": "https://totlleida.cat/tot-pot-comencar-amb-un-bon-dia/",
-      "imagen": "https://totlleida.cat/wp-content/uploads/2026/12/Capcalera_Comencem_en_catala_16x9.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El sector turístic del Pirineu i les Terres de Lleida preveu superar el 70% d’ocupació durant les festes de Nadal, Cap d’Any i Reis",
-      "link": "https://totlleida.cat/el-sector-turistic-del-pirineu-i-les-terres-de-lleida-preveu-superar-el-70-docupacio-durant-les-festes-de-nadal-cap-dany-i-reis/",
-      "imagen": "https://totlleida.cat/wp-content/uploads/2026/12/NEU.jpg",
       "tipo": "imagen"
     }
   ]

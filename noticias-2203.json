@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sin PlayStation 5 esta Navidad",
+      "link": "https://www.elperiodico.com/es/videos/economia/playstation-5-navidad/137815167.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/81811d9f-96ed-4bae-b61b-ab6d318bbdd4_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El PIB creció un 0,7% en verano, una décima más de lo esperado",
       "link": "https://www.elperiodico.com/es/videos/economia/pib-crecio-0-7-verano/137786885.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/04b3ee21-1cca-4d2d-8ba7-a388c74b4ab9_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Los vigilantes de los controles del aeropuerto de Barcelona vuelven mañana a la huelga",
       "link": "https://www.elperiodico.com/es/videos/economia/vigilantes-controles-aeropuerto-barcelona-vuelven/137688785.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/5e9a1588-157d-4ebe-abc8-2d15512d685d_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La borrasca Diane interrumpe el tráfico ferroviario entre Madrid y Andalucía dos días después de reanudarse el servicio",
-      "link": "https://www.elperiodico.com/es/videos/economia/borrasca-diane-interrumpe-trafico-ferroviario-madrid-andalucia/137676963.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/69ff0665-ac47-47c3-bfdb-2f8bca638582_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

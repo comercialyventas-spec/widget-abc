@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mañanas de cine - Dos cruces en Danger Pass",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/dos-cruces-danger-pass/5875055/",
+      "imagen": "https://img.rtve.es/imagenes/mananas-cine-dos-cruces-danger-pass/1682499064084.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine de siempre - Ejecución inminente",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/ejecucion-inminente/17218046/",
       "imagen": "https://img.rtve.es/imagenes/cine-siempre-ejecucion-inminente/01788951565864.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine de siempre - Jumanji",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/jumanji/16691266/",
       "imagen": "https://img.rtve.es/imagenes/cine-siempre-jumanji/01754644144308.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine de barrio - Jenaro, el de los 14",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/cine-barrio-jenaro-14/5610804/",
-      "imagen": "https://img.rtve.es/imagenes/cine-barrio-jenaro-14/01797524665831.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La negociación",
+      "link": "https://www.eldiario.es/opinion/negociacion_131_13758701.html",
+      "imagen": "https://static.eldiario.es/clip/c5998202-5ae0-4635-acac-6bac7e83fe35_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Buena jugada",
       "link": "https://www.eldiario.es/opinion/buena-jugada_131_13754866.html",
       "imagen": "https://static.eldiario.es/clip/3fbeb070-bf7b-4cc6-aa7c-1e0f98611d05_16-9-discover-aspect-ratio_default_0_x262y335.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Feijóo ya lo avisó",
       "link": "https://www.eldiario.es/opinion/feijoo-aviso_131_13739452.html",
       "imagen": "https://static.eldiario.es/clip/704f7460-7749-42d9-b65b-28576191771d_16-9-discover-aspect-ratio_default_0_x475y257.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Felipe y los GAL",
-      "link": "https://www.eldiario.es/opinion/felipe-gal_131_13733610.html",
-      "imagen": "https://static.eldiario.es/clip/272e5935-b4e7-487f-84f2-085040b27ca5_16-9-discover-aspect-ratio_default_0_x492y256.jpg",
       "tipo": "imagen"
     }
   ]

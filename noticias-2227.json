@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Evento deportivo en Villaverde Alto. Afectada línea 76 de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261227-San-Silvestre-Villaverde-Alto.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Servicio Especial línea 6 de Metro entre Ciudad Universitaria y Plaza Elíptica.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261226-SE6-Ciudad-Universitaria-Plaza-Eliptica.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -27,12 +33,6 @@
     {
       "titulo": "Traslado de parada: Intercambiador de plaza Elíptica. Afectada línea 155 de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261225-Modificacion-Cabecera-L155.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ensayo Campanadas fin de año en zona Puerta del Sol. Afectadas 14 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261230-Ensayo-Campanadas-Sol.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }

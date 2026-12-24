@@ -2,8 +2,14 @@
   "noticias": [
     {
       "titulo": "Ciberataques en España, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial",
-      "link": "https://www.elperiodico.com/es/economia/20261223/ciberataques-espana-ultima-hora-directo-137660590",
+      "link": "https://www.elperiodico.com/es/economia/20261224/ciberataques-espana-ultima-hora-directo-137660590",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ef3be6cf-142b-4cc6-a8d2-eadb77840784_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "SpaceX confiesa por primera vez que perjudicó las comunicaciones por satélite de Ucrania",
+      "link": "https://www.elperiodico.com/es/internacional/20261224/spacex-confiesa-primera-vez-perjudico-comunicaciones-ucrania-guerra-rusia-musk-137811028",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/e36e7dd0-f137-44c0-b99e-77a3737b56cd_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Catalunya contratará a 100 profesionales para acelerar la digitalización de los servicios públicos",
       "link": "https://www.elperiodico.com/es/politica/20261223/catalunya-contratara-100-personas-acelerar-digitalizacion-generalitat-servicios-publicos-137705133",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/fb1a2bd7-39d5-4de3-89f5-7e5db48f57ea_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Probamos el Geekom IT13 Max: un mini PC para trabajar con muchas ventanas abiertas",
-      "link": "https://www.elperiodico.com/es/tecnologia/20261222/probamos-geekom-it13-max-mini-137757830",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/f40b5624-3b4f-42fc-90be-29f6407d5467_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

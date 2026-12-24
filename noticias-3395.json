@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sinfonía de la mañana - Händel y Jimmy Hendrix - 24/12/26",
+      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/handel-jimmy-hendrix-24-12-26/17373259/",
+      "imagen": "https://img2.rtve.es/a/17373259/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sinfonía de la mañana - Programa especial en el I.E.S. Joaquín Rodrigo - 23/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/programa-especial-ies-joaquin-rodrigo-23-12-26/17371815/",
       "imagen": "https://img2.rtve.es/a/17371815/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Sinfonía de la mañana - El viaje de Benjamín de Tudela y el \"mar de músicas\" de Sephardica - 17/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/viaje-benjamin-tudela-mar-musicas-sephardica-17-12-26/17363567/",
       "imagen": "https://img2.rtve.es/a/17363567/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sinfonía de la mañana - Beethoven en nueve minutos - 16/12/26",
-      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/beethoven-nueve-minutos-16-12-26/17359813/",
-      "imagen": "https://img2.rtve.es/a/17359813/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

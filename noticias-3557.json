@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Madrid 1 – 24/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-1-24-12-26/17373931/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-1-241226/1798120483059.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Madrid 2 –24/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-2-24-12-26/17373927/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-2-241226/1798124158679.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El tiempo en la Comunidad de Madrid – 24/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/tiempo-comunidad-madrid-24-12-26/17373778/",
+      "imagen": "https://img.rtve.es/imagenes/tiempo-comunidad-madrid-241226/1798120523653.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Madrid 2 –23/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-2-23-12-26/17372605/",
       "imagen": "https://img.rtve.es/imagenes/informativo-madrid-2-231226/1798039522709.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Informativo Madrid 2 –22/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-2-22-12-26/17371129/",
       "imagen": "https://img.rtve.es/imagenes/informativo-madrid-2-221226/1797951447799.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El tiempo en la Comunidad de Madrid – 22/12/26",
-      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/tiempo-comunidad-madrid-22-12-26/17371121/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-comunidad-madrid-221226/1797951370290.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Madrid 1 – 21/12/26",
-      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-1-21-12-26/17369492/",
-      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-1-211226/1797865666041.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Madrid 2 – 21/12/26",
-      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-2-21-12-26/17369488/",
-      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-2-211226/1797865766887.jpg",
       "tipo": "imagen"
     }
   ]

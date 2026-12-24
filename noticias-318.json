@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Clint Eastwood",
+      "link": "https://www.abc.es/play/series/clint-eastwood-20261224154208-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/24/DAMBin%20(1)-Rn5iAp1b9Hf58NlCDzscxDO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Llega hoy a Netflix la última temporada de esta exitosa serie: protagonizada por Lily Collins y en la que cambia París por Grecia",
+      "link": "https://www.abc.es/play/series/noticias/llega-hoy-netflix-ultima-temporada-exitosa-serie-20261224070000-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/25/emilyinparis-R8ibqb4KQn07hFR25nFMOaN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Gordo que enfrentó a Villamanín y el milagro que obró Carolina Durante",
       "link": "https://www.abc.es/play/series/noticias/intrahistoria-villamanin-gordo-papeletas-pueblo-roto-final-20261222171123-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/22/ElGordoComision_001-scaled-RzzIwDvCyKJFF9fymg3CZwM-1200x840@diario_abc.jpg",
@@ -22,18 +34,6 @@
       "titulo": "'Planeta Azul' o el arte de grabar ballenas frente a los rascacielos de Nueva York",
       "link": "https://www.abc.es/play/series/noticias/planeta-azul-reto-grabar-ballenas-frente-rascacielos-20261217183936-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/17/planeta-azul-RaEORqqko1dfRPJE8gqqfZI-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Netflix pone fecha de estreno a la última temporada de 'Machos alfa': día que llegan los nuevos episodios de la serie española",
-      "link": "https://www.abc.es/play/series/noticias/netflix-pone-fecha-estreno-ultima-temporada-machos-20261217134245-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/04/22/machos-alfa-ok-kKeB-U40923544635TDE-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Génesis",
-      "link": "https://www.abc.es/play/series/criticas/genesis-20261217120335-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/17/genesis-RHn375ZUpi48PGwaHw5gVAI-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

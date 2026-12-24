@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Diario 24 - 24/12/26",
+      "link": "https://www.rtve.es/play/videos/diario-24/24-12-26/17373658/",
+      "imagen": "https://img.rtve.es/imagenes/diario-24-241226/1798117641945.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Diario 24 - 22/12/26",
       "link": "https://www.rtve.es/play/videos/diario-24/22-12-26/17370758/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-221226/01797944875990.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Diario 24 - 17/12/26",
       "link": "https://www.rtve.es/play/videos/diario-24/17-12-26/17364336/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-171226/1797512725545.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rajoy: “Respeto las decisiones de los tribunales me parezcan bien o mal”",
-      "link": "https://www.rtve.es/play/videos/diario-24/rajoy-respeto-decisiones-tribunales-parezcan-bien-mal/17360107/",
-      "imagen": "https://img.rtve.es/imagenes/rajoy-respeto-decisiones-tribunales-parezcan-bien-mal/01797420166079.jpg",
       "tipo": "imagen"
     }
   ]

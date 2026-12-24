@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El palabrero - ¿Este o esta agua? - 24/12/26",
+      "link": "https://www.rtve.es/play/audios/el-palabrero/este-esta-agua/17372131/",
+      "imagen": "https://img2.rtve.es/a/17372131/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El palabrero - El aurora se refleja en el espada - 22/12/26",
       "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-aurora-se-refleja-espada/17369007/",
       "imagen": "https://img2.rtve.es/a/17369007/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El palabrero - Un ameno santiamén - 08/12/26",
       "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-ameno-santiamen/17347444/",
       "imagen": "https://img2.rtve.es/a/17347444/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El palabrero - Evitando el viraje - 03/12/26",
-      "link": "https://www.rtve.es/play/audios/el-palabrero/palabrero-evitando-viraje/17338662/",
-      "imagen": "https://img2.rtve.es/a/17338662/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
