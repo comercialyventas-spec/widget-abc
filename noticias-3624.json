@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La noche en 24 horas - 23/12/26",
+      "link": "https://www.rtve.es/play/videos/la-noche-en-24h/23-12-26/17373115/",
+      "imagen": "https://img.rtve.es/imagenes/noche-24-horas-231226/01798069063130.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Carlos del Amor muestra un avance de su resumen del año",
       "link": "https://www.rtve.es/play/videos/la-noche-en-24h/carlos-amor-avance-resumen-ano/17371644/",
       "imagen": "https://img.rtve.es/imagenes/carlos-del-amor-muestra-avance-su-resumen-del-ano/01797980274718.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La noche en 24 horas - 17/12/26",
       "link": "https://www.rtve.es/play/videos/la-noche-en-24h/17-12-26/17365359/",
       "imagen": "https://img.rtve.es/imagenes/noche-24-horas-171226/01797550953384.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Picardo, en su despedida del Gobierno de Gibraltar: \"No creo que la Verja se vuelva a levantar\"",
-      "link": "https://www.rtve.es/play/videos/la-noche-en-24h/picardo-su-despedida-del-gobierno-gibraltar-no-creo-verja-se-vuelva-levantar/17361478/",
-      "imagen": "https://img.rtve.es/imagenes/picardo-su-despedida-del-gobierno-gibraltar-no-creo-verja-se-vuelva-levantar/01797460269562.jpg",
       "tipo": "imagen"
     }
   ]

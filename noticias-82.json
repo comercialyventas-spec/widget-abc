@@ -1,15 +1,27 @@
 {
   "noticias": [
     {
+      "titulo": "Kibotaberna",
+      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/8137087/fabiano-de-amorim-stuczynski.html",
+      "imagen": "https://edv-static.lavanguardia.com/assets/img/8137087/banner-1742469626000.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "ENTRE COMPAS",
+      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/2033143/in-vino-veritas-representaciones-sl.html",
+      "imagen": "https://edv-static.lavanguardia.com/assets/img/2033143/banner-1773926698000.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Vintage Esthetic",
       "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/9081343/vintage-esthetic-bcn-slu.html",
       "imagen": "https://edv-static.lavanguardia.com/assets/img/9081343/banner-1766509303000.png",
       "tipo": "imagen"
     },
     {
-      "titulo": "HERBO GREEN",
-      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/3204590/herbogreen-sl.html",
-      "imagen": "https://edv-static.lavanguardia.com/assets/img/3204590/banner-1770892892000.jpeg",
+      "titulo": "Enric Cortiñas",
+      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/1017854/enric-oriol-cortinas-gutierrez.html",
+      "imagen": "https://edv-static.lavanguardia.com/assets/img/1017854/banner-1798049857000.jpeg",
       "tipo": "imagen"
     },
     {
@@ -22,12 +34,6 @@
       "titulo": "COMPRAMOS tuPISO.COM",
       "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/2572015/eritage-solutions-sociedad-limitada.html",
       "imagen": "https://edv-static.lavanguardia.com/assets/img/2572015/banner-1722593400.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "ENTRE COMPAS",
-      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/2033143/in-vino-veritas-representaciones-sl.html",
-      "imagen": "https://edv-static.lavanguardia.com/assets/img/2033143/banner-1773926698000.png",
       "tipo": "imagen"
     }
   ]

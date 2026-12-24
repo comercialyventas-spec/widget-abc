@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sukha - Adiós a Clint Eastwood",
+      "link": "https://www.rtve.es/play/videos/sukha/adios-clint-eastwood/17372984/",
+      "imagen": "https://img.rtve.es/imagenes/sukha-adios-clint-eastwood/01798055362109.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sukha - La magia de Jorge Blass, del Mono Monkey y de la Lotería de la Salud",
       "link": "https://www.rtve.es/play/videos/sukha/magia-jorge-blass-del-mono-monkey-loteria-salud/17371488/",
       "imagen": "https://img.rtve.es/imagenes/sukha-magia-jorge-blass-del-mono-monkey-loteria-salud/01797968010756.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Sukha - Salva Reina y Víctor Clavijo",
       "link": "https://www.rtve.es/play/videos/sukha/salva-reina-victor-clavijo/17365166/",
       "imagen": "https://img.rtve.es/imagenes/sukha-salva-reina-victor-clavijo/01797537509002.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rosa Montero en Sukha",
-      "link": "https://www.rtve.es/play/videos/sukha/rosa-montero-sukha/17360396/",
-      "imagen": "https://img.rtve.es/imagenes/rosa-montero-sukha/01797429564696.png",
       "tipo": "imagen"
     }
   ]

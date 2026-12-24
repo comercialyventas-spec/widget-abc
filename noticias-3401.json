@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El sótano - El sonido de la ciudad - 23/12/26",
+      "link": "https://www.rtve.es/play/audios/el-sotano/sonido-ciudad-23-12-26/17371517/",
+      "imagen": "https://img2.rtve.es/a/17371517/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El sótano - 100 Favoritas (VI); Versiones y Perversiones - 22/12/26",
       "link": "https://www.rtve.es/play/audios/el-sotano/100-favoritas-vi-versiones-perversiones-22-12-26/17370218/",
       "imagen": "https://img2.rtve.es/a/17370218/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El sótano - Las 100 Favoritas de 2026 (II): R&B, Soul, Garage, Beat,... - 15/12/26",
       "link": "https://www.rtve.es/play/audios/el-sotano/100-favoritas-2026-ii-soul-garage-beat-15-12-26/17358454/",
       "imagen": "https://img2.rtve.es/a/17358454/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El sótano - Las 100 Favoritas de 2026 (I) - 14/12/26",
-      "link": "https://www.rtve.es/play/audios/el-sotano/100-favoritas-2026-14-12-26/17357142/",
-      "imagen": "https://img2.rtve.es/a/17357142/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

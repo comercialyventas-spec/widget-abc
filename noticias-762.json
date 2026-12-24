@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Comedieta ligera en la Carrera de San Jerónimo",
+      "link": "https://www.eldiario.es/opinion/zona-critica/comedieta-ligera-carrera-san-jeronimo_129_13756158.html",
+      "imagen": "https://static.eldiario.es/clip/40aa4002-dfb9-4472-97ca-709829dfcb24_avatar-200-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Clint Eastwood, el hombre infinito",
       "link": "https://www.eldiario.es/opinion/zona-critica/clint-eastwood-hombre-infinito_129_13755119.html",
       "imagen": "https://static.eldiario.es/clip/a05ebcd3-5357-4d97-9982-d4957670579b_avatar-200-aspect-ratio_default_0.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "La gota malaya",
       "link": "https://www.eldiario.es/opinion/zona-critica/gota-malaya_129_13751817.html",
       "imagen": "https://static.eldiario.es/clip/2ad8fa2c-6c10-4efe-8e60-ff4e7e23607c_avatar-200-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hipocresía",
-      "link": "https://www.eldiario.es/opinion/zona-critica/hipocresia_129_13751758.html",
-      "imagen": "https://static.eldiario.es/clip/0d859b59-1e75-4602-9d7e-b09aeaffee73_avatar-200-aspect-ratio_default_0.jpeg",
       "tipo": "imagen"
     }
   ]

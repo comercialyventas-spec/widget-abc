@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ratatouille de verdures, una recepta saludable i plena de color",
+      "link": "https://www.rtve.es/play/noticies/20261223/recepta-ratatouille-verdures-saludable/17331991.shtml",
+      "imagen": "https://img.rtve.es/imagenes/recepta-ratatouille-verdures-saludable/01795695957781.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Lasanya Bosquet, una recepta plena de sabor",
       "link": "https://www.rtve.es/play/noticies/20261222/lasanya-bosquet-recepta-plena-sabor/17349667.shtml",
       "imagen": "https://img.rtve.es/imagenes/lasanya-bosquet-recepta-plena-sabor/01796820823402.png",
@@ -28,12 +34,6 @@
       "titulo": "La xef Carme Ruscalleda sobre la cuina d'elit: \"Les dones s'ho han guanyat formant-se\"",
       "link": "https://www.rtve.es/play/noticies/20261217/carme-ruscalleda-xef-dones-cuina/17193131.shtml",
       "imagen": "https://img.rtve.es/imagenes/carme-ruscalleda-xef-dones-cuina/01786962659752.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La millor recepta de 'cheesecake' de mango",
-      "link": "https://www.rtve.es/play/noticies/20261217/millor-recepta-cheesecake-mango/17332037.shtml",
-      "imagen": "https://img.rtve.es/imagenes/millor-recepta-cheesecake-mango/01795695879337.jpg",
       "tipo": "imagen"
     }
   ]

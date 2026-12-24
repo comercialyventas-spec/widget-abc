@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nuestro Flamenco - \"Enseñar flamenco\", de José Cenizo - 24/12/26",
+      "link": "https://www.rtve.es/play/audios/nuestro-flamenco/ensenar-flamenco-jose-cenizo-24-12-26/17373118/",
+      "imagen": "https://img2.rtve.es/a/17373118/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nuestro Flamenco - Una película sobre Perrate - 22/12/26",
       "link": "https://www.rtve.es/play/audios/nuestro-flamenco/pelicula-sobre-perrate-22-12-26/17369976/",
       "imagen": "https://img2.rtve.es/a/17369976/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Nuestro flamenco - Flamenco de ayer y hoy (I) - 08/12/26",
       "link": "https://www.rtve.es/play/audios/nuestro-flamenco/flamenco-ayer-hoy-08-12-26/17348137/",
       "imagen": "https://img2.rtve.es/a/17348137/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nuestro flamenco - Bailar la muerte - 03/12/26",
-      "link": "https://www.rtve.es/play/audios/nuestro-flamenco/bailar-muerte-03-12-26/17342113/",
-      "imagen": "https://img2.rtve.es/a/17342113/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

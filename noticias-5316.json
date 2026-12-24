@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Shooting suspect charged with murder",
+      "link": "https://www.leavenworthtimes.com/2026/12/23/news/shooting-suspect-charged-with-murder/",
+      "imagen": "https://www.leavenworthtimes.com/wp-content/uploads/sites/84/2026/12/Williams-150x150.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Family’s Christmas toy drive honors son",
       "link": "https://www.leavenworthtimes.com/2026/12/23/news/h1-family-s-christmas-toy-drive-honors-son-h1-2/",
       "imagen": "https://www.leavenworthtimes.com/wp-content/uploads/sites/84/2026/12/Toy1-1.jpg",
@@ -29,12 +35,6 @@
       "link": "https://www.leavenworthtimes.com/2026/12/23/classifieds/classified-12-23-2026-a-008-1/",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "E-Edition 12.23.2026",
-      "link": "https://www.leavenworthtimes.com/2026/12/23/e-editions/e-edition-12-23-2026/",
-      "imagen": "https://www.leavenworthtimes.com/wp-content/uploads/sites/84/pdf_images/LVN_LeavenworthTimesTab_12_23_2026_webready-150x150.jpg",
-      "tipo": "imagen"
     }
   ]
 }
