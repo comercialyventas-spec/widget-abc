@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los conciertos de La 2 - Música en Navidad desde el Palacio Real",
+      "link": "https://www.rtve.es/play/videos/los-conciertos-de-la-2/musica-navidad-desde-palacio-real/17374186/",
+      "imagen": "https://img.rtve.es/imagenes/conciertos-2-musica-navidad-desde-palacio-real/01798143532189.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los conciertos de La 2 - Gala de Jóvenes Talentos (Parte 1)",
       "link": "https://www.rtve.es/play/videos/los-conciertos-de-la-2/gala-jovenes-talentos-parte-1/17367828/",
       "imagen": "https://img.rtve.es/imagenes/conciertos-2-gala-jovenes-talentos-parte-1/1797754684135.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Los conciertos de La 2 - Gala Amigos de la Ópera 2026 (Parte 2)",
       "link": "https://www.rtve.es/play/videos/los-conciertos-de-la-2/gala-amigos-opera-2026-parte-2/17282316/",
       "imagen": "https://img.rtve.es/imagenes/conciertos-2-gala-amigos-opera-2026-parte-2/1792917025805.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los conciertos de La 2 - Concierto VIII Centenario de la Catedral de Toledo",
-      "link": "https://www.rtve.es/play/videos/los-conciertos-de-la-2/concierto-viii-centenario-catedral-toledo/17271048/",
-      "imagen": "https://img.rtve.es/imagenes/conciertos-2-concierto-viii-centenario-catedral-toledo/01792224352536.jpg",
       "tipo": "imagen"
     }
   ]

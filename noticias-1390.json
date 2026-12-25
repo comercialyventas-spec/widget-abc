@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ferrari vuelve a tirar los dados",
+      "link": "https://elpais.com/deportes/formula-1/2026-12-25/ferrari-vuelve-a-tirar-los-dados.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/CZBL5ST2DZNNREBZNYKN4NOS3Y.jpg?auth=7700a3272b209448f827eb8c4c8cc524e566a88ddbd723610817ae339d8bfafa&width=4000&height=2721&focal=2038%2C1456",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Manu González sube de Moto2 a MotoGP con Trackhouse",
       "link": "https://elpais.com/deportes/motociclismo/2026-12-24/manu-gonzalez-sube-de-moto2-a-motogp-con-trackhouse.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/4D3ZONYDPJKYNERYBJ6COCSQRY.jpg?auth=c2e1b565bb1ec50849f41179cd8a62e0d400edbdfecb9bbe7bbfcfcb648403ec&width=2828&height=1885&focal=1504%2C851",
@@ -28,12 +34,6 @@
       "titulo": "Aston Martin rompe con un patrocinador vinculado al ejército de Israel",
       "link": "https://elpais.com/deportes/formula-1/2026-12-14/aston-martin-rompe-con-un-patrocinador-vinculado-al-ejercito-de-israel.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/V54LHVYLWFJFBHVO4GO2HSSXHY.jpg?auth=00e03d563f126894056b70e1479f8046e4738be1d691aae7466509dfa1a1b2ce&width=4000&height=2344&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Aston Martin le quita los grilletes a Adrian Newey",
-      "link": "https://elpais.com/deportes/formula-1/2026-12-11/aston-martin-le-quita-los-grilletes-a-adrian-newey.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/6IS2CIYJMNGW7MIQQUC6WIKXEE.jpg?auth=d6c35aad8c20fca9c56418af89eb530fb8751d72559dc4b3b7cc344a16590fc6&width=3801&height=2575&smart=true",
       "tipo": "imagen"
     }
   ]

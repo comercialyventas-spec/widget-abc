@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Dos mexicanos mueren tras derrumbe de bodega en construcción en Texas",
+      "link": "https://tribunadelabahia.com.mx/trabajadores-mexicanos-muertos-derrumbe-bodega-texas/",
+      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/colapso-texas.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "España extradita a México a sacerdote acusado de abuso sexual infantil en Jalisco",
       "link": "https://tribunadelabahia.com.mx/sacerdote-extraditado-abuso-infantil-jalisco/",
       "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/Francisco-N.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Binomios caninos de la Secretaría de Marina realizan demostración en Puerto Vallarta",
       "link": "https://tribunadelabahia.com.mx/binomios-caninos-secretaria-marina-demostracion-puerto-vallarta/",
       "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/binomios-caninos-secretaria-marina-demostracion-puerto-vallarta-1.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hallan dos narcolaboratorios en Bahía de Banderas; aseguran 1.8 toneladas de metanfetamina",
-      "link": "https://tribunadelabahia.com.mx/hallan-dos-narcolaboratorios-bahia-banderas/",
-      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/hallan-dos-narcolaboratorios-bahia-banderas-1.webp",
       "tipo": "imagen"
     }
   ]

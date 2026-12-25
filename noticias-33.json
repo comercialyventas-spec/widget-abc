@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "¿Y el sentido común?",
+      "link": "https://www.lavanguardia.com/local/valencia/20261225/11716336/sentido-comun.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2ce62486cce.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "En defensa de las lenguas cooficiales",
       "link": "https://www.lavanguardia.com/opinion/20261225/11716760/defensa-lenguas-cooficiales.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Maragall, amigo y maestro",
       "link": "https://www.lavanguardia.com/opinion/20261225/11716437/maragall-amigo-maestro.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2cf480dee51.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Primera Navidad sin Clint",
-      "link": "https://www.lavanguardia.com/opinion/20261225/11716334/primera-navidad-clint.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2b9711acc18.r_d.453-244-0.jpeg",
       "tipo": "imagen"
     }
   ]

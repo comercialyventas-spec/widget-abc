@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "A few of my favorite 2026 things.",
+      "link": "https://www.stlamerican.com/arts-and-entertainment/a-few-of-my-favorite-2026-things/",
+      "imagen": "https://i0.wp.com/www.stlamerican.com/wp-content/uploads/2026/12/few-things.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Court allows Mizzou students’ lawsuit to proceed",
       "link": "https://www.stlamerican.com/news/court-allows-mizzou-students-lawsuit-to-proceed/",
       "imagen": "https://i0.wp.com/www.stlamerican.com/wp-content/uploads/2016/02/c43004d1364d9cb1fa7666222f838887.jpg",
@@ -28,12 +34,6 @@
       "titulo": "We need to rethink what it takes to run a jail",
       "link": "https://www.stlamerican.com/news/editorials/we-need-to-rethink-what-it-takes-to-run-a-jail/",
       "imagen": "https://i0.wp.com/www.stlamerican.com/wp-content/uploads/2026/10/JUSTICE-CENTER.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "St. Louis entrepreneur targets pharmacy deserts",
-      "link": "https://www.stlamerican.com/your-health-matters/st-louis-entrepreneur-targets-pharmacy-deserts/",
-      "imagen": "https://i0.wp.com/www.stlamerican.com/wp-content/uploads/2026/12/PHARMACIES-Marcus-Howard.jpg",
       "tipo": "imagen"
     }
   ]
