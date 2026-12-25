@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Jorge Novo, mecánico: “Los coches están diseñados para usarse, dejarlos mucho tiempo parados no es bueno; al menos hay que darles una vuelta de 40 minutos una vez al mes”",
+      "link": "https://www.lavanguardia.com/motor/consejos/20261225/11715930/jorge-novo-mecanico-coches-disenados-usarse-dejarlos-parados-bueno-hay-darles-vuelta-40-minutos-vez-mes.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/10/12/6accfcacc153c.r_d.2483-1740-2835.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Qué son los vehículos VEEF y por qué podrían salvar el coche de combustión en Europa",
+      "link": "https://www.lavanguardia.com/motor/actualidad/20261225/11715675/que-son-vehiculos-veef-salvar-coche-combustion-europa.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2bb8dabee2e.r_d.3127-1617-748.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Producir combustible de avión a partir de residuos es una solución circular, pero ¿también más sostenible?",
+      "link": "https://www.lavanguardia.com/motor/actualidad/20261225/11713401/producir-combustible-avion-partir-residuos-solucion-circular-mas-sostenible.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b27fdd5192f3.r_d.805-466-3289.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Juan José Ebenezer, mecánico, advierte del peligro de las hojas bajo el capó del coche: “Los componentes eléctricos no son 100% estancos”",
+      "link": "https://www.lavanguardia.com/motor/20261225/11715737/juan-jose-ebenezer-mecanico-advierte-peligro-hojas-capo-coche-componentes-electricos-son-100-estancos-epm.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/03/04/69a8246af0eab.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Aprendizaje federado: el truco para que un coche autónomo aprenda de otros conductores sin violar su privacidad",
       "link": "https://www.lavanguardia.com/motor/actualidad/20261224/11712950/aprendizaje-federado-truco-coche-autonomo-aprenda-otros-conductores-violar-privacidad.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2024/06/19/6672acc9cba98.r_d.629-392-0.jpeg",
@@ -10,30 +34,6 @@
       "titulo": "Hugo López, psiquiatra del Hospital Clínic de Barcelona: “El alcohol engaña; podemos sentirnos perfectamente bien y, sin embargo, tener las capacidades mermadas”",
       "link": "https://www.lavanguardia.com/motor/actualidad/20261224/11712800/hugo-lopez-psiquiatra-hospital-clinic-barcelona-alcohol-engana-sentirnos-perfectamente-embargo-capacidades-mermadas.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/19/6b26765b68a31.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Jesús Alloza, mecánico: “Si al arrancar el coche le pegas un acelerón, estás destrozando tu motor, y ese desgaste se acumula cada mañana”",
-      "link": "https://www.lavanguardia.com/motor/20261223/11715639/jesus-alloza-mecanico-arrancar-coche-le-pegas-aceleron-estas-destrozando-motor-ese-desgaste-acumula-manana-epm.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/09/16/68c9c4fc6e9dc.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nuevo Lepas L6 Súper híbrido, un tecnológico SUV enchufable capaz de superar los 1.000 kilómetros de autonomía",
-      "link": "https://www.lavanguardia.com/motor/vehiculos/coches/20261223/11714225/nuevo-lepas-l6-super-hibrido-tecnologico-suv-enchufable-capaz-superar-1-000-kilometros-autonomia.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29583941b10.r_d.1702-1067-2487.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Carles Fité, profesor de Ingeniería Química de la UB: “No hay razón para pensar que la gasolina 'low cost' vaya a estropear el coche porque todas deben cumplir la normativa”",
-      "link": "https://www.lavanguardia.com/motor/actualidad/20261223/11712747/carles-fite-profesor-ingenieria-quimica-ub-coches-disenados-funcionar-gasolina-95-98-aportar-ninguna-ventaja-apreciable.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b265b0056dfd.r_d.1564-890-1732.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Renault renueva el Megane E-Tech eléctrico con una profunda actualización y nueva batería con hasta 500 kilómetros de autonomía",
-      "link": "https://www.lavanguardia.com/motor/vehiculos/coches/20261222/11714243/renault-renueva-megane-e-tech-electrico-profunda-actualizacion-nueva-bateria-500-kilometros-autonomia-tsc.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b295d053d796.r_d.2419-2047-897.jpeg",
       "tipo": "imagen"
     }
   ]

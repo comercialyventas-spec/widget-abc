@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de La Rioja - Mediodía - 24/12/2026",
+      "link": "https://www.rtve.es/play/audios/la-rioja-informativos/cronica-rioja-mediodia-24-12-2026/17374256/",
+      "imagen": "https://img2.rtve.es/a/17374256/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo de La Rioja 7:45 - 24/12/2026",
       "link": "https://www.rtve.es/play/audios/la-rioja-informativos/informativo-rioja-7-45-24-12-2026/17373247/",
       "imagen": "https://img2.rtve.es/a/17373247/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de La Rioja - Mediodía 21/12/2026",
       "link": "https://www.rtve.es/play/audios/la-rioja-informativos/cronica-rioja-mediodia-21-12-2026/17370049/",
       "imagen": "https://img2.rtve.es/a/17370049/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de La Rioja 7:45 - 21/12/2026",
-      "link": "https://www.rtve.es/play/audios/la-rioja-informativos/informativo-rioja-7-45-21-12-2026/17368488/",
-      "imagen": "https://img2.rtve.es/a/17368488/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

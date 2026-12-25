@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Miriam González, la ingeniera que investiga su cáncer con IA: \"Más que más fuerte, me ha hecho más hábil\"",
+      "link": "https://www.rtve.es/noticias/20261225/miriam-gonzalez-ingeniera-investiga-cancer-inteligencia-artificial/17349980.shtml",
+      "imagen": "https://img.rtve.es/imagenes/miriam-gonzalez-ingeniera-investiga-cancer-inteligencia-artificial/01796828982561.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Estados Unidos y China extienden seis meses más su tregua comercial",
       "link": "https://www.rtve.es/noticias/20261224/estados-unidos-china-extienden-tregua-comercial/17373084.shtml",
       "imagen": "https://img.rtve.es/imagenes/estados-unidos-china-extienden-tregua-comercial/01798064358222.jpg",
@@ -28,12 +34,6 @@
       "titulo": "OpenAI detiene un experimento de IA después de que los agentes comenzaran a perseguir sus propios objetivos",
       "link": "https://www.rtve.es/noticias/20261221/openai-detiene-experimento-ia/17368405.shtml",
       "imagen": "https://img.rtve.es/imagenes/openai-detiene-experimento-ia/01797826656253.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El desarrollo vertiginoso de la IA está detrás de la oleada de ciberataques, pero también es la solución",
-      "link": "https://www.rtve.es/noticias/20261219/desarrollo-ia-oleada-ciberataques/17366808.shtml",
-      "imagen": "https://img.rtve.es/imagenes/desarrollo-ia-oleada-ciberataques/01797618662158.jpg",
       "tipo": "imagen"
     }
   ]

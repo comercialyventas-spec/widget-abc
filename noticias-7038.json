@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "LeBron James: El rey de la Navidad en la NBA",
+      "link": "https://www.metro.pr/deportes/2026/12/25/lebron-james-el-rey-de-la-navidad-en-la-nba/",
+      "imagen": "https://www.metro.pr/api/image/HK75QA6RYRHXDMXVTM36FCCRA4.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Chispi recibe el mejor regalo a tiempo para Navidad",
+      "link": "https://www.metro.pr/noticias/2026/12/25/chispi-recibe-el-mejor-regalo-a-tiempo-para-navidad/",
+      "imagen": "https://www.metro.pr/api/image/F65FIG4SAJCVPGGHB6HVUQAAHM.png?w=640",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Prohíben vender gafas de Meta",
       "link": "https://www.metro.pr/noticias/2026/12/24/prohiben-vender-gafas-de-meta-en-paises-bajos/",
       "imagen": "https://www.metro.pr/api/image/NTQFNJCKRFAURCNSBPVUOHRWOA.jpg?w=640",
@@ -22,18 +34,6 @@
       "titulo": "Santa Claus ya recorre Europa",
       "link": "https://www.metro.pr/noticias/2026/12/24/santa-claus-ya-recorre-europa/",
       "imagen": "https://www.metro.pr/api/image/HHIR5Y2EFNC6RP55EKQQ27HAYQ.jpg?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Imagina que al llegar al trabajo te cobren $730 por cada libra que cogiste en Navidad",
-      "link": "https://www.metro.pr/deportes/2026/12/24/imagina-que-al-llegar-al-trabajo-te-cobren-730-por-cada-libra-que-cogiste-en-navidad/",
-      "imagen": "https://www.metro.pr/api/image/NC5G466MHNGB7KA6GSHZ5NJETM.png?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Para la semana próxima la apertura de las Cavernas de Camuy",
-      "link": "https://www.metro.pr/noticias/2026/12/24/drna-proyecta-reapertura-de-las-cavernas-de-camuy-para-finales-de-diciembre/",
-      "imagen": "https://www.metro.pr/api/image/7T3YX4RYIFH65PXUW6ACDSWUE4.webp?w=640",
       "tipo": "imagen"
     }
   ]

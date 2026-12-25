@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Detectan por primera vez en España una plaga de mosca blanca espinosa que ya afecta a decenas de plantas en Madrid",
+      "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-25/plaga-mosca-blanca-madrid-retiro-1qrt_4486814/",
+      "imagen": "https://images.ecestaticos.com/UovPSmUhtNXIAuTSiO3vfcbEsbg=/0x40:691x429/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8b9%2Fb1a%2F621%2F8b9b1a621be8f63c9b4473ed0b1b05df.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El 11 de mayo de 1999, un muro invisible se ubicó entre la Tierra y el Sol durante 24 horas: ahora la ciencia ha descubierto qué sucedió",
+      "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-25/1999-sol-tierra-48-horas-ahora-por-que-1qrt_4489519/",
+      "imagen": "https://images.ecestaticos.com/qr86XgEhjwYlZ6BkcqZuoWh__iQ=/0x0:2034x1390/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F61a%2Fd10%2Fa0a%2F61ad10a0a24afa84165778734c3e53c8.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Alemania crea un enjambre de drones que se comunican como los delfines para cazar submarinos",
+      "link": "https://www.elconfidencial.com/tecnologia/2026-12-25/alemania-enjambre-drones-delfines-cazar-submarinos-1qrt_4489321/",
+      "imagen": "https://images.ecestaticos.com/p0ehljp0HHfiCueD03EMR2DzKTg=/0x0:1868x1102/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe9e%2Fe44%2Fe45%2Fe9ee44e45bba1b4a8d611c07889be9f8.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "China prueba la gasolinera flotante militar más grande del mundo: abastecerá a los portaaviones chinos",
       "link": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-25/china-buque-aprovisionamiento-gasolinera-flotante-type-90x-liaoning-portaaviones-type-004_4493344/",
       "imagen": "https://images.ecestaticos.com/e_oyunoQG5cVE3_nJ9WnrVJRo2Y=/0x0:1200x800/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe12%2F53e%2F7f9%2Fe1253e7f94abc2125f2e4c3b1b1ef61a.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Carlos García Galán, director del programa Base Lunar de la NASA: \"Es hora de dar el siguiente paso\"",
       "link": "https://www.elconfidencial.com/tecnologia/2026-12-24/carlos-garcia-galan-nasa-hora-dar-siguiente-paso-1qrt_4491541/",
       "imagen": "https://images.ecestaticos.com/bpxr0P_C8GX3S6xhHsPt5bkfyGQ=/0x0:1399x786/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa29%2F724%2F404%2Fa297244046b8084d55b5da1a015ec568.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dos astronautas inician una caminata en la EEI para reparar una avería en la refrigeración",
-      "link": "https://www.elconfidencial.com/tecnologia/2026-12-24/estacion-espacial-repara-fallo-refrigeracion-1tps_4493834/",
-      "imagen": "https://images.ecestaticos.com/cMAzjFNKFkIJG1eXfimd2zkh-eE=/0x0:2272x1277/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4b0%2F8b8%2Fdd8%2F4b08b8dd89c49b74d84abce9073b6fd0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "340 metros de largo, 5 velas gigantes y 325.000 toneladas: el barco con el que China quiere ahorrar combustible hasta Brasil",
-      "link": "https://www.elconfidencial.com/tecnologia/2026-12-24/barco-china-ahorrar-combustible-hasta-brasil-1qrt_4492375/",
-      "imagen": "https://images.ecestaticos.com/M4RcONP53faHIqn5oBpRikjrIzI=/0x0:700x408/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb1b%2F37d%2F3b6%2Fb1b37d3b66760a05702f0b3bae94d1ad.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Paleontólogos afirman que existió un “T. rex” un 70 % más grande de lo que conocemos",
-      "link": "https://www.elconfidencial.com/tecnologia/ciencia/2026-12-24/el-tiranosaurio-mas-grande-del-mundo_3527602/",
-      "imagen": "https://images.ecestaticos.com/Lj63Euwf8KeUz8E4AtfmbkpoilQ=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F92d%2F624%2Fabe%2F92d624abe9352c9fa8a4ff254a42da85.jpg",
       "tipo": "imagen"
     }
   ]
