@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Las altas temperaturas marcan el día de Navidad en Catalunya, con registros que rozan los 24 grados en la Costa Brava",
+      "link": "https://www.elperiodico.com/es/tiempo/20261225/dia-navidad-altas-temperaturas-mediterraneo-cataluna-24-grados-137826516",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/554aba11-1b96-47c5-9d80-7fcb4282d2f4_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tiempo en Catalunya hoy viernes, día de Navidad: temperaturas por encima de los 20 grados antes de un cambio de tiempo el domingo",
       "link": "https://www.elperiodico.com/es/tiempo/20261224/tiempo-catalunya-hoy-viernes-navidad-dv-137815750",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/b7a6843a-66e4-46e6-850f-8513c167d1ae_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El viento, las olas, el frío y la nieve pondrán este miércoles a Baleares y Catalunya en nivel naranja",
       "link": "https://www.elperiodico.com/es/tiempo/20261222/catalunya-alerta-viento-olas-frio-nieve-137763896",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/0d70cfa9-9644-4dc5-99fa-c5de9d52f6c2_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tiempo en Catalunya hoy miércoles: se mantiene el aviso naranja por viento en Lleida y Girona",
-      "link": "https://www.elperiodico.com/es/tiempo/20261222/tiempo-cataluna-hoy-miercoles-23-de-diciembre-niebla-lluvia-temperaturas-dv-loc-137758302",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/44daee2f-90c9-44db-939a-c6e05b229c27_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

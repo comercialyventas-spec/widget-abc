@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La hora azul - Historias de Navidad - 25/12/26",
+      "link": "https://www.rtve.es/play/audios/la-hora-azul/historias-navidad-25-12-26/17374393/",
+      "imagen": "https://img2.rtve.es/a/17374393/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La hora azul - La luz de la nieve - 24/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/luz-nieve-24-12-26/17373801/",
       "imagen": "https://img2.rtve.es/a/17373801/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La hora azul - Lorca, Turina y fantasía, siempre...- 18/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/lorca-turina-fantasia-siempre-18-12-26/17366250/",
       "imagen": "https://img2.rtve.es/a/17366250/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La hora azul - Luna, poeta, Sevilla - 17/12/26",
-      "link": "https://www.rtve.es/play/audios/la-hora-azul/luna-poeta-sevilla-17-12-26/17364518/",
-      "imagen": "https://img2.rtve.es/a/17364518/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

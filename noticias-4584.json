@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El tsunami silencioso llega a las oficinas de Puerto Rico",
+      "link": "https://elsoldelaflorida.com/el-tsunami-silencioso-llega-a-las-oficinas-de-puerto-rico/",
+      "imagen": "https://elsoldelaflorida.com/wp-content/uploads/2026/12/El_impacto_de_la_IA-1024x576.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Muere Clint Eastwood, el último gran vaquero de Hollywood",
       "link": "https://elsoldelaflorida.com/muere-clint-eastwood-el-ultimo-gran-vaquero-de-hollywood/",
       "imagen": "https://elsoldelaflorida.com/wp-content/uploads/2026/12/Clint-Eastwood-1024x795.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cuando no alcanza para pagar la luz",
       "link": "https://elsoldelaflorida.com/cuando-no-alcanza-para-pagar-la-luz/",
       "imagen": "https://elsoldelaflorida.com/wp-content/uploads/2026/12/utilities-toho.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Osceola: avances y señales de alerta",
-      "link": "https://elsoldelaflorida.com/osceola-avances-y-senales-de-alerta/",
-      "imagen": "https://elsoldelaflorida.com/wp-content/uploads/2026/12/Downtown-Kissimmee-1024x768.jpg",
       "tipo": "imagen"
     }
   ]

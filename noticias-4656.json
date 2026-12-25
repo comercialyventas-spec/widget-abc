@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "In Bozeman, friends flock together for the Christmas Bird Count",
+      "link": "https://montanafreepress.org/2026/12/25/bozeman-christmas-bird-count/",
+      "imagen": "https://i0.wp.com/montanafreepress.org/wp-content/uploads/2026/12/20261222LM-Birds-0001.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "America the Beautiful Act passage sends money for park repairs",
       "link": "https://montanafreepress.org/2026/12/23/danies-america-beautiful-act-passes/",
       "imagen": "https://i0.wp.com/montanafreepress.org/wp-content/uploads/2026/12/YNP_road_repair.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Sentinel missile project’s new price tag reaches at least $155 billion",
       "link": "https://montanafreepress.org/2026/12/22/malmstrom-sentinel-cost-increase/",
       "imagen": "https://i0.wp.com/montanafreepress.org/wp-content/uploads/2026/11/DSCF0365.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Yellowstone wants fewer bison. Winter could get in the way.",
-      "link": "https://montanafreepress.org/2026/12/22/yellowstone-bison-hunt-super-el-nino/",
-      "imagen": "https://i0.wp.com/montanafreepress.org/wp-content/uploads/2026/12/33664612822_bfba45f164_k.jpg",
       "tipo": "imagen"
     }
   ]

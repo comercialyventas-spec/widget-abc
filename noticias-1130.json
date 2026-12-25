@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
+      "titulo": "Espíritu de equipo",
+      "link": "https://elpais.com/opinion/editoriales/",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/73FCIHZ5TNGGJNSGEYZBQP3JEM.jpg?auth=a57e1cd445be5b90a7b5f4a78fc5995e7be82605e62d49e63b90ad7c1502556e&width=414&height=233&smart=true",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Ya es firme: “Se acabó”",
+      "link": "https://elpais.com/opinion/2026-12-24/ya-es-firme-se-acabo.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/FA7ELX7L5ZGGZKF7H3N2J3QBHQ.jpg?auth=1e3775ef34b3df4703bdaed5cb4558a5dc2a356687ab4982e11861cb647c313b&width=414&height=311&focal=2471%2C1842",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Defender el plurilingüismo, defender España",
+      "link": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/IBQCS3CN7ZDCHLRY5RACX3KHRY.jpg?auth=0e9f8063233445f925f76ec35d0b3355637f02ada20cd610463f7eba4a0dd79c&width=414&height=311&smart=true",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Indulto en el tiempo de descuento",
       "link": "https://elpais.com/opinion/2026-12-21/indulto-en-el-tiempo-de-descuento.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/X2QGRYDRPJFHXKVLY4QAPZPG24.jpg?auth=1d0bec21b0a2df13fd8d323685ea584dddd122e325e83273e819b22208f2d914&width=414&height=233&smart=true",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/X2QGRYDRPJFHXKVLY4QAPZPG24.jpg?auth=1d0bec21b0a2df13fd8d323685ea584dddd122e325e83273e819b22208f2d914&width=414&height=311&smart=true",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "52 horas, 49 minutos y 52 segundos",
       "link": "https://elpais.com/opinion/2026-12-20/52-horas-49-minutos-y-52-segundos.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/P3YQ6XFUY5CVJMM7SUBPJ6FBRA.jpg?auth=bf68dd8223ad0719ad4b7fb6cc40ad805b60c358c1c9a705d0c7e7c8d8909ab4&width=414&height=311&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Revolución matemática, y humana",
-      "link": "https://elpais.com/opinion/2026-12-20/revolucion-matematica-y-humana.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/JD4BROXVZFAWZOQIU2TGM5YVCM.jpg?auth=c5596c90f26a10dab28bacd323e6b6246732bb3ade2dcf9e86c20507f92443a1&width=414&height=311&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Aire fresco en Westminster",
-      "link": "https://elpais.com/opinion/editoriales/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/A2TS2ZSGBFCWVDXJ4PXZAVS53Y.jpg?auth=93809a70112fe24662626cbc48087cfafa5d2771097c28df5619167d0a08339d&width=414&height=311&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Multa a una plataforma adictiva",
-      "link": "https://elpais.com/opinion/2026-12-18/multa-a-una-plataforma-adictiva.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/YMALRBNWKVCTPDAGFHNYZWIEJA.jpg?auth=0a013f10b8bfd096efce5f9e5cf393e9588d2fc609883cfadf15d6f1541a25f3&width=414&height=311&smart=true",
       "tipo": "imagen"
     }
   ]

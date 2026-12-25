@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "El Ministerio de Consumo retira un aceite de oliva picante por la posible presencia de semillas tóxicas",
+      "link": "https://www.elperiodico.com/es/sociedad/20261225/ministerio-consumo-retira-aceite-oliva-picante-semillas-toxicas-137827670",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/71437939-24d1-4467-b5ab-23cecbb8793c_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Suben los contagios por gripe, covid y virus respiratorios en España en la última semana",
+      "link": "https://www.elperiodico.com/es/sanidad/20261225/infecciones-respiratorias-suben-espana-aumentos-gripe-virus-respiratorios-covid-137827502",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ab19a1a9-e433-4dc0-8786-b25364121aad_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Más del 90% de las infecciones en las UCI aparecen a partir del cuarto día de ingreso: las neumonías, las más frecuentes",
+      "link": "https://www.elperiodico.com/es/sanidad/20261225/infecciones-uci-cuarto-dia-ingreso-neumonias-frecuentes-137641974",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/61d4664a-166e-4524-acf5-077fe4f889e3_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Los chatbots de IA dejan de dar consejos médicos seguros cuando los pacientes los rebaten",
       "link": "https://www.elperiodico.com/es/sanidad/20261224/chatbots-ia-disenados-adulacion-consejos-medicos-137818670",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/99c30259-93bd-45a2-b843-9a48a2ff5b37_media-libre-aspect-ratio_default_0.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Miquel Pons, gerente de Sant Joan de Déu: \"Están llegando más casos de maltrato infantil en los hospitales de toda Europa y aún no sabemos por qué\"",
       "link": "https://www.elperiodico.com/es/sanidad/20261224/miquel-pons-gerente-hospital-sant-joan-de-deu-mas-casos-maltrato-infantil-europa-137402068",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/fbac8eac-cc91-4b3b-a954-cde727acf4d8_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La OMS vincula genéticamente los casos de MERS en China con un brote en camellos de Kazajistán",
-      "link": "https://www.elperiodico.com/es/sanidad/20261224/oms-mers-china-camellos-137815698",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/28cd6ffa-0bf4-4582-926c-6c526cf3ad22_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide",
-      "link": "https://www.elperiodico.com/es/sanidad/20261224/hospitales-espanoles-gastan-medicamentos-artritis-reumatoide-137812610",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/f211ec91-309b-47ba-a9d2-d41d2df9207f_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los hematólogos lanzan un SOS: las donaciones de sangre se desploman un 50% en Navidad",
-      "link": "https://www.elperiodico.com/es/sanidad/20261224/hematologos-apelan-solidaridad-desplome-donaciones-sangre-navidad-137810249",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/df2e0b07-cedf-4c83-b82d-79b0c7794c37_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
