@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Congreso de los Diputados",
+      "link": "https://www.publico.es/opinion/vinetas/congreso-diputados.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/24/6b2d07b90b2ce.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "A los profes",
       "link": "https://www.publico.es/opinion/vinetas/profes.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/20/6b27de1044c2a.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Querido planeta",
       "link": "https://www.publico.es/opinion/vinetas/querido-planeta.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/10/6b1aa1f79c698.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Posiciones",
-      "link": "https://www.publico.es/opinion/vinetas/posiciones.html",
-      "imagen": "https://www.publico.es/files/listing_square/files/fp/uploads/2026/12/08/6b1830e5358d8.r_d.679-457-1928.jpeg",
       "tipo": "imagen"
     }
   ]

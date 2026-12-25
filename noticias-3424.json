@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tablero Global - El poder blando de la Navidad - 25/12/2026",
+      "link": "https://www.rtve.es/play/audios/tablero-global/poder-blando-navidad/17364579/",
+      "imagen": "https://img2.rtve.es/a/17364579/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tablero Global - La era de los genocidios - 18/12/2026",
       "link": "https://www.rtve.es/play/audios/tablero-global/era-genocidios/17364557/",
       "imagen": "https://img2.rtve.es/a/17364557/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Tablero Global - Yalta 2 y Europa fuera de juego - 20/11/2026",
       "link": "https://www.rtve.es/play/audios/tablero-global/yalta-europa-fuera-juego/17323275/",
       "imagen": "https://img2.rtve.es/a/17323275/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tablero Global - Seguridad europea en riesgo - 13/11/26",
-      "link": "https://www.rtve.es/play/audios/tablero-global/seguridad-europea-riesgo/17312380/",
-      "imagen": "https://img2.rtve.es/a/17312380/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

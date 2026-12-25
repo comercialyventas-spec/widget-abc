@@ -1,13 +1,19 @@
 {
   "noticias": [
     {
+      "titulo": "Carlos III del Reino Unido advierte contra los peligros de la IA en su mensaje navideño",
+      "link": "https://www.rtve.es/noticias/20261225/rey-carlos-iii-inglaterra-mensaje-navidad-2026/17374349.shtml",
+      "imagen": "https://img.rtve.es/imagenes/rey-carlos-iii-inglaterra-mensaje-navidad-2026/01798201388666.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La tregua navideña en Ucrania se mantiene por segundo día pese a que ambas partes se acusan de ataques",
       "link": "https://www.rtve.es/noticias/20261225/guerra-ucrania-rusia-tregua-navidad-ataques/17374287.shtml",
       "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-tregua-navidad-ataques/01798194672070.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "El papa lamenta la \"oscuridad\" que sufren los niños en Ucrania, Gaza y Sudán en su bendición 'Urbi et Orbi'",
+      "titulo": "El papa lamenta la \"oscuridad\" que sufren los niños en Ucrania, Gaza y Sudán en su bendición 'urbi et orbi'",
       "link": "https://www.rtve.es/noticias/20261225/urbi-et-orbi-navidad-2026-directo-papa-leon-xiv-cronica/17371684.shtml",
       "imagen": "https://img.rtve.es/imagenes/urbi-et-orbi-navidad-2026-directo-papa-leon-xiv-cronica/01798198284670.jpg",
       "tipo": "imagen"
@@ -19,7 +25,7 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "El papa León XIV reivindica el valor \"purificador\" de la Navidad en su segunda Misa del Gallo",
+      "titulo": "El papa León XIV reivindica el valor \"purificador\" de la Navidad en su segunda misa del gallo",
       "link": "https://www.rtve.es/noticias/20261224/misa-gallo-directo-papa-leon-xiv-vaticano-2026/17373111.shtml",
       "imagen": "https://img.rtve.es/imagenes/misa-gallo-directo-papa-leon-xiv-vaticano-2026/01798156827773.jpg",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "Trump aleja la posibilidad de un ataque militar contra Cuba: \"No tiene petróleo\"",
       "link": "https://www.rtve.es/noticias/20261224/trump-aleja-posibilidad-ataque-contra-cuba-no-tiene-petroleo/17374120.shtml",
       "imagen": "https://img.rtve.es/imagenes/trump-aleja-posibilidad-ataque-contra-cuba-no-tiene-petroleo/01798138201206.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El patriarca latino de Jerusalén ha presidido la Misa del Gallo en Belén tras visitar Gaza: \"No hay casas, ni agua ni electricidad\"",
-      "link": "https://www.rtve.es/noticias/20261224/palestina-navidad-patriarca-latino-belen-misa-gaza/17374024.shtml",
-      "imagen": "https://img.rtve.es/imagenes/palestina-navidad-patriarca-latino-belen-misa-gaza/01798159436887.jpg",
       "tipo": "imagen"
     }
   ]

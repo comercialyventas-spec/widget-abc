@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo 24 horas - 14h - 25/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-24h/14h-25-12-26/17374377/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-251226/1798205457465.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El PP hace suyo el mensaje del Rey y las izquierdas lo critican",
       "link": "https://www.rtve.es/play/videos/informativo-24h/pp-hace-mensaje-del-rey-izquierdas-critican/17374347/",
       "imagen": "https://img.rtve.es/imagenes/pp-hace-suyo-mensaje-del-rey-izquierdas-critican/01798198733082.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La oposición carga contra el PP y Vox por el uso de las lenguas cooficiales",
       "link": "https://www.rtve.es/play/videos/informativo-24h/oposicion-carga-contra-pp-vox-uso-lenguas-cooficiales/17373503/",
       "imagen": "https://img.rtve.es/imagenes/oposicion-carga-contra-pp-vox-uso-lenguas-cooficiales/01798113087932.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El rey pronunciará su decimotercer mensaje de Navidad, con un Gobierno en funciones y otro distinto en camino",
-      "link": "https://www.rtve.es/play/videos/informativo-24h/rey-pronunciara-decimotercer-mensaje-navidad-gobierno-funciones-distinto-camino/17373409/",
-      "imagen": "https://img.rtve.es/imagenes/rey-pronunciara-su-decimotercer-mensaje-navidad-gobierno-funciones-otro-distinto-camino/01798109082456.jpg",
       "tipo": "imagen"
     }
   ]
