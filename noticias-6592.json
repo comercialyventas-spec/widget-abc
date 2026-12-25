@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Confira 10 receitas deliciosas com sobras da ceia de Natal",
+      "link": "https://massa.com.br/servicos-informacoes-uteis/receitas-sobras-ceia-natal/",
+      "imagen": "https://massa.com.br/massa.com.br/wp-content/themes/massa/src/assets/images/cta-share/instagram.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Vítimas de acidente entre carro e caminhonete são identificadas",
+      "link": "https://massa.com.br/seguranca/acidente-prc-280-palmas-vitimas-identificadas/",
+      "imagen": "https://cdn.massa.com.br/uploads/2026/12/acidente-prc-280-palmas-vitimas-identificadas.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Natal em Curitiba será de calor intenso e previsão de chuva",
+      "link": "https://massa.com.br/tempo-clima/previsao-do-tempo-curitiba-natal/",
+      "imagen": "https://massa.com.br/massa.com.br/wp-content/themes/massa/src/assets/images/cta-share/whatsapp.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Pai e filho de 10 anos morrem em grave acidente na BR-277 no Paraná",
       "link": "https://massa.com.br/seguranca/acidente-br-277-matelandia/",
       "imagen": "https://massa.com.br/massa.com.br/wp-content/themes/massa/src/assets/images/cta-share/whatsapp.png",
@@ -15,24 +33,6 @@
     {
       "titulo": "Onde está o Papai Noel? Veja como acompanhar a viagem em tempo real",
       "link": "https://massa.com.br/servicos-informacoes-uteis/papai-noel-viagem-ao-vivo/",
-      "imagen": "https://massa.com.br/massa.com.br/wp-content/themes/massa/src/assets/images/cta-share/instagram.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mulher morre e três ficam feridos em acidente com Porsche",
-      "link": "https://massa.com.br/seguranca/acidente-pr-423-araucaria/",
-      "imagen": "https://massa.com.br/massa.com.br/wp-content/themes/massa/src/assets/images/cta-share/whatsapp.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Jogador de futebol morre em acidente de avião",
-      "link": "https://massa.com.br/seguranca/jogador-de-futebol-morre-acidente-aviao/",
-      "imagen": "https://massa.com.br/massa.com.br/wp-content/themes/massa/src/assets/images/cta-share/facebook.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Veja 24 filmes de Natal para assistir e entrar no clima da data",
-      "link": "https://massa.com.br/servicos-informacoes-uteis/filmes-de-natal-netflix/",
       "imagen": "https://massa.com.br/massa.com.br/wp-content/themes/massa/src/assets/images/cta-share/instagram.png",
       "tipo": "imagen"
     }

@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Una película al día hasta final de año, la parrilla perfecta para terminar 2026",
-      "link": "https://www.abc.es/play/cine/pelicula-dia-final-ano-parrilla-perfecta-terminar-20261225014218-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/25/image-RJd6r9lK1qkGUa7otmYeK6N-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Puigdemont arremete contra Cayetana Álvarez de Toledo: «Hay que plantar cara a los nuevos duques de Alba»",
-      "link": "https://www.abc.es/espana/cataluna/puigdemont-arremete-cayetana-alvarez-toledo-plantar-cara-20261225121258-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/newspaint-1798118185679-1200x840-RjAeX8CkMQqb9Kp4AHYFX3K-1200x840@diario_abc.jpg"
-    },
-    {
       "titulo": "Un Rey con balcón abierto, belén napolitano, imágenes de dron y felicitación en lenguas cooficiales",
       "link": "https://www.abc.es/espana/casa-real/rey-balcon-abierto-belen-napolitano-imagenes-dron-20261224211223-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/005_FCO3009_20261224151940-RuXs8EKyUBEtb3YQPl1jRmO-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Quién es quién en la serie de 'Harry Potter': los nuevos personajes de de las películas",
-      "link": "https://www.abc.es/play/series/noticias/serie-harry-potter-nuevos-actores-personajes-adaptacion-20261225080000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2025/06/09/newspaint-1798017625090-1200x840-kfqF-U401029602113e5G-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/005_FCO3009_20261224151940-RuXs8EKyUBEtb3YQPl1jRmO-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "La paz comienza en Belén",
       "link": "https://www.abc.es/opinion/paz-comienza-belen-20261223122055-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/23/VXA1WR6f9-PET3M29fIe-hkMld4-Rcjoq7mM7de3KzPVOo7aslK-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/23/VXA1WR6f9-PET3M29fIe-hkMld4-Rcjoq7mM7de3KzPVOo7aslK-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Melendi, sobre sus adicciones: «Puse mi carrera en peligro. Me vi obligado a pedir ayuda»",
       "link": "https://www.abc.es/gente/melendi-sobre-adicciones-puse-carrera-peligro-obligado-20261224053000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/07/14/newspaint-1797864492861-1200x840-k1RB-U40991918627ql-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/07/14/newspaint-1797864492861-1200x840-k1RB-U40991918627ql-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Suben casi un 300% las agresiones en Nochebuena y un 57% los accidentes",
+      "link": "https://www.abc.es/espana/madrid/suben-300-agresiones-nochebuena-madrid-accidentes-20261225115101-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/bomberos-noche-U20674179942huC-U401054526158D6F-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Quién es quién en la serie de 'Harry Potter': los nuevos actores y personajes de de las películas",
+      "link": "https://www.abc.es/play/series/noticias/serie-harry-potter-nuevos-actores-personajes-adaptacion-20261225080000-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2025/06/09/newspaint-1798017625090-1200x840-kfqF-U401029602113e5G-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "León XIV alerta en la Urbi et Orbi: «La humanidad ha perdido el rumbo»",
+      "link": "https://www.abc.es/sociedad/leon-xiv-alerta-urbi-orbi-humanidad-perdido-20261225123107-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/25/papa-leon-xiv-bendicion-urbi-et-orbi-kFbG-RA4LbYlPe1rcviADWlKDVNK-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

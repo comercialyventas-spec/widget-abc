@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Felipe VI llama a la reconciliación nacional en su discurso de Navidad",
+      "link": "https://www.mediterraneodigital.com/espana/casa-real/rey-eipe-vi-discurso-navidad",
+      "imagen": "https://www.mediterraneodigital.com/images/2026/12/rey-felipe-vi.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cayetana Álvarez de Toledo, nueva presidenta del Congreso con los votos de PP y Vox",
       "link": "https://www.mediterraneodigital.com/espana/politica/cayetana-alvarez-toledo-presidenta-congreso",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/cayetana-congreso.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Un colegio público pide a sus alumnos que no lleven bocadillos de jamón «para no ofender a los musulmanes»",
       "link": "https://www.mediterraneodigital.com/espana/canarias/ceip-argana-alta-arrecife",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/sin-jamon.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
-      "link": "https://www.mediterraneodigital.com/espana/salf-alvise-perez-financiacion",
-      "imagen": "https://www.mediterraneodigital.com/images/2026/12/alvise-salf.jpg",
       "tipo": "imagen"
     }
   ]

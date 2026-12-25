@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Recuentos, más o menos",
+      "link": "https://www.abc.es/cultura/cultural/recuentos-20261223123929-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/23/2026_12_21_02%20(1)-Rh3NfsTiz6HzdR6HZjzpZmJ-1200x1400@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Destellos en un año tibio",
       "link": "https://www.abc.es/cultura/cultural/destellos-ano-tibio-20261222141232-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/22/newspaint-1797880528038-1200x840-R0J5AJo9thGPiUI6RO1NWGM-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Conciertos faraónicos, silencio en las salas",
       "link": "https://www.abc.es/cultura/cultural/conciertos-faraonicos-silencio-salas-20261221160404-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/24/shakira-madrid-RYUAQesgfklY6Yfk6BuTpKP-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los diez mejores discos internacionales de 2026, según los críticos de ABC",
-      "link": "https://www.abc.es/cultura/cultural/diez-mejores-discos-internacionales-2026-segun-criticos-20261221160000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/24/The-Durutti-Columno-RcrG9PrkCmMN4GfJcL2fKYI-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

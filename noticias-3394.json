@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "180 grados - Feliz Navidad - 25/12/26",
+      "link": "https://www.rtve.es/play/audios/180-grados/feliz-navidad-25-12-26/17372834/",
+      "imagen": "https://img2.rtve.es/a/17372834/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "180 grados - Favoritas de nuestra escena (vol. 1) - 24/12/26",
       "link": "https://www.rtve.es/play/audios/180-grados/favoritas-nuestra-escena-vol-1-24-12-26/17372616/",
       "imagen": "https://img2.rtve.es/a/17372616/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "180 grados - Lo Mejor de 2026 (Vol.3) - 18/12/26",
       "link": "https://www.rtve.es/play/audios/180-grados/mejor-2026-vol3-18-12-26/17365841/",
       "imagen": "https://img2.rtve.es/a/17365841/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "180 grados - Jueves de Playlist | Lo Mejor de 2026 (Vol.2) - 17/12/26",
-      "link": "https://www.rtve.es/play/audios/180-grados/jueves-playlist-mejor-2026-vol2-17-12-26/17363968/",
-      "imagen": "https://img2.rtve.es/a/17363968/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

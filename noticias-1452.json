@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
+      "link": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
+      "imagen": "https://static.eldiario.es/clip/6fddac45-179b-49d7-823c-b0fe9012a2aa_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Brasil lanza su ofensiva contra las grandes tecnológicas: más control y un impuesto a sus ingresos",
       "link": "https://www.eldiario.es/tecnologia/brasil-lanza-ofensiva-grandes-tecnologicas-control-impuesto-ingresos_1_13756581.html",
       "imagen": "https://static.eldiario.es/clip/aba98dbe-a7b3-47c3-b152-e29ab277e95d_16-9-discover-aspect-ratio_default_0_x665y321.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
       "link": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
       "imagen": "https://static.eldiario.es/clip/f3377236-a53b-4b22-b100-c99f18035480_16-9-discover-aspect-ratio_default_0_x1296y460.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Fundación Jiménez Díaz pide a sus pacientes cambiar contraseñas tras el ciberataque con IA a Quirónsalud",
-      "link": "https://www.eldiario.es/tecnologia/fundacion-jimenez-diaz-pide-pacientes-cambiar-contrasena-ciberataque-ia-quironsalud_1_13746004.html",
-      "imagen": "https://static.eldiario.es/clip/794b15f3-d190-4a52-9cb6-18a3b78a4f55_16-9-discover-aspect-ratio_default_0_x450y64.jpg",
       "tipo": "imagen"
     }
   ]
