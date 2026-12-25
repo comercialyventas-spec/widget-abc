@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Espíritu de equipo",
+      "link": "https://elpais.com/opinion/2026-12-24/espiritu-de-equipo.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261224/1253114_201709_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Peridis: ya no toca",
+      "link": "https://elpais.com/opinion/2026-12-24/peridis-ya-no-toca.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/IGIJZ6BDHBFPHFR6W4XRUE7A4A.jpg?auth=c9e8c4a5df91a4f19ae06aeda1891e435e2203113cdd6079aa5a7cc6658924d9",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Roto: estrellados",
       "link": "https://elpais.com/opinion/2026-12-24/el-roto-estrellados.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/EJCIVBH2EFHQLGWPD4YZJTNSLE.jpg?auth=bd837dfcccfefa356a002f5b24b695815e78564c029df3897644ac980046c01f",
@@ -22,18 +34,6 @@
       "titulo": "La ‘neutralidad’ es la nueva censura",
       "link": "https://elpais.com/opinion/2026-12-24/la-neutralidad-es-la-nueva-censura.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/UKCVCRZRZZDZDHE7F67S7WK4F4.jpg?auth=0e48f5eefd56362ea29dd88b098e4e0c03d0b23d6189404278d500a180f85263",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El día que un autobús urbano de Sevilla paró en Taiwán",
-      "link": "https://elpais.com/opinion/2026-12-24/el-dia-que-un-autobus-urbano-de-sevilla-paro-en-taiwan.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/JMEPVRCRJRM2LDA5MVXNNFNAY4.jpg?auth=0409bdd13fa4a69745460178ceb3cbcd64f86fe2d89af1f1245efd6a8ed43859",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Peridis: la tercera autoridad",
-      "link": "https://elpais.com/opinion/2026-12-24/peridis-la-tercera-autoridad.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/DSWC7BNQDZGTXIFGDYVBVCLDZU.jpg?auth=a9eabaa4546ae3b3f43778846cf68b30f7f60cd39686804c90194303ccd11b27",
       "tipo": "imagen"
     }
   ]

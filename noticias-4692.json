@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sewer overflows in Seaside",
+      "link": "https://dailyastorian.com/2026/12/24/sewer-overflows-in-seaside/",
+      "imagen": "https://dailyastorian.com/wp-content/uploads/sites/2/2026/12/53e7fe994de3c619b69852567ad34ebb.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "What are Oregon’s new laws starting in 2027?",
       "link": "https://dailyastorian.com/2026/12/24/what-are-oregons-new-laws-starting-in-2027/",
       "imagen": "https://dailyastorian.com/wp-content/uploads/sites/2/2026/12/123120CW20Coffee20roaster2.jpg",
@@ -28,12 +34,6 @@
       "titulo": "In One Ear: Break a record",
       "link": "https://dailyastorian.com/2026/12/24/break-a-record/",
       "imagen": "https://dailyastorian.com/wp-content/uploads/sites/2/2026/12/1224_ear_bearden.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "In One Ear: Hold the fort",
-      "link": "https://dailyastorian.com/2026/12/24/hold-the-fort/",
-      "imagen": "https://dailyastorian.com/wp-content/uploads/sites/2/2026/12/1224_ear_forten.jpg",
       "tipo": "imagen"
     }
   ]

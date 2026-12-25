@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cayetana y los pinganillos",
+      "link": "https://www.eldiario.es/opinion/tribuna-abierta/cayetana-pinganillos_129_13758534.html",
+      "imagen": "https://static.eldiario.es/clip/4702d0c4-4222-4dd0-aa2f-389cfc8af771_avatar-200-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Kitchen: otra condena a medias",
       "link": "https://www.eldiario.es/opinion/tribuna-abierta/kitchen-condena-medias_129_13757066.html",
       "imagen": "https://static.eldiario.es/clip/b25a6d37-aa25-4b46-932a-d018c9446f8d_avatar-200-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Algo más que un indulto",
       "link": "https://www.eldiario.es/opinion/tribuna-abierta/indulto_129_13750625.html",
       "imagen": "https://static.eldiario.es/clip/f07ff758-6260-449b-91a4-c97492fa2fd6_avatar-200-aspect-ratio_default_0.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La revancha reaccionaria",
-      "link": "https://www.eldiario.es/opinion/tribuna-abierta/revancha-reaccionaria_129_13749910.html",
-      "imagen": "https://static.eldiario.es/clip/703c9c00-b03d-4508-879c-185c70689e8f_avatar-200-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

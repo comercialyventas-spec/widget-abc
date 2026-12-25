@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El sótano - Navidjazz - 24/12/26",
+      "link": "https://www.rtve.es/play/audios/el-sotano/navidjazz-24-12-26/17373017/",
+      "imagen": "https://img2.rtve.es/a/17373017/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El sótano - El sonido de la ciudad - 23/12/26",
       "link": "https://www.rtve.es/play/audios/el-sotano/sonido-ciudad-23-12-26/17371517/",
       "imagen": "https://img2.rtve.es/a/17371517/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El sótano - Las 100 Favoritas de 2026 (III); Cosecha Ibérica - 16/12/26",
       "link": "https://www.rtve.es/play/audios/el-sotano/100-favoritas-2026-iii-cosecha-iberica-16-12-26/17360324/",
       "imagen": "https://img2.rtve.es/a/17360324/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El sótano - Las 100 Favoritas de 2026 (II): R&B, Soul, Garage, Beat,... - 15/12/26",
-      "link": "https://www.rtve.es/play/audios/el-sotano/100-favoritas-2026-ii-soul-garage-beat-15-12-26/17358454/",
-      "imagen": "https://img2.rtve.es/a/17358454/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
