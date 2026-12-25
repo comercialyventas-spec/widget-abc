@@ -1,0 +1,56 @@
+name: Limpiar pies de correo (Blogger)
+
+# Solo a mano. Modo "simular" no cambia nada.
+on:
+  workflow_dispatch:
+    inputs:
+      blog:
+        description: 'ID del blog'
+        default: '4631034600659689060'
+        required: true
+      modo:
+        type: choice
+        options: [simular, aplicar]
+        default: simular
+      maximo:
+        description: 'Máximo de entradas a cambiar'
+        default: '10'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: limpiar-pies-blogger
+  cancel-in-progress: false
+
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Limpiar
+        env:
+          CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+          BLOG: ${{ inputs.blog }}
+          MODO: ${{ inputs.modo }}
+          MAXIMO: ${{ inputs.maximo }}
+        run: node migracion/limpiar_pies.js "$BLOG" "$MODO" "$MAXIMO"
+      - name: Guardar copias cifradas
+        if: always() && inputs.modo == 'aplicar'
+        run: |
+          [ -d migracion/backups/pies ] || exit 0
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add migracion/backups/pies
+          git diff --cached --quiet && exit 0
+          git commit -m "Copias cifradas antes de quitar pies"
+          for intento in 1 2 3 4; do
+            git pull --rebase origin main && git push && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1
