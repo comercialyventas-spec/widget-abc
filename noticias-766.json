@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El discurso del rey",
+      "link": "https://www.eldiario.es/contracorriente/discurso-rey_132_13759195.html",
+      "imagen": "https://static.eldiario.es/clip/ae39206a-8d63-4978-b362-f36b238f4a2d_16-9-discover-aspect-ratio_default_0_x1030y377.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El indulto a García Ortiz: una buena noticia para despedir el año",
       "link": "https://www.eldiario.es/contracorriente/indulto-garcia-ortiz-buena-noticia-despedir-ano_132_13750588.html",
       "imagen": "https://static.eldiario.es/clip/482e8295-a115-4a25-8ead-db7aca808324_16-9-discover-aspect-ratio_default_0_x891y404.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La corrupción de la democracia",
       "link": "https://www.eldiario.es/contracorriente/corrupcion-democracia_132_13717408.html",
       "imagen": "https://static.eldiario.es/clip/d8ae9666-c6b2-4ddf-8dc0-3ba3933e4eeb_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La dimisión de Pedro Sánchez en perspectiva histórica",
-      "link": "https://www.eldiario.es/contracorriente/dimision-pedro-sanchez-perspectiva-historica_132_13705588.html",
-      "imagen": "https://static.eldiario.es/clip/aed68440-42e8-4747-8abb-b709d9ad71c6_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

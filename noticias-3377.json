@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "NOTICIAS RNE - 25.12.2026 - 22.00H",
+      "link": "https://www.rtve.es/play/audios/noticias-rne/noticias-rne-25122026-2200h/17374587/",
+      "imagen": "https://img2.rtve.es/a/17374587/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "NOTICIAS RNE - 25.12.2026 - 19.00 H",
       "link": "https://www.rtve.es/play/audios/noticias-rne/noticias-rne-25122026-1900/17374520/",
       "imagen": "https://img2.rtve.es/a/17374520/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "NOTICIAS RNE - 25.12.2026 - 17.00 H",
       "link": "https://www.rtve.es/play/audios/noticias-rne/noticias-rne-25122026-1700/17374482/",
       "imagen": "https://img2.rtve.es/a/17374482/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "NOTICIAS RNE - 25.12.2026 - 16.30 H",
-      "link": "https://www.rtve.es/play/audios/noticias-rne/noticias-rne-25122026-1630/17374464/",
-      "imagen": "https://img2.rtve.es/a/17374464/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La mano negra",
+      "link": "https://www.abc.es/deportes/real-madrid/ignacio-ruizquintano-mano-negra-20261225011121-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/25/mourinho-mano-negra-RZN5AcrkUctmSyqcvv44UMI-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Eight million dollar boy",
       "link": "https://www.abc.es/deportes/real-madrid/eight-million-dollar-boy-20261224010039-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/24/96578u-RkkzIamWB60Z8LvxfhOFSbJ-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Deportivo - Real Madrid en directo: resultado, ganador y goles del partido de la Liga hoy",
       "link": "https://www.abc.es/deportes/real-madrid/deportivo-real-madrid-directo-resultado-ganador-goles-20261220094241-di.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/20/liga-j17-deportivo-rmadrid_20261215094518-RDfX37CJ0MlHeVIj4LI0x0O-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Estadísticas del Deportivo - Real Madrid de la jornada 17 de la Liga",
-      "link": "https://www.abc.es/deportes/real-madrid/estadisticas-deportivo-real-madrid-jornada-liga-20261220203451-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/20/liga-j17-deportivo-rmadrid-RbkU9BIASNk4u2IX11VH9iI-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

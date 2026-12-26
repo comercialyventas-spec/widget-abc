@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Fin de mes - El año 2026 en el campo",
+      "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-ano-2026-campo/17374516/",
+      "imagen": "https://img2.rtve.es/a/17374516/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Fin de mes - Trabajo y Navidad II",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-trabajo-navidad/17374078/",
       "imagen": "https://img2.rtve.es/a/17374078/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Fin de mes - Huawei: 25 años en España en plena transformación",
       "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-huawei-25-anos-espana-plena-transformacion/17366763/",
       "imagen": "https://img2.rtve.es/a/17366763/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fin de mes - Nuevos tiempos para el negocio de la noche",
-      "link": "https://www.rtve.es/play/audios/fin-de-mes/fin-mes-nuevos-tiempos-negocio-noche/17365047/",
-      "imagen": "https://img2.rtve.es/a/17365047/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

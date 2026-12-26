@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Programa 'El Debate de las 2 Estrellas'",
+      "link": "https://www.rtve.es/play/videos/futbol/programa-debate-2-estrellas/17374535/",
+      "imagen": "https://img.rtve.es/imagenes/programa-debate-2-estrellas/01798225672180.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Barça saca músculo endosando una goleada al Logroño United para meterse en cuartos de Copa de la Reina",
       "link": "https://www.rtve.es/play/videos/futbol/barca-saca-musculo-endosando-goleada-logrono-united-para-meterse-cuartos-copa-reina/17368307/",
       "imagen": "https://img.rtve.es/imagenes/barca-saca-musculo-endosando-goleada-logrono-united-para-meterse-cuartos-copa-reina/01797798946702.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Jose Mourinho: \"No podemos ser eliminados por el Ávila\"",
       "link": "https://www.rtve.es/play/videos/futbol/avila-real-madrid-copa-rey-mourinho-rueda-prensa/17360690/",
       "imagen": "https://img.rtve.es/imagenes/jose-mourinho-no-podemos-ser-eliminados-avila/01797431354411.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fútbol - Campeonato del Mundo Sub-17. Final: España - Italia. Resumen",
-      "link": "https://www.rtve.es/play/videos/futbol/campeonato-del-mundo-sub-17-final-espana-italia-resumen/17357075/",
-      "imagen": "https://img.rtve.es/imagenes/futbol-campeonato-del-mundo-sub-17-final-espana-italia-resumen/01797259090259.jpg",
       "tipo": "imagen"
     }
   ]

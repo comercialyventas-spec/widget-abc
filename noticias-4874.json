@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "Huaicos y derrumbes abren forado en la Panamericana Sur y bloquean el tránsito en Atico-Ocoña",
-      "link": "https://ahora.com.pe/nacional/forado-panamericana-sur-atico-ocona",
-      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/0867806cc97b.webp",
+      "titulo": "Calor de 35 °C en Ica y lluvias en la selva: atención para cultivos de exportación",
+      "link": "https://ahora.com.pe/nacional/calor-35-grados-ica-lluvias-selva-atencion-cultivos",
+      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/1370674c0663.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Burlamaqui cerró su temporada 2026 en Alianza Lima: \"Ha sido un año de mucho aprendizaje\"",
+      "link": "https://ahora.com.pe/deportes/burlamaqui-temporada-2026-alianza-lima",
+      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/02a45b0eac60.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Defensoría del Pueblo pide intervención inmediata por huaico en Huarochirí",
+      "link": "https://ahora.com.pe/policiales/defensoria-pide-intervencion-inmediata-huaico-huarochiri",
+      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/1cf1c229f69b.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Belgrano abre la puerta a un acuerdo con Universitario por Bryan Reyna",
+      "link": "https://ahora.com.pe/deportes/belgrano-dispuesto-negociar-universitario-bryan-reyna",
+      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/d3cd20b1ca3f.jpg",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "Gobierno despliega helicópteros y maquinaria para atender a varados en la Carretera Central y la Panamericana Sur",
       "link": "https://ahora.com.pe/nacional/huaicos-carretera-central-panamericana-sur-varados",
       "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/c2e4b81c7e78.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Huaico en Huarochirí daña gravemente Carretera Central y IIRSA Centro",
-      "link": "https://ahora.com.pe/nacional/huaico-huarochiri-carretera-central-iirsa-centro",
-      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/7bc313fde7a1.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Huaico bloquea la Carretera Central en San Mateo y el MTC aún no fija fecha de reapertura",
-      "link": "https://ahora.com.pe/nacional/huaico-bloquea-carretera-central-san-mateo-mtc-sin-fecha-reapertura",
-      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/087dfab1c023.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Florangel Terrero relata baja de presión por calor y pide acelerar ventilación en el Polideportivo",
-      "link": "https://ahora.com.pe/deportes/terrero-baja-presion-calor-polideportivo-liga-voley",
-      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/1704d9042dd9.jpg",
       "tipo": "imagen"
     }
   ]
