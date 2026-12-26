@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un incendio en una residencia de mayores de Brasil deja al menos 14 muertos y ocho heridos",
+      "link": "https://www.rtve.es/noticias/20261226/incendio-residencia-mayores-brasil-14-muertos-heridos/17374623.shtml",
+      "imagen": "https://img.rtve.es/imagenes/incendio-residencia-mayores-brasil-14-muertos-heridos/01798262473378.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Muere una mujer de 82 años en Pamplona a causa de un incendio en su vivienda",
       "link": "https://www.rtve.es/noticias/20261220/muere-mujer-pamplona-incendio-vivienda/17368032.shtml",
       "imagen": "https://img.rtve.es/imagenes/muere-mujer-pamplona-incendio-vivienda/01797770581251.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Las autoridades serbias investigan la explosión de una fábrica militar en Baric y el número de muertos asciende a 14",
       "link": "https://www.rtve.es/noticias/20261213/cientos-hospitalizados-evacuados-localidad-serbia-baric-arrasada-tras-explosion-fabrica-militar/17355340.shtml",
       "imagen": "https://img.rtve.es/imagenes/cientos-hospitalizados-evacuados-localidad-serbia-baric-arrasada-tras-explosion-fabrica-militar/01797148134998.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Al menos 11 muertos y más de 1.700 heridos tras una enorme explosión en una fábrica de explosivos en Serbia",
-      "link": "https://www.rtve.es/noticias/20261212/menos-700-heridos-tras-enorme-explosion-fabrica-explosivos-serbia/17354779.shtml",
-      "imagen": "https://img.rtve.es/imagenes/menos-700-heridos-tras-enorme-explosion-fabrica-explosivos-serbia/01797108095052.jpg",
       "tipo": "imagen"
     }
   ]

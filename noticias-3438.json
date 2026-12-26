@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "No es un día cualquiera - Primera hora – 26/12/26",
+      "link": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/primera-hora-26-12-26/17374665/",
+      "imagen": "https://img2.rtve.es/a/17374665/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "No es un día cualquiera - Meraki",
       "link": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-meraki/17367989/",
       "imagen": "https://img2.rtve.es/a/17367989/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "No es un día cualquiera - Tertulia de maduritos interesantes",
       "link": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-tertulia-maduritos-interesantes/17367902/",
       "imagen": "https://img2.rtve.es/a/17367902/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "No es un día cualquiera - Agencia de detectives con José Antonio Marina",
-      "link": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-agencia-detectives-jose-antonio-marina/17367884/",
-      "imagen": "https://img2.rtve.es/a/17367884/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

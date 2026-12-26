@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Una manada de caballos desafía al viento y a la nieve en Navarra",
+      "link": "https://www.lavanguardia.com/natural/20261226/11716983/manada-caballos-desafia-viento-nieve-navarra.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Catalunya amplía las zonas de riesgo de inundación con once nuevos tramos fluviales",
       "link": "https://www.lavanguardia.com/natural/20261224/11716249/catalunya-amplia-zonas-riesgo-inundacion-once-nuevos-tramos-fluviales.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2cf854aeb2b.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "El 2026 ha sido el año más cálido jamás registrado en Catalunya",
       "link": "https://www.lavanguardia.com/vida/20261223/11715537/2026-sido-ano-mas-calido-registrado-catalunya.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/07/06/6a4b5e0229a19.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El 2026, el año más cálido en Catalunya desde que hay registros",
-      "link": "https://www.lavanguardia.com/natural/20261223/11715415/2026-ano-mas-calido-catalunya-hay-registros.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/07/31/6a6d1a718a808.r_d.4213-2999-548.jpeg",
       "tipo": "imagen"
     }
   ]
