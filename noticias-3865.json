@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Secretaría de Salud evalúa integrar seis nuevas vacunas al Programa Universal",
+      "link": "https://www.cronica.com.mx/nacional/2026/12/26/secretaria-de-salud-evalua-integrar-seis-nuevas-vacunas-al-programa-universal/",
+      "imagen": "https://www.cronica.com.mx/resizer/v2/P6S2GSQJPFHXRJBL2CHJDCXA3M.jpg?auth=fac858cd7256adc157cf0a4df3d826d349522afb979d45b34ed13dc672ca700e&smart=true&width=1200&height=900",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Lo cierto y lo incierto. 2027",
+      "link": "https://www.cronica.com.mx/opinion/2026/12/26/lo-cierto-y-lo-incierto-2027/",
+      "imagen": "https://www.cronica.com.mx/resizer/v2/SQLTGYPZ2FD5TG5CQXJO2IJKUI.jpg?auth=fa75089d8f5065746cb4da378e351d9fa3aeb167aa6cb05434e983809664d430&smart=true&width=1200&height=900",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "México, uno de los países con mayor potencial de aprovechamiento solar del mundo: así se traduce en ahorro",
+      "link": "https://www.cronica.com.mx/negocios/2026/12/26/mexico-uno-de-los-paises-con-mayor-potencial-de-aprovechamiento-solar-del-mundo-asi-se-traduce-en-ahorro/",
+      "imagen": "https://www.cronica.com.mx/resizer/v2/7LL2LYKXKZCJ3K3MFLTDR2JB6A.jpeg?auth=c8185c4942cff08ac3dfa563fe249bff54f99666a194b715a5707e8c135b1819&smart=true&width=1200&height=900",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El espía, el embajador, el periodista y el actor",
+      "link": "https://www.cronica.com.mx/opinion/2026/12/26/el-espia-el-embajador-el-periodista-y-el-actor/",
+      "imagen": "https://www.cronica.com.mx/resizer/v2/XGMUPSJ5BRGVNN25N5AX3DMBYQ.jpg?auth=409f65cd33ed24086e991b47da16f36642cf83b79cdffa6b39e285236d169e89&smart=true&width=1200&height=900",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La cola entre las patas",
       "link": "https://www.cronica.com.mx/opinion/2026/12/24/la-cola-entre-las-patas/",
       "imagen": "https://www.cronica.com.mx/resizer/v2/X6JCECP5RRFDNOGFJ25POWNL4I.jpg?auth=98baf9574cedd44dcfb4ffe1a398a711c44a4cda811cb096c4e48e2934d53fe6&smart=true&width=1200&height=900",
@@ -10,30 +34,6 @@
       "titulo": "Bachillerato Nacional doble certificación, amplía espacios, crea planteles y fortalece la formación de las y los jóvenes: Mario Delgado",
       "link": "https://www.cronica.com.mx/academia/2026/12/25/bachillerato-nacional-doble-certificacion-amplia-espacios-crea-planteles-y-fortalece-la-formacion-de-las-y-los-jovenes-mario-delgado/",
       "imagen": "https://www.cronica.com.mx/resizer/v2/44GFB4SVKFGOXMCYPYW2DUOEAQ.jpg?auth=183830466fce72b094f5564cfe08ac1ad3fe11e5305c0f1d994d05ced8a8dd4b&smart=true&width=1200&height=900",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Incendio consume bodega de plásticos en Coacalco; afectó al menos 20 viviendas, vecinos preparan denuncia",
-      "link": "https://www.cronica.com.mx/metropoli/2026/12/25/incendio-consume-bodega-de-plasticos-en-coacalco-afecto-al-menos-20-viviendas-vecinos-preparan-denuncia/",
-      "imagen": "https://www.cronica.com.mx/resizer/v2/O2R7O553ZJFTLDGJTOONHCQBQM.jpeg?auth=40bbad3822c41afd2ef0c13cba181dbeca68c61883f699cb0fb315c4b717e233&smart=true&width=1200&height=900",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Explota pirotecnia en carroza fúnebre en GAM",
-      "link": "https://www.cronica.com.mx/metropoli/2026/12/25/explota-pirotecnia-en-carroza-funebre-en-gam/",
-      "imagen": "https://www.cronica.com.mx/resizer/v2/B5UNXOKV5ZEJZHNW3SUKUZIJQQ.jpg?auth=eb9986c27743b376b47726764997788980d10f1acf0ead422700ac250a2f6f06&smart=true&width=1200&height=900",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La historia no contada de La Esperanza: ¿quién fundó esta panadería y qué acusaciones enfrenta por moho y maltrato?",
-      "link": "https://www.cronica.com.mx/nacional/2026/12/25/la-historia-no-contada-de-la-esperanza-quien-fundo-esta-panaderia-y-que-acusaciones-enfrenta-por-moho-y-maltrato/",
-      "imagen": "https://www.cronica.com.mx/resizer/v2/2JZQEBSIKNAB3JDFHBYJCZ2F7E.png?auth=3ec0734e2c36433eda9c81ceaa82dcba278b52375f57a47ea166bb0004659c71&smart=true&width=1200&height=900",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Lazos del Bienestar lleva servicios de salud y organización comunitaria a 10 municipios de Tamaulipas",
-      "link": "https://www.cronica.com.mx/estados/2026/12/25/lazos-del-bienestar-lleva-servicios-de-salud-y-organizacion-comunitaria-a-10-municipios-de-tamaulipas/",
-      "imagen": "https://www.cronica.com.mx/resizer/v2/W75TWJAFENHEZJ66R7WJWEOQWY.jpg?auth=3edd8adb169b92ed77d1ff3e97912ace6a67e525abdc27c1b4b88f17511ce4e9&smart=true&width=1200&height=900",
       "tipo": "imagen"
     }
   ]

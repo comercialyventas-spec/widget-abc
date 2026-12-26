@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Aire acondicionado",
+      "link": "https://www.eldiario.es/politica/supremo-establece-aires-acondicionados-deben-instalarse-permiso-comunidad-vecinos_1_13750822.html",
+      "imagen": "https://static.eldiario.es/clip/7d4902fb-fe98-4266-bba8-5471bbeead3d_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Comprobar número Lotería Navidad",
       "link": "https://www.eldiario.es/loteria-de-navidad/comprobar-loteria-navidad-2026-busca-si-numero-premio_1_13740188.html",
       "imagen": "https://static.eldiario.es/clip/89c19cc5-1a5d-409b-9ce7-4e1279ac4725_facebook-aspect-ratio-1200-675_default_0.jpg",
@@ -15,8 +21,8 @@
     {
       "titulo": "Discurso Felipe VI",
       "link": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
-      "imagen": "https://static.eldiario.es/clip/16dd307b-e4e9-4b17-a56a-b08b00f14f1c_facebook-aspect-ratio-1200-675_default_0_x1030y377.jpg",
-      "tipo": "imagen"
+      "imagen": "",
+      "tipo": ""
     },
     {
       "titulo": "Cayetana Álvarez de Toledo",
@@ -27,12 +33,6 @@
     {
       "titulo": "Soterramiento A-5",
       "link": "https://www.eldiario.es/madrid/somos/caras-almeida-5-scalextric-vallecas-soterramiento-justicia-frente-desmontaje-inviable_1_13756764.html",
-      "imagen": "",
-      "tipo": ""
-    },
-    {
-      "titulo": "Pensiones diciembre",
-      "link": "https://www.eldiario.es/economia/tu-economia/cobran-pensiones-diciembre-2026_1_13755511.html",
       "imagen": "",
       "tipo": ""
     }

@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "Calor de 35 °C en Ica y lluvias en la selva: atención para cultivos de exportación",
-      "link": "https://ahora.com.pe/nacional/calor-35-grados-ica-lluvias-selva-atencion-cultivos",
-      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/1370674c0663.jpg",
+      "titulo": "Reanudan el tránsito parcial en la Carretera Central tras huaico en San Mateo",
+      "link": "https://ahora.com.pe/nacional/reanudan-transito-parcial-carretera-central-huaico-san-mateo",
+      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/54592c1d2804.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Simeone, en medio de un dominó de banquillos que involucra a Atlético, Juventus, Nápoles y Al-Hilal",
+      "link": "https://ahora.com.pe/deportes/simeone-domino-banquillos-atletico-juventus-napoles-al-hilal",
+      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/7880d5e33551.jpg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Cristiano Ronaldo, a ocho goles de los 1.000 oficiales: su último partido del año con Al Nassr",
       "link": "https://ahora.com.pe/deportes/cristiano-ronaldo-ocho-goles-1000-oficiales-al-nassr",
       "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/2292976a82d4.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Apagones en Lima y Callao durante la Nochebuena y Navidad",
-      "link": "https://ahora.com.pe/regional/apagones-lima-callao-navidad",
-      "imagen": "https://ahora.com.pe/api/uploads/images/2026/12/6e073497ee41.jpg",
       "tipo": "imagen"
     }
   ]

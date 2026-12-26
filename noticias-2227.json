@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Modificación de horarios en Nochevieja y Año Nuevo. Afectadas todas las líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261231-Horarios-Nochevieja-Año-Nuevo.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Evento: Palacio de los Deportes. Afectadas 4 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20261229-PD-Baloncesto.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Evento: Palacio de los Deportes. Afectadas 4 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261228-PD-Evento.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -21,18 +33,6 @@
     {
       "titulo": "Servicio Especial línea 6 de Metro entre Ciudad Universitaria y Plaza Elíptica.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261226-SE6-Ciudad-Universitaria-Plaza-Eliptica.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Finalización de obras: plaza de Jacinto Benavente. Afectadas 7 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261224-FO-Jacinto-Benavente.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Evento: Palacio de los Deportes. Afectadas 4 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261226-PD-Evento.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }

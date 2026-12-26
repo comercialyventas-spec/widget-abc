@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tiempo estable y temperaturas suaves en la mayor parte del país",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-estable-temperaturas-suaves-mayor-parte-del-pais/17374633/",
+      "imagen": "https://img.rtve.es/imagenes/tiempo-estable-temperaturas-suaves-mayor-parte-del-pais/01798267562364.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las máximas ascenderán en la Península y Baleares, excepto en cuadrante noroeste y Cantábrico",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-25-12-26/17374558/",
       "imagen": "https://img.rtve.es/imagenes/maximas-ascenderan-peninsula-baleares-excepto-cuadrante-noroeste-cantabrico/01798231743493.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nieblas densas en el interior de Galicia, meseta norte y depresiones del nordeste",
       "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-251226/17373888/",
       "imagen": "https://img.rtve.es/imagenes/nieblas-densas-interior-galicia-meseta-norte-depresiones-del-nordeste/01798123348135.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tiempo estable en península y Baleares en Nochebuena, con aumento de las temperaturas máximas",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-estable-nochebuena/17373139/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-estable-peninsula-baleares-nochebuena-aumento-temperaturas-maximas/01798042042006.jpg",
       "tipo": "imagen"
     }
   ]

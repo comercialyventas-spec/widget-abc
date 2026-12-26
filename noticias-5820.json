@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Restricciones viales por obras en Oriente",
+      "link": "https://actualidad.com.co/blog/restricciones-viales-por-obras-en-oriente/",
+      "imagen": "https://actualidad.com.co/politica/wp-content/uploads/sites/3/2026/12/vias-oriente-.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Ceja ha desmontado 780 cambuches en los últimos 3 años",
+      "link": "https://actualidad.com.co/blog/la-ceja-ha-desmontado-780-cambuches-en-los-ultimos-3-anos/",
+      "imagen": "https://actualidad.com.co/wp-content/uploads/2026/12/cambuches-la-ceja.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Fuerza Aérea estrena motos en Rionegro",
       "link": "https://actualidad.com.co/blog/fuerza-aerea-estrena-motos-en-rionegro/",
       "imagen": "https://actualidad.com.co/politica/wp-content/uploads/sites/3/2026/12/CACOM-5.jpeg",
@@ -22,18 +34,6 @@
       "titulo": "San Carlos recibe la primera intervención de VIVA Mi Techo",
       "link": "https://actualidad.com.co/blog/san-carlos-recibe-la-primera-intervencion-de-viva-mi-techo/",
       "imagen": "https://actualidad.com.co/wp-content/uploads/2026/12/VIVA-san-carlos.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Ceja lleva soluciones a hogares golpeados por el terremoto",
-      "link": "https://actualidad.com.co/blog/la-ceja-lleva-soluciones-a-hogares-golpeados-por-el-terremoto/",
-      "imagen": "https://actualidad.com.co/wp-content/uploads/2026/12/terremoto-colombia-1.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rionegro intensifica controles de tránsito por temporada decembrina",
-      "link": "https://actualidad.com.co/blog/rionegro-intensifica-controles-de-transito-por-temporada-decembrina/",
-      "imagen": "https://actualidad.com.co/wp-content/uploads/2026/12/control-transito-rionegro.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Barcelona alcanza por la noche temperaturas máximas de récord para un mes de diciembre",
+      "link": "https://www.elperiodico.com/es/barcelona/20261226/barcelona-alcanza-noche-temperaturas-maximas-record-diciembre-137834433",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/9c128c10-4cc1-420a-a664-56b825d212f3_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las altas temperaturas marcan el día de Navidad en Catalunya, con registros que rozan los 24 grados en la Costa Brava",
       "link": "https://www.elperiodico.com/es/tiempo/20261225/dia-navidad-altas-temperaturas-mediterraneo-cataluna-24-grados-137826516",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/554aba11-1b96-47c5-9d80-7fcb4282d2f4_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "¿Va a nevar o hacer frío en Catalunya esta Navidad? La previsión del Meteocat para Nochebuena, Sant esteve y Fin de Año",
       "link": "https://www.elperiodico.com/es/tiempo/20261223/tiempo-cataluna-navidad-meteocat-frio-lluvia-temperaturas-sant-esteve-fin-de-ano-dv-loc-137696119",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/a0b151e5-9ff2-4356-ba2f-5dd4e534b583_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El viento, las olas, el frío y la nieve pondrán este miércoles a Baleares y Catalunya en nivel naranja",
-      "link": "https://www.elperiodico.com/es/tiempo/20261222/catalunya-alerta-viento-olas-frio-nieve-137763896",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/0d70cfa9-9644-4dc5-99fa-c5de9d52f6c2_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "LUMA reporta averías en nueve municipios",
+      "link": "https://www.metro.pr/noticias/2026/12/26/luma-reporta-averias-en-nueve-municipios/",
+      "imagen": "https://www.metro.pr/api/image/T3SUMCKUTREWJBTV7LEGZJQ23Q.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Avistan base militar flotante estadounidense frente a Cuba",
       "link": "https://www.metro.pr/noticias/2026/12/25/avistan-base-militar-flotante-estadounidense-frente-a-cuba/",
       "imagen": "https://www.metro.pr/api/image/7TOTGUIXPZEGNG7JTNPDMLW3OM.jpg?w=640",
@@ -28,12 +34,6 @@
       "titulo": "Ingresan a prisión a imputado de violencia doméstica en Humacao",
       "link": "https://www.metro.pr/noticias/2026/12/25/ingresan-a-prision-a-imputado-de-violencia-domestica-en-humacao/",
       "imagen": "https://www.metro.pr/api/image/43C6XI26E5FFFGF3UNPA3A4RVY.png?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Vaca Muerta impulsa a Argentina a un récord de producción de petróleo",
-      "link": "https://www.metro.pr/noticias/2026/12/25/vaca-muerta-impulsa-a-argentina-a-un-record-de-produccion-de-petroleo/",
-      "imagen": "https://www.metro.pr/api/image/WBLGAAUGFVCFFCFEKBK2PD3KOQ.jpg?w=640",
       "tipo": "imagen"
     }
   ]

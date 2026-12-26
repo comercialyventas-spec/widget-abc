@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "Rusia ataca Kyiv con misiles tras el fin de la tregua",
+      "titulo": "Finlandia sospecha que un avión militar ruso violó su espacio aéreo el viernes",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717110/finlandia-sospecha-avion-militar-ruso-espacio-aereo.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2f8b6a77f93.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Boko Haram mata a 56 soldados y hiere a 145 en Chad",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717105/boko-haram-mata-soldados-chad.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2f865d2012a.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Las fuertes lluvias en Ecuador dejan al menos 17 muertos",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717072/fuertes-lluvias-ecuador-dejan-17-muertos.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f7624bd8c7.r_d.1914-1553-1188.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
       "link": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f61e325dec.r_d.3078-2316-907.jpeg",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f9f72319ec.r_d.2652-1768-846.jpeg",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "Kim Jong Un inaugura un complejo de esquí junto a la frontera china",
       "link": "https://www.lavanguardia.com/internacional/20261226/11717054/kim-jong-inaugura-complejo-esqui-frontera-china.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f4e8d84c06.r_d.2822-2036-869.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cómo hacer frente a la tentación del fascismo",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11716761/como-frente-tentacion-fascismo.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d6ad03a304.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La progresiva pérdida de legitimidad de Emmanuel Macron",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11716678/progresiva-perdida-legitimidad-emmanuel-macron.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d2d70ca4ff.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿La guerra de Ucrania se acerca al estrecho de Gibraltar?",
-      "link": "https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20261226/11716412/guerra-ucrania-acerca-estrecho-gibraltar.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
       "tipo": "imagen"
     }
   ]

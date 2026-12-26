@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Count finds 25% increase in Greater Victoria's unhoused population",
+      "link": "https://www.timescolonist.com/local-news/count-finds-25-increase-in-greater-victorias-unhoused-population-13165725",
+      "imagen": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2026/12/web1_vka-homeless-08725.jpg;w=960",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Coastal flooding warnings issued for parts of Vancouver Island",
       "link": "https://www.timescolonist.com/local-news/coastal-flooding-warnings-issued-for-parts-of-vancouver-island-on-christmas-day-13168675",
       "imagen": "https://www.vmcdn.ca/f/files/victoriatimescolonist/images/weather/12252026-weather.jpg;w=960",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Zooming in on marine heat on Vancouver Island’s north coast",
+      "link": "https://www.timescolonist.com/local-news/zooming-in-on-marine-heat-on-vancouver-islands-north-coast-13172185",
+      "imagen": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2026/12/web1_6b2d450811dd643bb93a9cd4jpeg.jpg;w=960",
       "tipo": "imagen"
     },
     {
@@ -13,27 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "What to do with those holiday leftovers: Recipes for soups, sandwiches and more",
-      "link": "https://www.timescolonist.com/life/food-and-drink/what-to-do-with-those-turkey-leftovers-recipes-for-soup-sandwiches-and-more-11671920",
-      "imagen": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2021/12/web1_thumbnail_roast-turkey.jpg;w=960",
+      "titulo": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
+      "link": "https://www.timescolonist.com/national-news/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag-13172223",
+      "imagen": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4879d4ece9a0e25f9d8cc384ebf6ac083850fc718cfb0576b4935f5f080214f5.jpg;w=960",
       "tipo": "imagen"
     },
     {
-      "titulo": "An attack by Boko Haram killed 56 Chadian soldiers and some 200 militia members",
-      "link": "https://www.timescolonist.com/world-news/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-some-200-militia-members-13172198",
-      "imagen": "",
-      "tipo": ""
-    },
-    {
-      "titulo": "No print edition of Times Colonist on Christmas Day or Boxing Day",
-      "link": "https://www.timescolonist.com/highlights/no-print-edition-of-times-colonist-on-good-friday-4899736",
-      "imagen": "https://www.vmcdn.ca/f/files/via/rss/glacier/2020/01/times-colonist-print-edition.jpg;w=960",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dec. 26: Your Daily Horoscope",
-      "link": "https://www.timescolonist.com/life/dec-26-your-daily-horoscope-13172175",
-      "imagen": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2026/12/web1_horoscopes-graphic-for-web_1.jpg;w=960",
+      "titulo": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
+      "link": "https://www.timescolonist.com/the-mix/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag-13172219",
+      "imagen": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4879d4ece9a0e25f9d8cc384ebf6ac083850fc718cfb0576b4935f5f080214f5.jpg;w=960",
       "tipo": "imagen"
     }
   ]
