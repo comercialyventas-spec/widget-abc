@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Arde basurero municipal de Juventino Rosas por presunto uso de pirotecnia",
+      "link": "https://www.am.com.mx/guanajuato/2026/12/26/reportan-incendio-de-basurero-de-juventino-rosas-por-pirotecnia-1881403.html",
+      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/12/Incendio-basurero-Juventino-Rosas-pirotecnia-1024x576.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Muere Agustín, de 18 años, tras ser baleado junto a su tío barbero en Los Ángeles I",
+      "link": "https://www.am.com.mx/leon/2026/12/26/atacan-a-joven-en-los-angeles-i-y-muere-en-un-hospital-de-leon-1881396.html",
+      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/12/Los-Angeles-I-Leon-1024x576.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "***Avanza lenta",
       "link": "https://www.am.com.mx/opinion/2026/12/26/avanza-lenta-1881314.html",
       "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/06/AMOP_Asteriscos-1200x700-px-2-1024x597.jpg",
@@ -21,19 +33,7 @@
     {
       "titulo": "Peras y Manzanas",
       "link": "https://www.am.com.mx/opinion/2026/12/26/peras-y-manzanas-1881343.html",
-      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/10/Roberto-Novoa.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Benditos medios",
-      "link": "https://www.am.com.mx/opinion/2026/12/26/benditos-medios-1881341.html",
-      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/10/Roberto-Novoa.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ficciones 2026",
-      "link": "https://www.am.com.mx/opinion/2026/12/26/ficciones-2026-1881334.html",
-      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/04/AMOP_JorgeVolpi-1200x700-px-1-1024x597.jpg",
+      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/06/AMOP_ValeriaMoy-1200x700-px-e1783737279343-1024x577.jpg",
       "tipo": "imagen"
     }
   ]

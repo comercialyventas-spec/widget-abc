@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El bosque habitado - Coliflores y poemas - 26/12/26",
+      "link": "https://www.rtve.es/play/audios/el-bosque-habitado/coliflores-poemas-26-12-26/17374530/",
+      "imagen": "https://img2.rtve.es/a/17374530/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El bosque habitado - Agroecología eres tú - 20/12/26",
       "link": "https://www.rtve.es/play/audios/el-bosque-habitado/agroecologia-eres-tu-20-12-26/17368167/",
       "imagen": "https://img2.rtve.es/a/17368167/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El bosque habitado - Restaurar es cosa de todas. Con Alcanduerca - 06/12/26",
       "link": "https://www.rtve.es/play/audios/el-bosque-habitado/restaurar-cosa-todas-alcanduerca-06-12-26/17346083/",
       "imagen": "https://img2.rtve.es/a/17346083/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El bosque habitado - El aroma del silencio. Con Joaquín Araújo - 05/12/26",
-      "link": "https://www.rtve.es/play/audios/el-bosque-habitado/aroma-del-silencio-joaquin-araujo-05-12-26/17345194/",
-      "imagen": "https://img2.rtve.es/a/17345194/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ucrania: un sobreviviente de 102 años recuerda la hambruna de 1933",
+      "link": "https://www.dw.com/es/ucrania-un-sobreviviente-de-102-años-recuerda-la-hambruna-de-1933/a-80272743",
+      "imagen": "https://static.dw.com/image/80077500_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ofensiva de Boko Haram en Chad deja al menos 56 soldados muertos",
       "link": "https://www.dw.com/es/ofensiva-de-boko-haram-en-chad-deja-al-menos-56-soldados-muertos/a-80297890",
       "imagen": "https://static.dw.com/image/80297758_6.jpg",
@@ -25,15 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Ataques rusos dejan un muerto y 13 heridos en Ucrania",
-      "link": "https://www.dw.com/es/ataques-rusos-dejan-un-muerto-y-13-heridos-en-ucrania/a-80297390",
-      "imagen": "https://static.dw.com/image/80293259_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El líder militar de Birmania visitará China en busca de legitimación",
-      "link": "https://www.dw.com/es/el-líder-militar-de-birmania-visitará-china-en-busca-de-legitimación/a-80296997",
-      "imagen": "https://static.dw.com/image/80217905_6.jpg",
+      "titulo": "Ataques rusos dejan cuatro muertos y 20 heridos en Ucrania",
+      "link": "https://www.dw.com/es/ataques-rusos-dejan-cuatro-muertos-y-20-heridos-en-ucrania/a-80297390",
+      "imagen": "https://static.dw.com/image/80298302_6.jpg",
       "tipo": "imagen"
     }
   ]

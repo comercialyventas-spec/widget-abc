@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Al menos cuatro palestinos mueren en ataques israelíes en el norte de Gaza",
+      "link": "https://www.rtve.es/noticias/20261226/menos-cuatro-palestinos-mueren-ataques-israelies-norte-gaza/17374820.shtml",
+      "imagen": "https://img.rtve.es/imagenes/menos-cuatro-palestinos-mueren-ataques-israelies-norte-gaza/01798290659671.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El número de muertos por el brote de ébola en el Congo supera los 7.000",
+      "link": "https://www.rtve.es/noticias/20261226/muertos-brote-ebola-congo/17374776.shtml",
+      "imagen": "https://img.rtve.es/imagenes/muertos-brote-ebola-congo/01798287130680.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Avistan un buque de guerra estadounidense frente a la costa de Cuba",
       "link": "https://www.rtve.es/noticias/20261226/avistan-buque-guerra-estadounidense-frente-a-costa-cuba/17374679.shtml",
-      "imagen": "https://img.rtve.es/imagenes/avistan-buque-guerra-estadounidense-frente-a-costa-cuba/01798276675460.jpg",
+      "imagen": "https://img.rtve.es/imagenes/avistan-buque-guerra-estadounidense-frente-a-costa-cuba/01798284950330.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Daniel Ortega, 20 años de poder autoritario en Nicaragua y la incógnita de una futura transición",
       "link": "https://www.rtve.es/noticias/20261226/daniel-ortega-dictadura-nicaragua-incognita-transicion/17365716.shtml",
       "imagen": "https://img.rtve.es/imagenes/daniel-ortega-dictadura-nicaragua-incognita-transicion/01797601147670.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un incendio en una residencia de mayores de Brasil deja al menos 14 muertos y ocho heridos",
-      "link": "https://www.rtve.es/noticias/20261226/incendio-residencia-mayores-brasil-14-muertos-heridos/17374623.shtml",
-      "imagen": "https://img.rtve.es/imagenes/incendio-residencia-mayores-brasil-14-muertos-heridos/01798262473378.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Niño deja al menos 17 muertos en el norte de Ecuador por deslizamientos de tierras y lluvias torrenciales",
-      "link": "https://www.rtve.es/noticias/20261226/nino-17-muertos-ecuador-deslizamientos-lluvias-torrenciales/17374620.shtml",
-      "imagen": "https://img.rtve.es/imagenes/nino-17-muertos-ecuador-deslizamientos-lluvias-torrenciales/01798252240334.jpg",
       "tipo": "imagen"
     }
   ]

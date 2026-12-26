@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Galicia 13:30 - 26/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/cronica-galicia-13-30-26-12-26/17374822/",
+      "imagen": "https://img2.rtve.es/a/17374822/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Galicia 8:45 - 24/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-8-45-24-12-26/17374819/",
+      "imagen": "https://img2.rtve.es/a/17374819/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Galicia 7:45 - 24/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-7-45-24-12-26/17373161/",
       "imagen": "https://img2.rtve.es/a/17373161/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Mediodía en Rne Crónica de Galicia 14:10 - 22/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-cronica-galicia-14-10-22-12-26/17370899/",
       "imagen": "https://img2.rtve.es/a/17370899/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo OUrense 8.45 - 22.12.2026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-ourense-845-22122026/17370663/",
-      "imagen": "https://img2.rtve.es/a/17370663/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "20261222094411428 INFORMATIVO PONTEVEDRA 8:45 22/12/2026",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/20261222094411428-informativo-pontevedra-8-45-22-12-2026/17370463/",
-      "imagen": "https://img2.rtve.es/a/17370463/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
