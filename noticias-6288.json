@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Графики отключений в Одессе: у кого и сколько не будет без света 27 декабря",
+      "link": "https://odessa-life.od.ua/news/grafiki-otklyuchenij-v-odesse-kto-i-kogda-budet-bez-sveta-27-dekabrya",
+      "imagen": "https://odessa-life.od.ua/wp-content/uploads/2026/11/svet-otklyuchenyya.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Погода в Одессе и области на 27 декабря: ожидаются осадки, ветер и гололедица",
       "link": "https://odessa-life.od.ua/news/pogoda-v-odesse-i-oblasti-na-27-dekabrya-ozhidayutsya-osadki-veter-i-gololedicza",
       "imagen": "https://odessa-life.od.ua/wp-content/uploads/2024/01/Pljazh-zima-2.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Призывал передать Одессу и Николаев России: на Николаевщине осудили сторонника «русского мира»",
       "link": "https://odessa-life.od.ua/news/prizyval-peredat-odessu-i-nikolaev-rossii-na-nikolaevschine-osudili-storonnika-russkogo-mira",
       "imagen": "https://odessa-life.od.ua/wp-content/uploads/2026/12/most-2-1024x576.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "10 землетрясений за сутки возле Одесской области: что происходит в зоне Вранча",
-      "link": "https://odessa-life.od.ua/news/za-sutki-vozle-granicz-odeschiny-proizoshlo-10-podzemnyh-tolchkov",
-      "imagen": "https://odessa-life.od.ua/wp-content/uploads/2026/08/zona-vrancha-2-1024x628.webp",
       "tipo": "imagen"
     }
   ]

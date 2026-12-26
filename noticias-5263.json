@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Motociclista muere tras chocar con un automóvil en Iredell",
+      "link": "https://quepasamedia.com/carolina-del-norte/motociclista-muere-tras-chocar-con-un-automovil-en-iredell/",
+      "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/Motociclista-muere-tras-chocar-con-un-automovil-en-Iredell.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Arrestan a un hombre acusado de explotación sexual y trata de personas",
       "link": "https://quepasamedia.com/carolina-del-norte/arrestan-a-un-hombre-acusado-de-explotacion-sexual-y-trata-de-personas/",
       "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/Arrestan-a-un-hombre-acusado-de-explotacion-sexual-y-trata-de-personas-1024x829.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Regresarán las lluvias y ráfagas de viento a varias ciudades de Carolina del Norte",
       "link": "https://quepasamedia.com/carolina-del-norte/regresaran-las-lluvias-y-rafagas-de-viento-a-varias-ciudades-de-carolina-del-norte/",
       "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/lluvia-carolina-norte.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Incendio consume parte de una iglesia en Durham",
-      "link": "https://quepasamedia.com/noticias-locales/raleigh-durham/incendio-consume-parte-de-una-iglesia-en-durham/",
-      "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/Incendio-consume-parte-de-una-iglesia-en-Durham.jpg",
       "tipo": "imagen"
     }
   ]

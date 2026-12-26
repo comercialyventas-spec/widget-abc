@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Φλόριντα: Οικογενειακή τραγωδία με τέσσερις νεκρούς – Τρία παιδιά και μία γυναίκα εντοπίστηκαν μαχαιρωμένοι σε διαμέρισμα",
+      "link": "https://www.emakedonia.gr/florinta-oikogeneiaki-tragodia-me-tesseris-nekroys-tria-paidia-kai-mia-gynaika-entopistikan-machairomenoi-se-diamerisma-839151",
+      "imagen": "https://cdn.emakedonia.gr/schema-img/16x9/219/police-usa.PNG",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Νότιο Σουδάν: Συντριβή στρατιωτικού ελικοπτέρου με 15 νεκρούς – Εξερράγη στον αέρα μετά από τεχνική βλάβη",
+      "link": "https://www.emakedonia.gr/notio-soydan-sintrivi-stratiotikou-elikopteroy-me-15-nekrous-ekserraghi-ston-aera-meta-apo-techniki-vlavi",
+      "imagen": "https://cdn.emakedonia.gr/schema-img/16x9/272/sudan-syntrivi-elikopterou.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Β. Σπανάκης: Οι προτεραιότητες για την αγορά το 2027 - Στο επίκεντρο μικρομεσαίες επιχειρήσεις και αγοραστική δύναμη",
+      "link": "https://www.emakedonia.gr/v-spanakis-oi-proteraiotites-gia-tin-agora-to-2027-sto-epikentro-mikromesaies-epicheiriseis-kai-agorastiki-dynami",
+      "imagen": "https://cdn.emakedonia.gr/schema-img/16x9/208/efimerida-spanakis.JPG",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "ΚΚΕ: Καταγγέλλει την αγωγή SLAPP της Interstar κατά δημοσιογράφων του «Κρήτη TV» για τα Τέμπη",
       "link": "https://www.emakedonia.gr/kke-kataghghellei-tin-aghoghi-slapp-tis-interstar-kata-dimosioghrafon-toy-kriti-tv-ghia-ta-tempi",
       "imagen": "https://cdn.emakedonia.gr/schema-img/16x9/252/kke-1.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Διπλωματικό θρίλερ με τους S-400: Κατηγορηματική διάψευση από την Ινδονησία - Επιμένουν τα τουρκικά ΜΜΕ για τα F-35",
       "link": "https://www.emakedonia.gr/diplomatiko-thriler-me-toys-s-400-katigorimatiki-diapseysi-apo-tin-indonisia-epimenoyn-ta-toyrkika-mme-gia-ta-f-35-839145",
       "imagen": "https://cdn.emakedonia.gr/schema-img/16x9/31/s400-tourkia.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "BEST OF… RETSINA!",
-      "link": "https://www.emakedonia.gr/best-of-retsina",
-      "imagen": "https://cdn.emakedonia.gr/schema-img/16x9/272/kechris-1.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Παρίσι: Προφυλακίστηκε ο 48χρονος που κατηγορείται ότι πέταξε από το παράθυρο τα δίδυμα μωρά της πρώην συντρόφου του - Νεκρό το ένα βρέφος",
-      "link": "https://www.emakedonia.gr/parisi-profylakistike-o-48chronos-poy-katigoreitai-oti-petaxe-apo-to-parathyro-ta-didyma-mora-tis-proin-syntrofoy-toy-nekro-to-ena-vrefos-839144",
-      "imagen": "https://cdn.emakedonia.gr/schema-img/16x9/272/parisi-petaxe-didyma-apo-to-parathyro.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "«Σαρώνει» η διπλή επιδημία γρίπης και κορονοϊού: Εκτόξευση 380% στις ΜΕΘ, ασφυκτική πίεση στα νοσοκομεία και συναγερμός για τις γιορτές (βίντεο)",
-      "link": "https://www.emakedonia.gr/saronei-i-dipli-epidimia-gripis-kai-koronoioy-ektoxeysi-380-stis-meth-asfyktiki-piesi-sta-nosokomeia-kai-synagermos-gia-tis-giortes-839142",
-      "imagen": "https://cdn.emakedonia.gr/schema-img/16x9/192/gripi.jpg",
       "tipo": "imagen"
     }
   ]
