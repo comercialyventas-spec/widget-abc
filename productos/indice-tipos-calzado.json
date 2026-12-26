@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T11:41:28Z",
+ "generado": "2026-12-26T11:07:17Z",
  "blog": "calzadoaliazon",
  "clave_base": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=",
  "fichas": "ficha-calzado-<2 primeros del id>.json",
@@ -29,27 +29,27 @@
   "Conguitos": {
    "base": "https://conguitos.shop",
    "moneda": "EUR",
-   "leidos": 640,
+   "leidos": 636,
    "por_tipo": {
-    "botas": 126,
-    "zapatillas": 182,
+    "zapatillas": 181,
+    "botas": 124,
     "bailarinas": 60,
     "sandalias": 117,
     "botines": 21,
-    "zapatos": 10,
     "zuecos-y-mules": 9,
+    "zapatos": 9,
     "alpargatas": 35
    },
    "por_publico": {
-    "nino": 560
+    "nino": 556
    }
   },
   "Pablosky": {
    "base": "https://pablosky.com",
    "moneda": "EUR",
-   "leidos": 1356,
+   "leidos": 1355,
    "por_tipo": {
-    "botines": 283,
+    "botines": 282,
     "bailarinas": 149,
     "botas": 27,
     "zapatillas": 80,
@@ -58,7 +58,7 @@
     "sandalias": 480
    },
    "por_publico": {
-    "nino": 1083
+    "nino": 1082
    }
   },
   "Merkal Calzados": {
@@ -112,11 +112,11 @@
    "por_tipo": {
     "zapatos": 79,
     "sandalias": 4,
-    "tacones": 3,
+    "tacones": 2,
     "zapatillas": 1
    },
    "por_publico": {
-    "unisex": 87
+    "unisex": 86
    }
   },
   "Australia Luxe Collective": {
@@ -125,7 +125,7 @@
    "leidos": 349,
    "por_tipo": {
     "zapatillas-de-casa": 82,
-    "botines": 67,
+    "botines": 66,
     "botas": 106,
     "zuecos-y-mules": 16,
     "zapatos": 36,
@@ -137,7 +137,7 @@
    "por_publico": {
     "nino": 20,
     "hombre": 31,
-    "mujer": 276
+    "mujer": 275
    }
   },
   "Linzi": {
@@ -145,20 +145,20 @@
    "moneda": "GBP",
    "leidos": 2001,
    "por_tipo": {
-    "sandalias": 594,
+    "sandalias": 592,
     "tacones": 419,
     "bailarinas": 137,
-    "botas": 150,
-    "botines": 158,
+    "botas": 142,
+    "botines": 157,
     "mocasines": 99,
     "alpargatas": 53,
     "zuecos-y-mules": 102,
-    "zapatillas": 37,
+    "zapatillas": 36,
     "zapatillas-de-casa": 12,
     "zapatos": 12
    },
    "por_publico": {
-    "mujer": 1740,
+    "mujer": 1728,
     "hombre": 33
    }
   },
@@ -172,15 +172,15 @@
     "mocasines": 144,
     "sandalias": 653,
     "bailarinas": 260,
-    "botines": 271,
-    "botas": 64,
+    "botines": 270,
+    "botas": 63,
     "zuecos-y-mules": 16,
     "zapatillas": 221,
     "zapatillas-de-casa": 37,
     "zapatos": 95
    },
    "por_publico": {
-    "mujer": 2404,
+    "mujer": 2402,
     "hombre": 73,
     "nino": 33
    }
@@ -190,14 +190,14 @@
    "moneda": "GBP",
    "leidos": 515,
    "por_tipo": {
-    "zapatos": 162,
+    "zapatos": 161,
     "botas": 89,
     "sandalias": 197,
     "zapatillas": 19,
     "tacones": 1
    },
    "por_publico": {
-    "mujer": 464,
+    "mujer": 463,
     "nino": 4
    }
   },
@@ -206,7 +206,7 @@
    "moneda": "GBP",
    "leidos": 213,
    "por_tipo": {
-    "botines": 60,
+    "botines": 59,
     "botas": 59,
     "zapatillas": 14,
     "sandalias": 56,
@@ -214,7 +214,7 @@
     "zapatos": 8
    },
    "por_publico": {
-    "mujer": 205
+    "mujer": 204
    }
   },
   "Emmy London": {
@@ -282,7 +282,7 @@
    "moneda": "GBP",
    "leidos": 170,
    "por_tipo": {
-    "botas": 5,
+    "botas": 4,
     "botines": 10,
     "alpargatas": 5,
     "mocasines": 11,
@@ -294,7 +294,7 @@
     "zapatos": 1
    },
    "por_publico": {
-    "mujer": 131,
+    "mujer": 130,
     "nino": 1
    }
   },
@@ -303,19 +303,19 @@
    "moneda": "EUR",
    "leidos": 10000,
    "por_tipo": {
-    "botines": 659,
-    "zapatillas": 939,
+    "botines": 652,
+    "zapatillas": 936,
     "sandalias": 92,
-    "tacones": 144,
-    "botas": 171,
-    "zapatos": 370,
-    "zapatillas-de-casa": 19,
-    "zuecos-y-mules": 44
+    "tacones": 142,
+    "botas": 169,
+    "zapatos": 364,
+    "zapatillas-de-casa": 17,
+    "zuecos-y-mules": 43
    },
    "por_publico": {
-    "mujer": 1868,
+    "mujer": 1849,
     "nino": 209,
-    "hombre": 361
+    "hombre": 357
    }
   },
   "Allbirds": {
@@ -379,7 +379,7 @@
    "nombre": "Zapatillas de casa",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatillas-de-casa",
    "slug": "89cebc4ceae4d7f8",
-   "productos": 423,
+   "productos": 421,
    "paginas": 18,
    "tiendas": [
     {
@@ -416,7 +416,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 19
+     "n": 17
     }
    ]
   },
@@ -425,7 +425,7 @@
    "nombre": "Zapatillas de casa (mujer)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatillas-de-casa-mujer",
    "slug": "45a8210911aa5aa5",
-   "productos": 333,
+   "productos": 331,
    "paginas": 14,
    "tiendas": [
     {
@@ -454,7 +454,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 8
+     "n": 6
     }
    ]
   },
@@ -527,8 +527,8 @@
    "nombre": "Botines",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=botines",
    "slug": "7aa8956c7eb6741b",
-   "productos": 2148,
-   "paginas": 90,
+   "productos": 2136,
+   "paginas": 89,
    "tiendas": [
     {
      "nombre": "Alexandre Birman",
@@ -536,7 +536,7 @@
     },
     {
      "nombre": "Australia Luxe Collective",
-     "n": 67
+     "n": 66
     },
     {
      "nombre": "Calla Shoes",
@@ -548,7 +548,7 @@
     },
     {
      "nombre": "Heavenly Feet",
-     "n": 60
+     "n": 59
     },
     {
      "nombre": "Kaples Shoes",
@@ -556,7 +556,7 @@
     },
     {
      "nombre": "Linzi",
-     "n": 158
+     "n": 157
     },
     {
      "nombre": "Mariano Shoes",
@@ -568,11 +568,11 @@
     },
     {
      "nombre": "Mimao",
-     "n": 271
+     "n": 270
     },
     {
      "nombre": "Pablosky",
-     "n": 283
+     "n": 282
     },
     {
      "nombre": "Sorrentino Shop",
@@ -580,7 +580,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 659
+     "n": 652
     }
    ]
   },
@@ -589,7 +589,7 @@
    "nombre": "Botines (mujer)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=botines-mujer",
    "slug": "d73ee8babbbcb534",
-   "productos": 1461,
+   "productos": 1451,
    "paginas": 61,
    "tiendas": [
     {
@@ -598,7 +598,7 @@
     },
     {
      "nombre": "Australia Luxe Collective",
-     "n": 52
+     "n": 51
     },
     {
      "nombre": "Calla Shoes",
@@ -606,7 +606,7 @@
     },
     {
      "nombre": "Heavenly Feet",
-     "n": 60
+     "n": 59
     },
     {
      "nombre": "Kaples Shoes",
@@ -614,7 +614,7 @@
     },
     {
      "nombre": "Linzi",
-     "n": 154
+     "n": 153
     },
     {
      "nombre": "Merkal Calzados",
@@ -622,7 +622,7 @@
     },
     {
      "nombre": "Mimao",
-     "n": 264
+     "n": 263
     },
     {
      "nombre": "Sorrentino Shop",
@@ -630,7 +630,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 518
+     "n": 512
     }
    ]
   },
@@ -639,7 +639,7 @@
    "nombre": "Botines (hombre)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=botines-hombre",
    "slug": "984fae0ddbaa039f",
-   "productos": 161,
+   "productos": 160,
    "paginas": 7,
    "tiendas": [
     {
@@ -668,7 +668,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 44
+     "n": 43
     }
    ]
   },
@@ -677,7 +677,7 @@
    "nombre": "Botines (nino)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=botines-nino",
    "slug": "660a311098f70468",
-   "productos": 532,
+   "productos": 531,
    "paginas": 23,
    "tiendas": [
     {
@@ -698,7 +698,7 @@
     },
     {
      "nombre": "Pablosky",
-     "n": 283
+     "n": 282
     },
     {
      "nombre": "Sorrentino Shop",
@@ -715,7 +715,7 @@
    "nombre": "Botas",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=botas",
    "slug": "9877acbb15e30dfb",
-   "productos": 1072,
+   "productos": 1058,
    "paginas": 45,
    "tiendas": [
     {
@@ -728,11 +728,11 @@
     },
     {
      "nombre": "Calla Shoes",
-     "n": 5
+     "n": 4
     },
     {
      "nombre": "Conguitos",
-     "n": 126
+     "n": 124
     },
     {
      "nombre": "Cristian Zerotre",
@@ -752,7 +752,7 @@
     },
     {
      "nombre": "Linzi",
-     "n": 150
+     "n": 142
     },
     {
      "nombre": "Mariano Shoes",
@@ -764,7 +764,7 @@
     },
     {
      "nombre": "Mimao",
-     "n": 64
+     "n": 63
     },
     {
      "nombre": "Oliver Sweeney",
@@ -780,7 +780,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 171
+     "n": 169
     }
    ]
   },
@@ -789,8 +789,8 @@
    "nombre": "Botas (mujer)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=botas-mujer",
    "slug": "a4b6c96e94089f85",
-   "productos": 804,
-   "paginas": 34,
+   "productos": 792,
+   "paginas": 33,
    "tiendas": [
     {
      "nombre": "Alexandre Birman",
@@ -802,7 +802,7 @@
     },
     {
      "nombre": "Calla Shoes",
-     "n": 5
+     "n": 4
     },
     {
      "nombre": "Cristian Zerotre",
@@ -822,7 +822,7 @@
     },
     {
      "nombre": "Linzi",
-     "n": 146
+     "n": 138
     },
     {
      "nombre": "Merkal Calzados",
@@ -830,7 +830,7 @@
     },
     {
      "nombre": "Mimao",
-     "n": 64
+     "n": 63
     },
     {
      "nombre": "Sorrentino Shop",
@@ -838,7 +838,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 169
+     "n": 167
     }
    ]
   },
@@ -881,7 +881,7 @@
    "nombre": "Botas (nino)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=botas-nino",
    "slug": "194bacafd48bc05e",
-   "productos": 195,
+   "productos": 193,
    "paginas": 9,
    "tiendas": [
     {
@@ -890,7 +890,7 @@
     },
     {
      "nombre": "Conguitos",
-     "n": 126
+     "n": 124
     },
     {
      "nombre": "Merkal Calzados",
@@ -1051,7 +1051,7 @@
    "nombre": "Sandalias",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=sandalias",
    "slug": "37dfe764e093a6f4",
-   "productos": 3555,
+   "productos": 3553,
    "paginas": 149,
    "tiendas": [
     {
@@ -1092,7 +1092,7 @@
     },
     {
      "nombre": "Linzi",
-     "n": 594
+     "n": 592
     },
     {
      "nombre": "Mariano Shoes",
@@ -1129,7 +1129,7 @@
    "nombre": "Sandalias (mujer)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=sandalias-mujer",
    "slug": "285a31ba546a9667",
-   "productos": 2531,
+   "productos": 2529,
    "paginas": 106,
    "tiendas": [
     {
@@ -1166,7 +1166,7 @@
     },
     {
      "nombre": "Linzi",
-     "n": 594
+     "n": 592
     },
     {
      "nombre": "Mariano Shoes",
@@ -1283,7 +1283,7 @@
    "nombre": "Zuecos y mules",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zuecos-y-mules",
    "slug": "324a64da112a4cd4",
-   "productos": 322,
+   "productos": 321,
    "paginas": 14,
    "tiendas": [
     {
@@ -1336,7 +1336,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 44
+     "n": 43
     }
    ]
   },
@@ -1345,7 +1345,7 @@
    "nombre": "Zuecos y mules (mujer)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zuecos-y-mules-mujer",
    "slug": "713e24bde3044609",
-   "productos": 283,
+   "productos": 282,
    "paginas": 12,
    "tiendas": [
     {
@@ -1394,7 +1394,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 38
+     "n": 37
     }
    ]
   },
@@ -1749,7 +1749,7 @@
    "nombre": "Zapatos de tacon",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=tacones",
    "slug": "845286131b66f7ee",
-   "productos": 1240,
+   "productos": 1237,
    "paginas": 52,
    "tiendas": [
     {
@@ -1758,7 +1758,7 @@
     },
     {
      "nombre": "Android Homme",
-     "n": 3
+     "n": 2
     },
     {
      "nombre": "Australia Luxe Collective",
@@ -1794,7 +1794,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 144
+     "n": 142
     }
    ]
   },
@@ -1803,7 +1803,7 @@
    "nombre": "Zapatos de tacon (mujer)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=tacones-mujer",
    "slug": "f022c601d2657b72",
-   "productos": 1236,
+   "productos": 1233,
    "paginas": 52,
    "tiendas": [
     {
@@ -1812,7 +1812,7 @@
     },
     {
      "nombre": "Android Homme",
-     "n": 3
+     "n": 2
     },
     {
      "nombre": "Australia Luxe Collective",
@@ -1848,7 +1848,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 144
+     "n": 142
     }
    ]
   },
@@ -1857,12 +1857,12 @@
    "nombre": "Zapatos de tacon (hombre)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=tacones-hombre",
    "slug": "0db7b3c4147c6a97",
-   "productos": 7,
+   "productos": 6,
    "paginas": 1,
    "tiendas": [
     {
      "nombre": "Android Homme",
-     "n": 3
+     "n": 2
     },
     {
      "nombre": "Merkal Calzados",
@@ -1889,7 +1889,7 @@
    "nombre": "Zapatillas",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatillas",
    "slug": "e4619eaeef03ae75",
-   "productos": 3589,
+   "productos": 3584,
    "paginas": 150,
    "tiendas": [
     {
@@ -1910,7 +1910,7 @@
     },
     {
      "nombre": "Conguitos",
-     "n": 182
+     "n": 181
     },
     {
      "nombre": "Cristian Zerotre",
@@ -1930,7 +1930,7 @@
     },
     {
      "nombre": "Linzi",
-     "n": 37
+     "n": 36
     },
     {
      "nombre": "Mariano Shoes",
@@ -1958,7 +1958,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 939
+     "n": 936
     }
    ]
   },
@@ -1967,7 +1967,7 @@
    "nombre": "Zapatillas (mujer)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatillas-mujer",
    "slug": "3cc743b682d6e668",
-   "productos": 1789,
+   "productos": 1786,
    "paginas": 75,
    "tiendas": [
     {
@@ -2004,7 +2004,7 @@
     },
     {
      "nombre": "Linzi",
-     "n": 37
+     "n": 36
     },
     {
      "nombre": "Merkal Calzados",
@@ -2020,7 +2020,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 625
+     "n": 623
     }
    ]
   },
@@ -2029,7 +2029,7 @@
    "nombre": "Zapatillas (hombre)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatillas-hombre",
    "slug": "b170ba8c1b6d63b8",
-   "productos": 1138,
+   "productos": 1137,
    "paginas": 48,
    "tiendas": [
     {
@@ -2070,7 +2070,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 228
+     "n": 227
     }
    ]
   },
@@ -2079,7 +2079,7 @@
    "nombre": "Zapatillas (nino)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatillas-nino",
    "slug": "d85aad3ec74352b6",
-   "productos": 927,
+   "productos": 926,
    "paginas": 39,
    "tiendas": [
     {
@@ -2088,7 +2088,7 @@
     },
     {
      "nombre": "Conguitos",
-     "n": 182
+     "n": 181
     },
     {
      "nombre": "Cristian Zerotre",
@@ -2117,7 +2117,7 @@
    "nombre": "Zapatos",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatos",
    "slug": "2f07d7cf909a4c51",
-   "productos": 1569,
+   "productos": 1561,
    "paginas": 66,
    "tiendas": [
     {
@@ -2134,7 +2134,7 @@
     },
     {
      "nombre": "Conguitos",
-     "n": 10
+     "n": 9
     },
     {
      "nombre": "Emmy London",
@@ -2142,7 +2142,7 @@
     },
     {
      "nombre": "Esska Shoes",
-     "n": 162
+     "n": 161
     },
     {
      "nombre": "Faretti",
@@ -2186,7 +2186,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 370
+     "n": 364
     }
    ]
   },
@@ -2195,7 +2195,7 @@
    "nombre": "Zapatos (mujer)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatos-mujer",
    "slug": "673b86203d625e15",
-   "productos": 920,
+   "productos": 915,
    "paginas": 39,
    "tiendas": [
     {
@@ -2216,7 +2216,7 @@
     },
     {
      "nombre": "Esska Shoes",
-     "n": 162
+     "n": 161
     },
     {
      "nombre": "Heavenly Feet",
@@ -2248,7 +2248,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 276
+     "n": 272
     }
    ]
   },
@@ -2257,7 +2257,7 @@
    "nombre": "Zapatos (hombre)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatos-hombre",
    "slug": "96eb928e8cae1c8e",
-   "productos": 640,
+   "productos": 638,
    "paginas": 27,
    "tiendas": [
     {
@@ -2294,7 +2294,7 @@
     },
     {
      "nombre": "Xtistore",
-     "n": 81
+     "n": 79
     }
    ]
   },
@@ -2303,12 +2303,12 @@
    "nombre": "Zapatos (nino)",
    "clave": "https://calzadoaliazon.blogspot.com/search/label/TIENDAS?tipo=zapatos-nino",
    "slug": "0c86273320d11dde",
-   "productos": 95,
+   "productos": 94,
    "paginas": 4,
    "tiendas": [
     {
      "nombre": "Conguitos",
-     "n": 10
+     "n": 9
     },
     {
      "nombre": "Faretti",
