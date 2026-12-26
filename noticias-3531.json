@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nieblas con probabilidad de ser densas en la meseta norte",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-261226/17374872/",
+      "imagen": "https://img.rtve.es/imagenes/nieblas-probabilidad-ser-densas-meseta-norte/1798295948440.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Aemet: \"Lo más probable es que el tiempo sea estable durante el fin de año, aunque frío\"",
       "link": "https://www.rtve.es/play/videos/el-tiempo/aemet-mas-probable-tiempo-sea-estable-durante-fin-ano-aunque-frio/17374671/",
       "imagen": "https://img.rtve.es/imagenes/aemet-mas-probable-tiempo-sea-estable-durante-fin-ano-aunque-frio/01798274105418.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El tiempo: Navidad con cielos mayormente despejados y temperaturas sin muchos cambios",
       "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-navidad-cielos-mayormente-despejados-temperaturas-sin-muchos-cambios/17374245/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-navidad-cielos-mayormente-despejados-temperaturas-sin-muchos-cambios/01798137742866.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ascenso notable de las máximas en los entornos de montaña de la mitad norte y del sureste",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-24-12-26/17374189/",
-      "imagen": "https://img.rtve.es/imagenes/ascenso-notable-maximas-entornos-montana-mitad-norte-del-sureste/01798143781373.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Haïti - Actualité : Zapping",
+      "link": "https://www.haitilibre.com/article-49201-haiti-actualite-zapping.html",
+      "imagen": "https://www.haitilibre.com/images-a/p-49201.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "iciHaïti - Carrefour : Mise à jour des chiffres de déplacements de la population",
       "link": "https://www.icihaiti.com/article-49200-icihaiti-carrefour-mise-a-jour-des-chiffres-de-deplacements-de-la-population.html",
       "imagen": "https://www.haitilibre.com/images-a/p-49200.jpg",
@@ -28,12 +34,6 @@
       "titulo": "iciHaïti - Primature : Le P.M. remercie les policiers (vidéo)",
       "link": "https://www.icihaiti.com/article-49196-icihaiti-primature-le-pm-remercie-les-policiers-video.html",
       "imagen": "https://www.haitilibre.com/images-a/p-49196.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Haïti - FLASH : 750 militaires de la Côte d'Ivoire en partance pour Haïti",
-      "link": "https://www.haitilibre.com/article-49195-haiti-flash-750-militaires-de-la-cote-d-ivoire-en-partance-pour-haiti.html",
-      "imagen": "https://www.haitilibre.com/images-a/p-49195.jpg",
       "tipo": "imagen"
     }
   ]

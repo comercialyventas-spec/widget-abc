@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo 24 horas - 14h - 26/12/26",
+      "link": "https://www.rtve.es/play/videos/fin-de-semana-24h/14h-26-12-26/17374846/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-261226/1798291938460.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Luz Escobar (periodista exiliada cubana) aboga por una intervención de EE.UU en Cuba para \"derrocar el régimen\"",
       "link": "https://www.rtve.es/play/videos/fin-de-semana-24h/luz-escobar-periodista-exiliada-cubana-aboga-intervencion-eeuu-cuba-para-derrocar-regimen/17374768/",
       "imagen": "https://img.rtve.es/imagenes/luz-escobar-periodista-exiliada-cubana-aboga-intervencion-eeuu-cuba-para-derrocar-regimen/01798284747097.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Informativo 24 horas - 20h - 20/12/26",
       "link": "https://www.rtve.es/play/videos/fin-de-semana-24h/20h-20-12-26/17368279/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-20h-201226/01797795965334.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo 24 horas - 14h - 20/12/26",
-      "link": "https://www.rtve.es/play/videos/fin-de-semana-24h/informativo-14h-20-12-26/17368110/",
-      "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-201226/01797775702863.jpg",
       "tipo": "imagen"
     }
   ]

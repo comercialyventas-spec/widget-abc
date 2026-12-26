@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Comodoro Rivadavia sufrió incendios en al menos ocho barrios durante la noche de Navidad",
+      "link": "https://barilochediario.com/noticias/incendios-en-ocho-barrios-de-comodoro-rivadavia-en-navidad-my4qq0rv",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/incendios-en-ocho-barrios-de-comodoro-rivadavia-en-navidad-my4qq0rv-1798308958557.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Weretilneck confirmó que Río Negro pagará todos los salarios estatales el 31 de diciembre",
+      "link": "https://barilochediario.com/noticias/rio-negro-pagara-todos-los-sueldos-estatales-el-31-my4qpr2b",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/rio-negro-pagara-todos-los-sueldos-estatales-el-31-my4qpr2b-1798308945761.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Bariloche: sábado fresco y ventoso, domingo de 25 grados y hasta 29 el viernes 1 de enero",
       "link": "https://barilochediario.com/noticias/pronostico-en-bariloche-viento-altibajos-termicos-y-calor-my4kb8mw",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/pronostico-en-bariloche-viento-altibajos-termicos-y-calor-my4kb8mw-1798298190990.webp",
@@ -22,18 +34,6 @@
       "titulo": "Verano 2027 en Bariloche: diez espacios con actividades para chicos, seis de ellos gratuitos",
       "link": "https://barilochediario.com/noticias/actividades-de-verano-para-chicos-en-bariloche-sedes-my4ka9t0",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/actividades-de-verano-para-chicos-en-bariloche-sedes-my4ka9t0-1798298146035.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Weretilneck dejó abierta la puerta a una nueva paritaria con los estatales en 2027",
-      "link": "https://barilochediario.com/noticias/weretilneck-abre-la-puerta-a-una-nueva-paritaria-en-2027-my4dv5iw",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/weretilneck-abre-la-puerta-a-una-nueva-paritaria-en-2027-my4dv5iw-1798287362779.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cortés vetó la contribución verde para turistas que había aprobado el Concejo Municipal",
-      "link": "https://barilochediario.com/noticias/cortes-veto-la-contribucion-verde-para-turistas-en-bariloche-my3ul8m0",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/cortes-veto-la-contribucion-verde-para-turistas-en-bariloche-my3ul8m0-1798254987491.webp",
       "tipo": "imagen"
     }
   ]

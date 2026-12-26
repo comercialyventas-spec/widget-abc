@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
+      "titulo": "האם ראלי סוף השנה האמיתי מתרחש דווקא בתל אביב?",
+      "link": "https://www.globes.co.il/news/article.aspx",
+      "imagen": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1705929275/COT_Pic/1552073_pp1vsz.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "המניות שרשמו תיקון חד ואלו שאיבדו 20% - ועוד 4 כתבות על המצב בשווקים",
       "link": "https://www.globes.co.il/news/article.aspx",
       "imagen": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1688633648/COT_Pic/800_pek8dj.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "בנק הפועלים אמר בקול את מה שבמערכת הפיננסית מפחדים להגיד",
+      "link": "https://www.globes.co.il/news/article.aspx",
+      "imagen": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796113093/WhatsApp_Image_2026-12-01_at_09.54.08_he6hao.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "נתתי לצוות של סוכני בינה מלאכותית 1,000 דולר למסחר במניות. הם הפסידו שליש מהסכום",
+      "link": "https://www.globes.co.il/news/article.aspx",
+      "imagen": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798127102/image_7b08b49b_jimftq.png",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "נעילה שלילית בתל אביב: מניות השבבים והביטוח נחלשו, פועלים ונקסט ויז'ן עלו",
       "link": "https://www.globes.co.il/news/article.aspx",
       "imagen": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1620727983/direct/5501_ljnjbp.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "חמישה נכסים מנצחים אימפריה: השיעור שצחי אבו מזכיר לשוק הנדל\"ן",
-      "link": "https://www.globes.co.il/news/article.aspx",
-      "imagen": "https://res.cloudinary.com/globes/image/upload/c_auto,h_392,w_800/v1798137741/shutterstock_2468159841_cwf7ew.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "כמעט מיליון שקל לעובד: תמריץ הפרישה של הפועלים",
-      "link": "https://www.globes.co.il/news/article.aspx",
-      "imagen": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1646762745/direct/WhatsApp_Image_2022-03-08_at_20.04.01_njmelv.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "הפועלים מגדיל את תכנית הפרישה ל-1450 עובדים: ירשום הוצאה של מעל חצי מיליארד שקל",
-      "link": "https://www.globes.co.il/news/article.aspx",
-      "imagen": "https://res.cloudinary.com/globes/image/upload/v1735570154/direct/Yadin-Antebi_e7gjld.jpg",
       "tipo": "imagen"
     }
   ]
