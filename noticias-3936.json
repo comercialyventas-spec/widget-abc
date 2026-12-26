@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "México incorpora tres reptiles recién descubiertos a la lista de especies en riesgo",
+      "link": "https://tribunadelabahia.com.mx/reptiles-endemicos-mexico-nom-059/",
+      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/casquito-cora.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "México recupera 142 tortugas dulceacuícolas extraídas ilegalmente del país",
+      "link": "https://tribunadelabahia.com.mx/mexico-recupera-142-tortugas-dulceacuicolas-extraidas-ilegalmente-del-pais/",
+      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/repatriacion-tortugas-1.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Detectan Salmonella en 30% de las muestras de carne molida analizadas en México",
+      "link": "https://tribunadelabahia.com.mx/salmonella-carne-molida-mexico-estudio-unam/",
+      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/carne-molida.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Puerto Vallarta recibe dos cruceros en Navidad; suman 22 arribos en diciembre",
       "link": "https://tribunadelabahia.com.mx/cruceros-turisticos-puerto-vallarta-navidad-2026/",
       "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/03/puerto-vallarta-cierra-marzo-doble-arribo-cruceros-4.jpeg.webp",
@@ -13,27 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Localizan sin vida a canadiense desaparecido en el mar",
+      "titulo": "Localizan sin vida a turista canadiense desaparecido en Puerto Vallarta",
       "link": "https://tribunadelabahia.com.mx/localizan-sin-vida-a-canadiense-desaparecido-en-el-mar/",
-      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/10/ultima-hora1.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Volcadura en El Progreso deja un conductor lesionado en Puerto Vallarta",
-      "link": "https://tribunadelabahia.com.mx/volcadura-calle-frijol-progreso/",
-      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/volcadura-calle-frijol-progreso-1.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Contingencia ambiental en Guadalajara: activan fase 2 por contaminación en Navidad",
-      "link": "https://tribunadelabahia.com.mx/contingencia-ambiental-guadalajara-activan-fase-2-navidad/",
-      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/contaminacion-amg-navidad.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tormenta invernal paraliza vuelos en EU durante Navidad; reportan miles de cancelaciones",
-      "link": "https://tribunadelabahia.com.mx/tormenta-invernal-vuelos-eu-navidad-miles-cancelaciones/",
-      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/cancelaciones-eu-navidad.jpg",
+      "imagen": "https://storage.googleapis.com/tribunabahia-secure/uploads/2026/12/canadiense-desaparece-mar-vallarta-5.webp",
       "tipo": "imagen"
     }
   ]

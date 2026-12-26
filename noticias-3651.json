@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La hora cultural - 25/12/26",
+      "link": "https://www.rtve.es/play/videos/la-hora-cultural/25-12-26/17374605/",
+      "imagen": "https://img.rtve.es/imagenes/hora-cultural-251226/01798240440410.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La hora cultural - 20/12/26",
       "link": "https://www.rtve.es/play/videos/la-hora-cultural/20-12-26/17368387/",
       "imagen": "https://img.rtve.es/imagenes/hora-cultural-201226/01797810471091.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La hora cultural - 06/12/26",
       "link": "https://www.rtve.es/play/videos/la-hora-cultural/06-12-26/17347137/",
       "imagen": "https://img.rtve.es/imagenes/hora-cultural-061226/1796597993373.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La hora cultural - 04/12/26",
-      "link": "https://www.rtve.es/play/videos/la-hora-cultural/04-12-26/17345916/",
-      "imagen": "https://img.rtve.es/imagenes/hora-cultural-041226/1796425404470.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Vatican : trois femmes face à la Curie",
+      "link": "https://www.la-croix.com/religion/vatican-trois-femmes-face-a-la-curie-20261225",
+      "imagen": "https://i.la-croix.com/x/2026/10/16/2564089-mikael-corre-envoye-special-permanent-a-rome.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La famille, au cœur du message universel de Noël",
       "link": "https://www.la-croix.com/a-vif/la-famille-au-cour-du-message-universel-de-noel-20261225",
       "imagen": "https://i.la-croix.com/x/2026/11/13/2588748-arnaud-alibert-est-redacteur-en-chef-a-la-croix.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Aux Pays-Bas, les lunettes connectées de Meta interdites à la vente",
       "link": "https://www.la-croix.com/international/aux-pays-bas-les-lunettes-connectees-de-meta-interdites-a-la-vente-20261225",
       "imagen": "https://i.la-croix.com/x/2026/12/25/2622251-les-lunettes-de-meta-fabriquees-en-partenariat-ave.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Val-de-Marne : un mort et un blessé par balle en pleine rue à Villejuif",
-      "link": "https://www.la-croix.com/societe/val-de-marne-un-mort-et-un-blesse-par-balle-en-pleine-rue-a-villejuif-20261225",
-      "imagen": "https://i.la-croix.com/x/2026/12/25/2622287-un-homme-a-ete-tue-par-balle-et-un-autre-grievemen.jpg",
       "tipo": "imagen"
     }
   ]

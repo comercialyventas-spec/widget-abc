@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El discurso del rey",
+      "link": "https://eldiario.es/contracorriente",
+      "imagen": "https://static.eldiario.es/clip/ae39206a-8d63-4978-b362-f36b238f4a2d_16-9-discover-aspect-ratio_default_0_x1030y377.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "No hay navidades sin 'Bingo Cuñao': combate los bulos y los topicazos con humor estas fiestas",
       "link": "https://eldiario.es/rastreador",
       "imagen": "https://static.eldiario.es/clip/f053ffc4-9284-4ed4-b5af-b36a83a0397d_16-9-discover-aspect-ratio_default_0_x702y443.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Investidura de época",
       "link": "https://eldiario.es/blog/mano-a-mano/",
       "imagen": "https://static.eldiario.es/clip/b34db411-ec50-499c-8800-86f77909ce2d_16-9-discover-aspect-ratio_default_0_x378y381.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los mejores planes antes de que llegue la Navidad: libros, películas, canciones",
-      "link": "https://eldiario.es/cultura/cultura/",
-      "imagen": "https://static.eldiario.es/clip/bb0dbd28-d188-48df-9525-fe23ec11d091_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

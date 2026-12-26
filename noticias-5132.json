@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Intentionally forgetting history",
+      "link": "https://nepalitimes.com/intentionally-forgetting-history",
+      "imagen": "https://media.nepalitimes.com/cover/Narjit%20Basnet.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Xtreme NFL logo launch",
       "link": "https://nepalitimes.com/xtreme-nfl-logo-launch",
       "imagen": "https://media.nepalitimes.com/cover/WhatsApp%20Image%202026-12-25%20at%2017.40.13.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "NEA transmission line",
       "link": "https://nepalitimes.com/nea-transmission-line",
       "imagen": "https://media.nepalitimes.com/cover/NEA%20transmission%20line.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Digital Transactions",
-      "link": "https://nepalitimes.com/digital-transactions",
-      "imagen": "https://media.nepalitimes.com/cover/digital%20payments.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo 24 horas - 20h - 25/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-24h/20h-25-12-26/17374551/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-20h-251226/01798230157725.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo 24 horas - 14h - 25/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-24h/14h-25-12-26/17374377/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-251226/1798205457465.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Informativo 24 horas - 14h - 24/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-24h/14h-24-12-26/17373772/",
       "imagen": "https://img.rtve.es/imagenes/informativo-24-horas-14h-241226/01798120584727.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La oposición carga contra el PP y Vox por el uso de las lenguas cooficiales",
-      "link": "https://www.rtve.es/play/videos/informativo-24h/oposicion-carga-contra-pp-vox-uso-lenguas-cooficiales/17373503/",
-      "imagen": "https://img.rtve.es/imagenes/oposicion-carga-contra-pp-vox-uso-lenguas-cooficiales/01798113087932.jpg",
       "tipo": "imagen"
     }
   ]
