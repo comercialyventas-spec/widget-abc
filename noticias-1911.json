@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Que quede claro",
+      "link": "https://www.eldiario.es/opinion/quede-claro_131_13759003.html",
+      "imagen": "https://static.eldiario.es/clip/d1da0958-c692-47b1-b837-6a5617813586_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La negociación",
       "link": "https://www.eldiario.es/opinion/negociacion_131_13758701.html",
       "imagen": "https://static.eldiario.es/clip/c5998202-5ae0-4635-acac-6bac7e83fe35_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Con los deberes hechos",
       "link": "https://www.eldiario.es/opinion/deberes-hechos_131_13745365.html",
       "imagen": "https://static.eldiario.es/clip/af7cc559-fb57-43e4-b320-3f5ba8060c66_16-9-discover-aspect-ratio_default_0_x114y242.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Feijóo ya lo avisó",
-      "link": "https://www.eldiario.es/opinion/feijoo-aviso_131_13739452.html",
-      "imagen": "https://static.eldiario.es/clip/704f7460-7749-42d9-b65b-28576191771d_16-9-discover-aspect-ratio_default_0_x475y257.jpg",
       "tipo": "imagen"
     }
   ]

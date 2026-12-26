@@ -1,7 +1,13 @@
 {
   "noticias": [
     {
-      "titulo": "En plena crecida, la gente sigue yendo a la playa",
+      "titulo": "Se socavó una parte de la punta San Sebastián",
+      "link": "https://www.diarioellibertador.com.ar/se-socavo-una-parte-de-la-punta-san-sebastian/",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
+      "titulo": "En plena crecida, la gente sigue en la playa",
       "link": "https://www.diarioellibertador.com.ar/en-plena-crecida-la-gente-sigue-yendo-a-la-playa/",
       "imagen": "https://www.diarioellibertador.com.ar/wp-content/uploads/2026/12/FOTO-1-1.jpeg",
       "tipo": "imagen"
@@ -25,15 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Tres correntinos asistirán a un Campus de la preselección Nacional Junior",
+      "titulo": "Correntinos asistirán a un Campus de la preselección Nacional Junior",
       "link": "https://www.diarioellibertador.com.ar/tres-correntinos-asistiran-a-un-campus-de-la-preseleccion-nacional-junior/",
       "imagen": "https://www.diarioellibertador.com.ar/wp-content/uploads/2026/12/Greloy.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "“Sembrando Tenis” dejó su huella en Saladas",
-      "link": "https://www.diarioellibertador.com.ar/sembrando-tenis-dejo-su-huella-en-saladas/",
-      "imagen": "https://www.diarioellibertador.com.ar/wp-content/uploads/2026/12/Sembrando-Tenis-.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,7 +1,19 @@
 {
   "noticias": [
     {
-      "titulo": "Minsa exhorta a municipios a restringir acceso a playas afectadas",
+      "titulo": "Senamhi emite tres avisos por lluvias y calor en el norte de Perú",
+      "link": "https://www.cronicaviva.com.pe/senamhi-avisos-lluvias-calor-norte-peru/",
+      "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f327.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Ejército y Marina evacuan a 163 personas en Arequipa tras bloqueo de Panamericana Sur",
+      "link": "https://www.cronicaviva.com.pe/gobierno-evacua-163-personas-atico-ocona-arequipa/",
+      "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f681.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Ministerio de Salud exhorta a los municipios a restringir el acceso a playas afectadas",
       "link": "https://www.cronicaviva.com.pe/minsa-exhorta-municipios-restringir-acceso-playas-afectadas/",
       "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f4cb.png",
       "tipo": "imagen"
@@ -22,18 +34,6 @@
       "titulo": "Osiptel informa que 510,478 líneas móviles cambiaron de operador en noviembre 2026",
       "link": "https://www.cronicaviva.com.pe/osiptel-portabilidad-movil-noviembre-2026-resultados-operadoras/",
       "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f4ca.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Quejas, desorden, largas colas y demora en la jornada de vacunación contra el dengue",
-      "link": "https://www.cronicaviva.com.pe/quejas-desorden-largas-colas-y-demora-en-jornada-de-vacunacion-contra-dengue-en-lima/",
-      "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f534.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "ATU: mira los mapas de desvíos ante posible colapso de los bypass por caída de lluvias",
-      "link": "https://www.cronicaviva.com.pe/atu-mira-los-mapas-de-desvios-ante-posible-colapso-de-los-bypass-por-caida-de-lluvias/",
-      "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f68d.png",
       "tipo": "imagen"
     }
   ]

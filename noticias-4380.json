@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Última hora: troben una persona morta en un edifici a les Garrigues",
+      "link": "https://lleidadiari.cat/troben-persona-mortaedifici-garrigues/",
+      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/08/502845d1-0354-4094-843f-65a0ec166167-scaled.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Precaució: la zona de Lleida en alerta per fortes ratxes de vent",
       "link": "https://lleidadiari.cat/alerta-fortes-ratxes-vent-pirineu/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/vent-al-Pirineu-scaled.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Ajuts de fins a 17.000 euros per als agricultors i ramaders",
       "link": "https://lleidadiari.cat/ajuts-agricultors-ramaders-17000-euros/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/05/dc493663-3d81-4f58-8255-8683a0be9a8d.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "L’helicòpter accidentat a la Bonaigua ja havia patit un accident greu",
-      "link": "https://lleidadiari.cat/helicopter-accidentat-bonaigua-accident-2008/",
-      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/port-de-la-bonaigua.jpg",
       "tipo": "imagen"
     }
   ]

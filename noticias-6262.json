@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Что известно об атаке ВСУ на пассажирский автобус в Запорожской области",
+      "link": "https://www.vedomosti.ru/society/articles/2026/12/26/1424247-chto-izvestno-ob-atake",
+      "imagen": "https://cdn5.vedomosti.ru/image/2026/a0/1da6ye/normal-1rvc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Границы, контроль и шельф: как менялась карта бывшего СССР",
       "link": "https://www.vedomosti.ru/politics/articles/2026/12/26/1423996-granitsi-kontrol",
       "imagen": "https://cdn5.vedomosti.ru/image/2026/9z/12qxud/normal-1e7v.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Магия по правилам Роулинг: история экранизаций «Гарри Поттера»",
       "link": "https://www.vedomosti.ru/media/articles/2026/12/26/1423527-ekranizatsii-garri-pottera",
       "imagen": "https://cdn5.vedomosti.ru/image/2026/9y/myn2c/normal-trb.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Второй экзамен для «студентов»: кто баллотируется в президенты Сербии",
-      "link": "https://www.vedomosti.ru/politics/articles/2026/12/26/1423430-prezidenti-serbii",
-      "imagen": "https://cdn5.vedomosti.ru/image/2026/9x/1cubb1/normal-1ras.jpg",
       "tipo": "imagen"
     }
   ]

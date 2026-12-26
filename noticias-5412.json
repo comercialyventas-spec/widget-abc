@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "La Convención Constituyente de Bariloche emitió sus primeros dictámenes para el plenario",
+      "link": "https://barilochediario.com/noticias/la-convencion-constituyente-de-bariloche-emitio-sus-primeros-my4x5h2q",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/la-convencion-constituyente-de-bariloche-emitio-sus-primeros-my4x5h2q-1798319757020.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Bariloche despide a Rosana Rechencq, jefa de Bomberos Melipal y guía de montaña",
+      "link": "https://barilochediario.com/noticias/murio-rosana-rechencq-referente-de-bomberos-y-montanismo-my4x5843",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/murio-rosana-rechencq-referente-de-bomberos-y-montanismo-my4x5843-1798319745663.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Comodoro Rivadavia sufrió incendios en al menos ocho barrios durante la noche de Navidad",
       "link": "https://barilochediario.com/noticias/incendios-en-ocho-barrios-de-comodoro-rivadavia-en-navidad-my4qq0rv",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/incendios-en-ocho-barrios-de-comodoro-rivadavia-en-navidad-my4qq0rv-1798308958557.webp",
@@ -22,18 +34,6 @@
       "titulo": "El Hospital Ramón Carrillo de Bariloche incorporará 1.702 equipos médicos con inversión de más de US$ 5 millones",
       "link": "https://barilochediario.com/noticias/hospital-de-bariloche-suma-1-702-equipos-medicos-my4kazuz",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/hospital-de-bariloche-suma-1-702-equipos-medicos-my4kazuz-1798298179616.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Un colectivo de la línea 20 chocó con una camioneta en Bustillo y cuatro personas sufrieron golpes leves",
-      "link": "https://barilochediario.com/noticias/choque-entre-un-colectivo-y-una-camioneta-en-bustillo-my4kai1e",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/choque-entre-un-colectivo-y-una-camioneta-en-bustillo-my4kai1e-1798298156689.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Verano 2027 en Bariloche: diez espacios con actividades para chicos, seis de ellos gratuitos",
-      "link": "https://barilochediario.com/noticias/actividades-de-verano-para-chicos-en-bariloche-sedes-my4ka9t0",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/actividades-de-verano-para-chicos-en-bariloche-sedes-my4ka9t0-1798298146035.jpg",
       "tipo": "imagen"
     }
   ]
