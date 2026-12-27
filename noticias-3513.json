@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Missatge institucional de Nadal del president de la Generalitat, Salvador Illa",
+      "link": "https://www.rtve.es/play/videos/linformatiu/missatge-nadal-2026-president-generalitat-salvador-illa/17374951/",
+      "imagen": "https://img.rtve.es/imagenes/missatge-institucional-nadal-del-president-generalitat-salvador-illa/01798303242983.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La doble soledat no desitjada",
       "link": "https://www.rtve.es/play/videos/linformatiu/doble-soledat-no-desitjada/17374840/",
       "imagen": "https://img.rtve.es/imagenes/doble-soledat-no-desitjada/1798291252884.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Per Sant Esteve, canelons",
       "link": "https://www.rtve.es/play/videos/linformatiu/per-sant-esteve-canelons/17374834/",
       "imagen": "https://img.rtve.es/imagenes/per-sant-esteve-canelons/01798297142150.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "L'Informatiu - 26/12/2026",
-      "link": "https://www.rtve.es/play/videos/linformatiu/linformatiu-26-12-2026/17374842/",
-      "imagen": "https://img.rtve.es/imagenes/linformatiu-26122026/01798293073808.jpg",
       "tipo": "imagen"
     }
   ]

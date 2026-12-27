@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La ola de ciberataques desborda el “escudo digital” del Gobierno",
+      "link": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
+      "imagen": "https://static.eldiario.es/clip/a6858c27-04ff-4204-90aa-ebbc74a2cf39_16-9-discover-aspect-ratio_default_0_x846y204.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
       "link": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
       "imagen": "https://static.eldiario.es/clip/6fddac45-179b-49d7-823c-b0fe9012a2aa_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Así funciona Artex, el 'general' de la IA detrás del caos mundial de ciberataques",
       "link": "https://www.eldiario.es/tecnologia/funciona-artex-general-ia-detras-caos-mundial-ciberataques_1_13751566.html",
       "imagen": "https://static.eldiario.es/clip/c296f0f2-4c4e-4960-b281-0f5c6a5f6919_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
-      "link": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
-      "imagen": "https://static.eldiario.es/clip/f3377236-a53b-4b22-b100-c99f18035480_16-9-discover-aspect-ratio_default_0_x1296y460.jpg",
       "tipo": "imagen"
     }
   ]

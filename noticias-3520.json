@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Cine - El sargento de hierro",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/sargento-hierro/17372908/",
+      "imagen": "https://img.rtve.es/imagenes/cine-sargento-hierro/01798049226495.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cine - Sin perdón",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/sin-perdon/17372897/",
+      "imagen": "https://img.rtve.es/imagenes/cine-sin-perdon/01798048585068.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine de Barrio - ¡Se armó el Belén!",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/se-armo-belen/16378926/",
       "imagen": "https://img.rtve.es/imagenes/cine-barrio-se-armo-belen/01734601386874.jpg",
@@ -22,18 +34,6 @@
       "titulo": "El western de La 2 - El clan de los ahorcados",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/clan-ahorcados/5856017/",
       "imagen": "https://img.rtve.es/imagenes/western-2-clan-ahorcados/1692603409672.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El western de La 2 - Dos veces Judas",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/dos-veces-judas/5852575/",
-      "imagen": "https://img.rtve.es/imagenes/western-2-dos-veces-judas/1635932472102.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine de siempre - Tomates verdes fritos",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/tomates-verdes-fritos/16004746/",
-      "imagen": "https://img.rtve.es/imagenes/cine-siempre-tomates-verdes-fritos/01709913337847.jpg",
       "tipo": "imagen"
     }
   ]

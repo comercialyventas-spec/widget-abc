@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "José Luis Maldonado",
+      "link": "https://laverdadayacucho.com.ar/jose-luis-maldonado/",
+      "imagen": "https://laverdadayacucho.com.ar/wp-content/uploads/2026/12/5b0b72dd-2da1-4c80-9312-3ddf9c38848a.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El mensaje de fin de año de Javier Milei: «Empezamos el año más importante de la historia»",
       "link": "https://laverdadayacucho.com.ar/el-mensaje-de-fin-de-ano-de-javier-milei-empezamos-el-ano-mas-importante-de-la-historia/",
       "imagen": "https://media.dib.com.ar/p/e383ae63c834477f1b4fa18ac8696059/adjuntos/377/imagenes/100/062/0100062543/342x258/smart/javier-milei.webp",
@@ -29,12 +35,6 @@
       "link": "https://laverdadayacucho.com.ar/felices-fiestas/",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "Colapinto acompañó a Gabriel Gandulia en su primer test con un Mustang de TC",
-      "link": "https://laverdadayacucho.com.ar/colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc/",
-      "imagen": "https://laverdadayacucho.com.ar/wp-content/uploads/2026/12/261223-TC-F1-Colapinto-Gandulia-2-150x150.jpg",
-      "tipo": "imagen"
     }
   ]
 }
