@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "Kim Jong Un inaugura estación de esquí cerca de frontera con China; su hija Ju Ae estrena instalaciones",
+      "titulo": "Kim Jong-un inaugura estación de esquí cerca de frontera con China; su hija Ju Ae estrena instalaciones",
       "link": "https://www.eluniversal.com.mx/mundo/kim-jong-un-inaugura-estacion-de-esqui-cerca-de-frontera-con-china-su-hija-ju-ae-estrena-instalaciones/",
       "imagen": "https://www.eluniversal.com.mx/resizer/v2/4F3ED2KMMNAJ3K45HGVSE3SMAQ.jpg?auth=fcff3ec2236e98e93f37f50b5ce1628e5d1cebd512e8f8fa93bb0b75bd06e75c&smart=true&width=500",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Inundaciones en el Litoral continúan y número de evacuados sube a 10 mil; Paraguay, Paraná y Uruguay, los más afectados",
+      "link": "https://www.eluniversal.com.mx/mundo/inundaciones-en-el-litoral-continuan-y-numero-de-evacuados-sube-a-10-mil-paraguay-parana-y-uruguay-los-mas-afectados/",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/KOAODTNANFE6LI3EOW32AZLR5Q.jpg?auth=7f2736b26413adafd72d3647d1fdb8c3db705b9e93d9522f17ef976868c2011c&smart=true&width=500",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Díaz-Canel asegura que no habrá \"rendición, ni sorpresas\" en Cuba tras amagos de EU; reconoce \"peligro latente\" de agresión",
       "link": "https://www.eluniversal.com.mx/mundo/diaz-canel-asegura-que-no-habra-rendicion-ni-sorpresas-en-cuba-tras-amagos-de-eu-reconoce-peligro-latente-de-agresion/",
       "imagen": "https://www.eluniversal.com.mx/resizer/v2/I66ZTJCELRCYJA7XK5JUKMGEEE.jpg?auth=7322772b79eacf89d4441bdfde486866824d317e0e144b51a7c2d5238988ed6c&smart=true&width=500",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Republica Dominicana y EU decomisan embarcación que llevaba combustible a Cuba; ocurre en medio de presión de Washington a La Habana",
-      "link": "https://www.eluniversal.com.mx/mundo/republica-dominicana-y-eu-decomisan-embarcacion-que-llevaba-combustible-a-cuba-ocurre-en-medio-de-tension-entre-washington-y-la-habana/",
-      "imagen": "https://www.eluniversal.com.mx/resizer/v2/KPXJ4L5DKVG65KLRIM4FWG3SBA.jpg?auth=fb57ccd8feab18dbf7b72a9f321f1b5d0acd495a6058742ae23233fe6ff8aa7f&smart=true&width=500",
       "tipo": "imagen"
     }
   ]

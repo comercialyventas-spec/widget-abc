@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Hezbolá confirma muerte de un alto comandante en un ataque israelí",
+      "link": "https://www.dw.com/es/hezbolá-confirma-muerte-de-un-alto-comandante-en-un-ataque-israelí/a-80299562",
+      "imagen": "https://static.dw.com/image/80299544_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Polonia afirma que un posible dron ruso se estrelló en su territorio",
       "link": "https://www.dw.com/es/polonia-afirma-que-un-posible-dron-ruso-se-estrelló-en-su-territorio/a-80299516",
       "imagen": "https://static.dw.com/image/73958107_6.jpg",
@@ -13,8 +19,8 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Miles de personas protestan en Tel Aviv contra el gobierno israelí",
-      "link": "https://www.dw.com/es/miles-de-personas-protestan-en-tel-aviv-contra-el-gobierno-israelí/a-80299515",
+      "titulo": "Protestas en Israel terminan en choques y con 31 policías heridos",
+      "link": "https://www.dw.com/es/protestas-en-israel-terminan-en-choques-y-con-31-policías-heridos/a-80299515",
       "imagen": "https://static.dw.com/image/80299321_6.jpg",
       "tipo": "imagen"
     },
@@ -28,12 +34,6 @@
       "titulo": "Nigeria: 20 muertos en estampida durante reparto navideño de alimentos",
       "link": "https://www.dw.com/es/nigeria-20-muertos-en-estampida-durante-reparto-navideño-de-alimentos/a-80299363",
       "imagen": "https://static.dw.com/image/80298860_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Corea del Norte inaugura una estación turística de esquí",
-      "link": "https://www.dw.com/es/corea-del-norte-inaugura-una-estación-turística-de-esquí/a-80298835",
-      "imagen": "https://static.dw.com/image/80298167_6.jpg",
       "tipo": "imagen"
     }
   ]

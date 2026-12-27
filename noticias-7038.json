@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Caguas despide el año en la Plaza Palmer este sábado",
+      "link": "https://www.metro.pr/noticias/2026/12/26/caguas-despide-el-ano-en-la-plaza-palmer-este-sabado/",
+      "imagen": "https://www.metro.pr/api/image/WIOX223F4NGXZB5CEO7MU4ULNA.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sube a 14 la cifra de muertos por incendio en una residencia de ancianos en Brasil",
       "link": "https://www.metro.pr/noticias/2026/12/26/sube-a-14-la-cifra-de-muertos-por-incendio-en-una-residencia-de-ancianos-en-brasil/",
       "imagen": "https://www.metro.pr/api/image/FWBQPPI5BVGUDLTVKUMJNWYG34.jpg?w=640",
@@ -28,12 +34,6 @@
       "titulo": "Netanyahu clama contra el Gobierno ante sus seguidores, que se enfrentan a la policía",
       "link": "https://www.metro.pr/noticias/2026/12/26/netanyahu-clama-contra-el-gobierno-ante-sus-seguidores-que-se-enfrentan-a-la-policia/",
       "imagen": "https://www.metro.pr/api/image/ARTQEW36UJBC7EZRZKTSSHVHKM.jpg?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dos mexicanas denuncian agresiones sexuales bajo custodia de ICE en Estados Unidos",
-      "link": "https://www.metro.pr/noticias/2026/12/26/dos-mexicanas-denuncian-agresiones-sexuales-bajo-custodia-de-ice-en-estados-unidos/",
-      "imagen": "https://www.metro.pr/api/image/LVW3M77EWBBPZODVCBB76JQKHU.jpg?w=640",
       "tipo": "imagen"
     }
   ]

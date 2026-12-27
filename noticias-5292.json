@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Millones de estadounidenses enfrentarán el paso de otra tormenta invernal",
+      "link": "https://washingtonhispanic.com/articulo.php",
+      "imagen": "https://washingtonhispanic.com/uploads/news/be1ad408a2d87f066aaaee24a096c6557e94a735w.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las máscaras y vejigantes de Puerto Rico, una tradición que empieza a traspasar fronteras",
       "link": "https://washingtonhispanic.com/articulo.php",
       "imagen": "https://washingtonhispanic.com/uploads/news/469c6cc8d20cf112f3c87179709ac24b7583ea11w.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Crean un dispositivo diseñado para mostrar datos de salud",
       "link": "https://washingtonhispanic.com/articulo.php",
       "imagen": "https://washingtonhispanic.com/uploads/news/salud.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Santa Claus se encuentra con los niños de escasos recursos",
-      "link": "https://washingtonhispanic.com/articulo.php",
-      "imagen": "https://washingtonhispanic.com/uploads/news/santa.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Obituary: Joey Lewis",
+      "link": "https://www.aspentimes.com/obituaries/obituary-joey-lewis/",
+      "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/26210456/W0020812.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Willoughby: Christmas to New Years in 1974",
       "link": "https://www.aspentimes.com/news/willoughby-christmas-to-new-years-in-1974/",
       "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/23075644/1998.034.5654_Aspen_Historical_Society_Aspen_Times_Collection-796x1024.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Gear review: Wintery weather",
       "link": "https://www.aspentimes.com/news/gear-review-wintery-weather/",
       "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/23074131/Winter_Weather_Gear_Review_Feature_photo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "The Luxe List: New year, new stores, same chic mountain town",
-      "link": "https://www.aspentimes.com/news/the-luxe-list-new-year-new-stores-same-chic-mountain-town/",
-      "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2025/11/03102921/Sari-768x1024.jpg",
       "tipo": "imagen"
     }
   ]

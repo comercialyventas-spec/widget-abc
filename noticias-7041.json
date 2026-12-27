@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "المنصات الرقمية.. تثقيف صحي أم صناعة للقلق؟",
+      "link": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D8%AA%D8%AB%D9%82%D9%8A%D9%81-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D8%A3%D9%85-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D9%82",
+      "imagen": "https://media.alwatan.com.sa/uploads/2026/12/1798110130702-450723891.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "دراسة سعودية: طلبة التخصصات الصحية الأكثر معاناة من صعوبات النوم",
+      "link": "https://www.alwatan.com.sa/article/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B7%D9%84%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D9%85%D9%86",
+      "imagen": "https://media.alwatan.com.sa/uploads/2026/12/1798329862740-863892821.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "الجيش اليمني يستهدف قاطرات نفط حوثية في تعز",
+      "link": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%82%D8%A7%D8%B7%D8%B1%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2",
+      "imagen": "https://media.alwatan.com.sa/uploads/2026/12/1798343358890-349839965.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "صبر.. المعارك على جبل الأغاني",
       "link": "https://www.alwatan.com.sa/article/%D8%B5%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D8%B9%D9%84%D9%89-%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D8%A3%D8%BA%D8%A7%D9%86%D9%8A",
       "imagen": "https://media.alwatan.com.sa/uploads/2026/12/1798320418733-722527679.jpeg",
@@ -16,24 +34,6 @@
       "titulo": "القاهرة تتابع وفاة مواطنة مصرية في الرياض وتدين الاعتداء الحوثي",
       "link": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%AA%D8%A7%D8%A8%D8%B9-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%8A%D9%86",
       "imagen": "https://media.alwatan.com.sa/uploads/2026/12/1798314463506-641478132.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "الحرمان الشريفان وضيوف الرحمن في فكر الأمير محمد بن سلمان (69)",
-      "link": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%D8%A7%D9%86-%D9%88%D8%B6%D9%8A%D9%88%D9%81-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D9%81%D9%8A-%D9%81%D9%83%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%85%D8%AD%D9%85%D8%AF",
-      "imagen": "https://www.alwatan.com.sa/api/og/opinion/%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%D8%A7%D9%86-%D9%88%D8%B6%D9%8A%D9%88%D9%81-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D9%81%D9%8A-%D9%81%D9%83%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%85%D8%AD%D9%85%D8%AF",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "زمن تخترقه البيانات من قاع البحر إلى الفضاء",
-      "link": "https://www.alwatan.com.sa/article/%D8%B2%D9%85%D9%86-%D8%AA%D8%AE%D8%AA%D8%B1%D9%82%D9%87-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D9%86-%D9%82%D8%A7%D8%B9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1",
-      "imagen": "https://media.alwatan.com.sa/uploads/2026/12/1798302323669-28398922.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "إدانات عربية ودولية واسعة لاستهداف الحوثيين الرياض ومطالبات بردعهم",
-      "link": "https://www.alwatan.com.sa/article/%D8%A5%D8%AF%D8%A7%D9%86%D8%A7%D8%AA-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA",
-      "imagen": "https://media.alwatan.com.sa/uploads/2026/12/1798313491601-36114405.jpeg",
       "tipo": "imagen"
     }
   ]

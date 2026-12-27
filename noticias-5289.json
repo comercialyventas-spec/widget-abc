@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Military helicopter crash kills 15 in South Sudan",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/26/south-sudan-military-helicopter-crash/5011798339413/",
+      "imagen": "https://cdnph.upi.com/ph/st/th/5011798339413/2026/upi_com/08c0f34f659151ec2dfbcc5274de1746/v1.5/Military-helicopter-crash-kills-15-in-South-Sudan.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Dozens injured as pro-Netanyahu protesters clash with Israeli police",
       "link": "https://www.upi.com/Top_News/World-News/2026/12/26/right-wing-protests-netanyahu-eisenkot/3181798334645/",
       "imagen": "https://cdnph.upi.com/ph/st/th/3181798334645/2026/upi_com/ace3fa166e0a3f10e576279349db3445/v1.5/Dozens-injured-as-pro-Netanyahu-protesters-clash-with-Israeli-police.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
       "link": "https://www.upi.com/Top_News/World-News/2026/12/26/pakistan-al-jazeera-banned/9741798318174/",
       "imagen": "https://cdnph.upi.com/ph/st/th/9741798318174/2026/upi/b8130652b28a6bd6d0603309b735f41a/v1.5/Pakistan-shuts-down-Al-Jazeera-bureau-drawing-condemnation.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Trump administration signals moves on Cuba; senators ally against it",
-      "link": "https://www.upi.com/Top_News/US/2026/12/26/trump-signals-cuba-senators-ally/7311798316335/",
-      "imagen": "https://cdnph.upi.com/ph/st/th/7311798316335/2026/upi_com/cbf63c76141b6f249f656472c7e0678e/v1.5/Trump-administration-signals-moves-on-Cuba-senators-ally-against-it.jpg",
       "tipo": "imagen"
     }
   ]

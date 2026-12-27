@@ -1,10 +1,22 @@
 {
   "noticias": [
     {
+      "titulo": "Domingo templado y con cielo parcialmente nublado en San Francisco",
+      "link": "https://el-periodico.com.ar/local/domingo-templado-y-con-cielo-parcialmente-nublado-en-san-francisco_a6b308d9e546b23d560cd1e62",
+      "imagen": "https://periodico-assets.tadevel-cdn.com/6756bedeb69d798c38206110/720.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Hombre ingresó al Hospital Iturraspe con una herida de arma de fuego",
       "link": "https://el-periodico.com.ar/policiales/hombre-ingreso-al-hospital-iturraspe-con-una-herida-de-arma-de-fuego_a6b304b8f546b23d560cb6f74",
       "imagen": "https://periodico-assets.tadevel-cdn.com/676c087850ad7ef9675587ba/720.jpeg",
       "tipo": "imagen"
+    },
+    {
+      "titulo": "Víctor Francisco Gilli “Koko” (81)",
+      "link": "https://el-periodico.com.ar/necrologicas/victor-francisco-gilli--koko---81-_a6b308f4e546b23d560cd3247",
+      "imagen": "",
+      "tipo": ""
     },
     {
       "titulo": "Pirotecnia: la Municipalidad advirtió que las multas llegan a casi 6 millones",
@@ -22,18 +34,6 @@
       "titulo": "Los Noeles llegaron a La Luciérnaga y entregaron regalos a los niños y niñas de la institución",
       "link": "https://el-periodico.com.ar/local/los-noeles-llegaron-a-la-luciernaga-y-entregaron-regalos-a-los-ninos-y-ninas-de-la-institucion_a6b2fdab8546b23d560c87d05",
       "imagen": "https://periodico-assets.tadevel-cdn.com/6b2fdad5546b23d560c87dc8/720.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Vacaciones seguras: la importancia de revisar el matafuego y contar con un kit de seguridad antes de viajar",
-      "link": "https://el-periodico.com.ar/local/vacaciones-seguras--la-importancia-de-revisar-el-matafuego-y-contar-con-un-kit-de-seguridad-antes-de-viajar_a6b2fd75b546b23d560c86531",
-      "imagen": "https://periodico-assets.tadevel-cdn.com/6b2fd742546b23d560c864a4/720.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Córdoba: se encontraba en el río en plena Navidad, se descompensó y murió",
-      "link": "https://el-periodico.com.ar/policiales/cordoba--se-encontraba-en-el-rio-en-plena-navidad--se-descompenso-y-murio_a6b2fd571546b23d560c8569f",
-      "imagen": "https://periodico-assets.tadevel-cdn.com/6b2fd574546b23d560c8570c/720.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "André Malraux, conscience paradoxale du patrimoine universel",
+      "link": "https://www.letemps.ch/opinions/andre-malraux-conscience-paradoxale-du-patrimoine-universel",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
+      "titulo": "Au Cameroun, des morts dans une bousculade avant un concert de Tiakola",
+      "link": "https://www.letemps.ch/monde/afrique/au-cameroun-des-morts-dans-une-bousculade-avant-un-concert-de-tiakola",
+      "imagen": "https://www.letemps.ch/placeholder.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Dans la série «Harry Potter», contre toute attente, la magie opère encore",
       "link": "https://www.letemps.ch/culture/ecrans/dans-la-serie-harry-potter-contre-toutes-attentes-la-magie-opere-encore",
       "imagen": "",
@@ -23,18 +35,6 @@
       "link": "https://www.letemps.ch/monde/france/bebes-defenestres-en-region-parisienne-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "L’Europe se réarme massivement, mais les PME françaises peuvent-elles suivre?",
-      "link": "https://www.letemps.ch/monde/france/l-europe-se-rearme-massivement-mais-les-pme-francaises-peuvent-elles-suivre",
-      "imagen": "",
-      "tipo": ""
-    },
-    {
-      "titulo": "Chaleur extrême et intempéries meurtrières: le phénomène El Niño frappe durement l'Amérique du Sud",
-      "link": "https://www.letemps.ch/monde/ameriques/chaleur-extreme-et-intemperies-meurtrieres-le-phenomene-el-nino-frappe-durement-l-amerique-du-sud",
-      "imagen": "https://www.letemps.ch/placeholder.png",
-      "tipo": "imagen"
     }
   ]
 }
