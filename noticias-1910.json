@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El juguete de la Corona",
+      "link": "https://www.eldiario.es/andalucia/desdeelsur/juguete-corona_132_13760331.html",
+      "imagen": "https://static.eldiario.es/clip/f5c61ffe-1ccd-48eb-8794-3e8526db0e24_16-9-discover-aspect-ratio_default_0_x564y266.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ese señor del que ustedes hablan",
       "link": "https://www.eldiario.es/andalucia/desdeelsur/senor-hablan_132_13749619.html",
       "imagen": "https://static.eldiario.es/clip/6c5fe437-31aa-4b04-8c9d-2f3eab60a69c_16-9-discover-aspect-ratio_default_1140160.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Manifiesto de los Plebeyos",
       "link": "https://www.eldiario.es/andalucia/desdeelsur/manifiesto-plebeyos_132_13684076.html",
       "imagen": "https://static.eldiario.es/clip/f987c5d7-fff6-4a57-82bd-f52693f86b07_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La gracia de las plumas",
-      "link": "https://www.eldiario.es/andalucia/desdeelsur/gracia-plumas_132_13665569.html",
-      "imagen": "https://static.eldiario.es/clip/ca9c500b-4978-47d8-b753-0d84c9a8d617_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

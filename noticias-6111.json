@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "Two dead, four injured in wrong-way crash in Quebec City",
+      "titulo": "I thought I'd fallen out of love with Montreal for good — then one afternoon changed everything",
+      "link": "https://www.mtlblog.com/living-in-montreal-opinion",
+      "imagen": "https://www.mtlblog.com/media-library/miranda-cipolla-sipping-a-drink-inside-a-montreal-restaurant-right-a-colourful-montreal-mural-featuring-a-red-heart-beside-a-s.jpg?id=68951966&width=980",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Three dead, several injured in separate crashes in Quebec over Christmas weekend",
       "link": "https://www.mtlblog.com/two-dead-four-injured-in-car-crash-in-quebec-city",
-      "imagen": "https://www.mtlblog.com/media-library/two-dead-four-injured-in-car-crash-in-quebec-city.jpg?id=69023308&width=980",
+      "imagen": "https://www.mtlblog.com/media-library/three-dead-in-separate-crashes-in-quebec.jpg?id=69023308&width=980",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "The 2027 government payment dates are out — Here's when you can expect yours in Quebec",
       "link": "https://www.mtlblog.com/government-payment-dates-2027-quebec",
       "imagen": "https://www.mtlblog.com/media-library/a-5-10-20-50-and-100-canadian-bill-stacked-in-a-row.jpg?id=50351582&width=980",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Coffee instead of cocktails: morning dance parties gain popularity in Quebec",
-      "link": "https://www.mtlblog.com/morning-dance-parties-gain-popularity-in-quebec",
-      "imagen": "https://www.mtlblog.com/media-library/morning-dance-parties-gain-popularity-in-quebec.jpg?id=69013169&width=980",
       "tipo": "imagen"
     }
   ]

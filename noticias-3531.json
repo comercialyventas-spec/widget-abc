@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Viento muy fuerte del este en Canarias y de norte en el Ebro y aledaños, Baleares, Ampurdán y Pirineos",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-271226/17375386/",
+      "imagen": "https://img.rtve.es/imagenes/viento-muy-fuerte-del-este-canarias-norte-ebro-aledanos-baleares-ampurdan-pirineos/1798382312384.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Un frente frío deja temperaturas más bajas y lluvias al norte de la Península",
       "link": "https://www.rtve.es/play/videos/el-tiempo/frente-frio-deja-temperaturas-mas-bajas-lluvias-norte-peninsula/17375104/",
       "imagen": "https://img.rtve.es/imagenes/frente-frio-deja-temperaturas-mas-bajas-lluvias-norte-peninsula/01798354571565.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Tiempo estable y temperaturas suaves en la mayor parte del país",
       "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-estable-temperaturas-suaves-mayor-parte-del-pais/17374633/",
       "imagen": "https://img.rtve.es/imagenes/tiempo-estable-temperaturas-suaves-mayor-parte-del-pais/01798267562364.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las máximas ascenderán en la Península y Baleares, excepto en cuadrante noroeste y Cantábrico",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/noche-25-12-26/17374558/",
-      "imagen": "https://img.rtve.es/imagenes/maximas-ascenderan-peninsula-baleares-excepto-cuadrante-noroeste-cantabrico/01798231743493.jpg",
       "tipo": "imagen"
     }
   ]

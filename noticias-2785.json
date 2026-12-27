@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "Nacidas para brillar",
-      "link": "https://www.marca.com/otros-deportes/2026/12/24/nacidas-brillar.html",
-      "imagen": "https://objetos-xlk.estaticos-marca.com/files/fp/uploads/2026/12/23/6b2c4a7684208.r_d.968-603-5828.jpeg",
+      "titulo": "Ahmad, líder con 15 años y una sudadera de 40 euros con capucha",
+      "link": "https://www.marca.com/ajedrez/2026/12/27/ahmad-lider-15-anos-sudadera-capucha-40-euros.html",
+      "imagen": "https://objetos-xlk.estaticos-marca.com/files/fp/uploads/2026/12/27/6b317b4c29073.r_d.710-659-5828.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Zverev supera a Ruud y se las verá con Djokovic en semifinales",
+      "link": "https://www.marca.com/tenis/2026/12/27/zverev-supera-ruud-vera-djokovic-semifinales.html",
+      "imagen": "https://objetos-xlk.estaticos-marca.com/files/fp/uploads/2026/12/27/6b3182d97e290.r_d.1576-518-2166.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Andreeva vuelve a ganar a Sabalenka para estrenar el palmarés de 'The Six'",
+      "link": "https://www.marca.com/tenis/2026/12/27/andreeva-vuelve-ganar-sabalenka-estrenar-palmares-the-six.html",
+      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/27/6b30e572e1b86.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Musetti, primer rival de Alcaraz en el Six Kings Slam",
+      "link": "https://www.marca.com/tenis/2026/12/27/musetti-primer-rival-alcaraz-six-kings-slam.html",
+      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/27/6b315e0e8ee4a.jpeg",
       "tipo": "imagen"
     },
     {
@@ -13,27 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "La espectacular portada de la rítmica en MARCA no es IA",
-      "link": "https://www.marca.com/otros-deportes/2026/12/24/espectacular-portada-ritmica-marca-ia.html",
-      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/24/hybMc1hBDvQMM__gm.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Jake Paul sufre otro espectacular KO ante la mirada de Yamal y Diomandé",
-      "link": "https://www.marca.com/boxeo/2026/12/25/jake-paul-sufre-espectacular-ko-mirada-yamal-diomande.html",
-      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/25/6b2ea4171b6c7.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El test navideño con más ritmo de las campeonas mundiales de gimnasia",
-      "link": "https://www.marca.com/otros-deportes/2026/12/24/test-navideno-ritmo-campeonas-mundiales-gimnasia-video.html",
-      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/23/i21Vw1hB22hx4aqkJ.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Carlos Alcaraz, el mejor de la ATP bajo presión",
-      "link": "https://www.marca.com/tenis/2026/12/25/carlos-alcaraz-mejor-atp-presion.html",
-      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/25/6b2eb95ac3894.jpeg",
+      "titulo": "Alcaraz, en busca de la raqueta dorada del Six Kings Slam",
+      "link": "https://www.marca.com/tenis/2026/12/27/alcaraz-busca-raqueta-dorada-six-kings-slam.html",
+      "imagen": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/20/6b280c59d06ef.jpeg",
       "tipo": "imagen"
     }
   ]

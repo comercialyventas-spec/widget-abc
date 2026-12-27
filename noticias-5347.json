@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Another travel advisory set for Monday as nor’easter barrels toward NYC",
+      "link": "https://gothamist.com/news/another-travel-advisory-set-for-monday-as-noreaster-barrels-toward-nyc",
+      "imagen": "https://images-prod.gothamist.com/original_images/GettyImages-2311556987_4jfvBpJ.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "American Dream mall in NJ evacuated on Boxing Day after reported shooting",
       "link": "https://gothamist.com/news/boxing-day-shoppers-evacuated-from-american-dream-mall-in-nj-after-reports-of-shots-fired",
       "imagen": "https://images-prod.gothamist.com/original_images/GettyImages-2310857956.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Elusive Arctic seabird found in Brooklyn on Christmas Eve has died",
       "link": "https://gothamist.com/news/elusive-arctic-seabird-found-in-brooklyn-on-christmas-eve",
       "imagen": "https://images-prod.gothamist.com/original_images/HaVm9LSWQAAlUyf.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Missing autistic boy, 5, found dead near Staten Island home on Christmas",
-      "link": "https://gothamist.com/news/missing-autistic-boy-5-found-dead-near-staten-island-home-on-christmas",
-      "imagen": "https://images-prod.gothamist.com/original_images/nypd0827.jpg",
       "tipo": "imagen"
     }
   ]

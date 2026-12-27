@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Vuelve el calor a Bariloche: se espera un fin de año con hasta 26 grados y sin viento",
+      "link": "https://barilochediario.com/noticias/vuelve-el-calor-a-bariloche-para-despedir-el-ano-my6cl4qi",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/vuelve-el-calor-a-bariloche-para-despedir-el-ano-my6cl4qi-1798406148092.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Un policía de Cipolletti salvó a una nena de 4 años que se atragantó con una perla",
       "link": "https://barilochediario.com/noticias/un-policia-salvo-a-una-nena-de-4-anos-que-se-atraganto-my665jor",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/un-policia-salvo-a-una-nena-de-4-anos-que-se-atraganto-my665jor-1798395343421.webp",
@@ -28,12 +34,6 @@
       "titulo": "Miguel Lamperti, histórica figura del pádel mundial, llega a Bariloche para una exhibición",
       "link": "https://barilochediario.com/noticias/miguel-lamperti-llega-a-bariloche-con-una-exhibicion-my53l0i8",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/miguel-lamperti-llega-a-bariloche-con-una-exhibicion-my53l0i8-1798330559993.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Navidad: la ANSV controló 4.830 vehículos y detectó 57 casos de alcoholemia positiva",
-      "link": "https://barilochediario.com/noticias/controles-de-navidad-57-casos-de-alcoholemia-positiva-my53kpu6",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/controles-de-navidad-57-casos-de-alcoholemia-positiva-my53kpu6-1798330546086.jpg",
       "tipo": "imagen"
     }
   ]

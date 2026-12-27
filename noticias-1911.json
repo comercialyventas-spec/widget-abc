@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Día de los Inocentes",
+      "link": "https://www.eldiario.es/opinion/dia-inocentes_131_13760928.html",
+      "imagen": "https://static.eldiario.es/clip/606af3e3-7e32-4177-a46e-aa5f81720b70_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Que quede claro",
       "link": "https://www.eldiario.es/opinion/quede-claro_131_13759003.html",
       "imagen": "https://static.eldiario.es/clip/d1da0958-c692-47b1-b837-6a5617813586_16-9-discover-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Feijóo tiene un problema",
       "link": "https://www.eldiario.es/opinion/feijoo-problema_131_13748984.html",
       "imagen": "https://static.eldiario.es/clip/95943187-7ec6-48fa-b26b-bf6c3dc0227e_16-9-discover-aspect-ratio_default_1158321.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Con los deberes hechos",
-      "link": "https://www.eldiario.es/opinion/deberes-hechos_131_13745365.html",
-      "imagen": "https://static.eldiario.es/clip/af7cc559-fb57-43e4-b320-3f5ba8060c66_16-9-discover-aspect-ratio_default_0_x114y242.jpg",
       "tipo": "imagen"
     }
   ]
