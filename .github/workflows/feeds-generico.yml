@@ -436,8 +436,10 @@ jobs:
             // de los que van directos a la fuente original. Los del NAS se procesan
             // en lotes mas pequeños y con reintento ante 503; el resto sigue
             // exactamente igual que antes.
-            const feedsNas = feeds.filter(f => f.url && f.url.includes("scraper_generico.php"));
-            const feedsOtros = feeds.filter(f => !f.url || !f.url.includes("scraper_generico.php"));
+            // 27 dic 2026: wpcom_generico.php (EFE) tambien vive en el NAS: mismo plazo de 20 s y reintentos.
+            const vaPorNas = f => !!f.url && (f.url.includes("scraper_generico.php") || f.url.includes("wpcom_generico.php"));
+            const feedsNas = feeds.filter(vaPorNas);
+            const feedsOtros = feeds.filter(f => !vaPorNas(f));
 
             console.log("Total de feeds a procesar: " + feeds.length + " (NAS: " + feedsNas.length + ", otros: " + feedsOtros.length + ")");
 
