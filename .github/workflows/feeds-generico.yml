@@ -383,6 +383,16 @@ jobs:
             }
             const feedsTodos = config.feeds || [];
 
+            // 27 dic 2026: la lista trae la direccion de wpcom_generico.php (EFE, devuelve RSS)
+            // envuelta en scraper_generico.php, que solo lee paginas web y sale vacio. Se usa directa.
+            feedsTodos.forEach(f => {
+              try {
+                const x = new URL(f.url);
+                const dentro = x.pathname.includes("scraper_generico.php") && x.searchParams.get("url");
+                if (dentro && new URL(dentro).pathname.endsWith("/wpcom_generico.php")) f.url = dentro;
+              } catch (e) {}
+            });
+
             // 24 sept: frecuencia por seccion. Portadas, ultima hora y similares
             // (las que cambian rapido) se siguen pidiendo en cada pasada (30 min);
             // el resto de secciones, como mucho una vez cada HORAS_LENTAS horas.
@@ -436,8 +446,9 @@ jobs:
             // de los que van directos a la fuente original. Los del NAS se procesan
             // en lotes mas pequeños y con reintento ante 503; el resto sigue
             // exactamente igual que antes.
-            const feedsNas = feeds.filter(f => f.url && f.url.includes("scraper_generico.php"));
-            const feedsOtros = feeds.filter(f => !f.url || !f.url.includes("scraper_generico.php"));
+            const vaPorNas = f => !!f.url && (f.url.includes("scraper_generico.php") || f.url.includes("/wpcom_generico.php"));
+            const feedsNas = feeds.filter(vaPorNas);
+            const feedsOtros = feeds.filter(f => !vaPorNas(f));
 
             console.log("Total de feeds a procesar: " + feeds.length + " (NAS: " + feedsNas.length + ", otros: " + feedsOtros.length + ")");
 
