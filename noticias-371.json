@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Martín Berasategui, el español con más estrellas Michelin: \"Con 1 estrella te llevas el reconocimiento de tu profesión; con la 2ª, el de los grandes\"",
+      "link": "https://www.elconfidencial.com/economia/2026-12-27/martin-berasategui-estrellas-michelin-historia_4489096/",
+      "imagen": "https://images.ecestaticos.com/E3haroyEmx1kCUa6tmoHGtvL_Vo=/0x0:1287x724/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2Feba%2Faf3%2Fd1f%2Febaaf3d1f427ae6ea11ecbd0a25c80d2.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "David Jiménez, abogado y economista: \"Para mí tener testamento es algo así como ir con el coche circulando con el cinturón de seguridad\"",
+      "link": "https://www.elconfidencial.com/economia/2026-12-27/david-jimenez-testamento-herencias-impuestos_4489065/",
+      "imagen": "https://images.ecestaticos.com/omwJHr3P18rXL7B8OqLDq18EBTU=/0x0:1069x601/0x900/filters:format(png)/f.elconfidencial.com%2Foriginal%2F9c9%2Fc21%2F8a7%2F9c9c218a73743a00e4b7fe23ff9c1d54.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El BCE recomienda guardar entre 70 y 100 euros en efectivo en casa ante el auge de los ciberataques",
       "link": "https://www.elconfidencial.com/economia/2026-12-27/efectivo-casa-ciberataques-banca-europea-1hms_4494402/",
       "imagen": "https://images.ecestaticos.com/HrGKGIKpQsw9L0J_v3GbdY2cGHQ=/0x0:1248x770/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fbe7%2F20a%2F358%2Fbe720a3589abfa0e1e4e813267885d4c.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Los bancos centrales se van a convertir en los malos de la película",
       "link": "https://www.elconfidencial.com/economia/2026-12-27/bancos-centrales-los-malos-de-la-pelicula_4492400/",
       "imagen": "https://images.ecestaticos.com/OODx-hEB-zFmFMMrKI4QIHQtWqw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6a4%2F8c4%2F2a2%2F6a48c42a21dc5242a535eb466c6222d7.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Alfonso Muñoz, funcionario de la Seguridad Social: “Puede compensar jubilarse seis meses antes de la edad ordinaria en determinadas circunstancias”",
-      "link": "https://www.elconfidencial.com/economia/2026-12-27/alfonso-munoz-funcionario-de-la-seguridad-social_4493101/",
-      "imagen": "https://images.ecestaticos.com/y8YAgPmQJTvSGYVY48TJyQInzaU=/0x0:651x454/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa71%2F6ab%2F871%2Fa716ab871b9f8f308ab74ab5a89eb3de.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "BMW llama a revisión a hasta dos millones de coches por un fallo técnico, según medios alemanes",
-      "link": "https://www.elconfidencial.com/economia/2026-12-26/bmw-revision-motor-arranque-incendio-1tps_4494329/",
-      "imagen": "https://images.ecestaticos.com/1EEPR5f2bo3tg2x6AEW58WjB8H8=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F882%2F5f1%2F07f%2F8825f107f9d38c591445ae1f2fb10383.jpg",
       "tipo": "imagen"
     }
   ]

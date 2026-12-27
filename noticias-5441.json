@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Santa Fe evalúa declarar por primera vez la emergencia agropecuaria específica para las islas del río Paraná",
+      "link": "https://www.sur24.com.ar/noticias/santa-fe-evalua-declarar-por-primera-vez-la-emergencia-agropecuaria-especifica-para-las-islas-del-rio-parana",
+      "imagen": "https://cdnartic.ar/b1yLXLIxooTusSGiQYVBy6IKFcA=/800x0/filters:no_upscale():format(webp):quality(40)/https://sur24.cdnartic.ar/media/2026/12/islas.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Domingo cálido y despejado en Venado Tuerto: la máxima alcanzará los 29 °C",
+      "link": "https://www.sur24.com.ar/noticias/domingo-calido-y-despejado-en-venado-tuerto-la-maxima-alcanzara-los-29-c",
+      "imagen": "https://cdnartic.ar/uaQUcRT25sJgPquXcKhatZzHp-g=/800x0/filters:no_upscale():format(webp):quality(40)/https://sur24.cdnartic.ar/media/2025/10/cielo_despejado.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Un incendio afectó de manera generalizada una vivienda en barrio Tiro Federal",
+      "link": "https://www.sur24.com.ar/noticias/un-incendio-afecto-de-manera-generalizada-una-vivienda-en-barrio-tiro-federal",
+      "imagen": "https://cdnartic.ar/M8oILBmIX74SgA0UI5ddjEk_jb4=/800x0/filters:no_upscale():format(webp):quality(40)/https://sur24.cdnartic.ar/media/2026/12/incendio_tf_2.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Milei supera en DNUs a las leyes aprobadas por el Congreso",
       "link": "https://www.sur24.com.ar/noticias/milei-supera-en-dnus-a-las-leyes-aprobadas-por-el-congreso",
       "imagen": "https://cdnartic.ar/VDTymv3EH75eCI952d2Yky57T18=/800x0/filters:no_upscale():format(webp):quality(40)/https://sur24.cdnartic.ar/media/2026/12/senado.webp",
@@ -16,24 +34,6 @@
       "titulo": "Corte programado de energía eléctrica en La Chispa",
       "link": "https://www.sur24.com.ar/noticias/corte-programado-de-energia-electrica-en-la-chispa",
       "imagen": "https://cdnartic.ar/JZCmXKzIm2H5_ZReMDye4LBA0lg=/800x0/filters:no_upscale():format(webp):quality(40)/https://sur24.cdnartic.ar/media/2026/09/corte_de_luz.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Descarrilan vagones con restos de aceite en el sur santafesino",
-      "link": "https://www.sur24.com.ar/noticias/descarrilan-vagones-con-restos-de-aceite-en-el-sur-santafesino",
-      "imagen": "https://cdnartic.ar/HJZ9wcfpT5FpgcQtUp3pTw_tTwA=/800x0/filters:no_upscale():format(webp):quality(40)/https://sur24.cdnartic.ar/media/2026/12/descarrilamiento.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rufino cerró el año con entrega de certificados y celebraciones en comunidad",
-      "link": "https://www.sur24.com.ar/noticias/rufino-cerro-el-ano-con-entrega-de-certificados-y-celebraciones-en-comunidad",
-      "imagen": "https://cdnartic.ar/LmahkYDwePgR2YVtdVAC1LfvO0Q=/800x0/filters:no_upscale():format(webp):quality(40)/https://sur24.cdnartic.ar/media/2026/12/capacitaciones_rufino.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "TUP en Navidad: el Municipio trasladó a más de 500 jóvenes de forma segura y reforzará el servicio para Fin de Año",
-      "link": "https://www.sur24.com.ar/noticias/tup-en-navidad-el-municipio-traslado-a-mas-de-500-jovenes-de-forma-segura-y-reforzara-el-servicio-para-fin-de-ano",
-      "imagen": "https://cdnartic.ar/TVCbMGBUXqfD7rttBWcWUGBmhnw=/800x0/filters:no_upscale():format(webp):quality(40)/https://sur24.cdnartic.ar/media/2024/12/bolichebus.jpg",
       "tipo": "imagen"
     }
   ]

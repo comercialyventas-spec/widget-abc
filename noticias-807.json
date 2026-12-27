@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Conferencia Episcopal",
+      "link": "https://www.eldiario.es/sociedad/obispos-preparan-relevo-arguello-frente-conferencia-episcopal-agotada_1_13756898.html",
+      "imagen": "https://static.eldiario.es/clip/a5188261-6326-4966-8a63-db5861f42a12_facebook-aspect-ratio-1200-675_default_0_x738y453.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Aire acondicionado",
       "link": "https://www.eldiario.es/politica/supremo-establece-aires-acondicionados-deben-instalarse-permiso-comunidad-vecinos_1_13750822.html",
       "imagen": "https://static.eldiario.es/clip/7d4902fb-fe98-4266-bba8-5471bbeead3d_facebook-aspect-ratio-1200-675_default_0.jpg",
@@ -15,8 +21,8 @@
     {
       "titulo": "Premios Lotería Navidad",
       "link": "https://www.eldiario.es/loteria-de-navidad/premios-loteria-navidad-2026-lista-numeros-premiados_1_13740300.html",
-      "imagen": "https://static.eldiario.es/clip/5f222151-7ca9-46d4-895b-b40a3d56b281_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "tipo": "imagen"
+      "imagen": "",
+      "tipo": ""
     },
     {
       "titulo": "Discurso Felipe VI",
@@ -27,12 +33,6 @@
     {
       "titulo": "Cayetana Álvarez de Toledo",
       "link": "https://www.eldiario.es/politica/alvarez-toledo-cesa-letrado-mayor-congreso-releva-candidata-pp-ayuso-constitucional_1_13756922.html",
-      "imagen": "",
-      "tipo": ""
-    },
-    {
-      "titulo": "Soterramiento A-5",
-      "link": "https://www.eldiario.es/madrid/somos/caras-almeida-5-scalextric-vallecas-soterramiento-justicia-frente-desmontaje-inviable_1_13756764.html",
       "imagen": "",
       "tipo": ""
     }

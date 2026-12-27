@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Neophin Annual Meeting",
+      "link": "https://nepalitimes.com/neophin-annual-meeting",
+      "imagen": "https://media.nepalitimes.com/cover/WhatsApp%20Image%202026-12-27%20at%2015.13.06.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "From armed conflict to unarmed struggle",
       "link": "https://nepalitimes.com/from-armed-conflict-to-unarmed-struggle",
       "imagen": "https://media.nepalitimes.com/cover/Screenshot%202026-12-23%20at%2009.22.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Faces of Nepal 2026",
       "link": "https://nepalitimes.com/faces-of-nepal-2026",
       "imagen": "https://media.nepalitimes.com/cover/Faces%20of%20Nepal%202026%20NT.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "How AI is transforming Nepal’s classrooms",
-      "link": "https://nepalitimes.com/how-ai-is-transforming-nepals-classrooms",
-      "imagen": "https://media.nepalitimes.com/cover/20230618100636_2265a257b450b8b03e02b5336ed70f855d64b9268d006b4d30ffdac11f806aae.jpg",
       "tipo": "imagen"
     }
   ]

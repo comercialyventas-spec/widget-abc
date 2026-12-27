@@ -1,12 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Albacete estrena mañana el videomapping ‘Memoria’ sobre la Catedral",
-      "link": "https://masquealba.com/videomapping-catedral/",
-      "imagen": "",
-      "tipo": ""
-    },
-    {
       "titulo": "Récord de participación en el XXIV Trofeo de Tenis de Navidad El Corte Inglés",
       "link": "https://masquealba.com/trofeo-navidad-corte-ingles-2/",
       "imagen": "",
@@ -34,6 +28,12 @@
       "titulo": "La rotonda de la Tamos se llena de luz y sonido por Navidad",
       "link": "https://masquealba.com/rotonda-tamos-navidad/",
       "imagen": "https://masquealba.com/wp-content/uploads/2026/12/Navidad_002.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Alberto García y Carmen Risueño vencen en la XIV San Silvestre de Peñas de San Pedro",
+      "link": "https://masquealba.com/san-silvestre-penas/",
+      "imagen": "https://masquealba.com/wp-content/uploads/2026/12/01-Carrera-infantil-San-Silvestre-Penas-2026.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Buenas Noticias TV - Ha llegado un salvador",
+      "link": "https://www.rtve.es/play/videos/buenas-noticias-tv/llegado-salvador/17375162/",
+      "imagen": "https://img.rtve.es/imagenes/buenas-noticias-tv-llegado-salvador/1798362031888.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Buenas Noticias TV - La obra de Cristo: exaltación",
       "link": "https://www.rtve.es/play/videos/buenas-noticias-tv/obra-cristo-exaltacion/17367870/",
       "imagen": "https://img.rtve.es/imagenes/buenas-noticias-tv-obra-cristo-exaltacion/1797758833998.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Buenas Noticias TV - Librería Abba",
       "link": "https://www.rtve.es/play/videos/buenas-noticias-tv/libreria-abba/17325306/",
       "imagen": "https://img.rtve.es/imagenes/buenas-noticias-tv-libreria-abba/01795339101106.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Buenas Noticias TV - El tiempo de Dios",
-      "link": "https://www.rtve.es/play/videos/buenas-noticias-tv/tiempo-dios/17314657/",
-      "imagen": "https://img.rtve.es/imagenes/buenas-noticias-tv-tiempo-dios/1794733223231.jpg",
       "tipo": "imagen"
     }
   ]

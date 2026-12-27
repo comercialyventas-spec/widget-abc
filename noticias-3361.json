@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Radiodiari Migdia Balears - 27/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-27-12-2026/17375299/",
+      "imagen": "https://img2.rtve.es/a/17375299/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Notícies Matí Balears - 27/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-27-12-2026/17375266/",
+      "imagen": "https://img2.rtve.es/a/17375266/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Radiodiari Migdia Balears - 26/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-26-12-2026/17374817/",
       "imagen": "https://img2.rtve.es/a/17374817/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Noticies 8:45 Balears - 24/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-8-45-balears-24-12-2026/17373274/",
       "imagen": "https://img2.rtve.es/a/17373274/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Noticies Mati Balears - 24/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-24-12-2026/17373272/",
-      "imagen": "https://img2.rtve.es/a/17373272/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Radiodiari Migdia Balears - 22/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-22-12-2026/17371109/",
-      "imagen": "https://img2.rtve.es/a/17371109/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
