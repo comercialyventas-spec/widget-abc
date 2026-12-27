@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Identificados bombeiros mortos em incêndio no Rio",
+      "link": "https://enfoco.com.br/noticias/regiao/rio/identificados-bombeiros-mortos-em-incendio-no-rio/",
+      "imagen": "https://controle.enfoco.com.br/wp-content/uploads/2026/12/958083299_3019455285080602_4090540770311972978_n-1-1-1024x1024.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Elefante-marinho aparece em praia de Niterói",
       "link": "https://enfoco.com.br/noticias/regiao/niteroi/elefante-marinho-aparece-em-praia-de-niteroi/",
       "imagen": "",
@@ -29,12 +35,6 @@
       "link": "https://enfoco.com.br/noticias/regiao/niteroi/eventos-em-niteroi-terao-novas-regras-para-proteger-mulheres-contra-violencia/",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "Violência contra a mulher: como profissionais de saúde podem identificar sinais de agressão?",
-      "link": "https://enfoco.com.br/saude-bem-estar/baixa-remuneracao-e-sobrecarga-a-desvalorizacao-da-saude-na-luta-contra-a-violencia-domestica/",
-      "imagen": "https://controle.enfoco.com.br/wp-content/uploads/2026/12/image-15.png",
-      "tipo": "imagen"
     }
   ]
 }

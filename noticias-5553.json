@@ -1,14 +1,26 @@
 {
   "noticias": [
     {
+      "titulo": "Tolv drept i nye russiske angrep i Ukraina",
+      "link": "https://www.aftenposten.no/verden/i/53nd6E/tolv-drept-i-nye-russiske-angrep-i-ukraina",
+      "imagen": "https://akamai.vgc.no/v2/images/6b593227-91c6-3043-893f-0a4e8c3b0c3d?format=auto&w=1000&s=a8a6e2d2cf2079c8663bfb07095d20064108ea80",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Åpner for Airbnb-forbud: – Svært skeptisk",
+      "link": "https://e24.no/i/dJmPkB",
+      "imagen": "https://akamai.vgc.no/v2/images/2d282678-fc0b-3c82-bddb-af0f07a02ddd?format=auto&w=1000&s=7420ba089762461ad6e11575f9ef8b52262394df",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Morten kjøpte en rønne. Nå skal han drive gård i Bergen.",
       "link": "https://www.aftenposten.no/norge/i/Qrx4oq/morten-kjoepte-en-roenne-naa-skal-han-drive-gaard-i-bergen",
       "imagen": "https://akamai.vgc.no/v2/images/24a52d25-c673-3684-ae80-03c8b22f9a2a?format=auto&w=1000&s=48008259e6a6d957bb747420ce6b2cd662bc4c2d",
       "tipo": "imagen"
     },
     {
-      "titulo": "Mulig giftig røyk fra ferge i Troms",
-      "link": "https://www.aftenposten.no/norge/i/aGW95d/mulig-giftig-roeyk-fra-ferge-i-troms",
+      "titulo": "Evakuerte ferge etter røykutvikling",
+      "link": "https://www.aftenposten.no/norge/i/aGW95d/evakuerte-ferge-etter-roeykutvikling",
       "imagen": "",
       "tipo": ""
     },
@@ -23,18 +35,6 @@
       "link": "https://www.aftenposten.no/norge/i/j3z2o0/buss-og-personbil-kolliderte-i-fredrikstad",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "Kø på E6 i Ullensaker etter kjedekollisjon",
-      "link": "https://www.aftenposten.no/norge/i/JnE806/koe-paa-e6-i-ullensaker-etter-kjedekollisjon",
-      "imagen": "",
-      "tipo": ""
-    },
-    {
-      "titulo": "DNB Finans rammet av datainnbrudd",
-      "link": "https://e24.no/i/2v3zax",
-      "imagen": "https://akamai.vgc.no/v2/images/795cf458-9c44-3518-827e-24728836435e?format=auto&w=1000&s=1b5d9d43211b0dfe57bde6e80d8d53db976a4836",
-      "tipo": "imagen"
     }
   ]
 }
