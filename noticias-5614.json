@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Caso Julián Oro Duro: la prueba científica frente al juicio mediático",
+      "link": "https://www.sabanetasr.com/caso-julian-oro-duro-prueba-cientifica/",
+      "imagen": "https://www.sabanetasr.com/wp-content/uploads/2026/12/Guillermo-Garcia-abogado-4-1-1024x576.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Alerta de ciberseguridad: hackers aprovechan fallas críticas en Movable Type",
       "link": "https://www.sabanetasr.com/movable-type-alerta-ciberseguridad/",
       "imagen": "https://www.sabanetasr.com/wp-content/uploads/2026/12/Amenaza-informtica-f-1024x576.webp",
@@ -22,12 +28,6 @@
       "titulo": "Myke Towers cierra el año con un concierto en Santiago de los Caballeros",
       "link": "https://www.sabanetasr.com/myke-towers-concierto-santiago/",
       "imagen": "https://www.sabanetasr.com/wp-content/uploads/2026/12/Myke-Towers-artista-f-1024x576.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Brote de ébola supera los 7,000 fallecidos en República Democrática del Congo",
-      "link": "https://www.sabanetasr.com/brote-de-ebola-congo/",
-      "imagen": "https://www.sabanetasr.com/wp-content/uploads/2026/12/Brote-ebola-Congo-f-1024x576.webp",
       "tipo": "imagen"
     }
   ]
