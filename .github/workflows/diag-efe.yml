@@ -15,8 +15,8 @@ jobs:
           cat > /tmp/l.js <<'JS'
           (async () => {
             const c = await (await fetch(process.env.U + "?accion=listarFeeds&token=" + encodeURIComponent(process.env.T))).json();
-            const l = (c.feeds || []).filter(f => f.wid === "noticias-2240");
-            console.log("::notice::n=" + l.length + " " + l.map(f => JSON.stringify(f.url)).join(" "));
+            const l = (c.feeds || []).filter(f => { try { const x = new URL(f.url); if (!x.pathname.includes("scraper_generico.php")) return false; const u = new URL(x.searchParams.get("url")); return /carmenprofe\.synology\.me$/.test(u.hostname); } catch (e) { return false; } });
+            console.log("::notice::n=" + l.length + " " + l.map(f => f.wid + " " + new URL(new URL(f.url).searchParams.get("url")).pathname).join(", "));
           })();
           JS
           node /tmp/l.js
