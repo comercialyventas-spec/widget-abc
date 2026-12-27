@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
+      "titulo": "La increíble mujer biónica",
+      "link": "https://www.abc.es/sociedad/increible-mujer-bionica-vida-tras-cuatro-amputaciones-20270103015727-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/13/mujer-bionica-1920x1080-U40797345531RiE-1200x672@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Susqueda, escenario de un crimen que desaparece bajo el agua",
       "link": "https://www.abc.es/espana/cataluna/susqueda-escenario-crimen-desaparece-bajo-agua-20261227013537-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/localizacion-cuerpos-crimen-susqueda-Rd3QyDqwPf2nl9ugsyIGHcJ-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/localizacion-cuerpos-crimen-susqueda-Rd3QyDqwPf2nl9ugsyIGHcJ-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Kiko Rivera e Isabel Pantoja, juntos por Navidad siete años después: «Mucha lágrima»",
       "link": "https://www.abc.es/loteria-de-navidad/kiko-rivera-isabel-pantoja-juntos-navidad-siete-20261227095008-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/loteria-de-navidad/2026/12/27/kiko-pantoja-navidad-RFNVqfYbWPJRjJgQoQztK3O-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/loteria-de-navidad/2026/12/27/kiko-pantoja-navidad-RFNVqfYbWPJRjJgQoQztK3O-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Rubén López, experto en nutrición, explica las repercusiones nocivas sobre las bebidas energéticas en adolescentes",
       "link": "https://www.abc.es/recreo/ruben-lopez-experto-nutricion-sobre-bebidas-energeticas-20261227050000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/recreo/2026/12/27/newspaint-1798045095893-1200x840-RXbeurDW4aWAHgJCtBdaBgN-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/recreo/2026/12/27/newspaint-1798045095893-1200x840-RXbeurDW4aWAHgJCtBdaBgN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Susanna Griso: «Soy la pequeña de siete hermanos. Siempre fui la última para todo»",
       "link": "https://www.abc.es/gente/susanna-griso-sobre-infancia-pequena-siete-hermanos-ultima-todo-20261227070000-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/10/18/susanna-griso-infancia-km2E-U401036978538h6-1200x840@diario_abc.png"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/10/18/susanna-griso-infancia-km2E-U401036978538h6-1200x840@diario_abc.png",
+      "tipo": "imagen"
     },
     {
       "titulo": "Los creadores de 'Murdle' y 'Murdoku' explican por qué triunfan también en Navidad",
       "link": "https://www.abc.es/cultura/creadores-murdle-murdoku-explican-triunfan-navidad-20261226010009-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/26/Captura2-RDgkmrlZSukROHMRf57NM3I-1200x840@diario_abc.PNG"
-    },
-    {
-      "titulo": "Maribel y Vicente, nómadas: «Vivimos de dos pensiones normales. Pasamos el mes con 2.000 euros»",
-      "link": "https://www.abc.es/recreo/maribel-vicente-nomadas-vivimos-dos-pensiones-normales-20261226051500-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/recreo/2026/09/06/nomadas-kAQI-U401037937943wLB-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/26/Captura2-RDgkmrlZSukROHMRf57NM3I-1200x840@diario_abc.PNG",
+      "tipo": "imagen"
     }
   ]
 }

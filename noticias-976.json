@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Fiscalía polaca confirma caída de dron ruso en el sureste del país",
+      "link": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425",
+      "imagen": "https://static.dw.com/image/80002251_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Hezbolá confirma muerte de un alto comandante en un ataque israelí",
       "link": "https://www.dw.com/es/hezbolá-confirma-muerte-de-un-alto-comandante-en-un-ataque-israelí/a-80299562",
       "imagen": "https://static.dw.com/image/80299544_6.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Al menos once muertos dejan nuevos ataques israelíes en Gaza",
       "link": "https://www.dw.com/es/al-menos-once-muertos-dejan-nuevos-ataques-israelíes-en-gaza/a-80299512",
       "imagen": "https://static.dw.com/image/79718346_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nigeria: 20 muertos en estampida durante reparto navideño de alimentos",
-      "link": "https://www.dw.com/es/nigeria-20-muertos-en-estampida-durante-reparto-navideño-de-alimentos/a-80299363",
-      "imagen": "https://static.dw.com/image/80298860_6.jpg",
       "tipo": "imagen"
     }
   ]

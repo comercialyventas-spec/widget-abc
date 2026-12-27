@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cinemia, una antigua panadería acerca el cine a la periferia del Valle de México",
+      "link": "https://elpais.com/mexico/2026-12-27/cinemia-una-antigua-panaderia-acerca-el-cine-a-la-periferia-del-valle-de-mexico.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261219/1251339_001334_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¿A qué personaje literario mataría Jacobo García?",
       "link": "https://elpais.com/videos/2026-12-26/a-que-personaje-literario-mataria-jacobo-garcia.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261223/1252713_144520_video_1800.mp4",
@@ -28,12 +34,6 @@
       "titulo": "Cayetana Álvarez de Toledo, nueva presidenta del Congreso: así se ha formado la Mesa y las juras más llamativas",
       "link": "https://elpais.com/videos/2026-12-23/cayetana-alvarez-de-toledo-nueva-presidenta-del-congreso-asi-se-ha-formado-la-mesa-y-las-juras-mas-llamativas.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261223/1252835_202422_video_1800.mp4",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El primer discurso de Cayetana Álvarez de Toledo como presidenta del Congreso",
-      "link": "https://elpais.com/espana/2026-12-23/el-primer-discurso-de-cayetana-alvarez-de-toledo-como-presidenta-del-congreso.html",
-      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261223/1252645_130730_video_1800.mp4",
       "tipo": "imagen"
     }
   ]

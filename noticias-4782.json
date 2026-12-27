@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "El Gobierno exige a Ejesa reforzar las guardias por la alerta roja: 736 fallas",
-      "link": "https://elsubmarinojujuy.com.ar/el-gobierno-exige-a-ejesa-reforzar-las-guardias-por-la-alerta-roja-736-fallas/",
-      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/tormentas-jujuy-e1771673203356.jpg",
+      "titulo": "Las paritarias estatales recién volverán en febrero",
+      "link": "https://elsubmarinojujuy.com.ar/las-paritarias-estatales-recien-volveran-en-febrero/",
+      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/paritarias-apuap-1-1024x683.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Giras médicas: más de 1.600 atenciones en la Puna",
+      "link": "https://elsubmarinojujuy.com.ar/giras-medicas-mas-de-1-600-atenciones-en-la-puna/",
+      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/gira-sanitaria-1-1024x682.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Temporal en Jujuy: Sólo daños materiales, cortes de luz y árboles caídos",
+      "link": "https://elsubmarinojujuy.com.ar/temporal-en-jujuy-solo-danos-materiales-cortes-de-luz-y-arboles-caidos/",
+      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/temporal-9-1024x449.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cuba: Piden a medios de todo el mundo que no sean cómplices de una agresión militar de EE.UU.",
+      "link": "https://elsubmarinojujuy.com.ar/cuba-piden-a-medios-de-todo-el-mundo-que-no-sean-complices-de-una-agresion-militar-de-ee-uu/",
+      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/cuba-calle-bandera-04.jpg",
       "tipo": "imagen"
     },
     {
@@ -13,27 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "El comercio de Jujuy cierra el 2026 peor que en pandemia",
-      "link": "https://elsubmarinojujuy.com.ar/el-comercio-de-jujuy-cierra-el-2026-peor-que-en-pandemia/",
-      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/comercios-2-1024x484.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Temporal en Jujuy: cortes de luz y rutas complicadas",
-      "link": "https://elsubmarinojujuy.com.ar/temporal-en-jujuy-cortes-de-luz-y-rutas-complicadas/",
-      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/temporal-jujuy-3-e1798308269588.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ya está disponible el Anuario Estadístico de Jujuy 2025",
-      "link": "https://elsubmarinojujuy.com.ar/ya-esta-disponible-el-anuario-estadistico-de-jujuy-2025/",
-      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/dipec-1024x576.avif",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fuerte malestar por el rumbo del país y caída en el respaldo a Milei",
-      "link": "https://elsubmarinojujuy.com.ar/fuerte-malestar-por-el-rumbo-del-pais-y-caida-en-el-respaldo-a-milei/",
-      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/salario-2.jpg",
+      "titulo": "Once adultos mayores murieron por golpes de calor en Jujuy",
+      "link": "https://elsubmarinojujuy.com.ar/once-adultos-mayores-murieron-por-golpes-de-calor-en-jujuy/",
+      "imagen": "https://elsubmarinojujuy.com.ar/wp-content/uploads/intenso-calor.jpg",
       "tipo": "imagen"
     }
   ]

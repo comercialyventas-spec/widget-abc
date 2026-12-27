@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Café del sur - Las ciudades que fuimos - 27/12/26",
+      "link": "https://www.rtve.es/play/audios/cafe-del-sur/ciudades-fuimos-27-12-26/17374740/",
+      "imagen": "https://img2.rtve.es/a/17374740/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Café del sur - Dalí en el diván - 20/12/26",
       "link": "https://www.rtve.es/play/audios/cafe-del-sur/dali-divan-20-12-26/17367144/",
       "imagen": "https://img2.rtve.es/a/17367144/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Café del sur - La segunda oportunidad - 22/11/26",
       "link": "https://www.rtve.es/play/audios/cafe-del-sur/segunda-oportunidad-22-11-26/17324756/",
       "imagen": "https://img2.rtve.es/a/17324756/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Café del sur - El eco de la materia - 15/11/26",
-      "link": "https://www.rtve.es/play/audios/cafe-del-sur/eco-materia-15-11-26/17314321/",
-      "imagen": "https://img2.rtve.es/a/17314321/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
