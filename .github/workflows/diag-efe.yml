@@ -1,0 +1,25 @@
+name: diag EFE (solo lectura)
+on:
+  push:
+    branches: [diag-efe]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat > /tmp/d.js <<'JS'
+          const src = require("fs").readFileSync(".github/workflows/feeds-generico.yml","utf8").split("\n");
+          const bloque = n => { const i = src.findIndex(l => l.trim().startsWith("function " + n + "(")); const ind = src[i].match(/^ */)[0]; let j = i; if (!src[i].trim().endsWith("}")) while (src[++j] !== ind + "}"); return src.slice(i, j + 1).join("\n"); };
+          eval(["decodeHtml","limpiar","extraerTag"].map(bloque).join("\n"));
+          (async () => {
+            const r = await fetch("https://carmenprofe.synology.me/wpcom_generico.php?sitio=efe.com&categoria=espana&limite=12", { headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/139 Safari/537.36" } });
+            const t = await r.text();
+            const it = t.match(/<item\b[\s\S]*?<\/item>/gi) || [];
+            console.log("::notice::status=" + r.status + " tipo=" + r.headers.get("content-type") + " largo=" + t.length + " items=" + it.length);
+            console.log("::notice::inicio=" + t.slice(0, 700).replace(/\s+/g, " "));
+            if (it[0]) console.log("::notice::titulo=" + limpiar(extraerTag(it[0], "title")) + " | link=" + extraerTag(it[0], "link"));
+          })().catch(e => console.log("::notice::fallo " + e.message + " " + (e.cause && e.cause.message)));
+          JS
+          node /tmp/d.js
