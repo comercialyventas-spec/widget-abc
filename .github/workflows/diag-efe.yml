@@ -8,16 +8,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          { sed -n '31,338p' .github/workflows/feeds-generico.yml | sed 's/^          //'; cat <<'JS'
-          const F = { wid: "noticias-2240", url: "https://carmenprofe.synology.me/wpcom_generico.php?sitio=efe.com&categoria=espana&limite=12" };
-          const w = console.warn; console.warn = (...a) => { console.log("::notice::" + a.join(" ")); };
+      - env:
+          U: "https://script.google.com/macros/s/AKfycbw3CPo21pjeJ6Iom59N0glwaJuxC75FknVtX7Et5PgHoplWz33GjcH4Jble_uh6Pw0/exec"
+          T: ${{ secrets.LISTAR_FEEDS_TOKEN }}
+        run: |
+          cat > /tmp/l.js <<'JS'
           (async () => {
-            const t = await (await fetch(F.url)).text();
-            const p = await parsearRss(t);
-            console.log("::notice::parsear=" + p.noticias.length);
-            console.log("::notice::resultado=" + await procesarFeed(F, { intentosMaximos: 3, timeoutMs: 20000 }));
-          })().catch(e => console.log("::notice::fallo " + e.stack.replace(/\s+/g, " ")));
+            const c = await (await fetch(process.env.U + "?accion=listarFeeds&token=" + encodeURIComponent(process.env.T))).json();
+            const l = (c.feeds || []).filter(f => f.wid === "noticias-2240");
+            console.log("::notice::n=" + l.length + " " + l.map(f => JSON.stringify(f.url)).join(" "));
+          })();
           JS
-          } > /tmp/d.js
-          node /tmp/d.js
+          node /tmp/l.js
