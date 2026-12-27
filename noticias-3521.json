@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine en familia - Bob Esponja: Un héroe fuera del agua",
+      "link": "https://www.rtve.es/play/videos/cine-en-familia/bob-esponja-heroe-fuera-agua/6941899/",
+      "imagen": "https://img.rtve.es/imagenes/cine-familia-bob-esponja-heroe-fuera-del-agua/1690466501416.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine en familia - Animals United",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/animals-united/16187745/",
       "imagen": "https://img.rtve.es/imagenes/cine-familia-animals-united/01721199586201.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine infantil - Los Elfkins",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/elfkins/6713433/",
       "imagen": "https://img.rtve.es/imagenes/cine-infantil-elfkins/1665755443756.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine en familia - El séptimo enanito",
-      "link": "https://www.rtve.es/play/videos/cine-en-familia/septimo-enanito/6226551/",
-      "imagen": "https://img.rtve.es/imagenes/cine-familia-septimo-enanito/1639657197653.jpg",
       "tipo": "imagen"
     }
   ]

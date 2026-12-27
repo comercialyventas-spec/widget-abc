@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Andalucía - 27/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/cronica-andalucia-27-12-2026/17375455/",
+      "imagen": "https://img2.rtve.es/a/17375455/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Andalucía - 26/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/cronica-andalucia-26-12-2026/17374984/",
       "imagen": "https://img2.rtve.es/a/17374984/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Granada - 24/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-granada-24-12-2026/17373306/",
       "imagen": "https://img2.rtve.es/a/17373306/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las Mañanas de Andalucía 24/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/mananas-andalucia-24-12-2026/17373273/",
-      "imagen": "https://img2.rtve.es/a/17373273/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un campió del món de Moto2 xoca contra sis cotxes a Lleida",
+      "link": "https://lleidadiari.cat/campio-mon-moto2-xoca-contra-sis-cotxes-lleida/",
+      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/motogp.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El model policial de Lleida que vol evitar delictes abans que passin",
       "link": "https://lleidadiari.cat/model-mossos-pla-urgell/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/mossos-comunitaris-scaled.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Última hora: troben una persona morta en un edifici a les Garrigues",
       "link": "https://lleidadiari.cat/troben-persona-mortaedifici-garrigues/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/08/502845d1-0354-4094-843f-65a0ec166167-scaled.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Precaució: la zona de Lleida en alerta per fortes ratxes de vent",
-      "link": "https://lleidadiari.cat/alerta-fortes-ratxes-vent-pirineu/",
-      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/vent-al-Pirineu-scaled.jpg",
       "tipo": "imagen"
     }
   ]

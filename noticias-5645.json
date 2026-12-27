@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "UN expert warns US restrictions threaten Iranian civilians’ access to humanitarian aid",
+      "link": "https://www.tehrantimes.com/news/533548/UN-expert-warns-US-restrictions-threaten-Iranian-civilians-access",
+      "imagen": "https://media.mehrnews.com/d/2026/12/27/4/6317290.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "UNESCO allocates $270,000 to support war-affected heritage sites and communities in Iran",
       "link": "https://www.tehrantimes.com/news/533537/UNESCO-allocates-270-000-to-support-war-affected-heritage-sites",
       "imagen": "https://media.tehrantimes.com/d/t/2026/12/27/4/6317056.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Macron’s Diplomatic SOS: Paris Courts Tehran as Europe Battles Energy Turmoil",
       "link": "https://www.tehrantimes.com/news/533532/Macron-s-Diplomatic-SOS-Paris-Courts-Tehran-as-Europe-Battles",
       "imagen": "https://media.tehrantimes.com/d/t/2026/12/27/4/6316995.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "IOC President Coventry sends New Year greetings to Iran Olympic chief",
-      "link": "https://www.tehrantimes.com/news/533530/IOC-President-Coventry-sends-New-Year-greetings-to-Iran-Olympic",
-      "imagen": "https://media.mehrnews.com/d/2026/12/27/4/6316894.jpg",
       "tipo": "imagen"
     }
   ]

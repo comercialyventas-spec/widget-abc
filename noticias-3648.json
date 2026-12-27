@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El escarabajo verde - Puesta en libertad",
+      "link": "https://www.rtve.es/play/videos/el-escarabajo-verde/puesta-libertad/17375346/",
+      "imagen": "https://img.rtve.es/imagenes/escarabajo-verde-puesta-libertad/01798379436827.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El escarabajo verde - La paradoja del jilguero",
       "link": "https://www.rtve.es/play/videos/el-escarabajo-verde/paradoja-del-jilguero/17368075/",
       "imagen": "https://img.rtve.es/imagenes/escarabajo-verde-paradoja-del-jilguero/01797772431483.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El escarabajo verde - Sin plan para mañana",
       "link": "https://www.rtve.es/play/videos/el-escarabajo-verde/sin-plan-para-manana/17325496/",
       "imagen": "https://img.rtve.es/imagenes/escarabajo-verde-sin-plan-para-manana/01795353961076.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El escarabajo verde - Divulgación ambiental",
-      "link": "https://www.rtve.es/play/videos/el-escarabajo-verde/divulgacion-ambiental/17314870/",
-      "imagen": "https://img.rtve.es/imagenes/escarabajo-verde-divulgacion-ambiental/01794748583749.jpg",
       "tipo": "imagen"
     }
   ]

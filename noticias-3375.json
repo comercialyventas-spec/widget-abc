@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica Navarra 13:30 h - 27/12/2026",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-13-30-27-12-2026/17375378/",
+      "imagen": "https://img2.rtve.es/a/17375378/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Navarra 09:05 h - 27/12/2026",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-09-05-27-12-2026/17375291/",
       "imagen": "https://img2.rtve.es/a/17375291/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El SantasPascuas vuelve a inundar de música la Navidad en Navarra",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/santas-pascuas-vuelve-inundar-musica-navidad-navarra/17373383/",
       "imagen": "https://img2.rtve.es/a/17373383/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Navarra 07:45 h - 24/12/2026",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-07-45-24-12-2026/17374809/",
-      "imagen": "https://img2.rtve.es/a/17374809/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

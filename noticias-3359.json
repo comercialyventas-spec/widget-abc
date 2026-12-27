@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Aragón - 27/12/2026 - Con Miguel Ángel Mur",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/cronica-aragon-27-12-2026-miguel-angel-mur/17375318/",
+      "imagen": "https://img2.rtve.es/a/17375318/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Aragón - 26/12/2026 - Con Miguel Ángel Mur a las 13:30",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/cronica-aragon-26-12-2026-miguel-angel-mur/17374824/",
       "imagen": "https://img2.rtve.es/a/17374824/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Zaragoza de Zerca - 24/12/2026 - De lunes a viernes a las 08:45 en Radio 5",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/zaragoza-zerca-24-12-2026-lunes-viernes-08-45-radio-5/17373271/",
       "imagen": "https://img2.rtve.es/a/17373271/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo TERUEL 08:45 del 24/12/26",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-teruel-08-45-del-24-12-26/17373229/",
-      "imagen": "https://img2.rtve.es/a/17373229/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
