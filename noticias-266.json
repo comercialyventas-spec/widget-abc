@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Calendarios y pronósticos",
+      "link": "https://www.abc.es/espana/galicia/juan-soto-calendarios-pronosticos-20261227063031-nt.html",
+      "imagen": "https://s1.abcstatics.com/narwhal/1.3.72/assets/images/abc-noticias.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Todo es ultraderecha, hasta usted",
       "link": "https://www.abc.es/espana/galicia/jose-luis-jimenez-ultraderecha-20261223053017-nt.html",
       "imagen": "https://s1.abcstatics.com/narwhal/1.3.72/assets/images/abc-noticias.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Tres incendios en viviendas dejan cinco afectados por inhalación de humo",
       "link": "https://www.abc.es/espana/galicia/tres-incendios-viviendas-dejan-cinco-afectados-inhalacion-20261227185954-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/EuropaPress_7579773_bomberos_coruna-Rqg9ipylNIXEjxEdXi8nXlK-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Navidad vuelve a reunir a los mayores gallegos que viven solos",
-      "link": "https://www.abc.es/espana/galicia/navidad-vuelve-reunir-mayores-gallegos-viven-solos-20261227181915-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/EuropaPress_7189961_celebraciones_navidad_residencia_zapillo_almeria-Rw77BjVGuOI8R0Qo3X6SSTM-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

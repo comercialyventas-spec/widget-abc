@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "A la luz del pensar - La espera (amorosa)",
+      "link": "https://www.rtve.es/play/audios/a-la-luz-del-pensar/espera-amorosa/17360515/",
+      "imagen": "https://img2.rtve.es/a/17360515/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "A la luz del pensar - La fascinación de lo inesperado: Marina Tsvietáieva",
       "link": "https://www.rtve.es/play/audios/a-la-luz-del-pensar/fascinacion-inesperado-marina-tsvietaieva/17360507/",
       "imagen": "https://img2.rtve.es/a/17360507/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "A la luz del pensar - Seres sintientes: compasión, libertad e interdependencia",
       "link": "https://www.rtve.es/play/audios/a-la-luz-del-pensar/seres-sintientes-compasion-libertad-interdependencia/17322988/",
       "imagen": "https://img2.rtve.es/a/17322988/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "A la luz del pensar - Aprender matemáticas, aprender a comprender",
-      "link": "https://www.rtve.es/play/audios/a-la-luz-del-pensar/aprender-matematicas-aprender-comprender/17303956/",
-      "imagen": "https://img2.rtve.es/a/17303956/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

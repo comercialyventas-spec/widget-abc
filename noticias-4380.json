@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Així avancen les obres del futur gran centre comercial de Lleida",
+      "link": "https://lleidadiari.cat/centre-comercial-torre-salses-lleida-obres-obertura/",
+      "imagen": "https://lleidadiari.cat/wp-content/uploads/2025/09/torre-salses-lleida-scaled.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Quin temps farà per Cap d’Any? La previsió per a Lleida i el Pirineu",
       "link": "https://lleidadiari.cat/quin-temps-fara-cap-any-lleida/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/port-de-la-Bonaigua-1-scaled.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Adeu a un dels túnels més singulars de les carreteres de Lleida",
       "link": "https://lleidadiari.cat/tunel-viu-llevata-adeu-semafors/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2022/12/Captura-de-pantalla-2022-12-02-a-les-19.36.58.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Els catalans beuen cada vegada menys vi, però més cervesa",
-      "link": "https://lleidadiari.cat/catalans-beuen-menys-vi-mes-cervesa/",
-      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/copa-de-vi-scaled.jpeg",
       "tipo": "imagen"
     }
   ]

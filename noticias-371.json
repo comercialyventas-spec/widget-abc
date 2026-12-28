@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Subida del Ingreso Mínimo Vital (IMV) para 2027 en España: quiénes se beneficiarán y a partir de cuándo se cobrará más",
+      "link": "https://www.elconfidencial.com/economia/2026-12-28/1qrt-subida-ingreso-minimo-vital-2027-espana-quienes-cuando-cobrar-mas_4494680/",
+      "imagen": "https://images.ecestaticos.com/_A7UVDn3yMji04BNnK9nC_tIpX8=/0x0:1920x1080/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd81%2F24c%2Fdb8%2Fd8124cdb8caccd1336cb8693ae4a77e8.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Sebastián Ramírez, abogado laboralista: “Tu jefe no puede obligarte a trabajar gratis fuera de tu horario”",
+      "link": "https://www.elconfidencial.com/economia/2026-12-28/sebastian-ramirez-abogado-laboralista_4492726/",
+      "imagen": "https://images.ecestaticos.com/r1rfABSuPVfBTISqA37wTKoVVxE=/0x54:1920x1134/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F821%2Fece%2F8df%2F821ece8dfc87f8173e1cc60881a91b65.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Miguel Fernández, administrador de fincas: “Tienes que dejar entrar para arreglar una filtración, pero la comunidad no puede entrar por la fuerza”",
+      "link": "https://www.elconfidencial.com/economia/2026-12-28/miguel-fernandez-gallego-administrador-de-fincas_4492713/",
+      "imagen": "https://images.ecestaticos.com/j5U3kkeqJRKcghplN53xR5hwsnM=/0x154:1371x925/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F611%2F711%2F883%2F6117118833e4c7a1f96cd2ee9ae58e6e.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Montse Bassas, administradora de fincas: “La comunidad puede vetar banderas en el balcón porque la fachada es de todos, pero tiene que estar en los estatutos”",
       "link": "https://www.elconfidencial.com/economia/2026-12-28/montse-bassas-administradora-de-fincas_4492736/",
       "imagen": "https://images.ecestaticos.com/aCILz22sVxqNCGkgyB6f9I2HutY=/0x0:820x462/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F091%2Ffab%2Fa0e%2F091faba0ef9d77e2b1f0bb458d301e4f.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Un camión de basura se estrella contra una casa protegida como Bien de Interés Cultural en La Candelaria, el centro histórico de Bogotá",
       "link": "https://www.elconfidencial.com/economia/2026-12-28/camion-de-basura-se-estrella_4492758/",
       "imagen": "https://images.ecestaticos.com/wiJuouvWrthyuojN6pebcISEszQ=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F99d%2F951%2Fc7d%2F99d951c7d921bb7d9c8b1287a3a875ad.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Andrés Roda, abogado: “Si los estatutos prohíben la ‘hospedería’, pueden cerrar el piso turístico de tu vecino aunque sean de 1962”",
-      "link": "https://www.elconfidencial.com/economia/2026-12-27/andres-roda-abogado_4488696/",
-      "imagen": "https://images.ecestaticos.com/tBNNnYBEJNuwuYWbwYYlMmUdfrk=/0x0:1365x768/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb27%2F5ac%2F64a%2Fb275ac64abd58783bc7f98ff41e8e18a.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Eduardo Domínguez-Lobato, abogado: “Si tu contrato vence antes de 2029 y vas al día con el pago, puedes quedarte hasta dos años más”",
-      "link": "https://www.elconfidencial.com/economia/2026-12-27/eduardo-dominguez-lobato-abogado_4488682/",
-      "imagen": "https://images.ecestaticos.com/DPw7g5XABqPb9svywAQs1klwSas=/0x0:996x747/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F15c%2F757%2F3c5%2F15c7573c5938441f373c852f6735435b.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Si tienes más de 52 años, estás en paro y cobras 900 € de viudedad, te quedas sin subsidio por las pagas extra",
-      "link": "https://www.elconfidencial.com/economia/2026-12-27/subsidio-mayores-52-anos-pension-viudedad-14-pagas-limite-2027_4494480/",
-      "imagen": "https://images.ecestaticos.com/yRu2N4BDovv_MimcnWH0kjbNnVg=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F203%2Ffd8%2Fec3%2F203fd8ec3e13c4de13e5430efe447bcc.jpg",
       "tipo": "imagen"
     }
   ]

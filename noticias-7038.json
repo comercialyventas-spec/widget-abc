@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Estados Unidos ataca Cuba",
+      "link": "https://www.metro.pr/noticias/2026/12/28/estados-unidos-ataca-cuba/",
+      "imagen": "https://www.metro.pr/api/image/EAX7IQQWBRE7XALBLNPUWR6NM4.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cuba entre los apagones y la presión militar",
+      "link": "https://www.metro.pr/noticias/2026/12/28/cuba-entre-los-apagones-y-la-presion-militar/",
+      "imagen": "https://www.metro.pr/api/image/GCUUKIJZRZCCFKXBTFCTL52FJE.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El triunfo de los universitarios serbios en las presidenciales confirma el giro político",
       "link": "https://www.metro.pr/noticias/2026/12/27/el-triunfo-de-los-universitarios-serbios-en-las-presidenciales-confirma-el-giro-politico/",
       "imagen": "https://www.metro.pr/api/image/UYGMYQVGHRCRZM3UNYYOXGYJTY.jpg?w=640",
@@ -22,18 +34,6 @@
       "titulo": "119-102. Aday Mara es titular y los Thunder cogen ritmo",
       "link": "https://www.metro.pr/deportes/2026/12/27/119-102-aday-mara-es-titular-y-los-thunder-cogen-ritmo/",
       "imagen": "https://www.metro.pr/api/image/4X47G7NNGFECBKB5E7PZU7D6NU.jpg?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las inundaciones causadas por El Niño ya afectan a casi 50 mil familias en Paraguay",
-      "link": "https://www.metro.pr/noticias/2026/12/27/las-inundaciones-causadas-por-el-nino-ya-afectan-a-casi-50-mil-familias-en-paraguay/",
-      "imagen": "https://www.metro.pr/api/image/4C463FPOIZHFTOK4JMX4C4LSIQ.jpg?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Isabela celebra la edición 62 de la Carrera Fin de Año 10K con atletas locales e internacionales",
-      "link": "https://www.metro.pr/noticias/2026/12/27/isabela-celebra-la-edicion-62-de-la-carrera-fin-de-ano-10k-con-atletas-locales-e-internaci/",
-      "imagen": "https://www.metro.pr/api/image/MUJ3GOYVENBAFMG4QBS6BSI2VA.jpg?w=640",
       "tipo": "imagen"
     }
   ]

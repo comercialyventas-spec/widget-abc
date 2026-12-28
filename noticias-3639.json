@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Parejas legendarias del cine",
+      "link": "https://www.rtve.es/play/videos/arte/parejas-legendarias-del-cine/17375139/",
+      "imagen": "https://img.rtve.es/imagenes/parejas-legendarias-del-cine/01798358451762.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La muñeca negra",
+      "link": "https://www.rtve.es/play/videos/arte/muneca-negra/17375129/",
+      "imagen": "https://img.rtve.es/imagenes/muneca-negra/01798358448065.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mañana viene Papá Noel",
       "link": "https://www.rtve.es/play/videos/arte/manana-viene-papa-noel/17367808/",
       "imagen": "https://img.rtve.es/imagenes/manana-viene-papa-noel/01798358449952.jpg",
@@ -22,18 +34,6 @@
       "titulo": "La joven que voló",
       "link": "https://www.rtve.es/play/videos/arte/joven-volo/17359723/",
       "imagen": "https://img.rtve.es/imagenes/joven-volo/01797408319041.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Deja de mirar mi plato",
-      "link": "https://www.rtve.es/play/videos/arte/deja-mirar-plato/17359716/",
-      "imagen": "https://img.rtve.es/imagenes/deja-mirar-plato/01797408316115.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "The Boatman",
-      "link": "https://www.rtve.es/play/videos/arte/boatman/17359715/",
-      "imagen": "https://img.rtve.es/imagenes/boatman/01797408316231.jpg",
       "tipo": "imagen"
     }
   ]

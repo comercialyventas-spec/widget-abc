@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El 2026 de Mediaset",
+      "link": "https://www.elperiodico.com/es/videos/tele/2026-mediaset/137858459.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ac5bab53-1bbb-4ce2-9646-bc9bc0c420a0_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mistbook, la app de libros española que quiere quitarle el sitio a Goodreads",
       "link": "https://www.elperiodico.com/es/videos/ocio-y-cultura/mistbook-app-libros-goodreads/137849612.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ce1a9850-39b1-4126-a7f6-314cbaac71b5_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "TVyMAS; Eurovisión, noooooooo",
       "link": "https://www.elperiodico.com/es/videos/tele/tvymas-eurovision-noooooooo/137814993.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/176dac68-9743-460a-8eb2-1c27a65b024c_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Séptima suspende hoy los programas de Sarah Santaolalla, Javier Ruiz, Rocío Delgado y Noor Ben Yessef",
-      "link": "https://www.elperiodico.com/es/videos/tele/septima-suspende-hoy-programas-sarah/137815736.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/4d1a308d-c4de-4cfd-a1a6-38f58d98aeef_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

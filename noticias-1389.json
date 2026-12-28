@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Trump asegura que EE UU ha atacado Cuba",
+      "link": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261228/1253520_081215_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El ataque de Cuba, en vivo | Rubio asegura que el pueblo cubano “merece libertad”",
+      "link": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/R7QR4VXXOJPDHGRBQIYI4IBIYY.jpg?auth=79e331bd09339a7d48229e9f89d0cfd0f4fdd11f2a6a9311243bdb9b8426c49c",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Iberdrola reclama 330 millones a la mayor eléctrica de EE UU por financiación política opaca contra sus proyectos",
       "link": "https://cincodias.elpais.com/companias/2026-12-28/iberdrola-reclama-330-millones-a-la-mayor-electrica-de-ee-uu-por-financiacion-politica-opaca-contra-sus-proyectos.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/EHT56NFY2VF4FETZYI6VMPNHEQ.jpg?auth=030ef161bd7e12344e2b5f38529b73f516e2c9697d6cb0cc910575b61e59c14b",
@@ -19,21 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "La IA de Anthropic fuerza a las compañías tradicionales de software a la concentración y la búsqueda de adquisiciones",
-      "link": "https://elpais.com/economia/2026-12-28/la-ia-de-anthropic-fuerza-a-las-companias-tradicionales-de-software-a-la-concentracion-y-la-busqueda-de-adquisiciones.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/6OAXWP2GO5P4TBBTNV7SQNJOXE.jpg?auth=ec9bb9ed841c8513a50d2c9d5d218641f4eec4d47babd4d3f6a0cb06397ad602",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Vincent Rouget (Westfield): “España está en lo más alto de la lista de ventas en nuestros centros comerciales”",
-      "link": "https://cincodias.elpais.com/companias/2026-12-28/vincent-rouget-westfield-espana-esta-en-lo-mas-alto-de-la-lista-de-ventas-en-nuestros-centros-comerciales.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/TTFP5I2NDBFILGPYHW23ZLPZIU.JPG?auth=02b78b5e981c99660e5e7ddfc7fd656d44caf7e85f60f90ef8f668ab934a482e",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La guerra de Irán mueve el dominio petrolero hacia América",
-      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-guerra-de-iran-mueve-el-dominio-petrolero-hacia-america.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/ZVOA75FROFACXN4KQQABOC6LXY.jpg?auth=40f43b3ac81a9ece35291274117431bec0069017771fe54a43e7085bafd75bfd",
+      "titulo": "Cautela en las Bolsas europeas por las tensiones tecnológicas y el ataque de EE UU a Cuba",
+      "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/FMXIJVQYZRKO7E6SEP7LQAVE2M.jpg?auth=f24f2994d35d3ee7b647bd1f89cea61d0ced8fb12d02c3519f9d6ee67b505e44",
       "tipo": "imagen"
     }
   ]
