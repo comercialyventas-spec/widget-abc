@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tráiler 'Vaya Tropa', estreno 1 de enero",
+      "link": "https://www.rtve.es/play/videos/somos-cine/trailer-vaya-tropa-estreno-1-enero/17376643/",
+      "imagen": "https://img.rtve.es/imagenes/trailer-vaya-tropa-estreno-1-enero/01798473243270.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Somos cine - Últimas voluntades",
       "link": "https://www.rtve.es/play/videos/somos-cine/ultimas-voluntades/17345519/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-ultimas-voluntades/01796401675471.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Somos Cine - La noche que mi madre mató a mi padre",
       "link": "https://www.rtve.es/play/videos/somos-cine/noche-madre-mato-padre/4382698/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-noche-madre-mato-padre/1676992903251.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos cine - Sobre todo de noche",
-      "link": "https://www.rtve.es/play/videos/somos-cine/sobre-todo-noche/17345463/",
-      "imagen": "https://img.rtve.es/imagenes/somos-cine-sobre-todo-noche/01796399942302.jpg",
       "tipo": "imagen"
     }
   ]

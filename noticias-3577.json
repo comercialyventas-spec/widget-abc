@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Temps - Darrers dies de l'any anticiclònics",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-darrers-dies-lany-anticiclonics/17376237/",
+      "imagen": "https://img.rtve.es/imagenes/temps-darrers-dies-lany-anticiclonics/01798464751847.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Temps - Torna l’anticicló per Nadal i Sant Esteve. I com acabarà l’any?",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-torna-anticiclo-nadal-sant-esteve-acabara-any/17372350/",
       "imagen": "https://img.rtve.es/imagenes/temps-torna-anticiclo-per-nadal-sant-esteve-com-acabara-any/1798032478509.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Temps - Canvi d'estació amb neu, vent fort i fred",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-canvi-destacio-amb-neu-vent-fort-fred/17369245/",
       "imagen": "https://img.rtve.es/imagenes/temps-canvi-destacio-amb-neu-vent-fort-fred/01797861546015.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - Neu, vent i fred per començar l'hivern astronòmic",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-neu-vent-fred-per-comencar-lhivern-astronomic/17368560/",
-      "imagen": "https://img.rtve.es/imagenes/temps-neu-vent-fred-per-comencar-lhivern-astronomic/01797842267936.png",
       "tipo": "imagen"
     }
   ]

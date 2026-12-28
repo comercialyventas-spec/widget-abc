@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Día de los Santos Inocentes: de dónde viene la tradición de las bromas del 28 de diciembre",
+      "link": "https://barilochediario.com/noticias/dia-de-los-santos-inocentes-de-donde-viene-la-tradicion-my7lmne2",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/dia-de-los-santos-inocentes-de-donde-viene-la-tradicion-my7lmne2-1798481801484.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Abrieron las inscripciones para la Carrera de Reyes 2027 en Bariloche, con circuitos de 5 y 10 kilómetros",
+      "link": "https://barilochediario.com/noticias/abren-inscripciones-para-la-carrera-de-reyes-2027-my7lmdwn",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/abren-inscripciones-para-la-carrera-de-reyes-2027-my7lmdwn-1798481789192.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mundial de Motocross 2027 en Bariloche: preventa en marcha y mejoras para la comodidad del público",
+      "link": "https://barilochediario.com/noticias/mundial-de-motocross-2027-preventa-y-mejoras-para-el-publico-my7lm62r",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/mundial-de-motocross-2027-preventa-y-mejoras-para-el-publico-my7lm62r-1798481779051.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Campus de básquet con Howard Wilkerson llega a Bariloche el 27, 28 y 29 de enero",
+      "link": "https://barilochediario.com/noticias/campus-de-basquet-con-figura-invitada-en-bariloche-my7llw73",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/campus-de-basquet-con-figura-invitada-en-bariloche-my7llw73-1798481766403.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Bolsón: detuvieron a una madre y su hija por daños en una iglesia en la madrugada de Navidad",
       "link": "https://barilochediario.com/noticias/detuvieron-a-dos-mujeres-por-danos-en-una-iglesia-my7f8cyz",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/detuvieron-a-dos-mujeres-por-danos-en-una-iglesia-my7f8cyz-1798471057080.webp",
@@ -10,30 +34,6 @@
       "titulo": "Villa La Angostura: rescataron a un turista de General Roca lesionado en la Cascada Inacayal",
       "link": "https://barilochediario.com/noticias/villa-la-angostura-rescataron-a-un-turista-de-general-roca-my7f83r7",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/villa-la-angostura-rescataron-a-un-turista-de-general-roca-my7f83r7-1798471045144.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tras los estruendos de Navidad en Bariloche, piden evitar la pirotecnia en Año Nuevo",
-      "link": "https://barilochediario.com/noticias/piden-evitar-la-pirotecnia-en-ano-nuevo-en-bariloche-my7f7v64",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/piden-evitar-la-pirotecnia-en-ano-nuevo-en-bariloche-my7f7v64-1798471034249.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pozas hizo balance positivo de la gestión de la CEB y propone generar energía propia en 2027",
-      "link": "https://barilochediario.com/noticias/balance-positivo-de-la-ceb-y-plan-de-energia-propia-my7f7ery",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/balance-positivo-de-la-ceb-y-plan-de-energia-propia-my7f7ery-1798471012775.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Verano en Bariloche: 24 guardavidas cubren siete balnearios hasta el 28 de febrero",
-      "link": "https://barilochediario.com/noticias/24-guardavidas-cubren-siete-balnearios-en-bariloche-my7f75kh",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/24-guardavidas-cubren-siete-balnearios-en-bariloche-my7f75kh-1798471000844.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Año Nuevo: cómo funcionarán las guardias de salud en Río Negro y Neuquén durante el feriado",
-      "link": "https://barilochediario.com/noticias/como-funcionaran-las-guardias-de-salud-en-ano-nuevo-my7f6x6s",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/como-funcionaran-las-guardias-de-salud-en-ano-nuevo-my7f6x6s-1798470990223.webp",
       "tipo": "imagen"
     }
   ]

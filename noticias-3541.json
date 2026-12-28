@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Saber y ganar - 28/12/26",
+      "link": "https://www.rtve.es/play/videos/saber-y-ganar/28-12-26/17376709/",
+      "imagen": "https://img.rtve.es/imagenes/saber-ganar-281226/01798473904912.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Saber y ganar. Edición de fin de semana - 27/12/26",
       "link": "https://www.rtve.es/play/videos/saber-y-ganar/27-12-26/17375426/",
       "imagen": "https://img.rtve.es/imagenes/saber-ganar-edicion-fin-semana-271226/1798384966659.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Saber y ganar - 23/12/26",
       "link": "https://www.rtve.es/play/videos/saber-y-ganar/23-12-26/17372624/",
       "imagen": "https://img.rtve.es/imagenes/saber-ganar-231226/1798039636465.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Saber y ganar - 22/12/26",
-      "link": "https://www.rtve.es/play/videos/saber-y-ganar/22-12-26/17371219/",
-      "imagen": "https://img.rtve.es/imagenes/saber-ganar-221226/1797953101027.jpg",
       "tipo": "imagen"
     }
   ]

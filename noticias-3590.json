@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La noticia de Melilla 28/12/2026",
+      "link": "https://www.rtve.es/play/videos/noticias-de-melilla/noticia-melilla-28-12-2026/17376610/",
+      "imagen": "https://img.rtve.es/imagenes/noticia-melilla-28122026/01798471958839.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La noticia de Melilla - 23/12/2026",
       "link": "https://www.rtve.es/play/videos/noticias-de-melilla/noticia-melilla-23-12-2026/17372561/",
       "imagen": "https://img.rtve.es/imagenes/noticia-melilla-23122026/01798040217308.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Melilla espera hacer historia con el Gordo de Navidad",
       "link": "https://www.rtve.es/play/videos/noticias-de-melilla/melilla-espera-hacer-historia-gordo-navidad/17369582/",
       "imagen": "https://img.rtve.es/imagenes/melilla-espera-hacer-historia-gordo-navidad/01797867889516.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La noticia de Melilla - 21/12/2026",
-      "link": "https://www.rtve.es/play/videos/noticias-de-melilla/noticia-melilla-21-12-2026/17369523/",
-      "imagen": "https://img.rtve.es/imagenes/noticia-melilla-21122026/01797867889516.jpg",
       "tipo": "imagen"
     }
   ]

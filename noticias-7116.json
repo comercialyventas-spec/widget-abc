@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "The Japanese cultural figures we lost in 2026",
+      "link": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/obituary-japan-deaths-2026/",
+      "imagen": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581046.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Man indicted over kidnap of high schooler and abandonment of two bodies",
       "link": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/bodies-found-miyagi-man-indicted/",
       "imagen": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581528.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Will 2027 be the year of the global euro?",
       "link": "https://www.japantimes.co.jp/commentary/2026/12/28/world/2027-global-euro-year/",
       "imagen": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/578545.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Trump will not sign China AI chip bill but will let it become law",
-      "link": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
-      "imagen": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581379.JPG",
       "tipo": "imagen"
     }
   ]

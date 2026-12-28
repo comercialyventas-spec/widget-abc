@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Rachas muy fuertes de viento en Baleares, Ampurdán y montañas del nordeste",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-281226/17376459/",
+      "imagen": "https://img.rtve.es/imagenes/rachas-muy-fuertes-viento-baleares-ampurdan-montanas-del-nordeste/01798469116261.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La última semana de 2026 comienza con tiempo estable y subida de temperaturas",
       "link": "https://www.rtve.es/play/videos/el-tiempo/tiempo-estable-subida-temperaturas/17375626/",
       "imagen": "https://img.rtve.es/imagenes/ultima-semana-2026-comienza-tiempo-estable-subida-temperaturas/01798390050755.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Máximas ascienden en Cataluña, Pirineos, Cantábrico oriental, alto Ebro, meseta norte, Ceuta, Melilla y tercio sur",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-261226/17375024/",
       "imagen": "https://img.rtve.es/imagenes/maximas-ascienden-cataluna-pirineos-cantabrico-oriental-alto-ebro-meseta-norte-ceuta-melilla-tercio-sur/01798318504628.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nieblas con probabilidad de ser densas en la meseta norte",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-261226/17374872/",
-      "imagen": "https://img.rtve.es/imagenes/nieblas-probabilidad-ser-densas-meseta-norte/1798295948440.jpg",
       "tipo": "imagen"
     }
   ]
