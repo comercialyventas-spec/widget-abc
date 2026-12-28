@@ -1,15 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "La agenda de conciertos en Granada en 2027",
-      "link": "https://www.ahoragranada.com/noticias/la-agenda-de-conciertos-en-granada-en-2027/",
-      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2026/12/Fito-y-Fitipaldis-1-746x420.jpg",
+      "titulo": "Un montañero muere y su hijo resulta herido tras caer en la cumbre del Veleta en Sierra Nevada",
+      "link": "https://www.ahoragranada.com/noticias/un-montanero-muere-su-hijo-resulta-herido-tras-caer-en-la-cumbre-del-veleta-en-sierra-nevada/",
+      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2026/12/Rescate-montanero-muerto-Veleta-746x420.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Guardia Civil avisa de las \"condiciones extremas\" para los montañeros en Sierra Nevada",
+      "link": "https://www.ahoragranada.com/noticias/la-guardia-civil-avisa-de-las-condiciones-extremas-para-los-montaneros-en-sierra-nevada/",
+      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2026/12/Sierra-Nevada-1-3-746x420.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Auditorio Manuel de Falla despide la Navidad con música, danza y grandes espectáculos",
+      "link": "https://www.ahoragranada.com/noticias/el-auditorio-manuel-de-falla-despide-la-navidad-con-musica-danza-y-grandes-espectaculos/",
+      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2024/11/Auditorio-Manuel-de-Falla-17.jpg",
       "tipo": "imagen"
     },
     {
       "titulo": "Así felicitan la Navidad los ayuntamientos y alcaldes y alcaldesas de Granada y el Área Metropolitana",
       "link": "https://www.ahoragranada.com/noticias/asi-felicitan-la-navidad-los-ayuntamientos-y-alcaldes-y-alcaldesas-de-granada-y-el-area-metropolitana/",
-      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2024/12/Encendido-de-las-luces-de-Navidad-en-Granada-AC-32.jpg",
+      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2024/12/Encendido-de-las-luces-de-Navidad-en-Granada-AC-32-370x207.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Cinco citas para descubrir y disfrutar de la Navidad en Granada",
       "link": "https://www.ahoragranada.com/noticias/cinco-citas-para-descubrir-y-disfrutar-de-la-navidad-en-granada/",
       "imagen": "https://www.ahoragranada.com/wp-content/uploads/2026/12/ENCENDIDO-DE-LUCES-NAVIDAD-2026-CH-62-370x207.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Menús especiales para los hospitalizados en Granada para los días clave de Navidad",
-      "link": "https://www.ahoragranada.com/noticias/menus-especiales-para-los-hospitalizados-en-granada-para-los-dias-clave-de-navidad/",
-      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2025/12/Cocina-hospitalaria-Junta-Andalucia-370x207.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediadores de la Alhambra trasladan la magia de los palacios nazaríes al Materno Infantil",
-      "link": "https://www.ahoragranada.com/noticias/mediadores-de-la-alhambra-trasladan-la-magia-de-los-palacios-nazaries-al-materno-infantil/",
-      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2026/12/Magia-Palacios-Nazari-Alhambra-370x207.jpeg",
       "tipo": "imagen"
     }
   ]
