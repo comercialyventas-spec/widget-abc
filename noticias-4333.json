@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "CIAnuro",
+      "link": "https://www.elfaroastorgano.net/cianuro/",
+      "imagen": "https://www.elfaroastorgano.net/wp-content/uploads/2023/07/ENRIQUE-RAMOS-2.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La Guardia Civil detiene en Lugo a un presunto ciber-delincuente investigado por estafas cometidas en varias provincias españolas",
       "link": "https://www.elfaroastorgano.net/la-guardia-civil-detiene-en-lugo-a-unpresunto-ciber-delincuente-investigado-porestafas-cometidas-en-varias-provinciasespanolas/",
       "imagen": "https://www.elfaroastorgano.net/wp-content/uploads/2026/12/1000271028-819x1024.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Etología política",
       "link": "https://www.elfaroastorgano.net/etologia-politica/",
       "imagen": "https://www.elfaroastorgano.net/wp-content/uploads/2023/07/EDUARDO-SAEZ.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Lux",
-      "link": "https://www.elfaroastorgano.net/lux/",
-      "imagen": "https://www.elfaroastorgano.net/wp-content/uploads/2023/11/ENRIQUE-RAMOS.png",
       "tipo": "imagen"
     }
   ]

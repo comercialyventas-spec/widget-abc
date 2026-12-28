@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Don Quijote",
+      "link": "https://landesspiegel.li/2026/12/don-quijote/",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
       "titulo": "16 Stunden am Tag: Schaeffler testet humanoide Roboter im Dauereinsatz",
       "link": "https://landesspiegel.li/2026/12/16-stunden-am-tag-schaeffler-testet-humanoide-roboter-im-dauereinsatz/",
       "imagen": "",
@@ -29,12 +35,6 @@
       "link": "https://landesspiegel.li/2026/12/universitaetsrat-kuendigt-rektor-christian-frommelt/",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "Friedenslicht aus Bethlehem brennt in Regierung und Landtag",
-      "link": "https://landesspiegel.li/2026/12/friedenslicht-aus-bethlehem-brennt-in-regierung-und-landtag/",
-      "imagen": "https://landesspiegel.li/wp-content/uploads/2026/12/landtag-1-1280x674.jpg",
-      "tipo": "imagen"
     }
   ]
 }

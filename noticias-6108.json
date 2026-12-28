@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Le toit de l’aréna d’Évain s’effondre",
+      "link": "http://journallecitoyen.com/articles/art-13356/",
+      "imagen": "http://journallecitoyen.com/media/original_images/effondrement-arena-evain_9YNZuwz.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Québec inaugure la ZIM en Abitibi-Témiscamingue",
       "link": "http://journallecitoyen.com/articles/art-13355/",
       "imagen": "http://journallecitoyen.com/media/original_images/NTphoto-136_web.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Plus de moyens pour ceux qui veillent sur nos lacs",
       "link": "http://journallecitoyen.com/articles/art-13331/",
       "imagen": "http://journallecitoyen.com/media/original_images/lac_temiscamingue.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hecla Mining vend sa mine Casa Berardi à Orezone",
-      "link": "http://journallecitoyen.com/articles/art-13352/",
-      "imagen": "http://journallecitoyen.com/media/original_images/Casa_Berardi_web.jpg",
       "tipo": "imagen"
     }
   ]

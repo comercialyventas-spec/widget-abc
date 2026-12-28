@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Valladolid 8:45 - 28/12/2026",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-valladolid-8-45-28-12-2026/17376359/",
+      "imagen": "https://img2.rtve.es/a/17376359/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica de Castilla y León 14:10 - 28/12/2026",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/cronica-castilla-leon-14-10-28-12-2026/17376304/",
+      "imagen": "https://img2.rtve.es/a/17376304/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Palencia 08:45 28-12-2026",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-palencia-08-45-28-12-2026/17376053/",
       "imagen": "https://img2.rtve.es/a/17376053/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo Zamora 8:45 - 28/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-zamora-8-45-28-12-26/17375724/",
       "imagen": "https://img2.rtve.es/a/17375724/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Castilla y León 7:45 28/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-castilla-leon-7-45-28-12-2026/17375718/",
-      "imagen": "https://img2.rtve.es/a/17375718/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Soria 8:45 - 28/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-soria-8-45-28-12-26-podcast-rne-radio-nacional/17375696/",
-      "imagen": "https://img2.rtve.es/a/17375696/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

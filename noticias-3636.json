@@ -1,12 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Catalunya fantàstica - Millors moments",
-      "link": "https://www.rtve.es/play/videos/catalunya-fantastica/catalunya-fantastica-millors-moments/17253247/",
-      "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-millors-moments/01798367084795.png",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Catalunya fantàstica - El dimoni",
       "link": "https://www.rtve.es/play/videos/catalunya-fantastica/dimoni-albert-pla/17274365/",
       "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-dimoni/01797805965231.png",
@@ -34,6 +28,12 @@
       "titulo": "Catalunya fantàstica - El monstre de Banyoles",
       "link": "https://www.rtve.es/play/videos/catalunya-fantastica/monstre-banyoles-albert-pla/17157307/",
       "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-monstre-banyoles/01789636343297.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Catalunya fantàstica - Els minairons",
+      "link": "https://www.rtve.es/play/videos/catalunya-fantastica/minairons-albert-pla/17201653/",
+      "imagen": "https://img.rtve.es/imagenes/catalunya-fantastica-els-minairons/01789639846897.png",
       "tipo": "imagen"
     }
   ]
