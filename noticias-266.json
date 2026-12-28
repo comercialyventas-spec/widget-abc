@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Todo es ultraderecha, hasta usted",
+      "link": "https://www.abc.es/espana/galicia/jose-luis-jimenez-ultraderecha-20261223053017-nt.html",
+      "imagen": "https://s1.abcstatics.com/narwhal/1.3.72/assets/images/abc-noticias.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Museo de Pontevedra recupera la música de hace más de un siglo con un concierto de guitarra clásica",
       "link": "https://www.abc.es/espana/galicia/concierto-guitarra-museo-pontevedra-20261227213000-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/mp01-RUlUxb27FFQGiHH4bv26OgI-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La Navidad vuelve a reunir a los mayores gallegos que viven solos",
       "link": "https://www.abc.es/espana/galicia/navidad-vuelve-reunir-mayores-gallegos-viven-solos-20261227181915-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/EuropaPress_7189961_celebraciones_navidad_residencia_zapillo_almeria-Rw77BjVGuOI8R0Qo3X6SSTM-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Recta final para estrenar la protonterapia en la sanidad pública gallega",
-      "link": "https://www.abc.es/espana/galicia/galicia-encara-recta-final-estrenar-protonterapia-sanidad-20261227113810-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/261222_Pte_Sanidade_Protonterapia_DCS_02-RqlUmFP4OfZKP0E47f15rVL-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]

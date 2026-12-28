@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La última semana del año arranca con viento y frío en Bariloche, y el calor llega para Año Nuevo",
+      "link": "https://barilochediario.com/noticias/semana-con-viento-y-frio-en-bariloche-y-calor-para-ano-nuevo-my6pfzpb",
+      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/semana-con-viento-y-frio-en-bariloche-y-calor-para-ano-nuevo-my6pfzpb-1798427743369.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Vuelve el calor a Bariloche: se espera un fin de año con hasta 26 grados y sin viento",
       "link": "https://barilochediario.com/noticias/vuelve-el-calor-a-bariloche-para-despedir-el-ano-my6cl4qi",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/vuelve-el-calor-a-bariloche-para-despedir-el-ano-my6cl4qi-1798406148092.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Más de 16.000 estudiantes participaron de los Juegos Rionegrinos 2026: el balance del año",
       "link": "https://barilochediario.com/noticias/mas-de-16-000-estudiantes-jugaron-los-juegos-rionegrinos-my53lanb",
       "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/mas-de-16-000-estudiantes-jugaron-los-juegos-rionegrinos-my53lanb-1798330572870.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Miguel Lamperti, histórica figura del pádel mundial, llega a Bariloche para una exhibición",
-      "link": "https://barilochediario.com/noticias/miguel-lamperti-llega-a-bariloche-con-una-exhibicion-my53l0i8",
-      "imagen": "https://lddreeuizewhxrwtbqpz.supabase.co/storage/v1/object/public/article-images/miguel-lamperti-llega-a-bariloche-con-una-exhibicion-my53l0i8-1798330559993.webp",
       "tipo": "imagen"
     }
   ]

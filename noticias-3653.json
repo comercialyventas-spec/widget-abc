@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nous guerrers - La Nau Gaudí de Mataró",
+      "link": "https://www.rtve.es/play/videos/nous-guerrers/nau-gaudi-mataro-erik-harley/17234824/",
+      "imagen": "https://img.rtve.es/imagenes/nous-guerrers-nau-gaudi-mataro/01790946062824.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nous guerrers - La cripta de la Colònia Güell",
       "link": "https://www.rtve.es/play/videos/nous-guerrers/cripta-colonia-guell-erik-harley/17244704/",
       "imagen": "https://img.rtve.es/imagenes/nous-guerrers-cripta-colonia-guell/01790944715453.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Nous guerrers - La Casa Batlló",
       "link": "https://www.rtve.es/play/videos/nous-guerrers/casa-batllo-erik-harley/17215309/",
       "imagen": "https://img.rtve.es/imagenes/nous-guerrers-casa-batllo/01790937065098.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nous guerrers - El Park Güell",
-      "link": "https://www.rtve.es/play/videos/nous-guerrers/park-guell-erik-harley/17244709/",
-      "imagen": "https://img.rtve.es/imagenes/nous-guerrers-park-guell/01790934682742.jpg",
       "tipo": "imagen"
     }
   ]

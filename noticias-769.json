@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Lo que no preguntamos sobre el pescado",
+      "link": "https://www.eldiario.es/caballodenietzsche/no-preguntamos-pescado_132_13760676.html",
+      "imagen": "https://static.eldiario.es/clip/34dcf705-8fef-4b96-8fab-293f060b7257_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Veganuary y la tradición",
       "link": "https://www.eldiario.es/caballodenietzsche/veganuary-tradicion_132_13755379.html",
       "imagen": "https://static.eldiario.es/clip/2aff4a4c-75fd-43bd-abcb-c7d41b8678ae_16-9-discover-aspect-ratio_default_0_x1618y85.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El asesinato de un oso",
       "link": "https://www.eldiario.es/caballodenietzsche/asesinato-oso_132_13707106.html",
       "imagen": "https://static.eldiario.es/clip/daaa94b7-4cd3-4ece-a5fc-7548d94740ff_16-9-discover-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La gramática del especismo",
-      "link": "https://www.eldiario.es/caballodenietzsche/gramatica-especismo_132_13721105.html",
-      "imagen": "https://static.eldiario.es/clip/aff578e1-5221-4c24-904e-11884182d750_16-9-discover-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]
