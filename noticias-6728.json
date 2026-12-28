@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Planning a fireworks display? Tshwane says these rules apply",
+      "link": "https://www.citizen.co.za/news/south-africa/planning-fireworks-display-tshwane-rules/",
+      "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/fireworks.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "PICTURES: Mzansi Ballet brings a festive twist to the stage",
+      "link": "https://www.citizen.co.za/multimedia/picture-mzansi-ballet-brings-a-festive-twist-to-the-stage/",
+      "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/mzansi-ballet-7.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Safran invests R150m in military parachute plant at Dube TradePort",
       "link": "https://www.citizen.co.za/business/safran-invests-r150m-in-military-parachute-plant-at-dube-tradeport/",
       "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/Safran-Sod-Turning-744x344-1.jpg",
@@ -22,18 +34,6 @@
       "titulo": "‘World fails to confront’ Trump as US strikes Havana",
       "link": "https://www.citizen.co.za/news/south-africa/politics/world-fails-to-confront-trump-as-us-strikes-havana/",
       "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/Donald-.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "A year of arrests: The dramatic fall of Julius Mkhwanazi in 2026",
-      "link": "https://www.citizen.co.za/news/year-of-arrests-fall-of-julius-mkhwanazi/",
-      "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/11/EMPD-deputy-chief-Julius-Mkhwanazi-2026-arrests.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "URC derbies could define difficult January period for SA teams",
-      "link": "https://www.citizen.co.za/sport/rugby/sa-urc-derbies-define-difficult-january/",
-      "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/Stormers-v-Bulls_resized.jpg",
       "tipo": "imagen"
     }
   ]
