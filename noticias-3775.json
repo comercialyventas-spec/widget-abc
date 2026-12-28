@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los últimos ataques rusos contra infraestructuras en Ucrania dejan al menos cuatro muertos",
+      "link": "https://www.rtve.es/noticias/20261228/guerra-ucrania-rusia-infraestructuras-tregua-ano-nuevo/17375620.shtml",
+      "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-infraestructuras-tregua-ano-nuevo/01798436198556.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Al menos dos mujeres muertas y 24 heridos por la caída de los restos de un misil hutí interceptado en Riad",
       "link": "https://www.rtve.es/noticias/20261226/muertos-caida-restos-misil-huti-interceptado-riad/17374931.shtml",
       "imagen": "https://img.rtve.es/imagenes/muertos-caida-restos-misil-huti-interceptado-riad/01798303041681.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Ucrania vuelve a atacar el puente de Crimea y mata a tres personas en Lugansk días antes de la tregua navideña",
       "link": "https://www.rtve.es/noticias/20261218/guerra-ucrania-rusia-bombardeos-lugansk/17365412.shtml",
       "imagen": "https://img.rtve.es/imagenes/guerra-ucrania-rusia-bombardeos-lugansk/01797575953169.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Guterres se despide de la ONU sin su sucesión resuelta y con la reforma del Consejo de Seguridad pendiente",
-      "link": "https://www.rtve.es/noticias/20261216/guterres-despide-ataque-israel-cascos-azules-siria-pide-reforma-consejo-seguridad/17360949.shtml",
-      "imagen": "https://img.rtve.es/imagenes/guterres-despide-ataque-israel-cascos-azules-siria-pide-reforma-consejo-seguridad/01797442069247.jpg",
       "tipo": "imagen"
     }
   ]

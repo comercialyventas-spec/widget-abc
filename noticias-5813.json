@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Incendio destruyó una propiedad abandonada en La Cruz",
+      "link": "https://www.observador.cl/incendio-destruyo-una-propiedad-abandonada-en-la-cruz/",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
       "titulo": "Camión paraguayo volcó en plena bajada del camino internacional Los Libertadores",
       "link": "https://www.observador.cl/camion-paraguayo-volco-los-libertadores/",
       "imagen": "https://www.observador.cl/wp-content/uploads/2026/12/Accidente-Los-Andes.jpg",
@@ -29,12 +35,6 @@
       "link": "https://www.observador.cl/manganeso-aguas-riego-rio-maipo/",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "Detienen en Viña del Mar a hombre que mantenía cuatro órdenes de detención vigentes",
-      "link": "https://www.observador.cl/vina-del-mar-detenido-cuatro-ordenes-revolver/",
-      "imagen": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f694.png",
-      "tipo": "imagen"
     }
   ]
 }

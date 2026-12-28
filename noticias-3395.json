@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sinfonía de la mañana - Arthur Rubinstein - 28/12/26",
+      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/arthur-rubinstein-28-12-26/17375745/",
+      "imagen": "https://img2.rtve.es/a/17375745/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sinfonía de la mañana - Nunca pasa nada en Limay y las mejores “Músicas de” - 25/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/nunca-pasa-nada-limay-mejores-musicas-25-12-26/17374257/",
       "imagen": "https://img2.rtve.es/a/17374257/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Sinfonía de la mañana - El talento precoz de Julian Scriabin - 21/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/talento-precoz-julian-scriabin-21-12-26/17368690/",
       "imagen": "https://img2.rtve.es/a/17368690/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sinfonía de la mañana - Antonio Salieri y La Música de Ernesto Monsalve - 18/12/26",
-      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/antonio-salieri-musica-ernesto-monsalve-18-12-26/17365603/",
-      "imagen": "https://img2.rtve.es/a/17365603/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

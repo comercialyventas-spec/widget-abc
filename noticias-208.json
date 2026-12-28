@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Derrumbe de edificio deja un muerto y varios desaparecidos en Alemania",
+      "link": "https://www.dw.com/es/derrumbe-de-edificio-deja-un-muerto-y-varios-desaparecidos-en-alemania/a-80306765",
+      "imagen": "https://static.dw.com/image/80302918_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nueva York emite alerta de viaje para el lunes por segunda tormenta",
       "link": "https://www.dw.com/es/nueva-york-emite-alerta-de-viaje-para-el-lunes-por-segunda-tormenta/a-80302571",
       "imagen": "https://static.dw.com/image/80293495_6.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Disturbios tras protesta contra gobierno en Israel dejan 100 detenidos",
       "link": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351",
       "imagen": "https://static.dw.com/image/80299696_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Trump dice que no firmará ley de control de chips que rechaza China",
-      "link": "https://www.dw.com/es/trump-dice-que-no-firmará-ley-de-control-de-chips-que-rechaza-china/a-80302350",
-      "imagen": "https://static.dw.com/image/80293762_6.jpg",
       "tipo": "imagen"
     }
   ]

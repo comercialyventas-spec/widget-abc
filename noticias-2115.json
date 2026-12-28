@@ -1,12 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Opinión Toda la opinión Columnas Nuestras firmas Viñetas",
-      "link": "https://www.infolibre.es/opinion/",
-      "imagen": "https://static.infolibre.es/clip/1a7a851f-f667-4952-b7c0-465a4786f217_source-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "España en retroceso democrático",
       "link": "https://www.infolibre.es/opinion/plaza-publica/espana-retroceso-democratico_129_2243223.html",
       "imagen": "https://static.infolibre.es/clip/eefde2ee-d8da-4354-844f-ed10a9c6aa17_source-aspect-ratio_default_0.jpg",
@@ -34,6 +28,12 @@
       "titulo": "Quien tiene el poder maneja el diccionario (II): prioridad nacional es discriminación",
       "link": "https://www.infolibre.es/opinion/columnas/en-transicion/maneja-diccionario-ii-prioridad-nacional-discriminacion_129_2243270.html",
       "imagen": "https://static.infolibre.es/clip/aa9ee139-21c3-4893-bce9-9323c2eac970_source-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Derechos sociales amenazados",
+      "link": "https://www.infolibre.es/opinion/plaza-publica/derechos-sociales-amenazados_129_2243146.html",
+      "imagen": "https://static.infolibre.es/clip/dbb6c2a9-0454-4704-9c52-203b8ce6b76c_source-aspect-ratio_default_0.jpeg",
       "tipo": "imagen"
     }
   ]

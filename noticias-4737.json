@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "A tax test: In conservative Wyoming, voters defeated Proposition 1",
+      "link": "https://wyofile.com/in-conservative-wyoming-voters-defeated-major-property-tax-cut/",
+      "imagen": "https://wyofile.com/wp-content/uploads/GS-AH-Prop1-Protest-Shell-Canyon-300x212.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "It was carnage: Climate extremes wreaked havoc on Wyoming in 2026",
       "link": "https://wyofile.com/it-was-carnage-climate-extremes-wreaked-havoc-on-wyoming-in-2026/",
       "imagen": "https://wyofile.com/wp-content/uploads/DB-2026-wild-weather-EOY-122426-300x225.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Do scavengers sense chronic wasting disease? Wyoming study finds they do, preferring CWD-free meat",
       "link": "https://wyofile.com/do-scavengers-sense-chronic-wasting-disease-wyoming-study-finds-they-do-preferring-cwd-free-meat/",
       "imagen": "https://wyofile.com/wp-content/uploads/UW-Clapp-CWD-scavenger-eagle-300x184.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Protect people, protect wild game",
-      "link": "https://wyofile.com/protect-people-protect-wild-game/",
-      "imagen": "https://wyofile.com/wp-content/uploads/AlexLang2009-300x200.jpg",
       "tipo": "imagen"
     }
   ]

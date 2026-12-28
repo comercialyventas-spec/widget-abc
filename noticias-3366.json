@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Edició Matí Catalunya - 28/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-catalunya-28-12-2026/17375928/",
+      "imagen": "https://img2.rtve.es/a/17375928/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Edició Matí Catalunya 7.45h - 28/12/2026",
+      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-catalunya-745h-28-01-2026/17375767/",
+      "imagen": "https://img2.rtve.es/a/17375767/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Edició Migdia Catalunya - 24/12/2026",
       "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-migdia-catalunya-24-12-2026/17373767/",
       "imagen": "https://img2.rtve.es/a/17373767/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Edició Matí Catalunya - 23/12/2026",
       "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-catalunya-23-12-2026/17372083/",
       "imagen": "https://img2.rtve.es/a/17372083/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Migdia Catalunya - 22/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-migdia-catalunya-22-12-2026/17371078/",
-      "imagen": "https://img2.rtve.es/a/17371078/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Edició Matí Catalunya 7.45h - 22/12/2026",
-      "link": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-mati-catalunya-745h-22-12-2026/17370558/",
-      "imagen": "https://img2.rtve.es/a/17370558/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

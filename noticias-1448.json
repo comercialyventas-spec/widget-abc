@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
+      "link": "https://www.eldiario.es/economia/precio-medio-suelo-urbano-aumento-22-7-tercer-trimestre-vivienda_1_13761259.html",
+      "imagen": "https://static.eldiario.es/clip/890122cc-5512-4ca7-bf26-f81ed5addbc6_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Los gladiadores frente a los pensionistas",
+      "link": "https://www.eldiario.es/economia/gladiadores-frente-pensionistas_129_13758256.html",
+      "imagen": "https://static.eldiario.es/clip/d26cf0ae-6eb7-4a55-96fb-b692d0d54735_avatar-200-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Brasil lanza su ofensiva contra las grandes tecnológicas: más control y un impuesto a sus ingresos",
       "link": "https://www.eldiario.es/tecnologia/brasil-lanza-ofensiva-grandes-tecnologicas-control-impuesto-ingresos_1_13756581.html",
       "imagen": "https://static.eldiario.es/clip/aba98dbe-a7b3-47c3-b152-e29ab277e95d_16-9-discover-aspect-ratio_default_0_x665y321.jpg",
@@ -19,21 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "No hay agujero fiscal en España",
-      "link": "https://www.eldiario.es/economia/no-hay-agujero-fiscal-espana_129_13754236.html",
-      "imagen": "https://static.eldiario.es/clip/b0d4f24d-4d9f-434f-b154-8e8dfcd78402_avatar-200-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Por qué este 2026 ha sido el mejor año para Internet",
-      "link": "https://www.eldiario.es/tecnologia/2026-sido-mejor-ano-internet_129_13753281.html",
-      "imagen": "https://static.eldiario.es/clip/1e5e3a8f-6312-44c2-b73c-b385a8534ebb_avatar-200-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El rey que reinará con un gobierno de derecha extrema",
-      "link": "https://www.eldiario.es/opinion/zona-critica/rey-reinara-gobierno-derecha-extrema_129_13759073.html",
-      "imagen": "https://static.eldiario.es/clip/a05ebcd3-5357-4d97-9982-d4957670579b_avatar-200-aspect-ratio_default_0.jpeg",
+      "titulo": "Las consultas del Rey y las incógnitas de una nueva mayoría",
+      "link": "https://www.eldiario.es/opinion/zona-critica/consultas-rey-incognitas-nueva-mayoria_129_13760702.html",
+      "imagen": "https://static.eldiario.es/clip/e94f1310-cf2f-4e60-ad40-c9a15bd68921_avatar-200-aspect-ratio_default_0.jpeg",
       "tipo": "imagen"
     }
   ]
