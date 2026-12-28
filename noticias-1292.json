@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Caos en la alta velocidad: los viajeros de un Ouigo Barcelona-Madrid, atrapados en el tren",
+      "link": "https://www.mediterraneodigital.com/sucesos-espana/ouigo-barcelona-madrid-incidente",
+      "imagen": "https://www.mediterraneodigital.com/images/2026/12/ouigo.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Detenido un hombre de origen africano tras apuñalar a tres ancianos en un parque de Bilbao",
       "link": "https://www.mediterraneodigital.com/sucesos-espana/detenido-africano-apunalar-tres-ancianos-bilbao",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/bilbao.jpg",
@@ -22,12 +28,6 @@
       "titulo": "Detenido por intentar matar a patadas en la cabeza a un hombre y dejarle el cráneo hundido",
       "link": "https://www.mediterraneodigital.com/sucesos-espana/barrio-la-soledad-palma",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/detenido.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pelea multitudinaria en el Metro de Sagrera de Barcelona",
-      "link": "https://www.mediterraneodigital.com/sucesos-espana/metro-de-sagrera",
-      "imagen": "https://www.mediterraneodigital.com/images/2026/12/metro-sagrera.jpg",
       "tipo": "imagen"
     }
   ]

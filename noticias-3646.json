@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Beatus Ille - Fuentidueña",
+      "link": "https://www.rtve.es/play/videos/beatus-ille/fuentiduena/17375506/",
+      "imagen": "https://img.rtve.es/imagenes/beatus-ille-fuentiduena/01798396086127.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Beatus Ille - Arenillas",
       "link": "https://www.rtve.es/play/videos/beatus-ille/arenillas/17368268/",
       "imagen": "https://img.rtve.es/imagenes/beatus-ille-arenillas/01797793150415.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Beatus Ille - Salinas",
       "link": "https://www.rtve.es/play/videos/beatus-ille/salinas/17325697/",
       "imagen": "https://img.rtve.es/imagenes/beatus-ille-salinas/01795371960611.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Beatus Ille - Pastrana",
-      "link": "https://www.rtve.es/play/videos/beatus-ille/pastrana/17315113/",
-      "imagen": "https://img.rtve.es/imagenes/beatus-ille-pastrana/01794766873253.jpg",
       "tipo": "imagen"
     }
   ]

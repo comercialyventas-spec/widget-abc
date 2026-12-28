@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Aquí la Tierra - 27/12/26",
+      "link": "https://www.rtve.es/play/videos/aqui-la-tierra/27-12-26/17375525/",
+      "imagen": "https://img.rtve.es/imagenes/aqui-tierra-271226/01798401924693.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Descubre los canelones de Sant Esteve",
       "link": "https://www.rtve.es/play/videos/aqui-la-tierra/descubre-canelones-sant-esteve/17373048/",
       "imagen": "https://img.rtve.es/imagenes/descubre-canelones-sant-esteve/01798058326366.png",
@@ -28,12 +34,6 @@
       "titulo": "Aquí la Tierra - 23/12/26",
       "link": "https://www.rtve.es/play/videos/aqui-la-tierra/23-12-26/17373012/",
       "imagen": "https://img.rtve.es/imagenes/aqui-tierra-231226/01798056637582.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Por qué se abre y se cierra la capa de ozono?",
-      "link": "https://www.rtve.es/play/videos/aqui-la-tierra/se-abre-se-cierra-capa-ozono/17372769/",
-      "imagen": "https://img.rtve.es/imagenes/se-abre-se-cierra-capa-ozono/01798042071881.png",
       "tipo": "imagen"
     }
   ]

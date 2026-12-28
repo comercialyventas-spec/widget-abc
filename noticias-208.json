@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Disturbios tras protesta contra gobierno en Israel dejan 100 detenidos",
+      "link": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351",
+      "imagen": "https://static.dw.com/image/80299696_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Trump dice que no firmará ley de control de chips que rechaza China",
+      "link": "https://www.dw.com/es/trump-dice-que-no-firmará-ley-de-control-de-chips-que-rechaza-china/a-80302350",
+      "imagen": "https://static.dw.com/image/80293762_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Al menos 21 muertos en Camerún en estampida previa a un concierto",
       "link": "https://www.dw.com/es/al-menos-21-muertos-en-camerún-en-estampida-previa-a-un-concierto/a-80301962",
       "imagen": "https://static.dw.com/image/80300905_6.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
       "link": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086",
       "imagen": "https://static.dw.com/image/80279921_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Presidente libanés denuncia “escalada peligrosa” tras ataque israelí",
-      "link": "https://www.dw.com/es/presidente-libanés-denuncia-escalada-peligrosa-tras-ataque-israelí/a-80300740",
-      "imagen": "https://static.dw.com/image/76838390_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Indonesia desmiente que vaya a recibir sistema antimisiles de Turquía",
-      "link": "https://www.dw.com/es/indonesia-desmiente-que-vaya-a-recibir-sistema-antimisiles-de-turquía/a-80300697",
-      "imagen": "https://static.dw.com/image/48830886_6.jpg",
       "tipo": "imagen"
     }
   ]

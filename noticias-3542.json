@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sorteo ONCE - 27/12/26",
+      "link": "https://www.rtve.es/play/videos/sorteos-once/27-12-26/17375569/",
+      "imagen": "https://img.rtve.es/imagenes/sorteo-once-271226/01798406231517.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sorteo ONCE - 26/12/26",
       "link": "https://www.rtve.es/play/videos/sorteos-once/26-12-26/17375036/",
       "imagen": "https://img.rtve.es/imagenes/sorteo-once-261226/01798319547031.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Sorteo ONCE - 22/12/26",
       "link": "https://www.rtve.es/play/videos/sorteos-once/22-12-26/17371607/",
       "imagen": "https://img.rtve.es/imagenes/sorteo-once-221226/01797973750142.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sorteo ONCE - 21/12/26",
-      "link": "https://www.rtve.es/play/videos/sorteos-once/21-12-26/17369915/",
-      "imagen": "https://img.rtve.es/imagenes/sorteo-once-211226/01797887393091.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine - Wicked. Parte I",
+      "link": "https://www.rtve.es/play/videos/cine-internacional/wicked-parte/17372796/",
+      "imagen": "https://img.rtve.es/imagenes/cine-wicked-parte/01798045899770.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine - Las últimas vacaciones",
       "link": "https://www.rtve.es/play/videos/cine-internacional/ultimas-vacaciones/16883132/",
       "imagen": "https://img.rtve.es/imagenes/cine-ultimas-vacaciones/01767621605221.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine - Ahora los padres son ellos",
       "link": "https://www.rtve.es/play/videos/cine-internacional/ahora-padres-son-ellos/6487478/",
       "imagen": "https://img.rtve.es/imagenes/cine-ahora-padres-son-ellos/1649786859782.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine - El cazador y la reina del hielo",
-      "link": "https://www.rtve.es/play/videos/cine-internacional/cazador-reina-hielo/16667633/",
-      "imagen": "https://img.rtve.es/imagenes/cine-cazador-reina-del-hielo/01752741966295.jpg",
       "tipo": "imagen"
     }
   ]
