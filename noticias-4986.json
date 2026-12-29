@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La orden de Victoria Tejeda que, según empleados del Ministerio, nadie la cumple",
+      "link": "https://www.cfin.com.ar/se-comenta/victoria-tejeda-vehiculos-oficiales-ministerio-desarrollo-social/",
+      "imagen": "https://www.cfin.com.ar/wp-content/uploads/2026/06/tejeda.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cierra un histórico tambo en Catamarca y despiden a 30 trabajadores: la actividad lechera será reemplazada por ganadería",
       "link": "https://www.cfin.com.ar/economia/milkaut-noa-cierre-tambo-despidos-catamarca/",
       "imagen": "https://www.cfin.com.ar/wp-content/uploads/2023/04/tambos.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Julián Palacios, tras el accidente en La Pampa: qué pasará con su futuro futbolístico",
       "link": "https://www.cfin.com.ar/futbol/julian-palacios-futuro-futbolistico-union-newells/",
       "imagen": "https://www.cfin.com.ar/wp-content/uploads/2026/12/julianpalacios-union.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Grave agresión en el Parque del Sur: un nene está en terapia y buscan testigos",
-      "link": "https://www.cfin.com.ar/especiales/nene-12-anos-agredido-parque-del-sur-santa-fe/",
-      "imagen": "https://www.cfin.com.ar/wp-content/uploads/2026/12/parquesur-santafe.jpg",
       "tipo": "imagen"
     }
   ]

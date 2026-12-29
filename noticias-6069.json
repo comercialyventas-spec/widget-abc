@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "La Policía decomisa seis antenas Starlink en el tejado de la cárcel de Palmasola",
+      "link": "https://jornada.com.bo/la-policia-decomisa-seis-antenas-starlink-en-el-tejado-de-la-carcel-de-palmasola/",
+      "imagen": "https://jornada.com.bo/wp-content/uploads/2026/12/La-Policia-decomisa-seis-antenas-Starlink-en-el-tejado-de-la-carcel-de-Palmasola.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Gobierno asigna 500 policías a Santa Cruz afectada por el crimen organizado",
       "link": "https://jornada.com.bo/el-gobierno-asigna-500-policias-a-santa-cruz-afectada-por-el-crimen-organizado/",
       "imagen": "https://jornada.com.bo/wp-content/uploads/2026/12/El-Gobierno-asigna-500-policias-a-Santa-Cruz-afectada-por-el-crimen-organizado.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Paz pide evitar «escalada de tensiones» y «privilegiar» diálogo tras ataque de EE.UU. a Cuba",
+      "link": "https://jornada.com.bo/paz-pide-evitar-escalada-de-tensiones-y-privilegiar-dialogo-tras-ataque-de-eeuu-a-cuba/",
+      "imagen": "https://jornada.com.bo/wp-content/uploads/2026/12/Rodrigo-Paz.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "La escalada del crimen organizado amenaza a la fuerza pública y a la sociedad en el país",
       "link": "https://jornada.com.bo/la-escalada-del-crimen-organizado-amenaza-a-la-fuerza-publica-y-a-la-sociedad-en-el-pais/",
       "imagen": "https://jornada.com.bo/wp-content/uploads/2026/12/integrantes-de-la-Policia.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Paz se declara en «estado de desastre» ante emergencia por las lluvias",
-      "link": "https://jornada.com.bo/la-paz-se-declara-en-estado-de-desastre-ante-emergencia-por-las-lluvias/",
-      "imagen": "https://jornada.com.bo/wp-content/uploads/2026/12/La-Paz-se-declara-en-estado-de-desastre-ante-emergencia-por-las-lluvias.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Niño golpea a Latinoamérica con inundaciones, sequías y temperaturas récord",
-      "link": "https://jornada.com.bo/el-nino-golpea-a-latinoamerica-con-inundaciones-sequias-y-temperaturas-record/",
-      "imagen": "https://jornada.com.bo/wp-content/uploads/2026/12/El-Nino-golpea-a-Latinoamerica-con-inundaciones-sequias-y-temperaturas-record.jpg",
       "tipo": "imagen"
     }
   ]
