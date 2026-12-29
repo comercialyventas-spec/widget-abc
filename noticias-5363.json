@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Read The Texas Tribune’s best data journalism of 2026",
+      "link": "https://feeds.texastribune.org/link/16799/17578284/texas-data-visuals-charts-maps-top-stories-2026",
+      "imagen": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/04/story-art-3-scaled.png?fit=1024%2C683&ssl=1",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Conservation groups ask Texas to open bidding on Boca Chica State Park as SpaceX seeks to buy it",
       "link": "https://feeds.texastribune.org/link/16799/17578137/texas-boca-chica-state-park-spacex-conservation-groups-bid",
       "imagen": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20261227-Boca-Chica-Starbase-032.jpg?fit=1024%2C683&ssl=1",
@@ -28,12 +34,6 @@
       "titulo": "A look at some of The Texas Tribune’s best reads of 2026",
       "link": "https://feeds.texastribune.org/link/16799/17577868/texas-tribune-best-reads-2026",
       "imagen": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/Greenlee-Mystic-Senate-Portraits-55-copy-1.jpg?fit=1024%2C683&ssl=1",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Former North Texas congressman Martin Frost, 84, dies",
-      "link": "https://feeds.texastribune.org/link/16799/17577599/texas-former-congressman-martin-frost",
-      "imagen": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20021107-Martin-Frost-REUTERS-scaled.jpg?fit=1024%2C683&ssl=1",
       "tipo": "imagen"
     }
   ]
