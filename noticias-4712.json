@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Vuelos de Houston a Cuba tras el ataque de EE. UU. en La Habana",
+      "link": "https://prensadehouston.com/noticias/locales/vuelos-houston-cuba-ataque-la-habana/",
+      "imagen": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f5e3.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "A qué hora cierran H-E-B y Target en Houston el 24 de diciembre",
       "link": "https://prensadehouston.com/noticias/locales/horarios-heb-target-houston-nochebuena-2026/",
       "imagen": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f5e3.png",
@@ -28,12 +34,6 @@
       "titulo": "Caminata de Año Nuevo en Brazos Bend, gratis para menores de 13 años",
       "link": "https://prensadehouston.com/noticias/locales/caminata-ano-nuevo-brazos-bend-2027/",
       "imagen": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f5e3.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "The Angry Birds Movie 3 llega a los cines el 23 de diciembre",
-      "link": "https://prensadehouston.com/entretenimiento/estrenos/angry-birds-movie-3/",
-      "imagen": "https://prensadehouston.com/wp-content/uploads/2026/12/AB3_JS_CharacterPoster_Online_Digital_KeyArt_2025x3000_FIN-scaled.jpg",
       "tipo": "imagen"
     }
   ]

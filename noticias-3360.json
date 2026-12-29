@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Cadena de Cocinas 214. Marmío Sidrería",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/cadena-cocinas-214-marmio-sidreria-croquetas-fritos-pixin-oviedo-asturias/17377128/",
+      "imagen": "https://img2.rtve.es/a/17377128/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "BanksyAstur POLA Salú Mental",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/banksyastur-pola-salu-mental-calendario-solidario-toponimia-pueblos-asturias/17377111/",
+      "imagen": "https://img2.rtve.es/a/17377111/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Andrómeda",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/andromeda-susanawild-martinaltes-novela-negra-oviedo-asturias/17377104/",
+      "imagen": "https://img2.rtve.es/a/17377104/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Dixebra cumple 40",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/dixebra-cumple-40-rock-folk-asturianu-aviles-asturias/17377094/",
+      "imagen": "https://img2.rtve.es/a/17377094/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Asturias 28/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-28-12-26/17376300/",
       "imagen": "https://img2.rtve.es/a/17376300/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "Informativo Asturias Mañana 28/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-28-12-26/17375651/",
       "imagen": "https://img2.rtve.es/a/17375651/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Asturias 27/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-27-12-26/17375295/",
-      "imagen": "https://img2.rtve.es/a/17375295/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Asturias 26/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-26-12-26/17374808/",
-      "imagen": "https://img2.rtve.es/a/17374808/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Asturias 24/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-24-12-26/17373744/",
-      "imagen": "https://img2.rtve.es/a/17373744/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Asturias Mañana 24/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-24-12-26/17373734/",
-      "imagen": "https://img2.rtve.es/a/17373734/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

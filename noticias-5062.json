@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "#TeExplicamosElDía | Lunes 28 de diciembre",
+      "link": "https://eldiario.com/2026/12/28/ataque-militar-cuba/",
+      "imagen": "https://eldiario.com/wp-content/uploads/2026/12/eec9c9d99ddf9ccd719c81c1c6ee4254418720f5.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Poder Ciudadano inició la revisión de la lista de aspirantes a magistrados del TSJ",
       "link": "https://eldiario.com/2026/12/28/revision-aspirantes-magistrados-tsj/",
       "imagen": "https://eldiario.com/wp-content/uploads/2026/06/Larry-Devoe.jpg",
@@ -28,12 +34,6 @@
       "titulo": "María Corina Machado respaldó las acciones militares de EE UU en Cuba",
       "link": "https://eldiario.com/2026/12/28/machado-apoyo-ee-uu-cuba/",
       "imagen": "https://eldiario.com/wp-content/uploads/2026/12/4beae440e6ac49113d8fb5bf6004e4eeffbd021b.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El mundo se divide entre rechazo y apoyo al ataque de EE UU en Cuba",
-      "link": "https://eldiario.com/2026/12/28/ataque-ee-uu-cuba/",
-      "imagen": "https://eldiario.com/wp-content/uploads/2026/12/cuba-2.jpg",
       "tipo": "imagen"
     }
   ]

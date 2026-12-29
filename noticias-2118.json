@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Opinión Toda la opinión Columnas Nuestras firmas Viñetas",
+      "link": "https://www.infolibre.es/opinion/",
+      "imagen": "https://static.infolibre.es/clip/1a7a851f-f667-4952-b7c0-465a4786f217_source-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cuba y la ley de la selva de Trump",
+      "link": "https://www.infolibre.es/opinion/plaza-publica/cuba-ley-selva-trump_129_2243586.html",
+      "imagen": "https://static.infolibre.es/clip/12f8a336-4492-4d8a-a46f-2ed1c5a640cc_16-9-discover-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "España en retroceso democrático",
       "link": "https://www.infolibre.es/opinion/plaza-publica/espana-retroceso-democratico_129_2243223.html",
-      "imagen": "https://static.infolibre.es/clip/2af5ce40-4b02-4df4-baee-bd6e959e8a0c_16-9-discover-aspect-ratio_default_0.jpg",
+      "imagen": "https://static.infolibre.es/clip/2af5ce40-4b02-4df4-baee-bd6e959e8a0c_16-9-discover-aspect-ratio_50p_0.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Derechos sociales amenazados",
       "link": "https://www.infolibre.es/opinion/plaza-publica/derechos-sociales-amenazados_129_2243146.html",
       "imagen": "https://static.infolibre.es/clip/436b6f53-c6d4-4675-975b-f33f41621e21_16-9-discover-aspect-ratio_50p_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La expulsión masiva de inmigrantes empobrecerá a España",
-      "link": "https://www.infolibre.es/opinion/plaza-publica/expulsion-masiva-inmigrantes-empobrecera-espana_129_2243099.html",
-      "imagen": "https://static.infolibre.es/clip/73fc0824-0cf7-4dbf-a7d4-3a039d69f84c_16-9-discover-aspect-ratio_50p_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Riemann, sujétame el cubata",
-      "link": "https://www.infolibre.es/opinion/plaza-publica/riemann-sujetame-cubata_129_2243145.html",
-      "imagen": "https://static.infolibre.es/clip/bd5480bd-4849-49b9-8374-0638a6d58306_16-9-discover-aspect-ratio_50p_0.jpg",
       "tipo": "imagen"
     }
   ]

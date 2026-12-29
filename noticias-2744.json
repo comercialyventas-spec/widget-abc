@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Las portadas del día",
+      "link": "https://www.marca.com/futbol/album/2026/12/29/portadas-dia.html",
+      "imagen": "https://phantom.estaticos-marca.com/c4a15a51e6256eca196a4dba7088e736/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/29/17985040476194.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Espanyol de los Javis",
+      "link": "https://www.marca.com/futbol/2026/12/28/espanyol-javis.html",
+      "imagen": "https://phantom.estaticos-marca.com/21d998c18dd9197b54acdae03949d242/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/28/17984974442538.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Doraemon, el secreto mejor guardado del Betis que busca el triplete",
+      "link": "https://www.marca.com/futbol/2026/12/28/doraemon-secreto-mejor-guardado-betis-busca-triplete.html",
+      "imagen": "https://phantom.estaticos-marca.com/02886240438e3ef45458033ce29b40e0/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/28/17984970894031.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Recital de los gemelos Mateo para conducir al Madrid a semis y el PSG elimina al Barça",
       "link": "https://www.marca.com/futbol/2026/12/28/recital-gemelos-mateo-conducir-madrid-semis-psg-elimina-barca.html",
       "imagen": "https://phantom.estaticos-marca.com/27a1862f685f194238a1f2ceee41274f/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/28/17984880881614.jpg",
@@ -16,24 +34,6 @@
       "titulo": "LaLiga distingue en Dubái a Lamine y Flick... pero no se olvida del Real Madrid",
       "link": "https://www.marca.com/futbol/2026/12/28/laliga-distingue-dubai-lamine-flick-olvida-real-madrid.html",
       "imagen": "https://phantom.estaticos-marca.com/a2e548849e8562d06e4ac59b662b7a78/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/28/17984733852295.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los Globe Soccer se llenan de estrellas",
-      "link": "https://www.marca.com/futbol/album/2026/12/28/globe-soccer-llenan-estrellas.html",
-      "imagen": "https://phantom.estaticos-marca.com/973b77d252229783817d0e44d00c9de4/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/28/17984715270815.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Valerón, sobre si era mejor que Zidane: \"Recuerdo aquella vez que se comentó algo...\"",
-      "link": "https://www.marca.com/futbol/2026/12/28/valeron-sobre-mejor-zidane-recuerdo-vez-comento.html",
-      "imagen": "https://phantom.estaticos-marca.com/451d8d58123a275a0ee78515b6115220/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/28/17984661063197.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Betis elimina al Sevilla, el Espanyol golea al Barça y el Madrid termina líder de grupo",
-      "link": "https://www.marca.com/futbol/2026/12/28/betis-elimina-sevilla-espanyol-golea-barca-madrid-termina-lider-grupo.html",
-      "imagen": "https://phantom.estaticos-marca.com/889304a5fe6dd68277910c983a1e7264/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/28/17984653676194.jpg",
       "tipo": "imagen"
     }
   ]

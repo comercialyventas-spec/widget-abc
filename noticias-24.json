@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Un viejo prisma",
+      "link": "https://www.lavanguardia.com/cultura/20261228/11718545/viejo-prisma.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Un árbol de Navidad en el Vaticano",
       "link": "https://www.lavanguardia.com/cultura/20261228/11717757/arbol-navidad-vaticano.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/07/6b1713a507ba5.r_d.1252-1057-0.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Alba Muñoz: “Me encantaría poder decir que no quiero ser madre sin dar explicaciones”",
       "link": "https://www.lavanguardia.com/cultura/20261228/11717696/alba-munoz-puerta-fuego-decir-no-quiero-ser-madre-sin-dar-explicaciones.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3137d7db5ac.r_d.2024-1296-1086.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cameron: “DiCaprio no quería hacer Titanic porque pensaba que no era lo bastante difícil”",
-      "link": "https://www.lavanguardia.com/cultura/20261227/11717799/cameron-dicaprio-queria-titanic-pensaba-dificil.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/07/03/68665d7b5f7e2.jpeg",
       "tipo": "imagen"
     }
   ]
