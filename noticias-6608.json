@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Ministério da Saúde alerta para calor intenso em 50 cidades do RN",
+      "link": "https://agorarn.com.br/rn/calor-50-cidades-rn-ministerio-saude/",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
       "titulo": "ABC enfrenta o Campinense no Frasqueirão no último teste antes do Campeonato Potiguar",
       "link": "https://agorarn.com.br/esporte/abc-campinense-ultimo-amistoso-frasqueirao/",
       "imagen": "https://agorarn.com.br/files/uploads/2026/12/abc-1024x680.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "RN tem mais de 20 pedidos de licenças para novos investimentos",
+      "link": "https://agorarn.com.br/economia/licenciamento-ambiental-rn-20-pedidos-idema/",
+      "imagen": "https://agorarn.com.br/files/uploads/2026/12/Lahyre-Rosado-13-scaled-1-1024x660.jpg",
       "tipo": "imagen"
     },
     {
@@ -19,21 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "RN tem mais de 20 pedidos de licenças para novos investimentos",
-      "link": "https://agorarn.com.br/economia/licenciamento-ambiental-rn-20-pedidos-idema/",
-      "imagen": "https://agorarn.com.br/files/uploads/2026/12/Lahyre-Rosado-13-scaled-1-1024x660.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Veraneio aquece restaurantes do litoral e esvazia bairros de Natal",
       "link": "https://agorarn.com.br/economia/temporada-verao-restaurantes-litoral-bairros-natal/",
       "imagen": "https://agorarn.com.br/files/uploads/2026/11/materia-3-agora-rn-1.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rodovias federais do RN não registram mortes durante o feriado de Natal",
-      "link": "https://agorarn.com.br/rn/rodovias-federais-rn-sem-mortes-natal/",
-      "imagen": "https://agorarn.com.br/files/uploads/2026/12/PRF-RN-1024x576.jpeg",
       "tipo": "imagen"
     }
   ]

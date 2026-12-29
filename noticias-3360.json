@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Asturias 29/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-29-12-26/17377751/",
+      "imagen": "https://img2.rtve.es/a/17377751/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cadena de Cocinas 214. Marmío Sidrería",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cadena-cocinas-214-marmio-sidreria-croquetas-fritos-pixin-oviedo-asturias/17377128/",
       "imagen": "https://img2.rtve.es/a/17377128/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de Asturias 28/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-28-12-26/17376300/",
       "imagen": "https://img2.rtve.es/a/17376300/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Asturias Mañana 28/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-28-12-26/17375651/",
-      "imagen": "https://img2.rtve.es/a/17375651/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

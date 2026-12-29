@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Chiang Rai flower festival opens with tulips and 10 nights of live music",
+      "link": "https://thethaiger.com/guides/best-of/lifestyle/chiang-rai-flower-festival",
+      "imagen": "https://thethaiger.com/wp-content/uploads/2026/12/chiang-rai-flower-festival-cover.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Thailand extends work permits for 2.37 million migrant workers to 2029",
       "link": "https://thethaiger.com/news/business/thailand-work-permits-2-37-million-migrant-workers-2029",
       "imagen": "https://thethaiger.com/wp-content/uploads/2026/12/thailand-work-permits-migrant-workers-2029.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Free parking at five Thai airports for New Year 2027",
       "link": "https://thethaiger.com/news/national/free-parking-at-five-thai-airports-for-new-year-2027",
       "imagen": "https://thethaiger.com/wp-content/uploads/2026/12/free-airport-parking-1.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Thailand’s New Year lottery draw falls on January 2, not January 1",
-      "link": "https://thethaiger.com/news/national/thailand-new-year-lottery-draw-january-2-not-january-1",
-      "imagen": "https://thethaiger.com/wp-content/uploads/2026/12/thai-lottery-new-year-draw-2-january-2027.jpg",
       "tipo": "imagen"
     }
   ]

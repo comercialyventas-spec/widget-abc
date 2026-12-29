@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Lo que la montaña nos enseña sobre la conducción",
+      "link": "https://elpais.com/eps/2026-12-29/lo-que-la-montana-nos-ensena-sobre-la-conduccion.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/57AHG5UKM5ENNB7NKMSYNAUFUE.JPG?auth=69c9caa8d6e7edf6e895fe0927d86fd12aa3aad056a117cf22156bb2369c4014",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¿Aún es posible una IA ética?",
       "link": "https://elpais.com/eps/2026-12-29/aun-es-posible-una-ia-etica.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/AYNM4ERBNBANFLCZRG5BYN2XQI.jpg?auth=7bfd420bb687230a7fbf35741b1695467435718d14547a6a9176088f1fc5b11b",
@@ -28,12 +34,6 @@
       "titulo": "Vida nueva",
       "link": "https://elpais.com/eps/2026-12-27/vida-nueva.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/56C5VFVSCRF2BDWDIUTILD6A2I.jpg?auth=e6feb8cd919dd9ad4de351c0f6ee7bb6fb0a2ea42315971abf807bd51effa84c",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Objetivo: abundancia para la España de los 50 millones de habitantes",
-      "link": "https://elpais.com/eps/2026-12-27/objetivo-abundancia-para-la-espana-de-los-50-millones-de-habitantes.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/SYRLZRFPF5GCNB2NW26755PC3U.jpg?auth=289f405f0c9205eb6d61de4077ad1ea2af66f77760353eef4928be2ca0d7d061",
       "tipo": "imagen"
     }
   ]

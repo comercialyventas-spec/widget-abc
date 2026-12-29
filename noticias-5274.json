@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "The Luxury of Rarity",
+      "link": "https://www.aspentimes.com/news/the-luxury-of-rarity-sponsored/",
+      "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/28154522/WGACA_Aspen_Print_RGB-1024x576.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Suspicious package on Ironbridge Drive prompts bomb squad response",
       "link": "https://www.aspentimes.com/news/breaking-suspicious-package-on-ironbridge-drive-prompts-bomb-squad-response/",
       "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/28193434/Black_and_white_Aspen_Times_breaking_news_graphic.png",
@@ -28,12 +34,6 @@
       "titulo": "Aspen gallery becomes only Aspen-area location to represent David Yarrow",
       "link": "https://www.aspentimes.com/news/aspen-gallery-becomes-only-aspen-area-location-to-represent-david-yarrow/",
       "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/28152547/majb1hf6rk9774kl2s8d-1024x585.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Voss: New Year’s Eve",
-      "link": "https://www.aspentimes.com/news/voss-new-years-eve/",
-      "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/04/13172355/Screenshot_2026-04-13_at_5.23.31%E2%80%AFPM-1024x1024.png",
       "tipo": "imagen"
     }
   ]

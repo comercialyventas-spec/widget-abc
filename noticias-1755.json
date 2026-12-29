@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Navidad nacional",
+      "link": "https://www.publico.es/opinion/vinetas/navidad-nacional.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/27/6b312faece393.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Congreso de los Diputados",
       "link": "https://www.publico.es/opinion/vinetas/congreso-diputados.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/24/6b2d07b90b2ce.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "El mejor amigo",
       "link": "https://www.publico.es/opinion/vinetas/mejor-amigo.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/13/6b1ea6302c833.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Querido planeta",
-      "link": "https://www.publico.es/opinion/vinetas/querido-planeta.html",
-      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/10/6b1aa1f79c698.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Fuga de gas estacionario provoca evacuación de familias en el Centro de Moroleón",
+      "link": "https://www.am.com.mx/guanajuato-sur/2026/12/29/fuga-de-gas-en-tanque-de-casa-provoca-evacuacion-en-moroleon-1882283.html",
+      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/12/Fuga-de-gas-Moroleon-1024x576.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Sin piedad acribillan hasta la muerte al adolescente Cristopher en una barbería de Pénjamo",
+      "link": "https://www.am.com.mx/guanajuato-sur/2026/12/29/asesinan-a-un-adolescente-en-ataque-a-barberia-de-penjamo-1882279.html",
+      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/12/Ataque-barberia-Penjamo-1024x576.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Asesinan al padre de una policía de León en ataque en Santa María de Cementos",
+      "link": "https://www.am.com.mx/leon/2026/12/29/ataque-en-santa-maria-de-cementos-un-muerto-y-un-herido-1882272.html",
+      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/12/Ataque-Santa-Maria-de-Cementos-1024x576.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "***Señales divinas",
       "link": "https://www.am.com.mx/opinion/2026/12/29/senales-divinas-1882212.html",
       "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2025/12/okasteriscos-1024x576.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Patria y libertad: único camino para Cuba",
       "link": "https://www.am.com.mx/opinion/2026/12/29/patria-y-libertad-unico-camino-para-cuba-1882172.html",
       "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/04/AMOP_Perspectiva-1200x700-px-2-e1780539434435-1024x576.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Espera EU el levantamiento cubano?",
-      "link": "https://www.am.com.mx/opinion/2026/12/29/espera-eu-el-levantamiento-cubano-1882170.html",
-      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/06/AMOP_TemploMayor-1200x700-px-e1781761868233-1024x576.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La sociedad machista aún nos debe mucho",
-      "link": "https://www.am.com.mx/opinion/2026/12/29/la-sociedad-machista-aun-nos-debe-mucho-1882166.html",
-      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/06/AMOP_Opinion-1200x700-px-4-e1787971129193-1024x576.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "De política y cosas peores: descanso de fin de año",
-      "link": "https://www.am.com.mx/opinion/2026/12/29/de-politica-y-cosas-peores-descanso-de-fin-de-ano-1882163.html",
-      "imagen": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/06/AMOP_Opinion-1200x700-px-4-e1787971129193-1024x576.jpg",
       "tipo": "imagen"
     }
   ]

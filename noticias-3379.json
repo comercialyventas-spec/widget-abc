@@ -1,8 +1,20 @@
 {
   "noticias": [
     {
-      "titulo": "Las mañanas de RNE - Juan Ramón Lucas - Quinta hora - 29/12/26",
-      "link": "https://www.rtve.es/play/audios/las-mananas-de-rne/quinta-hora-29-12-26/17377396/",
+      "titulo": "Las Mañanas de Rne - Pepa Sastre. Elio Ferpel y la cena de Nochevieja - 29/12/26",
+      "link": "https://www.rtve.es/play/audios/las-mananas-de-rne/pepa-sastre-elio-ferpel-cena-nochevieja-29-12-26/17377521/",
+      "imagen": "https://img2.rtve.es/a/17377521/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Las Mañanas de Rne - Pepa Sastre. IA y Literatura - 29/12/26",
+      "link": "https://www.rtve.es/play/audios/las-mananas-de-rne/rne-pepa-sastre-ia-literatura-29-12-26/17377437/",
+      "imagen": "https://img2.rtve.es/a/17377437/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Las Mañanas de Rne - Pepa Sastre. Oyentes. Peticiones al año nuevo - 29/12/26",
+      "link": "https://www.rtve.es/play/audios/las-mananas-de-rne/pepa-sastre-oyentes-peticiones-ano-nuevo-29-12-26/17377396/",
       "imagen": "https://img2.rtve.es/a/17377396/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     },
@@ -22,18 +34,6 @@
       "titulo": "Las mañanas de RNE - Juan Ramón Lucas - Cuarta hora - 29/12/26",
       "link": "https://www.rtve.es/play/audios/las-mananas-de-rne/cuarta-hora-29-12-26/17377359/",
       "imagen": "https://img2.rtve.es/a/17377359/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las mañanas de RNE - Juan Ramón Lucas - Tercera hora - 29/12/26",
-      "link": "https://www.rtve.es/play/audios/las-mananas-de-rne/tercera-hora-29-12-26/17377256/",
-      "imagen": "https://img2.rtve.es/a/17377256/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Las mañanas de RNE - Juan Ramón Lucas - Segunda hora - 29/12/26",
-      "link": "https://www.rtve.es/play/audios/las-mananas-de-rne/segunda-hora-29-12-26/17377203/",
-      "imagen": "https://img2.rtve.es/a/17377203/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
