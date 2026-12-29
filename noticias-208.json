@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba",
+      "link": "https://www.dw.com/es/fuertes-críticas-en-la-onu-al-ataque-de-estados-unidos-contra-cuba/a-80317445",
+      "imagen": "https://static.dw.com/image/80317285_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ucrania: bombardeos rusos dejan al menos cuatro muertos en Zaporiyia",
       "link": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097",
       "imagen": "https://static.dw.com/image/80315940_6.jpg",
@@ -28,12 +34,6 @@
       "titulo": "España: Alberto Núñez Feijóo recibe el encargo de formar gobierno",
       "link": "https://www.dw.com/es/españa-alberto-núñez-feijóo-recibe-el-encargo-de-formar-gobierno/a-80316509",
       "imagen": "https://static.dw.com/image/80316538_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Francia: el mito del presidente todopoderoso",
-      "link": "https://www.dw.com/es/francia-el-mito-del-presidente-todopoderoso/a-80314131",
-      "imagen": "https://static.dw.com/image/73272415_6.jpg",
       "tipo": "imagen"
     }
   ]

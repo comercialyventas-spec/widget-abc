@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Woman arrested in alleged kidnapping of Colorado Springs 2-year-old",
+      "link": "https://gazette.com/2026/12/29/woman-arrested-in-alleged-kidnapping-of-colorado-springs-2-year-old/",
+      "imagen": "https://gazette.com/wp-content/uploads/2026/12/Bracha_MUG.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Gov.-elect Phil Weiser outlines priorities ahead of swearing-in",
       "link": "https://gazette.com/2026/12/29/gov-elect-phil-weiser-outlines-priorities-ahead-of-swearing-in/",
       "imagen": "https://gazette.com/wp-content/uploads/2026/12/Ernest-Luning-and-Phil-Weiser.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Savvy Senior: Easy ways to improve your balance",
       "link": "https://gazette.com/2026/12/29/savvy-senior-easy-ways-to-improve-your-balance/",
       "imagen": "https://gazette.com/wp-content/uploads/2026/10/SavvySeniorLogo-e1793217742341.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Celestia transforms Denver cathedral while opening hearts and minds",
-      "link": "https://gazette.com/2026/12/29/outtherecolorado/celestia-transforms-denver-cathedral-while-opening-hearts-and-minds/",
-      "imagen": "https://gazette.com/wp-content/uploads/2026/12/120126-cg-news-celestia-ONLINE-001-e1795451670378.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine en familia - Madagascar",
+      "link": "https://www.rtve.es/play/videos/cine-en-familia/madagascar/16861347/",
+      "imagen": "https://img.rtve.es/imagenes/cine-familia-madagascar/01765898226339.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine infantil - Trasto",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/trasto/6516278/",
       "imagen": "https://img.rtve.es/imagenes/cine-infantil-trasto/1651148623035.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine en familia - Mascotas 2",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/mascotas-2/16871947/",
       "imagen": "https://img.rtve.es/imagenes/cine-familia-mascotas-2/01766504596654.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine en familia - Mascotas",
-      "link": "https://www.rtve.es/play/videos/cine-en-familia/mascotas/16869820/",
-      "imagen": "https://img.rtve.es/imagenes/cine-familia-mascotas/01766402035668.jpg",
       "tipo": "imagen"
     }
   ]

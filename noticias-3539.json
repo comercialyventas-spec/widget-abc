@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La Noticia de Ceuta 29/12/2026",
+      "link": "https://www.rtve.es/play/videos/noticias-de-ceuta/noticia-ceuta-29-12-2026/17377964/",
+      "imagen": "https://img.rtve.es/imagenes/noticia-ceuta-29122026/01798562017088.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El presidente de la ciudad, Juan Vivas, hace balance de 2026",
       "link": "https://www.rtve.es/play/videos/noticias-de-ceuta/presidente-ciudad-juan-vivas-hace-balance-2026/17377872/",
       "imagen": "https://img.rtve.es/imagenes/presidente-ciudad-juan-vivas-hace-balance-2026/01798559220164.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La Noticia de Ceuta - 24/12/2026",
       "link": "https://www.rtve.es/play/videos/noticias-de-ceuta/noticia-ceuta-24-12-2026/17374010/",
       "imagen": "https://img.rtve.es/imagenes/noticia-ceuta-24122026/01798127263524.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El fotógrafo ceutí Antonio Sempere, candidato al premio Pulitzer por sus imágenes de la crisis migratoria",
-      "link": "https://www.rtve.es/play/videos/noticias-de-ceuta/fotografo-ceuti-antonio-sempere-candidato-premio-pulitzer-imagenes-crisis-migratoria/17372706/",
-      "imagen": "https://img.rtve.es/imagenes/fotografo-ceuti-antonio-sempere-candidato-premio-pulitzer-imagenes-crisis-migratoria/01798041971422.jpg",
       "tipo": "imagen"
     }
   ]

@@ -2,6 +2,12 @@
   "noticias": [
     {
       "titulo": "Noticias de Nuevo Sureste de Madrid",
+      "link": "https://nuevosureste.es/cabalgata-reyes-el-canaveral-2027/",
+      "imagen": "https://nuevosureste.es/wp-content/uploads/2026/01/DSC_2341-1080x675.jpg.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Cabalgata de Reyes de 2027 llegará al Ensanche de Vallecas el 4 de enero: recorrido y cortes de tráfico",
       "link": "https://nuevosureste.es/cabalgata-reyes-ensanche-vallecas-2027/",
       "imagen": "https://nuevosureste.es/wp-content/uploads/2025/01/Cabalgata-Villa-de-Vallecas-2.jpg.webp",
       "tipo": "imagen"
@@ -28,12 +34,6 @@
       "titulo": "Nuevo Sureste presenta su Anuario 2026, la crónica de un Madrid en plena transformación",
       "link": "https://nuevosureste.es/anuario-nuevo-sureste-2026/",
       "imagen": "https://nuevosureste.es/wp-content/uploads/2026/12/Nuevo-Sureste-Anuario-2026-800x500-1.jpg.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El mapa institucional de la vivienda pública en Valdecarros: parcelas propiedad de la Comunidad, el Ayuntamiento y el Estado",
-      "link": "https://nuevosureste.es/mapa-institucional-vivienda-publica-en-valdecarros/",
-      "imagen": "https://nuevosureste.es/wp-content/uploads/2026/12/vivienda_public_valdecarros-1080x675.jpg.webp",
       "tipo": "imagen"
     }
   ]
