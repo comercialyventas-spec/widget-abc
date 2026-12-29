@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Buenos Días Cantabria - 29/12/2026",
+      "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-29-12-2026/17377314/",
+      "imagen": "https://img2.rtve.es/a/17377314/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Cantabria - 28/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-28-12-26/17376296/",
       "imagen": "https://img2.rtve.es/a/17376296/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de Cantabria - 24/12/26",
       "link": "https://www.rtve.es/play/audios/cantabria-informativos/cronica-cantabria-24-12-26/17373727/",
       "imagen": "https://img2.rtve.es/a/17373727/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Buenos Días Cantabria - 24/12/26",
-      "link": "https://www.rtve.es/play/audios/cantabria-informativos/buenos-dias-cantabria-24-12-26/17373454/",
-      "imagen": "https://img2.rtve.es/a/17373454/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

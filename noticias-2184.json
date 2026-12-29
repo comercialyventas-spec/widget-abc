@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Barcelona dispara un 84% el precio de sus alojamientos para Nochevieja: dormir cuesta 263 euros de mediana",
+      "link": "https://www.elperiodico.com/es/economia/20261229/barcelona-dispara-precio-alojamientos-nochevieja-263-euros-dv-137899508",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/4089a8eb-605b-43f9-bf25-52158213568c_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Sindicatura de Barcelona reclama más espacio para los niños con discapacidad en la cabalgata de Reyes",
+      "link": "https://www.elperiodico.com/es/barcelona/20261229/cabalgata-reyes-barcelona-2027-cambios-accesibilidad-discapacidad-137896910",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/c3289d14-fe30-4ae3-a745-a4c90e6973c5_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tráfico y Rodalies en Barcelona y resto de Catalunya hoy 29 de diciembre, en directo Incidencias, cortes y estado de las carreteras",
+      "link": "https://www.elperiodico.com/es/barcelona/20261229/trafico-rodalies-barcelona-cataluna-hoy-ultima-hora-directo-136600874",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/d57a544b-dc2d-407f-9245-310c192be897_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Guía de las campanadas de Fin de Año 2026 en Barcelona: horarios, espectáculo de drones y fuegos artificiales en Montjuïc",
       "link": "https://www.elperiodico.com/es/barcelona/20261229/guia-campanadas-ano-2026-barcelona-137595537",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/a8c19aae-82cb-499f-849b-53cfbb2f5082_media-libre-aspect-ratio_default_0.jpg",
@@ -13,27 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Tráfico y Rodalies en Barcelona y resto de Catalunya hoy 24 de diciembre, en directo Incidencias, cortes y estado de las carreteras",
-      "link": "https://www.elperiodico.com/es/barcelona/20261229/trafico-rodalies-barcelona-cataluna-hoy-ultima-hora-directo-136600874",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/d57a544b-dc2d-407f-9245-310c192be897_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Barcelona rebaja un 20% la adjudicación de contratos menores y sin publicidad",
       "link": "https://www.elperiodico.com/es/barcelona/20261229/barcelona-contratos-menores-contratacion-servicios-obras-137891042",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/3d2239d8-9d63-40a1-b38d-d21b8407e3cb_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El éxodo’ de los vecinos que se van de Barcelona crece mientras la llegada de inmigrantes pierde fuelle",
-      "link": "https://www.elperiodico.com/es/barcelona/20261229/barcelona-inmigracion-emigracion-poblacion-habitantes-extranjeros-137804609",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/e042c7dc-32a2-418b-8205-b0d744189fbc_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Eixample concentra los barrios con más llegadas y salidas de habitantes en Barcelona: Los vecinos no pueden asumir el precio de la vivienda",
-      "link": "https://www.elperiodico.com/es/barcelona/20261229/barcelona-vivienda-eixample-barrios-fort-pienc-habitantes-137816919",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/8a78b091-c164-4431-bf84-8de17b4debd6_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

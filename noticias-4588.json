@@ -1,12 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Amenaza de bomba desata operativo policial en Walmart de Doral",
-      "link": "https://miamidiario.com/amenaza-bomba-walmart-doral-operativo-policial/",
-      "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/Walmart-de-Doral-1024x576.jpeg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Adiós a Shorty’s BBQ: el histórico restaurante de Miami-Dade cierra sus puertas",
       "link": "https://miamidiario.com/shortys-bbq-cierra-restaurante-miami-dade/",
       "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/shortys-fachada-restaurante-Miami-Dade.jpg",
@@ -34,6 +28,12 @@
       "titulo": "Miami-Dade busca posibles negocios ilegales con Cuba entre 83,475 empresas",
       "link": "https://miamidiario.com/miami-dade-investigacion-negocios-cuba/",
       "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/Dariel-Fernandez-recaudador-impuestos-Miami-Dade-1024x576.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Así avanza el nuevo parque acuático del Fontainebleau en Miami Beach",
+      "link": "https://miamidiario.com/parque-acuatico-fontainebleau-miami-beach/",
+      "imagen": "https://miamidiario.com/wp-content/uploads/Fontainebleau-Miami-Beach-Pool-Expansion_South-Facing-Aerial-View_Photo-Credit-Fontainebleau-Development-1280x640-1-1024x512.jpg",
       "tipo": "imagen"
     }
   ]

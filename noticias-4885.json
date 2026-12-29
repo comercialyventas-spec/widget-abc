@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Lluvia inundó Juliaca y dejó gente atrapada en un centro comercial",
+      "link": "https://www.cronicaviva.com.pe/lluvia-inunda-juliaca-y-deja-gente-atrapada-en-centro-comercial-2/",
+      "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f327.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Naciones Unidas: Consejo de Seguridad sesionará por ataque de los EEUU a Cuba",
       "link": "https://www.cronicaviva.com.pe/consejo-de-seguridad-de-naciones-unidas-sesionara-por-ataque-de-estados-unidos-a-cuba/",
       "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f1e8-1f1fa.png",
@@ -25,15 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Keiko respalda a Donald Trump tras el injustificado ataque a Cuba",
+      "titulo": "Keiko Fujimori respalda a Donald Trump luego del injustificado ataque contra Cuba",
       "link": "https://www.cronicaviva.com.pe/keiko-respalda-a-donald-trump-tras-injustificado-ataque-a-cuba/",
       "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f4c4.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cómo evitar sobrecargas y cortes de energía en las viviendas ante el Fenómeno El Niño",
-      "link": "https://www.cronicaviva.com.pe/como-evitar-sobrecargas-y-cortes-de-energia-en-las-viviendas-ante-el-fenomeno-el-nino/",
-      "imagen": "https://s.w.org/images/core/emoji/16.0.1/72x72/26a0.png",
       "tipo": "imagen"
     }
   ]

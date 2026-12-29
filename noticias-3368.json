@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "8.45 Informativo Valencia - 29/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-29-12-26/17377294/",
+      "imagen": "https://img2.rtve.es/a/17377294/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "8.45 Informativo Alicante - 29/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-alicante-29-12-26/17377263/",
+      "imagen": "https://img2.rtve.es/a/17377263/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "7.45 Comunidad Valenciana - 29/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-29-12-26/17377215/",
+      "imagen": "https://img2.rtve.es/a/17377215/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "14.10 Comunidad Valenciana - 28/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-28-12-26/17376548/",
       "imagen": "https://img2.rtve.es/a/17376548/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "8.55 Informativo Alicante - 28/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/855-informativo-alicante-28-12-26/17375725/",
       "imagen": "https://img2.rtve.es/a/17375725/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "8.45 Informativo Valencia - 28/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-28-12-26/17375721/",
-      "imagen": "https://img2.rtve.es/a/17375721/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "7.45 Comunidad Valenciana - 28/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-28-12-26/17375664/",
-      "imagen": "https://img2.rtve.es/a/17375664/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "13:30 Comunidad Valenciana - 27/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/13-30-comunidad-valenciana-27-12-26/17375313/",
-      "imagen": "https://img2.rtve.es/a/17375313/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
