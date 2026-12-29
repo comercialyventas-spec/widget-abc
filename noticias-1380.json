@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "¿Aún es posible una IA ética?",
+      "link": "https://elpais.com/eps/2026-12-29/aun-es-posible-una-ia-etica.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/AYNM4ERBNBANFLCZRG5BYN2XQI.jpg?auth=7bfd420bb687230a7fbf35741b1695467435718d14547a6a9176088f1fc5b11b",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La España de los 50 millones de habitantes y otras tendencias para 2027",
       "link": "https://elpais.com/eps/2026-12-28/la-espana-de-los-50-millones-de-habitantes-y-otras-tendencias-para-2027.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/EQGEIZ2P55F67E5OSSJPFRC7QA.jpg?auth=9d744d3e8a58b78300fc9850d75a28f7274a083bfa3ae9c3d9a2ce26f581e2b6",
@@ -28,12 +34,6 @@
       "titulo": "Objetivo: abundancia para la España de los 50 millones de habitantes",
       "link": "https://elpais.com/eps/2026-12-27/objetivo-abundancia-para-la-espana-de-los-50-millones-de-habitantes.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/SYRLZRFPF5GCNB2NW26755PC3U.jpg?auth=289f405f0c9205eb6d61de4077ad1ea2af66f77760353eef4928be2ca0d7d061",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "De la vivienda al medio ambiente, ocho retos para la España de los 50 millones de habitantes",
-      "link": "https://elpais.com/eps/2026-12-27/de-la-vivienda-al-medio-ambiente-ocho-retos-para-la-espana-de-los-50-millones-de-habitantes.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/NT2BAOYYDVAUBEHLMUT6KOWJTA.jpg?auth=df676048ce13d2944bc3f7d1f14f38eb82b35d200e1c892691c12bcfde8460e0",
       "tipo": "imagen"
     }
   ]

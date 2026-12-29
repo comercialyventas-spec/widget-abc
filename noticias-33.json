@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "En Barcelona, dos pasos por y hacia adelante",
+      "link": "https://www.lavanguardia.com/local/barcelona/20261229/11718128/barcelona-dos-pasos-adelante.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Un cubano no ha votado jamás",
       "link": "https://www.lavanguardia.com/opinion/20261229/11718377/cubano-votado.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b329af1ad1a4.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Adiós, canelones de la abuela",
       "link": "https://www.lavanguardia.com/opinion/20261229/11718202/adios-canelones-abuela.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/12/03/692fffa76e42d.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cuba, ¿libre?",
-      "link": "https://www.lavanguardia.com/opinion/20261229/11718181/cuba-libre.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b32539b38e9e.jpeg",
       "tipo": "imagen"
     }
   ]

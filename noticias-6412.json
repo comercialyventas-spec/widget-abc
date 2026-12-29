@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Martes inestable y con probabilidad de tormentas en San Francisco",
+      "link": "https://el-periodico.com.ar/local/martes-inestable-y-con-probabilidad-de-tormentas-en-san-francisco_a6b332beedaf6e85696ef3103",
+      "imagen": "https://periodico-assets.tadevel-cdn.com/6996df80c9ebb5c082986710/720.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sportivo Belgrano comenzó los trabajos de reconstrucción del tapial de la Tribuna Centenario",
       "link": "https://el-periodico.com.ar/deportes/sportivo-belgrano-comenzo-los-trabajos-de-reconstruccion-del-tapial-de-la-tribuna-centenario_a6b32ce49daf6e85696ecab91",
       "imagen": "https://periodico-assets.tadevel-cdn.com/6b32d112daf6e85696ecbff4/720.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Cortes de luz de EPEC programados para el martes 29 de diciembre",
       "link": "https://el-periodico.com.ar/region/cortes-de-luz-de-epec-programados-para-el-martes-29-de-diciembre_a6b32c01edaf6e85696ec4091",
       "imagen": "https://periodico-assets.tadevel-cdn.com/696171d402138501e9fc1499/720.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "San Francisco tuvo en diciembre más del doble del promedio de precipitaciones",
-      "link": "https://el-periodico.com.ar/local/san-francisco-tuvo-en-diciembre-mas-del-doble-del-promedio-de-precipitaciones_a6b32acb0daf6e85696ebb164",
-      "imagen": "https://periodico-assets.tadevel-cdn.com/6b32aef1daf6e85696ebc518/720.jpeg",
       "tipo": "imagen"
     }
   ]

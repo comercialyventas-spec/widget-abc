@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Córdoba 28/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cordoba-28-12-26/17377177/",
+      "imagen": "https://img2.rtve.es/a/17377177/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Almería - 28/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-almeria-28-12-26/17375781/",
       "imagen": "https://img2.rtve.es/a/17375781/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Málaga 07:25H 28/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-malaga-07-25h-28-12-26/17375723/",
       "imagen": "https://img2.rtve.es/a/17375723/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Jaén - 28/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-jaen-28-12-26/17375702/",
-      "imagen": "https://img2.rtve.es/a/17375702/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

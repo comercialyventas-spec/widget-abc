@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Políticas transgénicas",
+      "link": "https://loquesomos.es/politicas-transgenicas/",
+      "imagen": "https://loquesomos.es/wp-content/uploads/2026/12/transgenicos-mexico-27-dic-26-lqsomos-01-777x450.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cinco noticias de IA: de la OPV de Anthropic a la revuelta contra los centros de datos",
       "link": "https://loquesomos.es/cinco-noticias-de-ia-de-la-opv-de-anthropic-a-la-revuelta-contra-los-centros-de-datos/",
       "imagen": "https://loquesomos.es/wp-content/uploads/2026/10/ciber-guerra-lqsomos-inteligencia-artificial.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Noruega: el pasado agrícola grabado en el paisaje",
       "link": "https://loquesomos.es/noruega-el-pasado-agricola-grabado-en-el-paisaje/",
       "imagen": "https://loquesomos.es/wp-content/uploads/2026/11/racticas-pastorales-del-fiordo-de-Sognefjord-en-el-oeste-de-Noruega-lqsomos--777x450.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Una enzima logra descomponer plásticos rediseñados no reciclables",
-      "link": "https://loquesomos.es/una-enzima-logra-descomponer-plasticos-redisenados-no-reciclables/",
-      "imagen": "https://loquesomos.es/wp-content/uploads/2026/06/Una-botella-de-plastico-flota-en-el-oceano-frente-a-la-costa-de-Indonesia-agua-lqsomos.jpg",
       "tipo": "imagen"
     }
   ]

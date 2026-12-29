@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Trump amenaza con ir “hasta el final” tras ataque a Cuba",
+      "link": "https://www.metro.pr/noticias/2026/12/29/trump-amenaza-con-ir-hasta-el-final-tras-ataque-a-cuba/",
+      "imagen": "https://www.metro.pr/api/image/SDTRR2B25RBT3NL6M7BUFIKXAI.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Protestan en Toronto contra operación militar de EE.UU. en Cuba",
+      "link": "https://www.metro.pr/noticias/2026/12/28/protestan-en-toronto-contra-operacion-militar-de-ee-uu-en-cuba/",
+      "imagen": "https://www.metro.pr/api/image/POZZV2XICBAOZMVFR6RCA5BW6I.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Reportan incendio en el Hotel Condado Vanderbilt en San Juan",
       "link": "https://www.metro.pr/noticias/2026/12/28/reportan-incendio-en-el-hotel-condado-vanderbilt-en-san-juan/",
-      "imagen": "https://www.metro.pr/api/image/6Y23EUOUD5ESJP576INPEC5DQ4.jpg?w=640",
+      "imagen": "https://www.metro.pr/api/image/SYZZVLIX4RHZ5KW6PFKCPFVYIA.jpg?w=640",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Gobernadora crea comité para preparar a Puerto Rico ante eventual apertura democrática y económica de Cuba",
       "link": "https://www.metro.pr/noticias/2026/12/28/gobernadora-crea-comite-para-preparar-a-puerto-rico-ante-eventual-apertura-democratica-y-e/",
       "imagen": "https://www.metro.pr/api/image/VJN4OK576VELDO3CIJ4CREIHHY.jpg?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Suzanne Roig regresa al Departamento de Salud",
-      "link": "https://www.metro.pr/noticias/2026/12/28/suzanne-roig-regresa-al-departamento-de-salud/",
-      "imagen": "https://www.metro.pr/api/image/7Z3DN3RMYVBNFJNMFB56OHNAUI.jpg?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Energía emite órdenes sobre combustible",
-      "link": "https://www.metro.pr/noticias/2026/12/28/energia-emite-ordenes-sobre-combustible/",
-      "imagen": "https://www.metro.pr/api/image/7POTVCVHHZE4XLXO674DPHZNOU.jpg?w=640",
       "tipo": "imagen"
     }
   ]

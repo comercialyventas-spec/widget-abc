@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Busques pis a Lleida? Només hi ha 52 habitatges anunciats a internet",
+      "link": "https://lleidadiari.cat/pisos-lloguer-lleida-52-habitatges/",
+      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/inmobiliaria-scaled.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Alerta alimentària abans de Cap d’Any: aquests són els productes afectats",
       "link": "https://lleidadiari.cat/alerta-alimentaria-llavors-toxiques-cap-any/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/Mesa-navidena-de-sabores-tradicionales.png",
@@ -28,12 +34,6 @@
       "titulo": "El curiós motiu pel qual acumulem bosses dins d’una altra bossa",
       "link": "https://lleidadiari.cat/motiu-acumulem-bosses-dins-altra-bossa/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/Bolsa-reutilizable-con-bolsas-coloridas.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Conductors: Lleida canviarà el sentit de dos carrers",
-      "link": "https://lleidadiari.cat/lleida-canviara-sentit-dos-carrers/",
-      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/canvis-sentit.jpg",
       "tipo": "imagen"
     }
   ]

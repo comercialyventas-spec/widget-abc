@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Días de cine - 26/12/2026",
+      "link": "https://www.rtve.es/play/videos/dias-de-cine/26-12-2026/17377040/",
+      "imagen": "https://img.rtve.es/imagenes/dias-cine-26122026/01798490966664.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Días De Cine: Mejores actores internacionales 2026",
       "link": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-mejores-actores-internacionales-2026/17373530/",
       "imagen": "https://img.rtve.es/imagenes/dias-cine-mejores-actores-internacionales-2026/01798113678144.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Días De Cine: Mejores actrices españolas 2026",
       "link": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-mejores-actrices-espanolas-2026/17373505/",
       "imagen": "https://img.rtve.es/imagenes/dias-cine-mejores-actrices-espanolas-2026/01798110469933.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Días De Cine: Mejores películas españolas 2026",
-      "link": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-mejores-peliculas-espanolas-2026/17373500/",
-      "imagen": "https://img.rtve.es/imagenes/dias-cine-mejores-peliculas-espanolas-2026/01798110395437.jpg",
       "tipo": "imagen"
     }
   ]
