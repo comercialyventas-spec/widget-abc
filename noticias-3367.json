@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "INFORMATIVO RNE CEUTA 29/12/2026",
+      "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-rne-ceuta-29-12-2026/17377940/",
+      "imagen": "https://img2.rtve.es/a/17377940/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Ceuta - 28/12/2026",
       "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-28-12-2026/17376744/",
       "imagen": "https://img2.rtve.es/a/17376744/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "MEDIODÍA RNE CEUTA SOCIEDAD - 17/12/2027",
       "link": "https://www.rtve.es/play/audios/ceuta-informativos/mediodia-rne-ceuta-sociedad-17-12-2027/17364904/",
       "imagen": "https://img2.rtve.es/a/17364904/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "INFORMATIVO DE CEUTA - 16/12/2026",
-      "link": "https://www.rtve.es/play/audios/ceuta-informativos/informativo-ceuta-16-12-2026/17361008/",
-      "imagen": "https://img2.rtve.es/a/17361008/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

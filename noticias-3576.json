@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Diario 24 - 29/12/26",
+      "link": "https://www.rtve.es/play/videos/diario-24/29-12-26/17377604/",
+      "imagen": "https://img.rtve.es/imagenes/diario-24-291226/01798550451953.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Diario 24 - 28/12/26",
       "link": "https://www.rtve.es/play/videos/diario-24/28-12-26/17376293/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-281226/01798465479009.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Diario 24 - 22/12/26",
       "link": "https://www.rtve.es/play/videos/diario-24/22-12-26/17370758/",
       "imagen": "https://img.rtve.es/imagenes/diario-24-221226/01797944875990.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Diario 24 - 21/12/26",
-      "link": "https://www.rtve.es/play/videos/diario-24/21-12-26/17369272/",
-      "imagen": "https://img.rtve.es/imagenes/diario-24-211226/1797860646724.jpg",
       "tipo": "imagen"
     }
   ]

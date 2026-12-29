@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Galicia recibe 369 obras de arte valoradas en 11,2 millóns",
+      "link": "https://www.rtve.es/noticias/20261229/galicia-recibe-369-obras-arte-valoradas-112-millons/17377885.shtml",
+      "imagen": "https://img.rtve.es/imagenes/galicia-recibe-369-obras-arte-valoradas-112-millons/01798557880055.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crecer entre Melilla y Marruecos: una infancia cruzando la frontera",
       "link": "https://www.rtve.es/noticias/20261229/crecer-entre-melilla-marruecos-infancia-cruzando-frontera/17371353.shtml",
       "imagen": "https://img.rtve.es/imagenes/crecer-entre-melilla-marruecos-infancia-cruzando-frontera/01798103642488.jpg",
@@ -28,12 +34,6 @@
       "titulo": "La Lotería del Niño de 2027 lleva el arte a tu bolsillo con 'La Adoración de los Magos' de Eugenio Cajés",
       "link": "https://www.rtve.es/rtve/20261221/loteria-nino-adoracion-magos-eugenio-cajes/17351186.shtml",
       "imagen": "https://img.rtve.es/imagenes/loteria-nino-adoracion-magos-eugenio-cajes/01796895513598.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Metrópolis explora el vínculo entre arte contemporáneo y espiritualidad",
-      "link": "https://www.rtve.es/play/noticias/20261221/metropolis-arte-espiritualidad/17351576.shtml",
-      "imagen": "https://img.rtve.es/imagenes/metropolis-arte-espiritualidad/01796909307622.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informatiu Balear 2 - 29/12/26",
+      "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-2-29-12-26/17377745/",
+      "imagen": "https://img.rtve.es/imagenes/informatiu-balear-2-291226/1798556010817.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informatiu Balear 2 - 28/12/26",
       "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-2-28-12-26/17376490/",
       "imagen": "https://img.rtve.es/imagenes/informatiu-balear-2-281226/1798469504207.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Informatiu Balear 2 - 24/12/26",
       "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-2-24-12-26/17373964/",
       "imagen": "https://img.rtve.es/imagenes/informatiu-balear-2-241226/1798124701439.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El temps a les Illes Balears - 24/12/26",
-      "link": "https://www.rtve.es/play/videos/informatiu-balear/temps-les-illes-balears-24-12-26/17373687/",
-      "imagen": "https://img.rtve.es/imagenes/temps-les-illes-balears-241226/1798118532496.jpg",
       "tipo": "imagen"
     }
   ]

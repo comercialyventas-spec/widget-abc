@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Google informa del robo de código de dos modelos Gemini en un acceso no autorizado a un entorno de pruebas",
+      "link": "https://www.europapress.es/portaltic/ciberseguridad/noticia-google-informa-robo-codigo-dos-modelos-gemini-acceso-no-autorizado-entorno-pruebas-20261229174611.html",
+      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229174611_655_14_14_0_0.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "LG OLED evo G6 y LG Sound Suite transforman el salón en una sala de cine para redescubrir los clásicos de la Navidad",
+      "link": "https://www.europapress.es/portaltic/gadgets/noticia-lg-oled-evo-g6-lg-sound-suite-transforman-salon-sala-cine-redescubrir-clasicos-navidad-20261229102149.html",
+      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229102149_234_32_32_0_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Anthropic retira una herramienta en pruebas en Claude para detectar abuso de cuentas que actuaba como un software espía",
       "link": "https://www.europapress.es/portaltic/ciberseguridad/noticia-anthropic-retira-herramienta-pruebas-claude-detectar-abuso-cuentas-actuaba-software-espia-20261229114115.html",
-      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229114115_655_11_11_0_0.jpg",
+      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229114115_234_32_32_0_0.jpg",
       "tipo": "imagen"
     },
     {
@@ -21,19 +33,7 @@
     {
       "titulo": "Samsung mostrará en CES 2027 los proyectos de las startups de C-Lab basados en IA, robótica y salud digital",
       "link": "https://www.europapress.es/portaltic/sector/noticia-samsung-mostrara-ces-2027-proyectos-startups-lab-basados-ia-robotica-salud-digital-20261229162659.html",
-      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229162659_234_51_51_0_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Meta acelera la adopción de la encriptación postcuántica en sus sistemas críticos y productos como WhatsApp",
-      "link": "https://www.europapress.es/portaltic/ciberseguridad/noticia-meta-acelera-adopcion-encriptacion-postcuantica-sistemas-criticos-productos-whatsapp-20261228111538.html",
-      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228111538_234_38_38_0_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Nothing presenta Phone (4C), con diseño de cámara en diagonal y batería para todo el día",
-      "link": "https://www.europapress.es/portaltic/gadgets/noticia-nothing-presenta-phone-4c-diseno-camara-diagonal-bateria-todo-dia-20261229155346.html",
-      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229155346_355_26_26_0_0.jpg",
+      "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229162659_355_33_33_0_0.jpg",
       "tipo": "imagen"
     }
   ]

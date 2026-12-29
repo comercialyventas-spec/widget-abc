@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Google detecta una extracción no autorizada de datos en un entorno de pruebas de Gemini",
+      "link": "https://www.economiadigital.es/empresas/google-detecta-extraccion-no-autorizada-datos-entorno-pruebas-gemini.html",
+      "imagen": "https://www.economiadigital.es/wp-content/uploads/2026/04/archivo-logo-google-20260416011523-300x169.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica",
+      "link": "https://www.economiadigital.es/empresas/agencia-tributaria-nuevos-accesos-no-autorizados.html",
+      "imagen": "https://www.economiadigital.es/wp-content/uploads/2026/07/agencia-tributaria-300x200.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "UBS reduce su participación en Indra al menor nivel desde febrero",
       "link": "https://www.economiadigital.es/empresas/ubs-reduce-participacion-indra-menor-nivel-febrero.html",
       "imagen": "https://www.economiadigital.es/wp-content/uploads/2026/12/indra-ubs-300x200.jpg",
@@ -22,18 +34,6 @@
       "titulo": "ACS y OHLA pujan por el mayor contrato de la ampliación del Metro de Nueva York de 7.000 millones",
       "link": "https://www.economiadigital.es/empresas/acs-ohla-pujan-mayor-contrato-ampliacion-metro-nueva-york-7-000-millones.html",
       "imagen": "https://www.economiadigital.es/wp-content/uploads/2026/12/acs-ohla-nueva-york-300x169.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Indra y el CSIC se alían para desarrollar tecnologías avanzadas en defensa, espacio y movilidad",
-      "link": "https://www.economiadigital.es/empresas/indra-csic-alian-desarrollar-tecnologias-avanzadas-defensa-espacio-movilidad.html",
-      "imagen": "https://www.economiadigital.es/wp-content/uploads/2026/08/indra-group-sede-300x200.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El CEO de Ericsson coincide con Murtra: Europa necesita telecos con más escala para competir con los gigantes del satélite",
-      "link": "https://www.economiadigital.es/hemeroteca/ceo-ericsson-coincide-murtra-europa-necesita-telecos-escala-competir-gigantes-satelite.html",
-      "imagen": "https://www.economiadigital.es/wp-content/uploads/2026/12/A1-1413763397-1-300x225.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Temps - Canvi de temps per Cap d'Any",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-canvi-temps-per-cap-dany/17377601/",
+      "imagen": "https://img.rtve.es/imagenes/temps-canvi-temps-per-cap-dany/01798550690454.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Temps - Darrers dies de l'any anticiclònics",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-darrers-dies-lany-anticiclonics/17376237/",
       "imagen": "https://img.rtve.es/imagenes/temps-darrers-dies-lany-anticiclonics/01798464751847.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Temps - Primer dia de l'hivern amb vent i neu, però Nadal anticiclònic",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-primer-dia-lhivern-amb-ventades-nevades-ambient-fred/17370165/",
       "imagen": "https://img.rtve.es/imagenes/temps-primer-dia-lhivern-amb-vent-neu-pero-nadal-anticiclonic/01797928516136.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - Canvi d'estació amb neu, vent fort i fred",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-canvi-destacio-amb-neu-vent-fort-fred/17369245/",
-      "imagen": "https://img.rtve.es/imagenes/temps-canvi-destacio-amb-neu-vent-fort-fred/01797861546015.jpg",
       "tipo": "imagen"
     }
   ]

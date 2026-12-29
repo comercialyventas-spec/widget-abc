@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Destapen una trama de contractes de lloguer falsos en un municipi de Lleida",
+      "link": "https://lleidadiari.cat/empadronaments-fraudulents-solsona-contractes-lloguer/",
+      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/08/mossos-guardia-urbana-lleida-scaled.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Alarma al camp català: cada vegada hi ha menys pagesos",
       "link": "https://lleidadiari.cat/catalunya-perd-ramaders-agricultors/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/vaques-en-una-granja-scaled.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Pirineu tanca el 2026 marcat per la tragèdia de la Bonaigua",
       "link": "https://lleidadiari.cat/pirineu-tanca-any-marcat-tragedia-bonaigua/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/accident-Bonaigua-scaled.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Tàrrega celebra 40 anys del Parc de Nadal amb una pista de patinatge",
-      "link": "https://lleidadiari.cat/tarrega-celebra-aniversari-parc-nadal/",
-      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/parc-nadal-tarrega-scaled.webp",
       "tipo": "imagen"
     }
   ]

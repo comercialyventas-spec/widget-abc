@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Lengua materna con Lauri Fernández",
+      "link": "https://www.rtve.es/play/audios/el-ojo-critico/lengua-materna-lauri-fernandez/17377930/",
+      "imagen": "https://img2.rtve.es/a/17377930/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El ojo crítico - 'Cartas no escritas' con Pablo Rosal",
       "link": "https://www.rtve.es/play/audios/el-ojo-critico/cartass-no-escritas-pablo-rosal/17376759/",
       "imagen": "https://img2.rtve.es/a/17376759/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La revolución de Manuel Segade en el Reino Sofía",
       "link": "https://www.rtve.es/play/audios/el-ojo-critico/revolucion-manuel-segade-reino-sofia/17368043/",
       "imagen": "https://img2.rtve.es/a/17368043/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Descifrando a Antoni Gaudí",
-      "link": "https://www.rtve.es/play/audios/el-ojo-critico/descifrando-antoni-gaudi/17367339/",
-      "imagen": "https://img2.rtve.es/a/17367339/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

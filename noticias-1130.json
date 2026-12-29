@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
-      "titulo": "Espíritu de equipo",
+      "titulo": "Una grieta en el muro de silencio",
+      "link": "https://elpais.com/opinion/2026-12-28/una-grieta-en-el-muro-de-silencio.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/S3XOEMELMFGOBCS7CEMV6ZOGZQ.jpg?auth=d0e47cd6bd678714681ebe5472949daee9523795c5c7f45dd1adfce851623240&width=414&height=233&focal=3574%2C2125",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Alegato del Papa por la humanidad",
+      "link": "https://elpais.com/opinion/2026-12-28/alegato-por-la-humanidad-del-papa.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/H4VBZVTTRBMOXAL55NF3YLSB3I.jpg?auth=0462930a936cd76b620f1c1ab32d5e82b5987ef7ab4a4b2ea408694f0e78f070&width=414&height=311&smart=true",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La estrategia del agotamiento",
       "link": "https://elpais.com/opinion/editoriales/",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/73FCIHZ5TNGGJNSGEYZBQP3JEM.jpg?auth=a57e1cd445be5b90a7b5f4a78fc5995e7be82605e62d49e63b90ad7c1502556e&width=414&height=233&smart=true",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/2NTH3PASJJABNEDVOKWI5T2DRU.jpg?auth=4a2e5481a145910fdcedacc18ea3d108ff6ce1e1cb03dd051d4b8f6123f54158&width=414&height=311&smart=true",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Indulto en el tiempo de descuento",
       "link": "https://elpais.com/opinion/2026-12-21/indulto-en-el-tiempo-de-descuento.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/X2QGRYDRPJFHXKVLY4QAPZPG24.jpg?auth=1d0bec21b0a2df13fd8d323685ea584dddd122e325e83273e819b22208f2d914&width=414&height=311&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La ONU no puede permitirse el vacío de poder",
-      "link": "https://elpais.com/opinion/2026-12-21/la-onu-no-puede-permitirse-el-vacio-de-poder.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/KWYAXD5GI5CRZAZUJ66GCVOXCI.jpg?auth=7064983462ad2ca1014fe82443542f174c5240962c7563e649abf97c1c558384&width=414&height=311&smart=true",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "52 horas, 49 minutos y 52 segundos",
-      "link": "https://elpais.com/opinion/2026-12-20/52-horas-49-minutos-y-52-segundos.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/P3YQ6XFUY5CVJMM7SUBPJ6FBRA.jpg?auth=bf68dd8223ad0719ad4b7fb6cc40ad805b60c358c1c9a705d0c7e7c8d8909ab4&width=414&height=311&smart=true",
       "tipo": "imagen"
     }
   ]

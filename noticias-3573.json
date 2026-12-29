@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ciclocross - Copa del Mundo",
+      "link": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo/17377900/",
+      "imagen": "https://img.rtve.es/imagenes/ciclocross-copa-del-mundo/01798559512159.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Wout Van Aert se repone a los contratiempos para volver a ganar en Namur nueve años después",
       "link": "https://www.rtve.es/play/videos/ciclismo/wout-van-aert-se-repone-contratiempos-para-volver-ganar-namur-nueve-anos-despues/17375430/",
       "imagen": "https://img.rtve.es/imagenes/wout-van-aert-se-repone-contratiempos-para-volver-ganar-namur-nueve-anos-despues/01798385315807.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Ciclismo - Ciclocross Copa del Mundo. Prueba Élite Femenina",
       "link": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo-prueba-elite-femenina/17368135/",
       "imagen": "https://img.rtve.es/imagenes/ciclismo-ciclocross-copa-del-mundo-prueba-elite-femenina/1797777523556.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ciclismo - Ciclo cross Copa del Mundo. Prueba Élite Masculina",
-      "link": "https://www.rtve.es/play/videos/ciclismo/ciclo-cross-copa-del-mundo-prueba-elite-masculina/17367510/",
-      "imagen": "https://img.rtve.es/imagenes/ciclismo-ciclo-cross-copa-del-mundo-prueba-elite-masculina/01797694620010.jpg",
       "tipo": "imagen"
     }
   ]

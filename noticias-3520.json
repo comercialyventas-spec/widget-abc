@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mañanas de cine - Pistoleros de Arizona",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/pistoleros-arizona/5906583/",
+      "imagen": "https://img.rtve.es/imagenes/mananas-cine-pistoleros-arizona/1621276064298.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine clásico - Mujercitas",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/mujercitas/17376698/",
       "imagen": "https://img.rtve.es/imagenes/cine-clasico-mujercitas/01798473828300.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine de Barrio - ¡Se armó el Belén!",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/se-armo-belen/16378926/",
       "imagen": "https://img.rtve.es/imagenes/cine-barrio-se-armo-belen/01734601386874.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mañanas de cine - Dos cruces en Danger Pass",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/dos-cruces-danger-pass/5875055/",
-      "imagen": "https://img.rtve.es/imagenes/mananas-cine-dos-cruces-danger-pass/1682499064084.jpg",
       "tipo": "imagen"
     }
   ]

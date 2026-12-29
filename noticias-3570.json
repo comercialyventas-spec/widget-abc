@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El cardo navarro, nutritivo y sabroso",
+      "link": "https://www.rtve.es/play/videos/aqui-la-tierra/cardo-navarro-nutritivo-sabroso/17377582/",
+      "imagen": "https://img.rtve.es/imagenes/cardo-navarro-nutritivo-sabroso/01798550031640.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La cesta navideña de Paula Vázquez",
       "link": "https://www.rtve.es/play/videos/aqui-la-tierra/cesta-navidena-paula-vazquez/17377043/",
       "imagen": "https://img.rtve.es/imagenes/cesta-navidena-paula-vazquez/01798491025923.png",
@@ -28,12 +34,6 @@
       "titulo": "Aquí la Tierra - 28/12/26",
       "link": "https://www.rtve.es/play/videos/aqui-la-tierra/28-12-26/17377084/",
       "imagen": "https://img.rtve.es/imagenes/aqui-tierra-281226/01798493336187.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Naranjas de primera clase",
-      "link": "https://www.rtve.es/play/videos/aqui-la-tierra/naranjas-primera-clase/17376253/",
-      "imagen": "https://img.rtve.es/imagenes/naranjas-primera-clase/01798464938085.png",
       "tipo": "imagen"
     }
   ]

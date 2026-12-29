@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Madrid 2 –29/12/26",
+      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-2-29-12-26/17377736/",
+      "imagen": "https://img.rtve.es/imagenes/informativo-madrid-2-291226/1798555913157.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Madrid 1 – 28/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-1-28-12-26/17376513/",
       "imagen": "https://img.rtve.es/imagenes/informativo-madrid-1-281226/1798469485718.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Madrid 2 –24/12/26",
       "link": "https://www.rtve.es/play/videos/informativo-de-madrid/informativo-madrid-2-24-12-26/17373927/",
       "imagen": "https://img.rtve.es/imagenes/informativo-madrid-2-241226/1798124158679.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El tiempo en la Comunidad de Madrid – 24/12/26",
-      "link": "https://www.rtve.es/play/videos/informativo-de-madrid/tiempo-comunidad-madrid-24-12-26/17373778/",
-      "imagen": "https://img.rtve.es/imagenes/tiempo-comunidad-madrid-241226/1798120523653.jpg",
       "tipo": "imagen"
     }
   ]

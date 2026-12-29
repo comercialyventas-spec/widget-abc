@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Nieblas densas en la meseta norte, depresiones del nordeste e interior de Galicia",
+      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-291226/17377730/",
+      "imagen": "https://img.rtve.es/imagenes/nieblas-densas-meseta-norte-depresiones-del-nordeste-interior-galicia/01798555795450.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Temperaturas suaves en una jornada estable con nieblas densas en el norte",
       "link": "https://www.rtve.es/play/videos/el-tiempo/temperaturas-suaves-jornada-estable-nieblas-densas-norte/17377173/",
       "imagen": "https://img.rtve.es/imagenes/temperaturas-suaves-jornada-estable-nieblas-densas-norte/01798500905976.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Las máximas descenderán en la Península y Baleares, más en amplias zonas de interior de la mitad norte",
       "link": "https://www.rtve.es/play/videos/el-tiempo/noche-27-12-26/17375563/",
       "imagen": "https://img.rtve.es/imagenes/maximas-descenderan-peninsula-baleares-mas-amplias-zonas-interior-mitad-norte/01798405843689.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Viento muy fuerte del este en Canarias y de norte en el Ebro y aledaños, Baleares, Ampurdán y Pirineos",
-      "link": "https://www.rtve.es/play/videos/el-tiempo/mediodia-271226/17375386/",
-      "imagen": "https://img.rtve.es/imagenes/viento-muy-fuerte-del-este-canarias-norte-ebro-aledanos-baleares-ampurdan-pirineos/1798382312384.jpg",
       "tipo": "imagen"
     }
   ]
