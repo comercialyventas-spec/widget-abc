@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Arroz de Tomate",
+      "link": "https://www.bonde.com.br/gastronomia/receitas/arroz-de-tomate",
+      "imagen": "https://s3.amazonaws.com/producao.spayce.com.br/1798633806102_img_5450tr_compressed_1024x683_1_1.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Lagos de Londrina não são próprios para banho; veja os riscos",
+      "link": "https://www.bonde.com.br/bondenews/lagos-de-londrina-nao-sao-proprios-para-banho-veja-os-riscos",
+      "imagen": "https://s3.amazonaws.com/producao.spayce.com.br/1798633210801_barragem_lago_igapo_placa_proibido_nadar_emerson_dias_2_1_1.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Calor exige atenção com alimentos para evitar intoxicações nas festas de fim de ano",
       "link": "https://www.bonde.com.br/bondenews/calor-exige-atencao-com-alimentos-para-evitar-intoxicacoes-nas-festas-de-fim-de-ano",
       "imagen": "https://s3.amazonaws.com/producao.spayce.com.br/1798631047598_inspecao_em_mercados_carnes_depositos_funcionarios_emerson_dias_ncom_1_1_1.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês",
       "link": "https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes",
       "imagen": "https://s3.amazonaws.com/producao.spayce.com.br/1798579508739_whatsapp_image_2026_12_29_at_18.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Câmara de Londrina aprova novo limite de aumento da taxa de lixo",
-      "link": "https://www.bonde.com.br/bondenews/londrina/camara-de-londrina-aprova-novo-limite-de-aumento-da-taxa-de-lixo",
-      "imagen": "https://s3.amazonaws.com/producao.spayce.com.br/1729183740307_whatsapp_image_2024_10_17_at_16.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "O que você faria com R$ 1 bilhão? Mega da Virada movimenta lotéricas em Londrina",
-      "link": "https://www.bonde.com.br/bondenews/brasil/o-que-voce-faria-com-r-1-bilhao-mega-da-virada-movimenta-lotericas-em-londrina",
-      "imagen": "https://s3.amazonaws.com/producao.spayce.com.br/1778932731685_bonde_14_1.png",
       "tipo": "imagen"
     }
   ]

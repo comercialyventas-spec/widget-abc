@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cine en familia - Madagascar 2",
+      "link": "https://www.rtve.es/play/videos/cine-en-familia/madagascar-2/17056879/",
+      "imagen": "https://img.rtve.es/imagenes/cine-familia-madagascar-2/01778080826129.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine en familia - Madagascar",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/madagascar/16861347/",
       "imagen": "https://img.rtve.es/imagenes/cine-familia-madagascar/01765898226339.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine infantil - Bob Esponja, la película",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/bob-esponja-pelicula/16031023/",
       "imagen": "https://img.rtve.es/imagenes/cine-infantil-bob-esponja-pelicula/01711370287408.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine en familia - Mascotas 2",
-      "link": "https://www.rtve.es/play/videos/cine-en-familia/mascotas-2/16871947/",
-      "imagen": "https://img.rtve.es/imagenes/cine-familia-mascotas-2/01766504596654.jpg",
       "tipo": "imagen"
     }
   ]

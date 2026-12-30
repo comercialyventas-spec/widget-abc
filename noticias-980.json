@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "El Heraldo Real de Algeciras recorrerá el centro el 2 de enero",
+      "link": "https://www.algecirasalminuto.es/municipal/el-heraldo-real-prepara-sus-preparativos-para-el-2-de-enero-en-algeciras/",
+      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/IMG_4580.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "UGT alerta del futuro de la hemodiálisis en Algeciras",
+      "link": "https://www.algecirasalminuto.es/sociedad/algeciras-ugt-hemodialisis/",
+      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/hemodialisis-ccoo-web.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Dos documentales recuperan la memoria histórica de Algeciras",
+      "link": "https://www.algecirasalminuto.es/cultura/algeciras-documentales-memoria/",
+      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/algeciras-documentales-horizontal.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Landaluce reclama bonificaciones ante la subida del peaje de la AP-7",
+      "link": "https://www.algecirasalminuto.es/politica/algeciras-landaluce-peaje-ap7/",
+      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/06/IMG_7174.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Diputación prevé abonar en enero los fondos del Plan Cádiz Marcha+",
       "link": "https://www.algecirasalminuto.es/municipal/algeciras-cadiz-marcha-fondos/",
       "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/sebastian-hidalgo-diputacion.jpg",
@@ -10,30 +34,6 @@
       "titulo": "ACAIP alerta del aumento de internos e incidentes en Botafuegos",
       "link": "https://www.algecirasalminuto.es/sociedad/algeciras-botafuegos-acaip/",
       "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/11/images-1.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Paula Conesa, nueva vicepresidenta tercera de la Diputación",
-      "link": "https://www.algecirasalminuto.es/politica/algeciras-paula-conesa/",
-      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/algeciras-paula-conesa-diputacion.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Algeciras: Javier Ros repasa los grandes proyectos de la Junta",
-      "link": "https://www.algecirasalminuto.es/politica/algeciras-balance-junta-2026/",
-      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/11/IMG_6262.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "EMALGESA informa sobre el pago del agua de la 4.ª zona de Algeciras",
-      "link": "https://www.algecirasalminuto.es/municipal/algeciras-emalgesa-4-zona/",
-      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/09/IMG_5723.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "David Cordobés recupera los villancicos de su infancia en Algeciras",
-      "link": "https://www.algecirasalminuto.es/cultura/algeciras-david-cordobes/",
-      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/david-cordobes-algeciras.jpg",
       "tipo": "imagen"
     }
   ]

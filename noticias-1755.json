@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Vipera imperialis",
+      "link": "https://www.publico.es/opinion/vinetas/vipera-imperialis.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/29/6b33cb576042a.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Navidad nacional",
       "link": "https://www.publico.es/opinion/vinetas/navidad-nacional.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/27/6b312faece393.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Palabras cruzadas",
       "link": "https://www.publico.es/opinion/vinetas/palabras-cruzadas-1.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/15/6b21643a890c2.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El mejor amigo",
-      "link": "https://www.publico.es/opinion/vinetas/mejor-amigo.html",
-      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/13/6b1ea6302c833.jpeg",
       "tipo": "imagen"
     }
   ]

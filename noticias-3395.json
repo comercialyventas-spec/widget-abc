@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Sinfonía de la mañana - Bernard Herrmann - 30/12/26",
+      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/bernard-herrmann-30-12-26/17378748/",
+      "imagen": "https://img2.rtve.es/a/17378748/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Sinfonía de la mañana - Celebrando a Joaquín Rodrigo - 29/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/celebrando-joaquin-rodrigo-29-12-26/17377360/",
       "imagen": "https://img2.rtve.es/a/17377360/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Sinfonía de la mañana - Programa especial en el I.E.S. Joaquín Rodrigo - 23/12/26",
       "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/programa-especial-ies-joaquin-rodrigo-23-12-26/17371815/",
       "imagen": "https://img2.rtve.es/a/17371815/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Sinfonía de la mañana - Marcial del Adalid - 22/12/26",
-      "link": "https://www.rtve.es/play/audios/sinfonia-de-la-manana/marcial-del-adalid-22-12-26/17370182/",
-      "imagen": "https://img2.rtve.es/a/17370182/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

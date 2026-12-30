@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "American Airlines frena sus operaciones hacia Venezuela tras cierre aéreo en Cuba",
+      "link": "https://miamidiario.com/american-airlines-vuelos-venezuela-cierre-aereo-cuba/",
+      "imagen": "https://miamidiario.com/wp-content/uploads/Parte-trasera-avion-de-American-Airlines-1024x629.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¿Siguen blindados los cubanos tras el ataque en La Habana?",
       "link": "https://miamidiario.com/cubanos-blindados-ataque-la-habana/",
       "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/puerto-la-habana-bahia-1024x768.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Adiós a Shorty’s BBQ: el histórico restaurante de Miami-Dade cierra sus puertas",
       "link": "https://miamidiario.com/shortys-bbq-cierra-restaurante-miami-dade/",
       "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/shortys-fachada-restaurante-Miami-Dade.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Amtrak reactiva el Silver Star y Miami vuelve a tener dos trenes diarios a Nueva York",
-      "link": "https://miamidiario.com/amtrak-reactiva-silver-star-miami-nueva-york/",
-      "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/amtrak-silver-star-miami-nueva-york-1024x576.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "A huge El Niño-fueled storm system is moving in SoCal. Here's the latest",
+      "link": "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain",
+      "imagen": "https://scpr.brightspotcdn.com/dims4/default/ec2dafb/2147483647/strip/false/crop/1200x1200+0+0/resize/528x528!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F4d%2Fa2%2F1cbf28774159b42af240247e32ea%2F1200x1200.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Ahead of major storm, LA increases its emergency shelter beds. More open by Wednesday",
       "link": "https://laist.com/news/housing-homelessness/ahead-of-major-storm-la-increases-its-emergency-shelter-beds-more-open-by-wednesday",
       "imagen": "https://scpr.brightspotcdn.com/dims4/default/e8449a7/2147483647/strip/false/crop/5828x3815+0+0/resize/792x518!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F44%2F46%2Fac5e4b3d4dd0ac4ee95dc5fbf289%2Fgettyimages-1991055048-1.jpg",
@@ -28,12 +34,6 @@
       "titulo": "6 things you need to know about driving to the Rose Parade",
       "link": "https://laist.com/news/transportation/driving-to-the-rose-parade-what-to-know",
       "imagen": "https://scpr.brightspotcdn.com/dims4/default/2e90d8e/2147483647/strip/false/crop/9504x6336+0+0/resize/792x528!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2Fc3%2F11%2F6d5716eb451ea223492c19165f55%2Fa7r06981.JPG",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "LA drops mountain lion habitat designation that blocked housing on Woodland Hills golf course",
-      "link": "https://laist.com/news/housing-homelessness/los-angeles-mountain-lion-habitat-designation-woodland-hills-golf-course-housing",
-      "imagen": "https://scpr.brightspotcdn.com/dims4/default/6148dbf/2147483647/strip/false/crop/5712x4284+0+0/resize/704x528!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F94%2F7b%2Fe75318fd44b6bae356d33e266016%2Fimg-6914.jpg",
       "tipo": "imagen"
     }
   ]
