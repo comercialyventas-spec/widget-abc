@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Desempregados recusaram 131 empregos em 18 meses",
+      "link": "https://www.acorianooriental.pt/noticia/desempregados-recusaram-131-empregos-em-18-meses-383250",
+      "imagen": "https://resources.acorianooriental.pt/images/stock/77869.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Empresários da ilha Terceira consideram privatrização da Azores Airlines “inevitável”",
       "link": "https://www.acorianooriental.pt/noticia/empresarios-da-ilha-terceira-consideram-privatrizacao-da-azores-airlines-inevitavel-383249",
       "imagen": "https://resources.acorianooriental.pt/images/stock/75687.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Simão Mousinho distinguido com Prémio Fair Play",
       "link": "https://www.acorianooriental.pt/noticia/simao-mousinho-distinguido-com-premio-fair-play-383245",
       "imagen": "https://resources.acorianooriental.pt/images/stock/77868.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "CMPD investe cerca de 1 milhão de euros no desporto em 2026",
-      "link": "https://www.acorianooriental.pt/noticia/cmpd-investe-cerca-de-1-milhao-de-euros-no-desporto-em-2026-383244",
-      "imagen": "https://resources.acorianooriental.pt/images/stock/74040.jpg",
       "tipo": "imagen"
     }
   ]

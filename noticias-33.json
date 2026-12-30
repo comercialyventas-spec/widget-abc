@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cuchillo del pan",
+      "link": "https://www.lavanguardia.com/local/valencia/20261230/11719011/cuchillo-pan.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33e96abba45.r_d.2123-2062-0.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las razones del corazón",
       "link": "https://www.lavanguardia.com/opinion/20261230/11718773/razones-corazon.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/01/27/679769c3bbeba.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "La radicalidad del moderado",
       "link": "https://www.lavanguardia.com/opinion/20261230/11718779/radicalidad-moderado.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/25/6b2e91248b5ff.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Unas líneas cada día",
-      "link": "https://www.lavanguardia.com/opinion/20261230/11718774/lineas-dia.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2024/01/08/659bf0336cceb.r_d.2681-2095-0.jpeg",
       "tipo": "imagen"
     }
   ]

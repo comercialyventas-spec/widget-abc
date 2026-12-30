@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Una IA encuentra una detonación nuclear oculta a plena vista en una foto del Apolo 8",
+      "link": "https://www.abc.es/ciencia/ia-encuentra-detonacion-nuclear-oculta-plena-vista-20261230010758-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/30/Foto%20Apolo%208%20Bomba-RrYNGuhCVsu7hzvE1VbyhXN-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La NASA comienza a probar el cohete de Artemis III con cambios para evitar nuevas fugas de combustible",
       "link": "https://www.abc.es/ciencia/nasa-comienza-probar-cohete-artemis-iii-cambios-20261229134908-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/29/isaacman-Rmni7tpuktg9ZqF2irYuISL-1200x840@diario_abc.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Diamantes de 7.000 euros a 100: el 'boom' de las piedras preciosas sintéticas",
       "link": "https://www.abc.es/ciencia/diamantes-7000-euros-100-boom-piedras-preciosas-20261227015833-nt.html",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/27/1521827776-R93MXqOZsep4GIDeBVPAykI-1200x840@diario_abc.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El extraño caso de los dos adolescentes que recuerdan cada día de su vida",
-      "link": "https://www.abc.es/ciencia/extrano-dos-adolescentes-recuerdan-dia-vida-20261226010854-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/26/chico-pensativo-RjVtaCm0PSbso8QsKuxHXOP-1200x840@diario_abc.jpg",
       "tipo": "imagen"
     }
   ]
