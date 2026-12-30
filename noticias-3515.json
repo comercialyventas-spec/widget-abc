@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Somos cine - 4 latas",
+      "link": "https://www.rtve.es/play/videos/somos-cine/4-latas/5763726/",
+      "imagen": "https://img.rtve.es/imagenes/somos-cine-4-latas/1645792063988.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nuestro cine - Somos cine - Historias para no contar",
       "link": "https://www.rtve.es/play/videos/somos-cine/historias-no-contar/16189718/",
       "imagen": "https://img.rtve.es/imagenes/nuestro-cine-somos-cine-historias-para-no-contar/01721233890206.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Somos cine - Últimas voluntades",
       "link": "https://www.rtve.es/play/videos/somos-cine/ultimas-voluntades/17345519/",
       "imagen": "https://img.rtve.es/imagenes/somos-cine-ultimas-voluntades/01796401675471.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Somos cine - Cowgirl",
-      "link": "https://www.rtve.es/play/videos/somos-cine/cowgirl/17349028/",
-      "imagen": "https://img.rtve.es/imagenes/somos-cine-cowgirl/01796802016949.jpg",
       "tipo": "imagen"
     }
   ]

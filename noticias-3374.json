@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Cartagena - 30/12/26",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-30-12-26/17378462/",
+      "imagen": "https://img2.rtve.es/a/17378462/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Murcia - 29/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-29-12-2026/17377616/",
       "imagen": "https://img2.rtve.es/a/17377616/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Cartagena - 28/12/26",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-28-12-26/17375761/",
       "imagen": "https://img2.rtve.es/a/17375761/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Murcia - 28/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-28-12-2026/17375732/",
-      "imagen": "https://img2.rtve.es/a/17375732/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Das Debakel von Oberstdorf offenbart: Skisprung-Deutschland hat ein Problem",
+      "link": "https://www.allgaeuer-zeitung.de/allgaeu/sport/vierschanzentournee-oberstdorf-2026-2027-analyse-skispringen-deutschland-hat-ein-problem-115970964",
+      "imagen": "https://images.mgpd.de/img/115970009/crop/c20_9-w1200/1708984771/41339313/sta2r8a6040.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Lawinen, Wassermangel und Bergbahn-Streit: Diese Themen prägten das Allgäuer Bergjahr",
-      "link": "https://www.allgaeuer-zeitung.de/allgaeu/allgaeu-lawinen-wassermangel-und-bergbahn-streit-bergjahr-2026-hochvogel-bergwacht-scheidtobel-115815018",
+      "link": "https://www.allgaeuer-zeitung.de/allgaeu/hochvogel-wassermangel-und-bergbahn-streit-bergjahr-2026-hochvogel-bergwacht-scheidtobel-wandern-115815018",
       "imagen": "https://images.mgpd.de/img/115968486/crop/c20_9-w1200/16236515/261584785/hahnenkamm.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Zwei 18-Jährige an der Zugspitze vermisst – Polizei stellt Kontakt her",
+      "link": "https://www.allgaeuer-zeitung.de/bayern/bergnot-zugspitze-18-jaehrige-wanderer-vermisst-notfaelle-knorrhuette-schutzraum-wettersteingebirge-115971194",
+      "imagen": "https://images.mgpd.de/img/115563844/crop/c20_9-w1200/690716068/336575519/knorrhuette-zugspitze-dav.jpg",
       "tipo": "imagen"
     },
     {
@@ -13,27 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Deutsche Zahlen des Grauens – Geiger und Co. in Oberstdorf historisch schwach",
-      "link": "https://www.allgaeuer-zeitung.de/allgaeu/sport/liveblog-vierschanzentournee-heute-2026-27-oberstdorf-liveticker-auftaktspringen-allgaeu-news-infos-geiger-raimund-30-12-115917805",
-      "imagen": "https://images.mgpd.de/img/115970009/crop/c20_9-w1200/1708984771/41339313/sta2r8a6040.jpg",
+      "titulo": "Raimund enttäuscht beim Tournee-Auftakt – seine Analyse fällt seltsam aus",
+      "link": "https://www.allgaeuer-zeitung.de/allgaeu/sport/vierschanzentournee-oberstdorf-philipp-raimund-enttaeuscht-analyse-stimmen-115969936",
+      "imagen": "https://images.mgpd.de/img/115969944/crop/c20_9-w1200/876354226/1659346962/stasjvstmontag05778.jpg",
       "tipo": "imagen"
     },
     {
       "titulo": "Was haben die denn auf dem Kopf?! Die besten Fan-Bilder aus Oberstdorf",
       "link": "https://www.allgaeuer-zeitung.de/allgaeu/sport/vierschanzentournee-26-27-bilder-fotos-fans-auftaktspringen-oberstdorf-allgaeu-115969868",
       "imagen": "https://images.mgpd.de/img/115969749/crop/c20_9-w1200/234993446/1595281869/1f7a9867jpg.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Raimund enttäuscht beim Tournee-Auftakt – seine Analyse fällt seltsam aus",
-      "link": "https://www.allgaeuer-zeitung.de/allgaeu/sport/er-war-der-dsv-hoffnungstraeger-raimund-enttaeuscht-in-oberstdorf-die-gesamtwertung-ist-durch-115969936",
-      "imagen": "https://images.mgpd.de/img/115969944/crop/c20_9-w1200/876354226/1659346962/stasjvstmontag05778.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Seltener Besuch aus dem hohen Norden im Forggensee",
-      "link": "https://www.allgaeuer-zeitung.de/fuessen/im-forggensee-bei-fuessen-im-allgaeu-sind-derzeit-zwei-prachttaucher-und-zwei-sterntaucher-zu-beobachten-seltene-voegel-115960138",
-      "imagen": "https://images.mgpd.de/img/115960708/crop/c20_9-w1200/910077280/2025518483/img4550jpg.jpg",
       "tipo": "imagen"
     }
   ]
