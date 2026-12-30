@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Power outages persist after snowstorm sweeps across Quebec",
+      "link": "https://www.mtlblog.com/power-outages-persist-after-quebec-snowstorm",
+      "imagen": "https://www.mtlblog.com/media-library/power-outages-persist-after-quebec-snowstorm.jpg?id=69047298&width=980",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "What's open and closed in Montreal on New Year's Eve and January 1, 2027",
       "link": "https://www.mtlblog.com/montreal-open-closed-new-years-day-2027",
       "imagen": "https://www.mtlblog.com/media-library/montreal-in-winter.jpg?id=62223632&width=980",
@@ -28,12 +34,6 @@
       "titulo": "Suspect in possible femicide dies during police intervention in Quebec",
       "link": "https://www.mtlblog.com/quebec-police-investigate-possible-femicide",
       "imagen": "https://www.mtlblog.com/media-library/quebec-police-investigate-possible-femicide.jpg?id=69041152&width=980",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Katy Perry and Justin Trudeau's very Montreal Christmas included a Mount Royal sled ride",
-      "link": "https://www.mtlblog.com/katy-perry-justin-trudeau-montreal-christmas-sledding",
-      "imagen": "https://www.mtlblog.com/media-library/katy-perry-and-justin-trudeau-spent-christmas-in-montreal.jpg?id=69040449&width=980",
       "tipo": "imagen"
     }
   ]

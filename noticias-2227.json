@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Evento: Palacio de los Deportes. Afectadas 4 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20270102-PD-Baloncesto.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Evento sociocultural en zona Centro. Afectadas 13 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20270102-Pasacalles-Cartero-Real-Centro.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Traslado de Parada: Plaza de Cibeles. Afectadas 7 líneas de EMT.",
+      "link": "http://feeds.emtmadrid.es:8082/docs/20270102-TP-69-Plaza-Cibeles.pdf",
+      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Evento Deportivo: Estadio de Vallecas. Afectada línea 103 de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20270102-Estadio-Vallecas.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
@@ -15,24 +33,6 @@
     {
       "titulo": "Manifestación en Atocha y plaza de la Provincia. Afectadas 8 líneas de EMT.",
       "link": "http://feeds.emtmadrid.es:8082/docs/20261230-M-Atocha-Plaza-Provincia.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Concentración en Serrano. Afectadas 3 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261230-C-Serrano.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Recuperación de Parada: calle de la Imagen. Afectadas 3 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20261230-RP-1113-Imagen.pdf",
-      "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Traslado de Parada: Lateral del paseo del Prado. Afectadas 4 líneas de EMT.",
-      "link": "http://feeds.emtmadrid.es:8082/docs/20270101-TP-5727-71-Lateral-Paseo-Prado.pdf",
       "imagen": "http://feeds.emtmadrid.es:8082/images/00-Logo-RSS_Corporativo.png",
       "tipo": "imagen"
     }

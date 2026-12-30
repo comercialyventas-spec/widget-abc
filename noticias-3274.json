@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La tercera muerte del New York Cosmos",
+      "link": "https://www.marca.com/futbol/estados-unidos/2026/12/29/tercera-muerte-new-york-cosmos.html",
+      "imagen": "https://phantom.estaticos-marca.com/41799c94b30a03234bb5657c9c114b0b/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/29/17985631916345.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Vancouver - New England en directo | Última hora de MLS en vivo hoy",
       "link": "https://www.marca.com/futbol/mls/vancouver-new-england/2026/12/19/01_0164_20261219_1708_928-directo.html",
       "imagen": "https://objetos.estaticos-marca.com/assets/amp/AMP-DIRECTO-futbol-es.png",
@@ -27,12 +33,6 @@
     {
       "titulo": "Vancouver - SJ Earthquakes en directo | Última hora de MLS en vivo hoy",
       "link": "https://www.marca.com/futbol/mls/vancouver-sj-earthquakes/2026/12/07/01_0164_20261206_1708_1131-directo.html",
-      "imagen": "https://objetos.estaticos-marca.com/assets/amp/AMP-DIRECTO-futbol-es.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dallas - St. Louis en directo | Última hora de MLS en vivo hoy",
-      "link": "https://www.marca.com/futbol/mls/dallas-st-louis/2026/12/06/01_0164_20261206_1903_17012-directo.html",
       "imagen": "https://objetos.estaticos-marca.com/assets/amp/AMP-DIRECTO-futbol-es.png",
       "tipo": "imagen"
     }

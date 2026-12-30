@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Google confirma el robo de dos modelos de inteligencia artificial",
+      "link": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880",
+      "imagen": "https://static.dw.com/image/79668339_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tragedia en Leverkusen: derrumbe de edificio deja ocho muertos",
+      "link": "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848",
+      "imagen": "https://static.dw.com/image/80318483_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "China en nuevos patrullajes cerca de atolón disputado con Filipinas",
       "link": "https://www.dw.com/es/china-en-nuevos-patrullajes-cerca-de-atolón-disputado-con-filipinas/a-80318108",
       "imagen": "https://static.dw.com/image/78037575_6.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Dos cazas F-16 se incendian tras chocar en aeropuerto de Arizona",
       "link": "https://www.dw.com/es/dos-cazas-f-16-se-incendian-tras-chocar-en-aeropuerto-de-arizona/a-80317755",
       "imagen": "https://static.dw.com/image/80317749_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
-      "link": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754",
-      "imagen": "https://static.dw.com/image/80302046_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba",
-      "link": "https://www.dw.com/es/fuertes-críticas-en-la-onu-al-ataque-de-estados-unidos-contra-cuba/a-80317445",
-      "imagen": "https://static.dw.com/image/80317285_6.jpg",
       "tipo": "imagen"
     }
   ]

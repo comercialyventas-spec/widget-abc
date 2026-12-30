@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "La lira de Apolo - 17ª edición de 'Girando por Salas'",
+      "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/17a-edicion-girando-salas/17378587/",
+      "imagen": "https://img2.rtve.es/a/17378587/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La lira de Apolo - 'Museo de los relámpagos'",
       "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/museo-relampagos/17365324/",
       "imagen": "https://img2.rtve.es/a/17365324/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "La lira de Apolo - La escenografía de Alessio Meloni, protagonista del CDN",
       "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/escenografia-alessio-meloni-protagonista-del-cdn/17323002/",
       "imagen": "https://img2.rtve.es/a/17323002/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La lira de Apolo - Pedro Yagüe, o el camino hacia la luz",
-      "link": "https://www.rtve.es/play/audios/la-lira-de-apolo/pedro-yaguee-camino-hacia-luz/17312404/",
-      "imagen": "https://img2.rtve.es/a/17312404/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

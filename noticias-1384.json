@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Karla Ceceña, la creadora que pasea por las historias enterradas de Ciudad de México",
+      "link": "https://elpais.com/mexico/2026-12-30/karla-cecena-la-creadora-que-pasea-por-las-historias-enterradas-de-ciudad-de-mexico.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/DHOBYFHR4BERZA7MGP23GYAQ4Q.jpg?auth=182f6887eb7c4d4c95e9c761c357b35a92e598e1bb0824ebae85e4dc5a8a4fff",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "De las briquetas a la energía solar, y ahora la IA: cómo un secador de alimentos combate el desperdicio en Uganda",
       "link": "https://elpais.com/planeta-futuro/2026-12-30/de-las-briquetas-a-la-energia-solar-y-ahora-la-ia-como-un-secador-de-alimentos-combate-el-desperdicio-en-uganda.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/J6HD3BMZGZEQRPHLYP3RBQBK4Y.jpg?auth=790708209c7d34193a935087017b2dd1d783fe4dfb2d3d46fb843528380245c7",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
+      "link": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261229/1254044_180853_video_1800.mp4",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Paraguay cierra el año golpeado por las peores inundaciones en décadas: 33 muertos y 200.000 desplazados",
       "link": "https://elpais.com/america/2026-12-29/paraguay-cierra-el-ano-golpeado-por-las-peores-inundaciones-en-decadas-33-muertos-y-200000-desplazados.html",
       "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261228/1253792_222847_video_1800.mp4",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Más de 75.000 palestinos han muerto en Gaza desde octubre 2023",
-      "link": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/LUHAWBGV25I65NQKHLU2QJ545E.jpg?auth=8801c90894dcde8e45b8ce9f09baab4775a557285f02bac517d8505aed55ed01",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Al menos 41 muertos en Bangladés en una ola de violencia previa al fallido regreso de la ex primera ministra Hasina",
-      "link": "https://elpais.com/planeta-futuro/2026-12-28/varios-muertos-en-banglades-en-una-ola-de-violencia-previa-al-fallido-regreso-de-la-ex-primera-ministra-hasina.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/DE3V3P6ADBJJZHBXUDHAEYFCAM.jpg?auth=fba6466d77541bce58b3fba2c96a2e6fa85bccd8c86459492f3f6a194d93be9d",
       "tipo": "imagen"
     }
   ]

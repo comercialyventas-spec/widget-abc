@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "La cantera del Haris gana la Copa de España",
+      "link": "https://deporpress.com/la-cantera-del-haris-gana-la-copa-de-espana/",
+      "imagen": "https://deporpress.com/wp-content/uploads/2026/12/IMG01-3-150x150.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Dani Martín: «Estos partidos se juegan con orgullo y corazón»",
+      "link": "https://deporpress.com/dani-martin-estos-partidos-se-juegan-con-orgullo-y-corazon/",
+      "imagen": "https://deporpress.com/wp-content/uploads/2026/11/Dani-Martin-CD-TENERIFE-1-150x150.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Lakovic: «El factor determinante han sido las pérdidas»",
+      "link": "https://deporpress.com/lakovic-el-factor-determinante-han-sido-las-perdidas/",
+      "imagen": "https://deporpress.com/wp-content/uploads/2026/11/Jaka-Lakovic-150x150.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Nacho Gil: «Tengo ganas de disputar el derbi y conseguir los tres puntos»",
       "link": "https://deporpress.com/nacho-gil-tengo-ganas-de-disputar-el-derbi-y-conseguir-los-tres-puntos/",
       "imagen": "https://deporpress.com/wp-content/uploads/2026/11/Nacho-Gil-CD-TENERIFE-150x150.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Sergio Noda: «Tenemos mucha ilusión por todo lo que viene»",
       "link": "https://deporpress.com/sergio-noda-tenemos-mucha-ilusion-por-todo-lo-que-viene/",
       "imagen": "https://deporpress.com/wp-content/uploads/2026/11/image00010-150x150.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "César: «En los derbis no hay favorito»",
-      "link": "https://deporpress.com/cesar-en-los-derbis-no-hay-favorito/",
-      "imagen": "https://deporpress.com/wp-content/uploads/2026/12/60d95787352102e0734a15da52e0185b-150x150.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Laguna Tenerife se juega el liderato en Italia",
-      "link": "https://deporpress.com/la-laguna-tenerife-se-juega-el-liderato-en-italia/",
-      "imagen": "https://deporpress.com/wp-content/uploads/2026/12/TALIERCIO_3-150x150.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "‘Todo Goles’ regresa a Televisión Canaria",
-      "link": "https://deporpress.com/todo-goles-regresa-a-television-canaria/",
-      "imagen": "https://deporpress.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-09.19.39-150x150.jpeg",
       "tipo": "imagen"
     }
   ]

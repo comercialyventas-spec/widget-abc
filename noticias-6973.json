@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "¿Cuba Libre?",
+      "link": "https://criterio.hn/cuba-libre/",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
       "titulo": "No hay un plan en La Habana",
       "link": "https://criterio.hn/no-hay-un-plan-en-la-habana/",
       "imagen": "",
@@ -23,12 +29,6 @@
       "link": "https://criterio.hn/otro-golpe-al-bolsillo-del-ciudadano/",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "Urgen atender conflicto socioambiental por minera Agrecasa en Cortés",
-      "link": "https://criterio.hn/urgen-atender-conflicto-socioambiental-por-minera-agrecasa-en-cortes/",
-      "imagen": "https://criterio.hn/wp-content/uploads/2026/12/Sapadril.jpg",
-      "tipo": "imagen"
     }
   ]
 }

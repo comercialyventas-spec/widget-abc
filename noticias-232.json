@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Sánchez recupera su agenda internacional con la visita a la tumba de Azaña un día después de que Feijóo fije su investidura",
+      "link": "https://www.elconfidencial.com/espana/2026-12-30/pedro-sanchez-montauban-tumba-azana_4496297/",
+      "imagen": "https://images.ecestaticos.com/yk14GHGDct469IxpV3630y5HszM=/0x172:2272x1450/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F87c%2F826%2F394%2F87c826394bf5b8c0585931e35ee4adf6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Trump bombardea La Habana",
       "link": "https://www.elconfidencial.com/mundo/un-mundo-desordenado/2026-12-30/manual-avasallar-america-cuba-ultima-victima-trump_4495930/",
       "imagen": "https://images.ecestaticos.com/UQG1h2c_tLozpoi2iFkHbjZKxUM=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F52a%2Fbda%2F2e4%2F52abda2e4efe38fba40537058ea31f29.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Ataque de Estados Unidos a Cuba | El papa León XIV urge a EEUU y Cuba a dialogar para evitar una \"espiral de violencia\"",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-30/estados-unidos-cuba-ataque-ejercito-tension-hoy_4496018/",
+      "imagen": "https://images.ecestaticos.com/WYN-6oij4OysLUS1MUQNm0n9So8=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F3b5%2F6e2%2F370%2F3b56e2370d35ef957c470f72fb6a3723.jpg",
       "tipo": "imagen"
     },
     {
@@ -13,9 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Curarse en 50 metros cuadrados sin ascensor ni luz: la realidad de los programas de hospitalización a domicilio",
-      "link": "https://www.elconfidencial.com/salud/2026-12-30/hospitalizacion-domicilio-crisis-vivienda_4495602/",
-      "imagen": "https://images.ecestaticos.com/qUrS1XrGw-IHiIMlX8h5rn7n2oI=/0x26:1024x602/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F961%2F78a%2F985%2F96178a9852b131eaf2f2231f7278e28a.jpg",
+      "titulo": "Con una IA ofensiva y múltiples operaciones simultáneas: así operaba el detenido en Barcelona por el ciberataque a la DGT",
+      "link": "https://www.elconfidencial.com/espana/2026-12-30/detenido-ciberataque-dgt-inteligencia-artificial-1tna-1tps_4496010/",
+      "imagen": "https://images.ecestaticos.com/Z-GH6xpIbL91IWkBw2WTY4IZHZE=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff4d%2F007%2Fc6a%2Ff4d007c6aaec0706aa1887d88ca576c8.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Quién es Alexandr Wang, jefe de IA en Meta: llamó \"retrasados\" a los humanos (pero amasó su fortuna gracias a trabajadores mal pagados)",
+      "link": "https://www.elconfidencial.com/tecnologia/2026-12-30/alexandr-wang-meta-superinteligencia-perfil_4496226/",
+      "imagen": "https://images.ecestaticos.com/bl-3OprAf2-cS5cMyUwlRV4hwt8=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F603%2F2c1%2Fb4e%2F6032c1b4e5a5ced353bccc958f10ba99.jpg",
       "tipo": "imagen"
     }
   ]

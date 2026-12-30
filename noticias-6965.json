@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
+      "titulo": "La Côte d’Ivoire va déployer plus de 700 militaires en Haïti",
+      "link": "https://savoirnews.net/la-cote-divoire-va-deployer-plus-de-700-militaires-en-haiti/",
+      "imagen": "https://savoirnews.net/wp-content/uploads/2026/12/Militaire-ivoirien-150x150.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Togo : Suspension des activités de l’Association togolaise pour l’appel à l’islam et à l’éducation",
       "link": "https://savoirnews.net/togo-suspension-des-activites-de-lassociation-togolaise-pour-lappel-a-lislam-et-a-leducation/",
-      "imagen": "https://savoirnews.net/wp-content/uploads/2026/12/Association-150x150.jpg",
+      "imagen": "https://savoirnews.net/wp-content/uploads/2026/12/Illustration-1-150x150.jpg",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "Vatican : Même le pape a son petit chien à promener",
       "link": "https://savoirnews.net/vatican-meme-le-pape-a-son-petit-chien-a-promener/",
       "imagen": "https://savoirnews.net/wp-content/uploads/2026/12/Photo-diffusee-par-Vatican-Media-le-29-decembre-2026-montrant-Max-150x150.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Bénin : 16 militaires arrêtés dans le nord pour des liens présumés avec des groupes armés",
-      "link": "https://savoirnews.net/benin-16-militaires-arretes-dans-le-nord-pour-des-liens-presumes-avec-des-groupes-armes/",
-      "imagen": "https://savoirnews.net/wp-content/uploads/2026/12/Des-militaires-beninois-en-patrouille-dans-le-nord-du-pays.-Archives-150x150.jpeg",
       "tipo": "imagen"
     }
   ]

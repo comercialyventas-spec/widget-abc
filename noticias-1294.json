@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Detenido un hacker chino por el ciberataque a la DGT",
+      "link": "https://www.mediterraneodigital.com/sociedad-y-tiempo-libre/dgt-ciberataque",
+      "imagen": "https://www.mediterraneodigital.com/images/2026/12/china-hacker.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Detenido por escribir tuits contra la inmigración: «Las calles están llenas de moros»",
       "link": "https://www.mediterraneodigital.com/sociedad-y-tiempo-libre/x-delito-de-odio",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/guardia-civil-delito-de-odio.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Barras perforadas de acero inoxidable y tubos de acero refractario: guía para taller y costa",
       "link": "https://www.mediterraneodigital.com/sociedad-y-tiempo-libre/barras-perforadas-de-acero-inoxidable",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/taller.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Enero, el mes en que los almacenes no paran: por qué la logística sigue buscando carretilleros",
-      "link": "https://www.mediterraneodigital.com/sociedad-y-tiempo-libre/curso-de-carretillero",
-      "imagen": "https://www.mediterraneodigital.com/images/2026/12/carretillero.jpg",
       "tipo": "imagen"
     }
   ]
