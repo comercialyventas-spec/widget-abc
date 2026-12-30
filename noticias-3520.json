@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mañanas de cine - Vendo cara la piel",
+      "link": "https://www.rtve.es/play/videos/cine-de-siempre/vendo-cara-piel/5911621/",
+      "imagen": "https://img.rtve.es/imagenes/mananas-cine-vendo-cara-piel/1643789199768.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mañanas de cine - Pistoleros de Arizona",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/pistoleros-arizona/5906583/",
       "imagen": "https://img.rtve.es/imagenes/mananas-cine-pistoleros-arizona/1621276064298.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Cine - Sin perdón",
       "link": "https://www.rtve.es/play/videos/cine-de-siempre/sin-perdon/17372897/",
       "imagen": "https://img.rtve.es/imagenes/cine-sin-perdon/01798048585068.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine de Barrio - ¡Se armó el Belén!",
-      "link": "https://www.rtve.es/play/videos/cine-de-siempre/se-armo-belen/16378926/",
-      "imagen": "https://img.rtve.es/imagenes/cine-barrio-se-armo-belen/01734601386874.jpg",
       "tipo": "imagen"
     }
   ]

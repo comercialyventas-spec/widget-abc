@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "Cómo hacer lomo de cerdo al horno paso a paso",
-      "link": "https://www.abc.es/recetasderechupete/lomo-de-cerdo-al-horno/18774/",
-      "imagen": ""
-    },
-    {
       "titulo": "Las hermanas Llanos rompen un silencio de una década",
       "link": "https://www.abc.es/cultura/cultural/milagro-dover-resistido-vida-20261230175035-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/30/Dover-RFGs5midowTuH2Ya4vXclgK-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/30/Dover-RFGs5midowTuH2Ya4vXclgK-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Turrón de chocolate con arroz inflado al estilo Suchard",
       "link": "https://www.abc.es/recetasderechupete/turron-de-chocolate-crujiente-postre-facil-y-rapido/12007/",
-      "imagen": ""
+      "imagen": "https://cdn.recetasderechupete.com/wp-content/uploads/2014/12/turron_chocolate_casero.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Lomo de cerdo al horno paso a paso",
+      "link": "https://www.abc.es/recetasderechupete/lomo-de-cerdo-al-horno/18774/",
+      "imagen": "https://cdn.recetasderechupete.com/wp-content/uploads/2017/03/Lomo-de-cerdo-al-horno.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Ensaladas de Navidad: 15 recetas elegantes y originales",
       "link": "https://www.abc.es/gastronomia/falsa-rechupete-20240712032340-nt.html",
-      "imagen": ""
+      "imagen": "",
+      "tipo": ""
     },
     {
       "titulo": "Dulce Navidad: 45 postres navideños para sorprender sin esfuerzo",
       "link": "https://www.abc.es/recetasderechupete/dulce-navidad-45-postres-navidenos-para-sorprender-sin-esfuerzo/77098/",
-      "imagen": ""
+      "imagen": "https://cdn.recetasderechupete.com/wp-content/uploads/2023/12/Postres_de_Navidad.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "La Casa Blanca atribuye a miembros del régimen cubano la filtración de las fotos de los drones",
       "link": "https://www.abc.es/internacional/casa-blanca-atribuye-miembros-regimen-cubano-filtracion-20261231202209-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/29/1522125946-RHpfFyTE03eaVX84eA8cSCI-1200x840@diario_abc.JPG"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/29/1522125946-RHpfFyTE03eaVX84eA8cSCI-1200x840@diario_abc.JPG",
+      "tipo": "imagen"
     }
   ]
 }

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Barcelona moderniza las pantallas de información de las paradas de autobús con tecnología más rápida, precisa y accesible",
+      "link": "https://www.elperiodico.com/es/videos/barcelona/barcelona-moderniza-pantallas-informacion-paradas/137948658.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/226a88f2-a7af-45db-99d5-3d3809d008f3_1-1-large-aspect-ratio_default_0_x836y313.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Dos cazas de combate de Estados Unidos sufren un accidente en el aeropuerto de Tucson",
+      "link": "https://www.elperiodico.com/es/videos/internacional/cazas-combate-estados-unidos-accidente-aeropuerto-tucson/137942212.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/7402802d-6245-4b11-aa30-0fce23de0795_1-1-large-aspect-ratio_default_0_x640y228.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La televisión de Cuba muestra los daños causados por los ataques de Estados Unidos",
       "link": "https://www.elperiodico.com/es/videos/internacional/television-cuba-muestra-danos-ataques-estados-unidos/137940797.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/4e14b3c7-4733-4a88-929c-37998ba1a392_1-1-large-aspect-ratio_default_0_x960y360.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Pedro Sánchez rinde homenaje a Manuel Azaña antes de abandonar la Moncloa",
       "link": "https://www.elperiodico.com/es/videos/politica/sanchez-homenaje-manuel-azana-francia/137939284.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/5ad3c5c8-435b-4e2c-82d2-d482a9561c1b_1-1-large-aspect-ratio_default_0_x1000y445.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Detienen al activista Manuel Cuesta Morúa tras el ataque de Estados Unidos a Cuba",
-      "link": "https://www.elperiodico.com/es/videos/internacional/detienen-activista-manuel-cuesta-morua/137937897.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/1990fa42-cc02-4652-921a-33b4e7c2fc69_1-1-large-aspect-ratio_default_0_x450y208.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Papa rechaza el ataque de EEUU contra Cuba y pide a Trump respetar su soberanía",
-      "link": "https://www.elperiodico.com/es/videos/internacional/papa-rechaza-ataque-estados-unidos-cuba/137935452.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/d59a454b-1ac1-497e-a15f-5acc847a1584_1-1-large-aspect-ratio_default_0_x1000y444.jpg",
       "tipo": "imagen"
     }
   ]

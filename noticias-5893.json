@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "40 años de una hazaña",
+      "link": "https://pagina10.com/web/40-anos-de-una-hazana/",
+      "imagen": "https://pagina10.com/web/wp-content/uploads/2026/12/E82E937C-2187-4AC8-B159-FF784234AAEE-600x400.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Comunidad de La Esmeralda y Empopasto trabajan juntos por el bienestar del barrio",
+      "link": "https://pagina10.com/web/comunidad-de-la-esmeralda-y-empopasto-trabajan-juntos-por-el-bienestar-del-barrio/",
+      "imagen": "https://pagina10.com/web/wp-content/uploads/2026/12/340D8BE1-2DE9-4CF5-BF5B-12A1A21D2A83-600x400.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Iván Márquez será procesado como ausente por el magnicidio de Miguel Uribe",
       "link": "https://pagina10.com/web/ivan-marquez-sera-procesado-como-ausente-por-el-magnicidio-de-miguel-uribe/",
       "imagen": "https://pagina10.com/web/wp-content/uploads/2026/12/portada-514-600x400.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Pasto se alista para el centenario del Carnaval tras recibir 250.000 turistas en 2026",
       "link": "https://pagina10.com/web/pasto-se-alista-para-el-centenario-del-carnaval-tras-recibir-250-000-turistas-en-2026/",
       "imagen": "https://pagina10.com/web/wp-content/uploads/2026/12/portada-501-600x400.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Atentan contra el periodista José Antonio Hurtado en Arauca: uno de sus escoltas murió",
-      "link": "https://pagina10.com/web/atentan-contra-el-periodista-jose-antonio-hurtado-en-arauca-uno-de-sus-escoltas-murio/",
-      "imagen": "https://pagina10.com/web/wp-content/uploads/2026/12/portada-509-600x400.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Colombia y Cuba chocan en la ONU: «Nosotros somos víctimas del régimen cubano», dijo Gaona",
-      "link": "https://pagina10.com/web/colombia-y-cuba-chocan-en-la-onu-nosotros-somos-victimas-del-regimen-cubano-dijo-gaona/",
-      "imagen": "https://pagina10.com/web/wp-content/uploads/2026/12/portada-508-600x400.jpg",
       "tipo": "imagen"
     }
   ]

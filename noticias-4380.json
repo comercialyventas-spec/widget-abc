@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Gairebé dobla la velocitat permesa en una autovia de Lleida",
+      "link": "https://lleidadiari.cat/conductor-214-kmh-lleida-a22/",
+      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/IMG_9628.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La Seu d’Urgell tindrà una nova residència pública de 17 milions d’euros",
       "link": "https://lleidadiari.cat/seu-urgell-nova-residencia-publica/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/residencia-seu-durgell.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Tot el que cal saber sobre el sorteig de la Grossa de Cap d’Any",
       "link": "https://lleidadiari.cat/cal-saber-sorteig-grossa-cap-any/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/Boleto-de-La-Grossa-festivo-con-confeti.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ciberatac a Google per Nadal: roben codis de dos models d’IA Gemini",
-      "link": "https://lleidadiari.cat/ciberatac-google-nadal-gemini/",
-      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/Google-scaled.jpg",
       "tipo": "imagen"
     }
   ]

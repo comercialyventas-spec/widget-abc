@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Israel atacó un bus en Líbano alegando que llevaba armas de Hezbolá",
+      "link": "https://www.dw.com/es/israel-atacó-un-bus-en-líbano-alegando-que-llevaba-armas-de-hezbolá/a-80323383",
+      "imagen": "https://static.dw.com/image/80322613_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cinco riesgos para la economía mundial en 2027",
+      "link": "https://www.dw.com/es/cinco-riesgos-para-la-economía-mundial-en-2027/a-80322883",
+      "imagen": "https://static.dw.com/image/70262145_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Snapchat llega a un acuerdo en el caso por adicción a redes sociales",
+      "link": "https://www.dw.com/es/snapchat-llega-a-un-acuerdo-en-el-caso-por-adicción-a-redes-sociales/a-80323095",
+      "imagen": "https://static.dw.com/image/77612725_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Irán afirma que Israel estuvo detrás del asesinato de dos científicos",
+      "link": "https://www.dw.com/es/irán-afirma-que-israel-estuvo-detrás-del-asesinato-de-dos-científicos/a-80322882",
+      "imagen": "https://static.dw.com/image/80279523_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¿Cómo han cambiado Bulgaria y Rumania tras 20 años en la UE?",
       "link": "https://www.dw.com/es/¿cómo-han-cambiado-bulgaria-y-rumania-tras-20-años-en-la-ue/a-80322132",
       "imagen": "https://static.dw.com/image/80262804_605.jpg",
@@ -10,30 +34,6 @@
       "titulo": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
       "link": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514",
       "imagen": "https://static.dw.com/image/80319735_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump",
-      "link": "https://www.dw.com/es/león-xiv-pide-diálogo-entre-cuba-y-ee-uu-tras-el-ataque-de-trump/a-80322067",
-      "imagen": "https://static.dw.com/image/80319861_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
-      "link": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120",
-      "imagen": "https://static.dw.com/image/80321008_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Google confirma el robo de dos modelos de inteligencia artificial",
-      "link": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880",
-      "imagen": "https://static.dw.com/image/79668339_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Derrumbe de edificio en Leverkusen deja ocho muertos",
-      "link": "https://www.dw.com/es/derrumbe-de-edificio-en-leverkusen-deja-ocho-muertos/a-80318848",
-      "imagen": "https://static.dw.com/image/80318483_6.jpg",
       "tipo": "imagen"
     }
   ]
