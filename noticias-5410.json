@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Las cámaras detectaron un intento de robo en la Costanera y la Policía llegó en cuatro minutos",
+      "link": "https://www.anbariloche.com.ar/noticias/2026/12/29/126540-las-camaras-detectaron-un-intento-de-robo-en-la-costanera-y-la-policia-llego-en-cuatro-minutos",
+      "imagen": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/92/16/2921607_1ec4cd8be52e0f461e39789ea38501f38b3da6ce5355cfe4916dc7ffa4b1146a/md.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Tres hermanos podrían dejar a la familia solidaria con la que viven hace un año y medio",
+      "link": "https://www.anbariloche.com.ar/noticias/2026/12/29/126537-tres-hermanos-podrian-dejar-a-la-familia-solidaria-con-la-que-viven-hace-un-ano-y-medio",
+      "imagen": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/92/15/2921586_749b9f73261808348e9e43f67a5d6b0527d8280fd82bacf377b96ce969561d38/md.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Destino San Javier, Los Charros y Ángela Leiva animarán la Fiesta de la Fruta Fina en El Hoyo",
+      "link": "https://www.anbariloche.com.ar/noticias/2026/12/29/126534-destino-san-javier-los-charros-y-ngela-leiva-animaran-la-fiesta-de-la-fruta-fina-en-el-hoyo",
+      "imagen": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/92/15/2921573_d5462fed468ffa1660f491506f698e4bde7986291825bc157a080aadf2075ffd/md.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Homicidio en Mariano Moreno: vecinos denunciaron amenazas, robos y conflictos en el complejo de departamentos",
       "link": "https://www.anbariloche.com.ar/noticias/2026/12/29/126519-homicidio-en-mariano-moreno-vecinos-denunciaron-amenazas-robos-y-conflictos-en-el-complejo-de-departamentos",
       "imagen": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/92/13/2921348_0d99503165bf69900c8ca1b2d801b5b79084c6f938aedee18e63af5c2167ecab/md.webp",
@@ -16,24 +34,6 @@
       "titulo": "Tronador: habilitaron servicios y senderos y avanzan las mejoras en el camino",
       "link": "https://www.anbariloche.com.ar/noticias/2026/12/29/126528-tronador-habilitaron-servicios-y-senderos-y-avanzan-las-mejoras-en-el-camino",
       "imagen": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/92/14/2921405_ce37031921da209b9af3927829e37b10bbbbcf97dd8d9b1b5e8a7456796b953c/md.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Alerta por un posible caso de botulismo en Zapala: investigan alimentos comprados en una feria",
-      "link": "https://www.anbariloche.com.ar/noticias/2026/12/29/126513-alerta-por-un-posible-caso-de-botulismo-en-zapala-investigan-alimentos-comprados-en-una-feria",
-      "imagen": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/92/13/2921311_a9db83fe2ec6234b6c2cd2702382085341b1436d082d03c3f0bd834b2efdcfe4/md.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Carolina Abramzon asumió como directora de la Oficina Judicial de Bariloche",
-      "link": "https://www.anbariloche.com.ar/noticias/2026/12/29/126525-carolina-abramzon-asumio-como-directora-de-la-oficina-judicial-de-bariloche",
-      "imagen": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/92/13/2921363_de1ead4712086d215f09ff86af84df372d16ef569bb8d2fddf2e9b279f73e7f8/md.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dos mujeres fueron imputadas por una presunta estafa de más de 100 mil dólares y $16 millones",
-      "link": "https://www.anbariloche.com.ar/noticias/2026/12/29/126522-dos-mujeres-fueron-imputadas-por-una-presunta-estafa-de-mas-de-100-mil-dolares-y-16-millones",
-      "imagen": "https://anbariloche-s3.cdn.net.ar/s3i233/2025/10/anbariloche/images/02/33/54/2335492_4aaa10effabffb5f78470f01203f050d22108ebbb5f822d6d0f8dde501523911/md.webp",
       "tipo": "imagen"
     }
   ]

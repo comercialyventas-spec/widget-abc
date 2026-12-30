@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Woman to appear in court over Christmas Day infant kidnapping",
+      "link": "https://www.citizen.co.za/news/woman-to-appear-in-court-over-christmas-day-infant-kidnapping/",
+      "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/sassa-administrator-arrested-1200x799-1.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "All-rounders shine as Proteas women hit back against India to square T20 series",
       "link": "https://www.citizen.co.za/sport/cricket/proteas-women-hit-back-india-t20/",
       "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/cricket-41.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Sharks out to re-establish home fortress against wounded Lions",
       "link": "https://www.citizen.co.za/sport/rugby/sharks-restore-home-fortress-wounded-lions-urc/",
       "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/Sharks-v-Lions.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "24 hours in pictures: Dinosaurs take over Krugersdorp, Indonesia floods and more",
-      "link": "https://www.citizen.co.za/multimedia/24-hours-in-pictures-dinosaurs-take-over-krugersdorp-indonesia-floods-and-more/",
-      "imagen": "https://media.citizen.co.za/wp-content/uploads/2026/12/dinosaur-krugersdorp.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "IKEA confirma una filtració de dades que afecta clients espanyols",
+      "link": "https://lleidadiari.cat/ciberatac-ikea-filtracio-dades-clients/",
+      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/cJkB6NA0oei_57dkT7D88lA85tCAhOcRiELd0_UeF5nygvf3O6zp3IPXuvqgHaHIiyNrjmVX46IElZ3lFwMrK8LGeFJ3H5R6VlTi10aOK-fOpaKbuNXtn5D6av7dXYOFH3baDDuXEx1Dq8T4rVw91DZ8rqEx5JHP2jRVoQFNWn0.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Destapen una trama de contractes de lloguer falsos en un municipi de Lleida",
       "link": "https://lleidadiari.cat/empadronaments-fraudulents-solsona-contractes-lloguer/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/08/mossos-guardia-urbana-lleida-scaled.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Contundent: l’alcohol és la principal addicció a Catalunya",
       "link": "https://lleidadiari.cat/alcohol-principal-addiccio-catalunya/",
       "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/ampolles-de-vi-scaled.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Pirineu tanca el 2026 marcat per la tragèdia de la Bonaigua",
-      "link": "https://lleidadiari.cat/pirineu-tanca-any-marcat-tragedia-bonaigua/",
-      "imagen": "https://lleidadiari.cat/wp-content/uploads/2026/12/accident-Bonaigua-scaled.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "¿Siguen blindados los cubanos tras el ataque en La Habana?",
+      "link": "https://miamidiario.com/cubanos-blindados-ataque-la-habana/",
+      "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/puerto-la-habana-bahia-1024x768.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Maduro enfrentará nuevos cargos en Miami por la llegada de criminales venezolanos",
+      "link": "https://miamidiario.com/maduro-nuevos-cargos-miami-criminales-venezolanos/",
+      "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/captura-nicolas-maduro-1024x576.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Fuegos artificiales, conciertos y fiesta gratis: así se celebra el Año Nuevo en Miami",
       "link": "https://miamidiario.com/ano-nuevo-miami-fuegos-artificiales-gratis-2027/",
       "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/fuegos-artificiales-Miami-Unsplash-1024x683.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Amtrak reactiva el Silver Star y Miami vuelve a tener dos trenes diarios a Nueva York",
       "link": "https://miamidiario.com/amtrak-reactiva-silver-star-miami-nueva-york/",
       "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/amtrak-silver-star-miami-nueva-york-1024x576.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Estados Unidos ataca un astillero naval en el puerto de La Habana",
-      "link": "https://miamidiario.com/ataque-eeuu-astillero-la-habana-cuba/",
-      "imagen": "https://miamidiario.com/wp-content/uploads/2026/12/portada-1024x576.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Adolescentes podrán viajar solos en los carros autónomos de Waymo en Miami",
-      "link": "https://miamidiario.com/adolescentes-viajar-solos-waymo-miami/",
-      "imagen": "https://miamidiario.com/wp-content/uploads/2026/07/Robo-Waymo-en-Miami-screenshot-video-Local10-3-1024x576.png",
       "tipo": "imagen"
     }
   ]
