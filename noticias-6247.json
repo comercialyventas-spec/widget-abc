@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "Agrarreform: Kanton Schwyz meldet Vorbehalte an",
-      "link": "https://www.marchanzeiger.ch/2026/12/30/agrarreform-kanton-schwyz-meldet-vorbehalte-an/",
-      "imagen": "https://www.marchanzeiger.ch/hoefner/marchanzeiger/wp-content/uploads/sites/2/2026/12/5e70eb6b31e2e55c7c5212b028bd9104-1024x626.jpg",
+      "titulo": "Lachner gründet Plattform für Vereine",
+      "link": "https://www.marchanzeiger.ch/2026/12/30/lachner-gruendet-plattform-fuer-vereine/",
+      "imagen": "https://www.marchanzeiger.ch/hoefner/marchanzeiger/wp-content/uploads/sites/2/2026/12/a2bebd52a9a345e799f63b03e34d9611-1024x532.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Huthi-Miliz: Tote bei Angriffen im Jemen",
+      "link": "https://www.keystone-sda.ch/20261230175559017194158159026",
+      "imagen": "https://www.marchanzeiger.ch/hoefner/marchanzeiger/wp-content/uploads/sites/2/2026/12/b7a2feaea97f35ed5c689b39a4e9b502-1024x768.jpg",
       "tipo": "imagen"
     },
     {
@@ -19,21 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Premier: Grosse Welle von Cyberangriffen trifft Frankreich",
-      "link": "https://www.keystone-sda.ch/20261230151643729194158159026",
-      "imagen": "https://www.marchanzeiger.ch/hoefner/marchanzeiger/wp-content/uploads/sites/2/2026/12/3e153e7468779202c5371f772b908bff-1024x768.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Infoabend",
-      "link": "https://www.marchanzeiger.ch/tnad/infoabend/",
-      "imagen": "https://www.marchanzeiger.ch/hoefner/marchanzeiger/wp-content/uploads/sites/2/2026/12/82d8fcf269f2b460dc06b887ff98bdd0adv_0-1024x949.jpg",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Marchhöfe24",
       "link": "https://www.marchanzeiger.ch/tnad/marchhoefe24-20261229-2049-134139/",
       "imagen": "https://www.marchanzeiger.ch/hoefner/marchanzeiger/wp-content/uploads/sites/2/2026/12/e93eeaea95aed6eb475f90dd11e9f798adv_0-439x1024.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Feiertagsfüller Neujahr",
+      "link": "https://www.marchanzeiger.ch/tnad/feiertagsfueller-neujahr-20261229-2048-590975/",
+      "imagen": "https://www.marchanzeiger.ch/hoefner/marchanzeiger/wp-content/uploads/sites/2/2026/12/fd113f5b848b706de3374079a1a34a64adv_0-552x1024.jpg",
       "tipo": "imagen"
     }
   ]

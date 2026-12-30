@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Colorado State Patrol to boost DUI enforcement over the New Year’s holiday period",
+      "link": "https://www.aspentimes.com/news/colorado-state-patrol-dui-new-year-2027/",
+      "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/30093836/Accident-sbt-042624-1-scaled-1-1024x685.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cut fiber cable during Lumberyard construction confirmed as reason for Aspen-wide outage Monday",
       "link": "https://www.aspentimes.com/news/cut-fiber-cable-during-lumberyard-construction-confirmed-as-reason-for-aspen-wide-outage-monday/",
       "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/29183309/IMG_2249-768x1024.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Chaos or clarity?: Overhaul of Bureau of Land Management off-road vehicle policies sparks disagreement",
       "link": "https://www.aspentimes.com/news/bureau-land-management-off-road-vehicles/",
       "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/06/17153845/BLM_LIttleSnake_SBTarchive.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Beyond the Algorithm: From denim to airbags",
-      "link": "https://www.aspentimes.com/news/beyond-the-algorithm-from-denim-to-airbags/",
-      "imagen": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2026/12/29141141/IMG_1699-864x1024.jpg",
       "tipo": "imagen"
     }
   ]

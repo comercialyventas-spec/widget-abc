@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Tapachula: calor y posibilidad de lluvias",
+      "link": "https://nau.mx/noticia/tapachula-calor-y-posibilidad-de-lluvias-1cp5",
+      "imagen": "https://s3.us-east-1.wasabisys.com/naumedia/notas/2026/12/91503347-1bcf-4943-81e3-de2786c79d1b.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Fiscalía Metropolitana aprehende a presunto implicado en el delito de robo con violencia agravado",
       "link": "https://nau.mx/noticia/fiscalia-metropolitana-aprehende-a-presunto-implicado-en-el-ebr5",
       "imagen": "https://s3.us-east-1.wasabisys.com/naumedia/notas/2026/12/894712a3-47c3-4aaa-80b7-e7ea37a39770.webp",
@@ -28,12 +34,6 @@
       "titulo": "Taxi termina bajo una galera tras colisionar con automóvil en Tapachula",
       "link": "https://nau.mx/noticia/taxi-termina-bajo-una-galera-tras-colisionar-con-automovil-e-akr6",
       "imagen": "https://s3.us-east-1.wasabisys.com/naumedia/notas/2026/12/ed9e1715-74fb-4b64-941e-d59b1c110150.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Motociclista termina hospitalizado tras chocar contra colectivo en Tapachula",
-      "link": "https://nau.mx/noticia/motociclista-termina-hospitalizado-tras-chocar-contra-colect-r9rq",
-      "imagen": "https://s3.us-east-1.wasabisys.com/naumedia/notas/2026/12/02f37b9c-c92b-4b5f-9bf4-fa6ae8854c5f.webp",
       "tipo": "imagen"
     }
   ]
