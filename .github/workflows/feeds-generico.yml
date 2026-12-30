@@ -187,6 +187,24 @@ jobs:
             return new TextDecoder("utf-8").decode(bytes);
           }
 
+          // 30 dic 2026: a cada enlace se le quita lo que va tras "?" (seguimiento), pero hay medios que
+          // llevan ahi el numero de la noticia (articleView.html?idxno=123, /?p=123) y todas sus noticias
+          // acababan en la misma direccion. Solo si al cortar coinciden enlaces que eran distintos, ese
+          // feed conserva su "?" (sin los parametros de seguimiento). Los demas feeds no cambian.
+          const PARAM_SEGUIMIENTO = /^(utm_\w+|fbclid|gclid|mc_cid|mc_eid|at_medium|at_campaign|traffic_source|_ga|xtor|cmpid)$/i;
+          function enlaceSinSeguimiento(enlace) {
+            const i = enlace.indexOf("?");
+            if (i === -1) return enlace;
+            const params = enlace.slice(i + 1).split("&").filter(p => p && !PARAM_SEGUIMIENTO.test(p.split("=")[0]));
+            return (enlace.slice(0, i) + (params.length ? "?" + params.join("&") : ""))
+              .replace(/\s/g, "%20").replace(/"/g, "%22").replace(/'/g, "%27").replace(/</g, "%3C").replace(/>/g, "%3E");
+          }
+          function recuperarEnlaces(noticias, enteros) {
+            const cortados = new Set(noticias.map(n => n.link)).size;
+            if (cortados === noticias.length || new Set(enteros).size <= cortados) return;
+            noticias.forEach((n, i) => { n.link = enteros[i]; });
+          }
+
           async function parsearRss(xml) {
             let itemsRaw = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
             // 3 oct: feeds Atom (<entry>, enlace en <link href="...">), p. ej. blogs de Shopify.
@@ -194,13 +212,15 @@ jobs:
             const esAtom = itemsRaw.length === 0;
             if (esAtom) itemsRaw = xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
             const noticias = [];
+            const enteros = [];
 
             for (const bloque of itemsRaw.slice(0, 6)) {
               const titulo = limpiar(extraerTag(bloque, "title"));
               // 3 oct: algunos RSS (p. ej. diariocritico.com) envuelven el enlace en <![CDATA[...]]>
               let linkTxt = extraerTag(bloque, "link").replace(/<!\[CDATA\[/g, "").replace(/\]\]>/g, "").trim();
               if (!linkTxt && esAtom) linkTxt = extraerAtributo(bloque, "link", "href");
-              let link = decodeHtml(linkTxt).split("#")[0].split("?")[0];
+              const enlaceEntero = decodeHtml(linkTxt).split("#")[0];
+              let link = enlaceEntero.split("?")[0];
               if (!titulo || !link) continue;
 
               let imagen = "";
@@ -223,7 +243,9 @@ jobs:
               }
 
               noticias.push({ titulo, link, imagen });
+              enteros.push(enlaceSinSeguimiento(enlaceEntero));
             }
+            recuperarEnlaces(noticias, enteros);
 
             await Promise.all(noticias.map(async (noticia) => {
               if (!noticia.imagen) {
