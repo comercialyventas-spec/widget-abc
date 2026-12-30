@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ponta Grossa tem quarta de calor intenso com alerta para tempestades isoladas",
+      "link": "https://www.tribunapr.com.br/noticias/parana/previsao-do-tempo-para-quarta-feira-em-ponta-grossa-sol-e-calor-de-32oc/",
+      "imagen": "https://www.tribunapr.com.br/wp-content/uploads/2026/12/21203816/calor-parana.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cascavel tem alerta para tempestades isoladas nesta quarta com sensação de 36°C",
       "link": "https://www.tribunapr.com.br/noticias/parana/tempo-em-cascavel-na-quarta-feira-previsao-indica-tempestades-isoladas-e-temperatura-de-32oc/",
       "imagen": "https://www.tribunapr.com.br/wp-content/uploads/2026/12/25200126/prefeitura-cascavel-concurso.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Curitiba terá quarta-feira de sol forte e calor com máxima de 32ºC",
       "link": "https://www.tribunapr.com.br/noticias/curitiba-regiao/previsao-do-tempo-em-curitiba-indica-quarta-feira-ensolarada-com-temperaturas-elevadas-e-baixa-chance-de-chuva/",
       "imagen": "https://www.tribunapr.com.br/wp-content/uploads/2026/12/25182818/calor-grande-curitiba.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Paraná pode ter 328 municípios mais vulneráveis à seca até 2060, aponta estudo",
-      "link": "https://www.tribunapr.com.br/noticias/parana/parana-pode-ter-328-municipios-mais-vulneraveis-a-seca-ate-2060-aponta-estudo/",
-      "imagen": "https://www.tribunapr.com.br/wp-content/uploads/2026/12/17195344/seca-no-parana.jpg",
       "tipo": "imagen"
     }
   ]

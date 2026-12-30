@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cae sospechoso de provocar incendios de iglesia y funeraria en Fayetteville",
+      "link": "https://quepasamedia.com/carolina-del-norte/cae-sospechoso-de-provocar-incendios-de-iglesia-y-funeraria-en-fayetteville/",
+      "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/arresto-iglesia-1024x576.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "¿Qué pasó en las escuelas de Charlotte-Mecklenburg? Los hallazgos de la auditoría estatal",
       "link": "https://quepasamedia.com/noticias-locales/charlotte/que-paso-en-las-escuelas-de-charlotte-mecklenburg-los-hallazgos-de-la-auditoria-estatal/",
       "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/Screenshot-2026-12-29-at-6.49.30-PM-1024x736.png",
@@ -25,15 +31,9 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "Un auto termina encima de otro en choque mortal: hay una persona muerta",
-      "link": "https://quepasamedia.com/noticias-locales/raleigh-durham/un-auto-termina-encima-de-otro-en-choque-mortal-hay-una-persona-muerta/",
-      "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/Un-auto-termina-encima-de-otro-en-choque-mortal-hay-una-persona-muerta.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Auto se estrella contra restaurante en Winston-Salem y hiere a clientes",
-      "link": "https://quepasamedia.com/noticias-locales/winston-salem-greensboro/auto-se-estrella-contra-restaurante-en-winston-salem-y-hiere-a-clientes/",
-      "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/choque-en-restaurante-ws-1024x576.jpg",
+      "titulo": "México asegura 8,3 millones de cigarrillos presuntamente falsificados de origen surcoreano",
+      "link": "https://quepasamedia.com/noticias/noticias-internacionales/mexico-asegura-83-millones-de-cigarrillos-presuntamente-falsificados-de-origen-surcoreano/",
+      "imagen": "https://qpwebsite.s3.amazonaws.com/uploads/2026/12/rss-efed23c32d5282b085fc9099b6eb12c4c7051c53ccew-1024x666.jpg",
       "tipo": "imagen"
     }
   ]
