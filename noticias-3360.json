@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Asturias Mañana 31/12/26",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/informativo-asturias-manana-31-12-26/17379930/",
+      "imagen": "https://img2.rtve.es/a/17379930/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Asturias 29/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-29-12-26/17377751/",
       "imagen": "https://img2.rtve.es/a/17377751/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Dixebra cumple 40",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/dixebra-cumple-40-rock-folk-asturianu-aviles-asturias/17377094/",
       "imagen": "https://img2.rtve.es/a/17377094/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de Asturias 28/12/26",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-28-12-26/17376300/",
-      "imagen": "https://img2.rtve.es/a/17376300/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

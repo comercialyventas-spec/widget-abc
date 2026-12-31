@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo de Extremadura Local - 31/12/2026",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-local-31-12-2026/17380000/",
+      "imagen": "https://img2.rtve.es/a/17380000/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Extremadura Mañana - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-31-12-26/17379936/",
+      "imagen": "https://img2.rtve.es/a/17379936/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Extremadura - 30/12/2026",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-30-12-2026/17379009/",
       "imagen": "https://img2.rtve.es/a/17379009/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Crónica Extremadura - 29/12/26",
       "link": "https://www.rtve.es/play/audios/extremadura-informativos/cronica-extremadura-29-12-26/17377639/",
       "imagen": "https://img2.rtve.es/a/17377639/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Extremadura Mañana 29/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-manana-29-12-2026/17377262/",
-      "imagen": "https://img2.rtve.es/a/17377262/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de Extremadura Local - 29/12/2026",
-      "link": "https://www.rtve.es/play/audios/extremadura-informativos/informativo-extremadura-local-29-12-2026/17378486/",
-      "imagen": "https://img2.rtve.es/a/17378486/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

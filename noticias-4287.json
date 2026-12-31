@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Quema de cinco contenedores en San José provoca daños materiales",
+      "link": "https://diarioaragones.com/incendio-contenedores-san-jose/",
+      "imagen": "",
+      "tipo": ""
+    },
+    {
+      "titulo": "Zaragoza se prepara para una Nochevieja inolvidable en el Pilar",
+      "link": "https://diarioaragones.com/nochevieja-2027-zaragoza/",
+      "imagen": "https://diarioaragones.com/wp-content/uploads/nochevieja-2027-zaragoza-1024x683.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Aragón destina 1,12 millones a formación para el empleo en Zaragoza",
       "link": "https://diarioaragones.com/formacion-empleo-zaragoza/",
       "imagen": "https://diarioaragones.com/wp-content/uploads/formacion-empleo-zaragoza-1024x683.jpg",
@@ -9,8 +21,8 @@
     {
       "titulo": "La DPZ aprueba un presupuesto histórico de 279,8 millones",
       "link": "https://diarioaragones.com/dpz-presupuesto-historico-279-8-millones/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://diarioaragones.com/wp-content/uploads/dpz-presupuesto-2027.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Estimación de la reserva nival en el Pirineo y Cantábrico",
@@ -21,20 +33,8 @@
     {
       "titulo": "La nueva generación zaragocista empieza a vivir un Real Zaragoza competitivo",
       "link": "https://diarioaragones.com/nueva-generacion-zaragocista-equipo-ganador-gaa-4755e84d/",
-      "imagen": "",
-      "tipo": ""
-    },
-    {
-      "titulo": "El Real Zaragoza cierra 2026 como líder y con un proyecto renovado",
-      "link": "https://diarioaragones.com/real-zaragoza-cierra-ano-catarsis-ilusion-ascenso-gaa-dded4f7f/",
-      "imagen": "https://diarioaragones.com/wp-content/uploads/ibai-gomez-nastic.png.da-opt.webp",
+      "imagen": "https://diarioaragones.com/wp-content/uploads/dos-hombres-hablando-con-microfonos-en-estudio-d4be5dad0f.jpg",
       "tipo": "imagen"
-    },
-    {
-      "titulo": "Más de 28.000 usuarios de Volveremos han transferido 310.000 euros",
-      "link": "https://diarioaragones.com/volveremos-transferencias-aragon/",
-      "imagen": "",
-      "tipo": ""
     }
   ]
 }

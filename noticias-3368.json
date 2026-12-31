@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "08:55 Informatiu Castelló - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/08-55-informatiu-castello-31-12-26/17380002/",
+      "imagen": "https://img2.rtve.es/a/17380002/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "8.55 Informativo Alicante - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/855-informativo-alicante-31-12-26/17379983/",
+      "imagen": "https://img2.rtve.es/a/17379983/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "8.45 Informativo Valencia - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-31-12-26/17380016/",
+      "imagen": "https://img2.rtve.es/a/17380016/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "7.45 Comunidad Valenciana - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-31-12-26/17379937/",
+      "imagen": "https://img2.rtve.es/a/17379937/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía RNE Comunidad Valenciana - 30/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/mediodia-rne-comunidad-valenciana-30-12-26/17379064/",
       "imagen": "https://img2.rtve.es/a/17379064/?imgProgApi=imgBackground&w=800",
@@ -10,30 +34,6 @@
       "titulo": "08:55 Informatiu Castelló - 30/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/08-55-informatiu-castello-30-12-26/17378478/",
       "imagen": "https://img2.rtve.es/a/17378478/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "8.45 Informativo Valencia - 30/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-30-12-26/17378473/",
-      "imagen": "https://img2.rtve.es/a/17378473/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "7.45 Comunidad Valenciana - 30/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/745-comunidad-valenciana-30-12-26/17378472/",
-      "imagen": "https://img2.rtve.es/a/17378472/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "14.10 Comunidad Valenciana - 29/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-29-12-26/17377652/",
-      "imagen": "https://img2.rtve.es/a/17377652/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "8.45 Informativo Valencia - 29/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/845-informativo-valencia-29-12-26/17377294/",
-      "imagen": "https://img2.rtve.es/a/17377294/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

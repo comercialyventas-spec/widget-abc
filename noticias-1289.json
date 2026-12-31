@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los Mossos confirman que el 65,8% de los detenidos son inmigrantes",
+      "link": "https://www.mediterraneodigital.com/espana/cataluna/mossos-nacionalidad-detenidos",
+      "imagen": "https://www.mediterraneodigital.com/images/2026/12/mossos.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La izquierda española condena el ataque de Trump a Cuba: «¡Viva Cuba socialista!»",
       "link": "https://www.mediterraneodigital.com/espana/politica/izquierda-espanola-condena-ataque-trump-cuba",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/izquierda-espanola-cuba.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Salvador Illa gastó más de 102.000 euros públicos en un viaje de seis días a Vietnam y Singapur",
       "link": "https://www.mediterraneodigital.com/espana/cataluna/salvador-illa-vietnam-singapur",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/salvador-illa-vietnam.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Gobierno indulta al ex fiscal general del Estado, Álvaro García Ortiz",
-      "link": "https://www.mediterraneodigital.com/espana/indulto-alvaro-garcia-ortiz",
-      "imagen": "https://www.mediterraneodigital.com/images/2026/12/pedro-sanchez-garcia-ortiz.jpg",
       "tipo": "imagen"
     }
   ]

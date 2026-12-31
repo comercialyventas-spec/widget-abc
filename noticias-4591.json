@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Today in History – Dec. 31",
+      "link": "https://www.palatkadailynews.com/articles/around-putnam/today-in-history-dec-31/",
+      "imagen": "https://www.palatkadailynews.com/wp-content/uploads/2026/12/58_RC03016_county-cart-on-lemon-street-150x150.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Putnam Legal Notices 123126",
       "link": "https://www.palatkadailynews.com/articles/legal-notices/putnam-legal-notices-123126/",
       "imagen": "https://www.palatkadailynews.com/wp-content/uploads/2026/12/Ord-2027-2025-012--scaled-150x150.png",
@@ -28,12 +34,6 @@
       "titulo": "Balloons, books, dancing as kids ring in new year",
       "link": "https://www.palatkadailynews.com/articles/featured-stories/balloons-books-dancing-as-kids-ring-in-new-year/",
       "imagen": "https://www.palatkadailynews.com/wp-content/uploads/2026/12/123126-ny-kids-1-150x150.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Putnam residents share New Year’s plans",
-      "link": "https://www.palatkadailynews.com/articles/community/putnam-residents-share-new-years-plans/",
-      "imagen": "https://www.palatkadailynews.com/wp-content/uploads/2026/12/123126-baby-1-150x150.jpg",
       "tipo": "imagen"
     }
   ]

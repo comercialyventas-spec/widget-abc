@@ -1,0 +1,40 @@
+{
+  "noticias": [
+    {
+      "titulo": "Color Connect",
+      "link": "https://www.welt.de/color-connect/",
+      "imagen": "https://www.welt.de/assets/public/images/games/color-connect.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Punktlandung",
+      "link": "https://www.welt.de/punktlandung/",
+      "imagen": "https://www.welt.de/assets/public/images/games/glober.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Flächenfieber",
+      "link": "https://www.welt.de/shikaku/",
+      "imagen": "https://www.welt.de/assets/public/images/games/boxr.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Kreuzworträtsel",
+      "link": "https://www.welt.de/kreuzwortraetsel/",
+      "imagen": "https://www.welt.de/assets/public/images/games/crossword.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Summenrätsel",
+      "link": "https://www.welt.de/summenraetsel/",
+      "imagen": "https://www.welt.de/assets/public/images/games/sum-up.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Schachmatt",
+      "link": "https://www.welt.de/schachmatt/",
+      "imagen": "https://www.welt.de/assets/public/images/games/chess.png",
+      "tipo": "imagen"
+    }
+  ]
+}

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Región de Murcia mañana - 31/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-manana-31-12-2026/17380021/",
+      "imagen": "https://img2.rtve.es/a/17380021/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Crónica de la Región de Murcia - 30/12/2026",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-30-12-2026/17379926/",
+      "imagen": "https://img2.rtve.es/a/17379926/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Murcia - 30/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-30-12-2026/17378635/",
       "imagen": "https://img2.rtve.es/a/17378635/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo Murcia - 29/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-29-12-2026/17377616/",
       "imagen": "https://img2.rtve.es/a/17377616/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Cartagena - 29/12/26",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-29-12-26/17377281/",
-      "imagen": "https://img2.rtve.es/a/17377281/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Región de Murcia mañana - 29/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-manana-29-12-2026/17377201/",
-      "imagen": "https://img2.rtve.es/a/17377201/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
