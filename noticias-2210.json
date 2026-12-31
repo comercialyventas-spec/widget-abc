@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "TVyMAS: Las uvas !!!",
+      "link": "https://www.elperiodico.com/es/videos/tele/tvymas-uvas/137941074.shtml",
+      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/f13fd4ba-11e5-4771-b033-0c4aea7c5a16_media-libre-aspect-ratio_default_0.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Entrevista a Marc Ribas, chef y presentador de Joc de Cartes",
       "link": "https://www.elperiodico.com/es/videos/tele/entrevista-marc-ribas-chef-presentador/137885348.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/cc71777c-df7c-420a-a270-2e395f19fe15_media-libre-aspect-ratio_default_0.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El 2026 de Mediaset",
       "link": "https://www.elperiodico.com/es/videos/tele/2026-mediaset/137858459.shtml",
       "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ac5bab53-1bbb-4ce2-9646-bc9bc0c420a0_media-libre-aspect-ratio_default_0.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mistbook, la app de libros española que quiere quitarle el sitio a Goodreads",
-      "link": "https://www.elperiodico.com/es/videos/ocio-y-cultura/mistbook-app-libros-goodreads/137849612.shtml",
-      "imagen": "https://estaticos-cdn.prensaiberica.es/clip/ce1a9850-39b1-4126-a7f6-314cbaac71b5_media-libre-aspect-ratio_default_0.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Cervells mínims - Cap d'Any",
+      "link": "https://www.rtve.es/play/videos/cervells-minims/cap-dany/17371746/",
+      "imagen": "https://img.rtve.es/imagenes/cervells-minims-cap-dany/01798021473555.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cervells mínims - Nadal",
       "link": "https://www.rtve.es/play/videos/cervells-minims/nadal/17371742/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-nadal/01798020875305.png",
@@ -28,12 +34,6 @@
       "titulo": "Cervells mínims - Estrelles Michelin i llums de Nadal",
       "link": "https://www.rtve.es/play/videos/cervells-minims/estrelles-michelin-llums-nadal/17329894/",
       "imagen": "https://img.rtve.es/imagenes/cervells-minims-estrelles-michelin-llums-nadal/01795603017774.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cervells mínims - El Dia de la Televisió i la loteria",
-      "link": "https://www.rtve.es/play/videos/cervells-minims/dia-televisio-loteria/17320149/",
-      "imagen": "https://img.rtve.es/imagenes/cervells-minims-dia-televisio-loteria/01795017113506.png",
       "tipo": "imagen"
     }
   ]

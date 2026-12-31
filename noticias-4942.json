@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "El último día",
+      "link": "https://elnuevodiario.com.do/el-ultimo-dia-2/",
+      "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/09/persiomaldonadopadre-320.jpeg?fit=250%2C250&quality=100&ssl=1",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Estrellas remontan y hunden al Licey en su cuarta derrota consecutiva",
+      "link": "https://elnuevodiario.com.do/estrellas-remontan-y-hunden-al-licey-en-su-cuarta-derrota-consecutiva/",
+      "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/FERNANDO-TATIS-JR_-24-scaled.jpeg?fit=640%2C426&quality=100&ssl=1",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "República Dominicana aumenta en 25 puntos básicos su tasa de interés",
       "link": "https://elnuevodiario.com.do/republica-dominicana-aumenta-en-25-puntos-basicos-su-tasa-de-interes/",
       "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/Banco-central-1-1-1.webp?fit=640%2C403&quality=80&ssl=1",
@@ -22,18 +34,6 @@
       "titulo": "Cuba asegura que en estos momentos no hay una negociación con EEUU, pero sí disposición de diálogo",
       "link": "https://elnuevodiario.com.do/cuba-asegura-que-en-estos-momentos-no-hay-una-negociacion-con-eeuu-pero-si-disposicion-de-dialogo/",
       "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Cuba_EEUU_negociaciones.webp?fit=640%2C426&quality=80&ssl=1",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Papa León XIV pide diálogo entre Estados Unidos y Cuba para evitar más violencia",
-      "link": "https://elnuevodiario.com.do/papa-leon-xiv-pide-dialogo-entre-estados-unidos-y-cuba-para-evitar-mas-violencia/",
-      "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/papa-5.webp?fit=640%2C426&quality=80&ssl=1",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Los dominicanos se preparan para despedir el 2026 y recibir el 2027",
-      "link": "https://elnuevodiario.com.do/los-dominicanos-se-preparan-para-despedir-el-2026-y-recibir-el-2027/",
-      "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Republica-Dominicana-se-prepara-para-despedir-el-2026-entre-viajes-encuentros-familiares-fiestas-y-compras.jpg.jpeg?fit=640%2C544&quality=100&ssl=1",
       "tipo": "imagen"
     }
   ]

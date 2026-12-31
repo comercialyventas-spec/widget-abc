@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Béisbol: Mayagüez vence a Ponce y termina segundo en la serie regular",
+      "link": "https://www.metro.pr/deportes/2026/12/30/beisbol-mayaguez-vence-a-ponce-y-termina-segundo-en-la-serie-regular/",
+      "imagen": "https://www.metro.pr/api/image/Z55HCWQSWJEQFK72WTOHHJRIVY.jpg?w=640",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Asaltan a guardia de seguridad cerca de hotel en San Juan",
       "link": "https://www.metro.pr/noticias/2026/12/30/asaltan-a-guardia-de-seguridad-cerca-de-hotel-en-san-juan/",
       "imagen": "https://www.metro.pr/api/image/H2RZQDGBVFAELMW6EDQAAB44XU.jpg?w=640",
@@ -28,12 +34,6 @@
       "titulo": "Empresa de pareja de Itza García pide cancelar contrato con Salud",
       "link": "https://www.metro.pr/noticias/2026/12/30/empresa-de-pareja-de-itza-garcia-pide-cancelar-contrato-con-salud/",
       "imagen": "https://www.metro.pr/api/image/77AQTGPECNDANLRZMSPOA275CI.png?w=640",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Lanzan iniciativa de luces azules para proteger a personas con autismo en Año Nuevo",
-      "link": "https://www.metro.pr/noticias/2026/12/30/lanzan-iniciativa-de-luces-azules-para-proteger-a-personas-con-autismo-en-ano-nuevo/",
-      "imagen": "https://www.metro.pr/api/image/O7XYRNXJTZASHJJ5SOUK52QNFU.jpg?w=640",
       "tipo": "imagen"
     }
   ]

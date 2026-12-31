@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "EEUU recomienda a sus ciudadanos abandonar Cuba en nueva alerta de seguridad",
+      "link": "https://www.larepublica.ec/blog/2026/12/30/eeuu-recomienda-a-sus-ciudadanos-abandonar-cuba-en-nueva-alerta-de-seguridad/",
+      "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/12/8c06ffcd5a87b93966458a6c10dbc74bde5bad67w-1200x828.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Entra en vigor ley que alivia deudas por El Niño y descuenta aportes de los décimos",
       "link": "https://www.larepublica.ec/blog/2026/12/30/entra-en-vigor-ley-que-alivia-deudas-por-el-nino-y-descuenta-aportes-de-los-decimos/",
       "imagen": "",
@@ -15,8 +21,8 @@
     {
       "titulo": "Luis Abinader viajará a Ecuador en enero tras invitación de Noboa",
       "link": "https://www.larepublica.ec/blog/2026/12/30/luis-abinader-viajara-a-ecuador-en-enero-tras-invitacion-de-noboa/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/12/image-39.png",
+      "tipo": "imagen"
     },
     {
       "titulo": "0-4. El Chelsea gana con el primer doblete de Moisés Caicedo",
@@ -29,12 +35,6 @@
       "link": "https://www.larepublica.ec/blog/2026/12/30/1-2-el-arsenal-es-mas-lider-en-premier-con-nuevo-gol-de-hincapie/",
       "imagen": "",
       "tipo": ""
-    },
-    {
-      "titulo": "Erasmo de Rotterdam",
-      "link": "https://www.larepublica.ec/blog/2026/12/30/erasmo-de-rotterdam/",
-      "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/11/joaquin-hernandez.png",
-      "tipo": "imagen"
     }
   ]
 }
