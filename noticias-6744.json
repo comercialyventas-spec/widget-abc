@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "¿Ha triunfado el terrorismo?",
+      "link": "https://www.nacion.com/opinion/foros/ha-triunfado-el-terrorismo/RR7B7U2NO5FLBPRWQDZ3CFXVJI/story/",
+      "imagen": "https://www.nacion.com/resizer/v2/FWJ75Y45JNDQRKJLBLAZHEBGGY.png?auth=b20a3402c79e4a8d4a02a947bfdddf4bc911927312dd0c29f4a54a17ab2562b6&smart=true&width=1524&height=744",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crucitas fue convertida en una ‘zona de sacrificio ambiental’, según Ministerio Público",
       "link": "https://www.nacion.com/el-pais/crucitas-fue-convertida-en-una-zona-de-sacrificio/WDZKF57MZRG2XG2QIK5Y24RP7A/story/",
       "imagen": "https://www.nacion.com/resizer/v2/5UL6J6VDSJAQZMKHIKF4TDTLM4.jpg?auth=6573cc822038b320dcc4c238b749b6920c82d68cc1a7f0d83c4b930430f5af66&smart=true&width=3000&height=2000",
@@ -28,12 +34,6 @@
       "titulo": "¿Cuánto se apreció el colón frente al dólar en 2026? Lo comparamos con otras 44 monedas",
       "link": "https://www.nacion.com/economia/cuanto-se-aprecio-el-colon-frente-al-dolar-en-2026/THPFAR4RJ5AGDHZZY3L4ISTHP4/story/",
       "imagen": "https://www.nacion.com/resizer/v2/DOGWKZYYVJH2JALCLHZ3HFAXTI.jpg?auth=f2a5de67054e187696b7b7cf9ed5e4199e2c482ef15e889217606f82f604fb57&smart=true&width=5760&height=3840",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Amarini Villatoro, sobre la vuelta de la gran final ante Saprissa: ‘Debemos buscar la heroica’",
-      "link": "https://www.nacion.com/puro-deporte/amarini-villatoro-sobre-la-vuelta-de-la-gran-final/RQCJOSDTTFAZVP7KZBG4ZA563Q/story/",
-      "imagen": "https://www.nacion.com/resizer/v2/IIIHDFV2IZFWRDHXFHTWWPHMHQ.jpeg?auth=16459bcb170eef9df0f73e602be93b1bc04560a2d0b54dceb44a3e08f946d4c8&smart=true&width=1245&height=830",
       "tipo": "imagen"
     }
   ]
