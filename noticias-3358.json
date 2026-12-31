@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Córdoba - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-cordoba-31-12-26/17380303/",
+      "imagen": "https://img2.rtve.es/a/17380303/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Sevilla - 31/12/2026",
+      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-sevilla-31-12-2026/17380238/",
+      "imagen": "https://img2.rtve.es/a/17380238/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Almería - 31/12/26",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-almeria-31-12-26/17380106/",
       "imagen": "https://img2.rtve.es/a/17380106/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo 8.55 Málaga 31/12/2026",
       "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-855-malaga-31-12-2026/17380006/",
       "imagen": "https://img2.rtve.es/a/17380006/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Jaén - 31/12/26",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-jaen-31-12-26/17379992/",
-      "imagen": "https://img2.rtve.es/a/17379992/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Málaga 07.55 31/12/2026",
-      "link": "https://www.rtve.es/play/audios/andalucia-informativos/informativo-malaga-0755-31-12-2026/17379921/",
-      "imagen": "https://img2.rtve.es/a/17379921/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

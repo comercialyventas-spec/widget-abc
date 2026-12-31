@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía Aragón 31/12/26",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-aragon-31-12-26/17380466/",
+      "imagen": "https://img2.rtve.es/a/17380466/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Con Gema Cortijo y Aurora Martinez - Informativo Huesca - 31/12/2026 - 08:45",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/gema-cortijo-aurora-martinez-informativo-huesca/17380003/",
       "imagen": "https://img2.rtve.es/a/17380003/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Zaragoza de Zerca 8:45 - 30/12/2026",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/zaragoza-zerca-8-45-30-12-2026/17378465/",
       "imagen": "https://img2.rtve.es/a/17378465/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Ángeles y Gaiteros - Entrevista a Gonzalo Sarsa y Paco Montori - Zaragoza de Zerca 30/12/26",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/angeles-gaiteros-entrevista-gonzalo-sarsa-paco-montori-zaragoza-zerca-30-12-26/17378413/",
-      "imagen": "https://img2.rtve.es/a/17378413/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

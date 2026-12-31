@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El terremoto pasó, la tragedia continúa",
+      "link": "https://www.eldiario.com.co/actualidad/el-terremoto-paso-la-tragedia-continua/",
+      "imagen": "https://www.eldiario.com.co/wp-content/uploads/2026/12/FOTO-1-9-300x225.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Lo mataron de cuatro disparos",
       "link": "https://www.eldiario.com.co/judicial/lo-mataron-de-cuatro-disparos/",
       "imagen": "https://www.eldiario.com.co/wp-content/uploads/2026/12/alias-Nano-234x300.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Nuestros deportistas, lo mejor de este 2026",
       "link": "https://www.eldiario.com.co/deportes/nuestros-deportistas-lo-mejor-de-este-2026/",
       "imagen": "https://www.eldiario.com.co/wp-content/uploads/2026/12/FB_IMG_1798639470689-225x300.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "DEPORTIVO PEREIRA: UN AÑO DE RESISTENCIA Y ESPERANZA",
-      "link": "https://www.eldiario.com.co/deportes/deportivo-pereira-un-ano-de-resistencia-y-esperanza/",
-      "imagen": "https://www.eldiario.com.co/wp-content/uploads/2026/12/foto-2-equipo-jugando-en-yopal-creditos-al-deportivo-pereira-1-264x300.jpeg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía en Rne Crónica de Galicia 14:10 - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-cronica-galicia-14-10-31-12-26/17380444/",
+      "imagen": "https://img2.rtve.es/a/17380444/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Galicia 8:45 - 31/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-8-45-31-12-26/17380047/",
       "imagen": "https://img2.rtve.es/a/17380047/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo Galicia 7:45 - 30/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-7-45-30-12-26/17378408/",
       "imagen": "https://img2.rtve.es/a/17378408/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía en Rne Crónica de Galicia 14:10 - 29/12/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-cronica-galicia-14-10-29-12-26/17377640/",
-      "imagen": "https://img2.rtve.es/a/17377640/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

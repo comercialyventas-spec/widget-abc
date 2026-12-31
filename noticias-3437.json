@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Hoy empieza todo - La fiesta de fin de año - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/hoy-empieza-todo/fiesta-fin-ano-31-12-26/17380050/",
+      "imagen": "https://img2.rtve.es/a/17380050/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Hoy Empieza Todo - Barra Libre: Alomario 2026",
       "link": "https://www.rtve.es/play/audios/hoy-empieza-todo/hoy-empieza-todo-barra-libre-alomario-2026/17378816/",
       "imagen": "https://img2.rtve.es/a/17378816/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Hoy empieza todo - Resumen de Polígono - 30/12/26",
       "link": "https://www.rtve.es/play/audios/hoy-empieza-todo/resumen-poligono-30-12-26/17378760/",
       "imagen": "https://img2.rtve.es/a/17378760/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hoy Empieza Todo- Barra Libre: Club Kid",
-      "link": "https://www.rtve.es/play/audios/hoy-empieza-todo/hoy-empieza-todo-barra-libre-club-kid/17377457/",
-      "imagen": "https://img2.rtve.es/a/17377457/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

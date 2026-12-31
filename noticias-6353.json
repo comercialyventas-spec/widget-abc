@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Esta conversación podría estar siendo grabada",
+      "link": "https://cenital.com/esta-conversacion-podria-estar-siendo-grabada/",
+      "imagen": "https://cenital.com/wp-content/uploads/2026/12/Cenital_Rediseno2026_Portada-Notas_RPED_Web_41.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La Justicia laboral suspendió la derogación del Estatuto del Periodista",
       "link": "https://cenital.com/la-justicia-laboral-suspendio-la-derogacion-del-estatuto-del-periodista/",
       "imagen": "https://cenital.com/wp-content/uploads/2025/05/1717515607240604523-1200x800.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Milei viajó a EE. UU. tras el ataque a Cuba",
       "link": "https://cenital.com/milei-viajo-a-ee-uu-tras-el-ataque-a-cuba/",
       "imagen": "https://cenital.com/wp-content/uploads/2026/12/261228853-1200x800.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "En octubre, las ventas en supermercados cayeron un 4,9%",
-      "link": "https://cenital.com/en-octubre-las-ventas-en-supermercados-cayeron-un-49/",
-      "imagen": "https://cenital.com/wp-content/uploads/2025/04/1729803007241024126-1200x854.jpg",
       "tipo": "imagen"
     }
   ]

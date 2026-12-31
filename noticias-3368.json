@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "14.10 Comunidad Valenciana - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/1410-comunidad-valenciana-31-12-26/17380467/",
+      "imagen": "https://img2.rtve.es/a/17380467/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "08:55 Informatiu Castelló - 31/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/08-55-informatiu-castello-31-12-26/17380002/",
       "imagen": "https://img2.rtve.es/a/17380002/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Mediodía RNE Comunidad Valenciana - 30/12/26",
       "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/mediodia-rne-comunidad-valenciana-30-12-26/17379064/",
       "imagen": "https://img2.rtve.es/a/17379064/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "08:55 Informatiu Castelló - 30/12/26",
-      "link": "https://www.rtve.es/play/audios/comunidad-valenciana-informativos/08-55-informatiu-castello-30-12-26/17378478/",
-      "imagen": "https://img2.rtve.es/a/17378478/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

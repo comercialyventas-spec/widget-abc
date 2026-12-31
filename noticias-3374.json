@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Cartagena - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-cartagena-31-12-26/17380209/",
+      "imagen": "https://img2.rtve.es/a/17380209/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Región de Murcia mañana - 31/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-region-murcia-manana-31-12-2026/17380021/",
       "imagen": "https://img2.rtve.es/a/17380021/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Crónica de la Región de Murcia - 29/12/2026",
       "link": "https://www.rtve.es/play/audios/murcia-informativos/cronica-region-murcia-29-12-2026/17378481/",
       "imagen": "https://img2.rtve.es/a/17378481/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Murcia - 29/12/2026",
-      "link": "https://www.rtve.es/play/audios/murcia-informativos/informativo-murcia-29-12-2026/17377616/",
-      "imagen": "https://img2.rtve.es/a/17377616/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

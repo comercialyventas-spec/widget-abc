@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "SPMX Group",
+      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/3175935/spmxgroup.html",
+      "imagen": "https://edv-static.lavanguardia.com/assets/img/3175935/banner-1769424615000.png",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "OLIVIAS BY TAST",
       "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/1831695/olivias-by-tast-sl.html",
       "imagen": "https://edv-static.lavanguardia.com/assets/img/1831695/banner-1782895894000.png",
@@ -22,12 +28,6 @@
       "titulo": "Kibotaberna",
       "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/8137087/fabiano-de-amorim-stuczynski.html",
       "imagen": "https://edv-static.lavanguardia.com/assets/img/8137087/banner-1742469626000.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "ENTRE COMPAS",
-      "link": "https://www.lavanguardia.com/empresas-de-vanguardia/directorio/2033143/in-vino-veritas-representaciones-sl.html",
-      "imagen": "https://edv-static.lavanguardia.com/assets/img/2033143/banner-1773926698000.png",
       "tipo": "imagen"
     }
   ]
