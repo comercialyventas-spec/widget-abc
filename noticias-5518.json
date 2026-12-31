@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Lisons, regardons, élisons",
+      "link": "https://www.la-croix.com/a-vif/lisons-regardons-elisons-20261230",
+      "imagen": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Réseaux sociaux : après Meta, Snapchat conclut un accord avec des États américains",
       "link": "https://www.la-croix.com/international/reseaux-sociaux-apres-meta-snapchat-conclut-un-accord-avec-des-etats-americains-20261230",
       "imagen": "https://i.la-croix.com/x/2026/12/30/2625093-snapchat-a-accepte-mercredi-30-decembre-2026-de-ve.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Migrants : 4 400 disparus ou morts en mer en 2026, malgré moins de traversées",
       "link": "https://www.la-croix.com/international/migrants-4-400-disparus-ou-morts-en-mer-en-2026-malgre-moins-de-traversees-20261230",
       "imagen": "https://i.la-croix.com/x/2026/12/30/2625067-au-moins-4-400-personnes-ont-ete-signalees-mortes-.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "À quatre mois de son départ, que peut encore faire Emmanuel Macron ?",
-      "link": "https://www.la-croix.com/politique/a-quatre-mois-de-son-depart-que-peut-encore-faire-emmanuel-macron-20261230",
-      "imagen": "https://i.la-croix.com/x/2026/12/30/2624418-emmanuel-macron-a-la-base-militaire-de-deir-kifa-a.jpg",
       "tipo": "imagen"
     }
   ]
