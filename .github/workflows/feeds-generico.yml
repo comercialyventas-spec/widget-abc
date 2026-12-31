@@ -95,10 +95,14 @@ jobs:
           // del contenido (sin logos, iconos ni svg). Y se guarda lo encontrado en
           // .cache-imagenes.json para no volver a visitar el mismo articulo en cada
           // pasada: el presupuesto de 250 visitas se gasta solo en noticias nuevas.
-          let presupuestoOgImage = 250;
+          // 31 dic 2026: de 250 a 1500 (con 7.700 feeds quedaban 9.700 noticias sin visitar) y cache de 8000 a 20000.
+          const VISITAS_IMAGEN = 1500;
+          let presupuestoOgImage = VISITAS_IMAGEN;
+          const falladasImg = new Set();   // las que fallan no se vuelven a pedir en la misma pasada
+          const visitasImg = { conFoto: 0, sinFoto: 0, rechazadas: 0, sinRespuesta: 0 };
           const RUTA_CACHE_IMG = ".cache-imagenes.json";
           const DIAS_CACHE_VACIA = 3;   // si no se encontro foto, se reintenta pasados 3 dias
-          const MAX_CACHE_IMG = 8000;
+          const MAX_CACHE_IMG = 20000;
           let cacheImg = {};
           try { cacheImg = JSON.parse(fs.readFileSync(RUTA_CACHE_IMG, "utf8")); } catch (e) { cacheImg = {}; }
           let cacheImgCambiada = false;
@@ -138,7 +142,7 @@ jobs:
             if (!url) return "";
             const c = cacheImg[url];
             if (c && (c.img || Date.now() - (c.t || 0) < DIAS_CACHE_VACIA * 86400000)) return c.img || "";
-            if (presupuestoOgImage <= 0) return "";
+            if (presupuestoOgImage <= 0 || falladasImg.has(url)) return "";
             presupuestoOgImage--;
             let img = "";
             try {
@@ -149,16 +153,20 @@ jobs:
                 headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/139 Safari/537.36" }
               });
               clearTimeout(timeout);
-              if (!respuesta.ok) return "";   // error de la web: no se anota, se reintenta en la proxima pasada
+              if (!respuesta.ok) { visitasImg.rechazadas++; falladasImg.add(url); return ""; }   // error de la web: no se anota, se reintenta en la proxima pasada
+              const limiteCuerpo = setTimeout(() => controller.abort(), 6000);   // que una web que no acaba de enviar la pagina no pare la pasada
               const html = await respuesta.text();
+              clearTimeout(limiteCuerpo);
               img = metaContenido(html, "og:image") || metaContenido(html, "og:image:secure_url") ||
                     metaContenido(html, "twitter:image") || metaContenido(html, "twitter:image:src") ||
                     primeraFotoContenido(html, url);
               if (img && !/^https?:\/\//i.test(img)) { try { img = new URL(img, url).href; } catch (e) { img = ""; } }
               if (img && IMG_DESCARTE.test(img)) img = "";
             } catch (error) {
+              visitasImg.sinRespuesta++; falladasImg.add(url);
               return "";
             }
+            if (img) visitasImg.conFoto++; else visitasImg.sinFoto++;
             cacheImg[url] = { img, t: Date.now() };
             cacheImgCambiada = true;
             return img;
@@ -479,6 +487,7 @@ jobs:
             await procesarEnLotes(feedsOtros, 20, { intentosMaximos: 1, timeoutMs: 6000 }, contadores);
             await procesarEnLotes(feedsNas, 10, { intentosMaximos: 3, timeoutMs: 20000 }, contadores);
             guardarCacheImagenes();
+            console.log("Visitas para buscar foto: " + (VISITAS_IMAGEN - presupuestoOgImage) + " de " + VISITAS_IMAGEN + " " + JSON.stringify(visitasImg));
 
             console.log("========================================");
             console.log("Actualizados: " + contadores.actualizados);
