@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Las portadas del día",
+      "link": "https://www.marca.com/futbol/album/2026/12/31/portadas-dia.html",
+      "imagen": "https://phantom.estaticos-marca.com/3e660a1801f383a4e408f0ad46cfb255/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/31/17986764146328.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Ciberataque a la RFEF: la Federación denuncia el acceso al sistema de gestión de licencias Fénix",
+      "link": "https://www.marca.com/futbol/2026/12/30/ciberataque-rfef-federacion-denuncia-acceso-sistema-gestion-licencias-fenix.html",
+      "imagen": "https://phantom.estaticos-marca.com/62a2e0d23dba1ed1f68ebf2ea0e05ac9/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/30/17986547185776.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El alumno vence al maestro: Víctor Sánchez del Amo sorprende a Michel, su antiguo jefe, en Emiratos",
+      "link": "https://www.marca.com/futbol/2026/12/30/alumno-vence-maestro-victor-sanchez-amo-sorprende-michel-antiguo-jefe-emiratos.html",
+      "imagen": "https://phantom.estaticos-marca.com/7a7f93df26ce30161ec41d0c45fd4e7a/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/30/17986485639927.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Neymar llora la muerte de su compañero y amigo Diógenes",
       "link": "https://www.marca.com/futbol/2026/12/30/neymar-llora-muerte-companero-amigo-diogenes.html",
       "imagen": "https://phantom.estaticos-marca.com/5e9e5051d16e6c7084023de28ad2fdf4/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/30/17986361653652.jpg",
@@ -16,24 +34,6 @@
       "titulo": "El Papu Gómez avisa sobre Nico Paz y el debate del heredero de Messi : \"Es una palabra muy fuerte\"",
       "link": "https://www.marca.com/futbol/2026/12/30/papu-gomez-avisa-sobre-nico-paz-debate-heredero-messi-palabra-fuerte.html",
       "imagen": "https://phantom.estaticos-marca.com/84902da2571dcb8734fef4d937a1b227/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/30/17986297134878.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El fútbol sin el undécimo jugador: así sería la revolución que propone Del Piero",
-      "link": "https://www.marca.com/futbol/2026/12/30/futbol-undecimo-jugador-asi-seria-revolucion-propone-piero.html",
-      "imagen": "https://phantom.estaticos-marca.com/8ea96f07746a6b005a11a3de571c1933/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/30/17986272927010.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pochettino reabre el escándalo del Mundial que salpicó a Trump: \"No creo que sea lo que la gente piensa\"",
-      "link": "https://www.marca.com/futbol/2026/12/30/pochettino-reabre-escandalo-mundial-salpico-trump-creo-sea-gente-piensa.html",
-      "imagen": "https://phantom.estaticos-marca.com/3232ec12b397b4ae3e58c81c961b018e/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/30/17986255977052.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El futbolista de las 200.000 libras semanales que pensó en retirarse y ha tenido que pedir perdón",
-      "link": "https://www.marca.com/futbol/2026/12/30/futbolista-200-000-libras-semanales-penso-retirarse-tenido-pedir-perdon.html",
-      "imagen": "https://phantom.estaticos-marca.com/3fe00f981e4635bc9b693a7af718cabe/resize/640/f/jpg/assets/multimedia/imagenes/2026/12/30/17986194991311.jpg",
       "tipo": "imagen"
     }
   ]

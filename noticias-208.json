@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Poderosa tormenta invernal azota California con alertas de evacuación",
+      "link": "https://www.dw.com/es/poderosa-tormenta-invernal-azota-california-con-alertas-de-evacuación/a-80323525",
+      "imagen": "https://static.dw.com/image/80116620_6.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Comienza tregua entre Rusia y Ucrania marcada por ataques previos",
+      "link": "https://www.dw.com/es/comienza-tregua-entre-rusia-y-ucrania-marcada-por-ataques-previos/a-80323505",
+      "imagen": "https://static.dw.com/image/80323121_6.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Israel atacó un bus en Líbano alegando que llevaba armas de Hezbolá",
       "link": "https://www.dw.com/es/israel-atacó-un-bus-en-líbano-alegando-que-llevaba-armas-de-hezbolá/a-80323383",
       "imagen": "https://static.dw.com/image/80322613_6.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Irán afirma que Israel estuvo detrás del asesinato de dos científicos",
       "link": "https://www.dw.com/es/irán-afirma-que-israel-estuvo-detrás-del-asesinato-de-dos-científicos/a-80322882",
       "imagen": "https://static.dw.com/image/80279523_6.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "¿Cómo han cambiado Bulgaria y Rumania tras 20 años en la UE?",
-      "link": "https://www.dw.com/es/¿cómo-han-cambiado-bulgaria-y-rumania-tras-20-años-en-la-ue/a-80322132",
-      "imagen": "https://static.dw.com/image/80262804_605.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
-      "link": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514",
-      "imagen": "https://static.dw.com/image/80319735_6.jpg",
       "tipo": "imagen"
     }
   ]

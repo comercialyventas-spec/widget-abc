@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Mezi Ruskem a Ukrajinou začalo novoroční příměří",
+      "link": "https://www.denik.cz/evropa/mezi-ruskem-a-ukrajinou-zacalo-novorocni-primeri/",
+      "imagen": "https://www.denik.cz/images/api/image/1366x768/d31/d3131d3d-997f-443b-89a6-a918781637c7.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Na letiště v Havaně se vrátil letecký provoz, zatím v omezené míře",
       "link": "https://www.denik.cz/svet/na-letiste-v-havane-se-vratil-letecky-provoz-zatim-v-omezene-mire/",
       "imagen": "https://www.denik.cz/images/api/image/1366x768/635/63577ce2-aba0-4bb8-a10c-027fb37295d1.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Dámy a pánové, jsem zpět! První Sedlákovo střídání po 82 dnech mluvilo za vše",
+      "link": "https://pardubicky.denik.cz/hokej/lukas-sedlak-dynamo-pardubice-navrat-po-zraneni-motor-ceske-budejovice/",
+      "imagen": "https://www.denik.cz/images/api/image/1366x768/315/3159545f-ab9a-4bf9-82ef-feb8ccbb0435.jpeg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "Kladno dobylo Třinec, Sparta spustila uragán. Kometa zhasla na západě",
       "link": "https://www.denik.cz/hokej/32-kolo-hokejove-tipsport-extraligy-dalsi-vybuch-trince-uragan-sparty-prohra-komety/",
       "imagen": "https://www.denik.cz/images/api/image/1366x768/e93/e938cc66-e040-4197-81cb-7265d56e569e.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "V lednu se EET spustí i v ordinacích. Pacient by si měl brát doklad o zaplacení",
-      "link": "https://www.denik.cz/zdravotnictvi/lekar-ordinace-eet-leden-2027-pacienti-doklad-o-zaplaceni/",
-      "imagen": "https://www.denik.cz/images/api/image/1366x768/875/875f8d5d-3f17-4362-9564-f8b012cc5714.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Zemřela německá herečka Gudrun Ritterová. Proslavila se divadelními rolemi",
-      "link": "https://www.denik.cz/kultura/zemrela-nemecka-herecka-gudrun-ritterova/",
-      "imagen": "https://www.denik.cz/images/api/image/1366x768/b41/b4124bca-f010-4f2b-bcb3-6ed268145b76.jpeg",
       "tipo": "imagen"
     }
   ]

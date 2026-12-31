@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Cine en familia - Los Croods",
+      "link": "https://www.rtve.es/play/videos/cine-en-familia/croods/16877598/",
+      "imagen": "https://img.rtve.es/imagenes/cine-familia-croods/01767038249401.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Cine en familia - Los Croods: Una nueva era",
+      "link": "https://www.rtve.es/play/videos/cine-en-familia/croods-nueva-era/16877577/",
+      "imagen": "https://img.rtve.es/imagenes/cine-familia-croods-nueva-era/01767036986375.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cine en familia - Madagascar 2",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/madagascar-2/17056879/",
       "imagen": "https://img.rtve.es/imagenes/cine-familia-madagascar-2/01778080826129.jpg",
@@ -22,18 +34,6 @@
       "titulo": "Cine en familia - Bob Esponja: Un héroe fuera del agua",
       "link": "https://www.rtve.es/play/videos/cine-en-familia/bob-esponja-heroe-fuera-agua/6941899/",
       "imagen": "https://img.rtve.es/imagenes/cine-familia-bob-esponja-heroe-fuera-del-agua/1690466501416.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine en familia - Animals United",
-      "link": "https://www.rtve.es/play/videos/cine-en-familia/animals-united/16187745/",
-      "imagen": "https://img.rtve.es/imagenes/cine-familia-animals-united/01721199586201.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cine infantil - Bob Esponja, la película",
-      "link": "https://www.rtve.es/play/videos/cine-en-familia/bob-esponja-pelicula/16031023/",
-      "imagen": "https://img.rtve.es/imagenes/cine-infantil-bob-esponja-pelicula/01711370287408.jpg",
       "tipo": "imagen"
     }
   ]

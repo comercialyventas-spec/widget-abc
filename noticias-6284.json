@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Ukraine War News Today - Top Stories and Breaking Updates from Kyiv Post",
+      "link": "https://www.kyivpost.com/thread/94258",
+      "imagen": "https://static.kyivpost.com/storage/2024/01/26/f509aad63333fad3cff4a6071211dd92.png?w=640&q=90&f=jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "‘We Always Restore What Russia Destroys’: Zelensky Vows to Rebuild Power Grid",
       "link": "https://www.kyivpost.com/post/94257",
       "imagen": "https://static.kyivpost.com/storage/2026/12/31/15ac9a509a8ab02fbaf6f8db9cc734c9.png?w=640&q=90&f=jpg",
@@ -28,12 +34,6 @@
       "titulo": "Latin Americans Fighting for Ukraine Reach Russian Border",
       "link": "https://www.kyivpost.com/post/94253",
       "imagen": "https://static.kyivpost.com/storage/2026/03/05/02e3b0d69372eaf9b772933b0f5a17fa.jpg?w=640&q=90&f=jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Rescue Teams Reach Hundreds of Ukrainian Miners Trapped by Russian Strikes",
-      "link": "https://www.kyivpost.com/post/94252",
-      "imagen": "https://static.kyivpost.com/storage/2026/12/30/400578f309fcdf9ac603d26a04280d02.jpg?w=640&q=90&f=jpg",
       "tipo": "imagen"
     }
   ]

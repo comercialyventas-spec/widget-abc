@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "SpaceX used Anthropic’s AI to train Grok, sources say",
+      "link": "https://www.staradvertiser.com/2026/12/30/breaking-news/spacex-used-anthropics-ai-to-train-grok-sources-say/",
+      "imagen": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_20261230_brk_ant01.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Israeli intelligence warned Trump of possible Cuba drone threat",
       "link": "https://www.staradvertiser.com/2026/12/30/breaking-news/israeli-intelligence-warned-trump-of-possible-cuba-drone-threat/",
       "imagen": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_20261230_brk_tru01.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Kona brush fire reaches 60% containment",
       "link": "https://www.staradvertiser.com/2026/12/30/breaking-news/kona-brush-fire-reaches-60-containment/",
       "imagen": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_122926-WEB-aerial-fire-Kona.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Hawaii to receive $2.4M from Snap multistate settlement",
-      "link": "https://www.staradvertiser.com/2026/12/30/breaking-news/hawaii-to-receive-2-4m-from-snap-multistate-settlement/",
-      "imagen": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_20261230_brk_snp01.jpg",
       "tipo": "imagen"
     }
   ]

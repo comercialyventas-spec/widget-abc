@@ -1,13 +1,31 @@
 {
   "noticias": [
     {
+      "titulo": "Algeciras prevé finalizar las obras del parque de San José en abril",
+      "link": "https://www.algecirasalminuto.es/municipal/algeciras-parque-san-jose-obras/",
+      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/algeciras-parque-san-jose-web.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Algeciras aprueba pagos a proveedores por tres millones de euros",
+      "link": "https://www.algecirasalminuto.es/municipal/algeciras-junta-gobierno-pagos/",
+      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/junta-gobierno-algeciras.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Los Reyes Magos visitan el albergue municipal de Algeciras",
+      "link": "https://www.algecirasalminuto.es/sociedad/algeciras-reyes-magos-albergue/",
+      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/algeciras-albergue-reyes-web.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Panamá incauta presunta droga rumbo a Algeciras",
       "link": "https://www.algecirasalminuto.es/sucesos/algeciras-panama-droga-puerto/",
       "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/panama-policia-1.jpg",
       "tipo": "imagen"
     },
     {
-      "titulo": "El circo aéreo llena de magia la Plaza Alta",
+      "titulo": "El circo aéreo llena de magia la Plaza Alta de Algeciras",
       "link": "https://www.algecirasalminuto.es/fiestas/algeciras-circo-aereo-navidad/",
       "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/IMG_45901.jpeg",
       "tipo": "imagen"
@@ -16,24 +34,6 @@
       "titulo": "Algeciras, un 23% menos de pisos turísticos",
       "link": "https://www.algecirasalminuto.es/sociedad/algeciras-viviendas-turisticas/",
       "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/viviendas-turisticas-web.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "AGADEN informa a ENGIE del litigio por las baterías de Tarifa",
-      "link": "https://www.algecirasalminuto.es/sociedad/algeciras-agaden-palmosilla/",
-      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/agaden-maqueta-web.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Auxilian a una niña de dos años camino del puerto de Algeciras",
-      "link": "https://www.algecirasalminuto.es/sucesos/algeciras-auxilio-menor/",
-      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/IMG_5403.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Algeciras derribará La Terraza para ganar una zona verde",
-      "link": "https://www.algecirasalminuto.es/municipal/algeciras-terraza-cornisa/",
-      "imagen": "https://www.algecirasalminuto.es/wp-content/uploads/2026/12/IMG_5402.jpeg",
       "tipo": "imagen"
     }
   ]

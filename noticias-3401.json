@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El sótano - En Directo; Paul Weller - 30/12/26",
+      "link": "https://www.rtve.es/play/audios/el-sotano/directo-paul-weller-30-12-26/17379744/",
+      "imagen": "https://img2.rtve.es/a/17379744/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El sótano - Una ciudad cualquiera - 29/12/26",
       "link": "https://www.rtve.es/play/audios/el-sotano/ciudad-cualquiera-29-12-26/17376867/",
       "imagen": "https://img2.rtve.es/a/17376867/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "El sótano - 100 Favoritas (VI); Versiones y Perversiones - 22/12/26",
       "link": "https://www.rtve.es/play/audios/el-sotano/100-favoritas-vi-versiones-perversiones-22-12-26/17370218/",
       "imagen": "https://img2.rtve.es/a/17370218/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El sótano - 100 Favoritas (V); Canciones bonitas - 21/12/26",
-      "link": "https://www.rtve.es/play/audios/el-sotano/100-favoritas-v-canciones-bonitas-21-12-26/17369921/",
-      "imagen": "https://img2.rtve.es/a/17369921/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
