@@ -1,53 +1,38 @@
 {
- "hecho": "2026-12-31T23:52:58Z",
+ "hecho": "2027-01-01T07:01:08Z",
  "horas": 24,
- "titulares": 3107,
- "medios": 247,
+ "titulares": 2611,
+ "medios": 240,
  "fotos_comprobadas": true,
- "sin_foto": 0,
+ "sin_foto": 1,
  "noticias": [
   {
    "c": "Política",
    "n": 21,
    "f": [
     [
-     "https://imagenes.elpais.com/resizer/v2/CLFQW2P7PVCKRBOJ3BA4SKCEQM.JPG?auth=3c72033c6e9b02da48e6267cd539063ae2b3568d2b4490c041869e00db164094",
-     "El País"
+     "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/1522174398-RxCue4GvE8nU3JZDOPCLVaL-1200x840@diario_abc.jpg",
+     "ABC"
     ],
     [
-     "https://www.elindependiente.com/wp-content/uploads/2026/12/feijoo-ronda-contactos-sin-bildu-1440x808.jpg",
-     "El Independiente"
+     "https://cflvdg.avoz.es/sc/IqlqXc6a-iHc-tgdHXaGerNkp84=/768x/2026/12/29/00121798553642553229596/Foto/efe_20261229_141105958.jpg",
+     "La Voz de Galicia"
     ],
     [
-     "https://image.ondacero.es/clipping/cmsimages02/2026/12/31/434AE7D3-210E-4EA7-9F5E-939B6CCD7512/presidente-alberto-nunez-feijoo_96.jpg?crop=1080,608,x0,y0&width=1200&height=675&optimize=low&format=webply",
-     "Onda Cero"
+     "https://cdn.vozpopuli.com/cdn/posts/4246952/feijoo-2911646-1200-700.jpg",
+     "Vozpópuli"
     ]
    ],
    "h": [
     [
-     "El País",
-     "Feijóo iniciará una ronda de contactos con todos los grupos, excepto Bildu, desde el 7 de enero",
-     "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html"
+     "ABC",
+     "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
+     "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html"
     ],
     [
-     "El Independiente",
-     "Feijóo iniciará la ronda de contactos con los grupos parlamentarios el 7 de enero excepto Bildu",
-     "https://www.elindependiente.com/espana/2026/12/31/feijoo-iniciara-la-ronda-de-contactos-con-los-grupos-parlamentarios-el-7-de-enero-excepto-bildu/"
-    ],
-    [
-     "Onda Cero",
-     "Feijóo inicia el 7 de enero su ronda de contactos con todos los grupos excepto con Bildu",
-     "https://www.ondacero.es/noticias/espana/feijoo-inicia-7-enero-ronda-contactos-todos-grupos-excepto-bildu_202612316b361c8ca7447d0a78cfc11d.html"
-    ],
-    [
-     "RTVE",
-     "Feijóo iniciará una ronda de contactos con todos los grupos parlamentarios menos Bildu el 7 de enero",
-     "https://www.rtve.es/noticias/20261231/feijoo-ronda-contactos-grupos-parlamentarios-bildu/17379996.shtml"
-    ],
-    [
-     "HuffPost",
-     "Feijóo iniciará la ronda de contactos con los grupos parlamentarios, salvo Bildu, de cara a la investidura el 7 de enero",
-     "https://www.huffingtonpost.es/politica/feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-7-enero-f202612.html"
+     "La Voz de Galicia",
+     "Feijoo abrirá el 7 de enero la ronda de contactos para su investidura, de la que excluye a Bildu",
+     "https://www.lavozdegalicia.es/noticia/espana/2026/12/31/feijoo-abrira-7-enero-ronda-contactos-investidura-excluye-bildu/00031798707750015799877.htm"
     ],
     [
      "Vozpópuli",
@@ -55,9 +40,9 @@
      "https://www.vozpopuli.com/espana/politica/feijoo-excluye-a-bildu-de-la-ronda-de-contactos-con-todos-los-grupos-parlamentarios-que-arrancara-el-7-de-enero.html"
     ],
     [
-     "El Español",
-     "Feijóo comenzará el 7 de enero una ronda de contactos con todos los partidos excepto Bildu de cara a la investidura",
-     "https://www.elespanol.com/espana/politica/20261231/feijoo-comenzara-enero-ronda-contactos-grupos-parlamentarios-excepto-bildu/1003744512314_0.html"
+     "La Razón",
+     "Feijóo abrirá el 7 de enero la ronda de contactos para su investidura de la que excluye a Bildu",
+     "https://www.larazon.es/espana/feijoo-abrira-7-enero-ronda-contactos-investidura-que-excluye-bildu_202612316b3621d1ca3ee244ee111288.html"
     ],
     [
      "COPE",
@@ -70,29 +55,29 @@
      "https://www.elperiodico.com/es/politica/20261231/feijoo-abre-ronda-contactos-grupos-7-enero-investidura-excluye-bildu-137953471"
     ],
     [
-     "La Vanguardia",
-     "Feijóo anuncia una ronda de contactos con todos los grupos políticos salvo Bildu",
-     "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
+     "El Mundo",
+     "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
+     "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html"
     ],
     [
-     "ABC",
-     "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
-     "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html"
+     "Libertad Digital",
+     "Feijóo arranca el 7 de enero la ronda para su investidura y cierra la puerta a Bildu por no condenar a ETA",
+     "https://www.libertaddigital.com/espana/politica/2026-12-31/feijoo-arranca-el-7-de-enero-la-ronda-para-su-investidura-y-cierra-la-puerta-a-bildu-por-no-condenar-a-eta-7511456/"
     ],
     [
-     "La Voz de Galicia",
-     "Feijoo abrirá el 7 de enero la ronda de contactos para su investidura, de la que excluye a Bildu",
-     "https://www.lavozdegalicia.es/noticia/espana/2026/12/31/feijoo-abrira-7-enero-ronda-contactos-investidura-excluye-bildu/00031798707750015799877.htm"
+     "El País",
+     "Feijóo iniciará una ronda de contactos con todos los grupos, excepto Bildu, desde el 7 de enero",
+     "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html"
     ],
     [
-     "La Razón",
-     "Feijóo abrirá el 7 de enero la ronda de contactos para su investidura de la que excluye a Bildu",
-     "https://www.larazon.es/espana/feijoo-abrira-7-enero-ronda-contactos-investidura-que-excluye-bildu_202612316b3621d1ca3ee244ee111288.html"
+     "HuffPost",
+     "Feijóo iniciará la ronda de contactos con los grupos parlamentarios, salvo Bildu, de cara a la investidura el 7 de enero",
+     "https://www.huffingtonpost.es/politica/feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-7-enero-f202612.html"
     ],
     [
-     "20 Minutos",
-     "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\"",
-     "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html"
+     "RTVE",
+     "Feijóo iniciará una ronda de contactos con todos los grupos parlamentarios menos Bildu el 7 de enero",
+     "https://www.rtve.es/noticias/20261231/feijoo-ronda-contactos-grupos-parlamentarios-bildu/17379996.shtml"
     ],
     [
      "VilaWeb",
@@ -105,19 +90,29 @@
      "https://www.elplural.com/politica/espana/feijoo-abre-ronda-investidura-partir-7-enero-deja-fuera-bildu_808625102"
     ],
     [
-     "El Mundo",
-     "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
-     "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html"
+     "Onda Cero",
+     "Feijóo inicia el 7 de enero su ronda de contactos con todos los grupos excepto con Bildu",
+     "https://www.ondacero.es/noticias/espana/feijoo-inicia-7-enero-ronda-contactos-todos-grupos-excepto-bildu_202612316b361c8ca7447d0a78cfc11d.html"
     ],
     [
-     "Libertad Digital",
-     "Feijóo arranca el 7 de enero la ronda para su investidura y cierra la puerta a Bildu por no condenar a ETA",
-     "https://www.libertaddigital.com/espana/politica/2026-12-31/feijoo-arranca-el-7-de-enero-la-ronda-para-su-investidura-y-cierra-la-puerta-a-bildu-por-no-condenar-a-eta-7511456/"
+     "20 Minutos",
+     "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\"",
+     "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html"
+    ],
+    [
+     "La Vanguardia",
+     "Feijóo anuncia una ronda de contactos con todos los grupos políticos salvo Bildu",
+     "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
     ],
     [
      "Nació Digital",
-     "Feijóo escenifica voluntat de diàleg amb tots els grups malgrat estar lligat a Vox",
-     "https://naciodigital.cat/politica/feijoo-obrira-ronda-de-contactes-el-7-de-gener-sense-eh-bildu.html"
+     "ERC no anirà a la ronda de contactes amb Feijóo pel veto a Bildu",
+     "https://naciodigital.cat/politica/erc-no-anira-a-la-ronda-de-contactes-amb-feijoo-pel-veto-a-bildu.html"
+    ],
+    [
+     "The Objective",
+     "Rufián avanza que ERC no acudirá a los contactos con Feijóo por su veto a Bildu",
+     "https://theobjective.com/espana/politica/2026-12-31/rufian-erc-contactos-feijoo-bildu/"
     ],
     [
      "OKDiario",
@@ -125,194 +120,14 @@
      "https://okdiario.com/espana/rufian-abraza-otegi-erc-plantara-feijoo-ronda-consultas-veto-bildu-21498204"
     ],
     [
+     "El Español",
+     "ERC, BNG y Compromís boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Nadie debería ir\"",
+     "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html"
+    ],
+    [
      "Europa Press",
      "ERC no acudirá a la ronda de consultas de Feijóo por el veto a Bildu: \"Ningún partido debería aceptarlo\"",
      "https://www.europapress.es/nacional/noticia-erc-no-acudira-ronda-consultas-feijoo-veto-bildu-ningun-partido-deberia-aceptarlo-20261231125732.html"
-    ]
-   ]
-  },
-  {
-   "c": "Sociedad",
-   "n": 15,
-   "f": [
-    [
-     "https://imagenes.elpais.com/resizer/v2/UQUAFQD3SJJ3BJIMUCV4J5ZL6Q.jpg?auth=d7d74435dcbb6d9ee2a7240a4242f04e50eb04ccb37a4bc5ceb53ff8cb8c02d1",
-     "El País"
-    ],
-    [
-     "https://ecodeteruel.tv/wp-content/uploads/2026/12/IMG_20261231_114516.jpg",
-     "Eco de Teruel"
-    ],
-    [
-     "https://images.ecestaticos.com/xIBrG50ROyhvSH97uJ7JCiSlAkk=/0x0:1920x1110/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fafa%2F19f%2Ff5d%2Fafa19ff5de8f7686215ea890f2f9da9e.jpg",
-     "El Confidencial"
-    ]
-   ],
-   "h": [
-    [
-     "El País",
-     "Detenido un hombre por acoso continuado a 33 niñas en Zuera (Zaragoza)",
-     "https://elpais.com/sociedad/2026-12-31/detenido-un-hombre-por-acoso-continuado-a-33-ninas-en-zuera-zaragoza.html"
-    ],
-    [
-     "Rioja Actual",
-     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
-     "https://riojaactual.com/rioja/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
-    ],
-    [
-     "Berriozar Info",
-     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
-     "https://berriozar.info/berriozar-info/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
-    ],
-    [
-     "Estella Digital",
-     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
-     "https://estelladigital.com/estella/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
-    ],
-    [
-     "Sarriguren Web",
-     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
-     "https://sarrigurenweb.com/sarriguren/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
-    ],
-    [
-     "Pamplona Actual",
-     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
-     "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
-    ],
-    [
-     "Eco de Teruel",
-     "Detenido en Zuera por acosar y grabar a 33 menores y amenazar de muerte a sus padres (Video)",
-     "https://ecodeteruel.tv/detenido-en-zuera-por-acosar-y-grabar-a-33-menores-y-amenazar-de-muerte-a-sus-padres-video/"
-    ],
-    [
-     "El Debate",
-     "Detenido en Zuera (Zaragoza) un hombre por acosar y grabar en la calle a 33 niñas y amenazar de muerte a sus padres",
-     "https://www.eldebate.com/espana/20261231/detenido-zuera-hombre-acosar-grabar-calle-33-ninas-amenazar-muerte-padres_496921.html"
-    ],
-    [
-     "El Confidencial",
-     "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera (Zaragoza)",
-     "https://www.elconfidencial.com/espana/aragon/2026-12-31/detenido-acoso-menores-zuera-1tna-1tps_4496768/"
-    ],
-    [
-     "La Vanguardia",
-     "Detenido por grabar y acosar a 33 niñas y amenazar a sus padres en Zuera, Zaragoza",
-     "https://www.lavanguardia.com/sucesos/20261231/11720090/detenido-grabar-acosar-menores-zuera-zaragoza-padres.html"
-    ],
-    [
-     "21 Noticias",
-     "La Guardia Civil detiene en Zuera (Zaragoza), a un hombre por acosar y grabar a 33 niñas de entre 9 y 12 años",
-     "https://21noticias.com/2026/12/31/la-guardia-civil-detiene-en-zuera-zaragoza-a-un-hombre-por-acosar-y-grabar-a-33-ninas-de-entre-9-y-12-anos/"
-    ],
-    [
-     "La Voz de Galicia",
-     "La Guardia Civil detiene a un hombre en un pueblo de Zaragoza acusado de acosar a 33 niñas de entre 9 y 12 años",
-     "https://www.lavozdegalicia.es/noticia/espana/2026/12/31/guardia-civil-detiene-hombre-pueblo-zaragoza-acusado-acosar-33-ninas-9-12-anos/00031798714871787664271.htm"
-    ],
-    [
-     "20 Minutos",
-     "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
-     "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html"
-    ],
-    [
-     "El Independiente",
-     "Detenido por acosar a 33 niñas de Zuera: golpeaba los cristales del polideportivo para grabar su rostro",
-     "https://www.elindependiente.com/espana/2026/12/31/golpeaba-cristales-captar-rostro-ninas-zuera-detenido-33-delitos-coacciones-amenazas-muerte-padres/"
-    ],
-    [
-     "El Cierre Digital",
-     "Detienen a un hombre en Zaragoza por acosar y grabar a más de 30 niñas menores de edad de entre 9 y 12 años",
-     "https://elcierredigital.com/sucesos/detienen-a-un-hombre-en-zaragoza-por-acosar-y-grabar-a-mas-de-30-ninas-menores-de-edad-de-entre-9-y-12-anos"
-    ]
-   ]
-  },
-  {
-   "c": "Sociedad",
-   "n": 14,
-   "f": [
-    [
-     "https://images.ecestaticos.com/E-3B6anfm1glrxmyYEk4bBie9q8=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F272%2F3f5%2F143%2F2723f514323ff0eb920ba86fbca340ae.jpg",
-     "El Confidencial"
-    ],
-    [
-     "https://www.cuadernosmanchegos.com/wp-content/uploads/2026/12/mensaje-navidad-garcia-page.jpg",
-     "Cuadernos Manchegos"
-    ],
-    [
-     "https://www.miciudadreal.es/wp-content/uploads/2026/12/55735340357_fc3a8f2c14_c.jpg",
-     "MiCiudadReal"
-    ]
-   ],
-   "h": [
-    [
-     "El Confidencial",
-     "Page afirma que Castilla-La Mancha tiene la conciencia tranquila y cumple con la Constitución",
-     "https://www.elconfidencial.com/espana/2026-12-31/garcia-page-castilla-la-mancha-1tps_4496866/"
-    ],
-    [
-     "CLM Press",
-     "García-Page apuesta por seguir practicando la coherencia para mantener a Castilla-La Mancha “como un espacio de seguridad” ante la incertidumbre",
-     "https://clmpress.com/n/2026/12/garcia-page-apuesta-por-seguir-practicando-la-coherencia-para-mantener-a-castilla-la-mancha-como-un-espacio-de-seguridad-ante-la-incertidumbre/"
-    ],
-    [
-     "Cuadernos Manchegos",
-     "García-Page apuesta por seguir practicando la coherencia para mantener a Castilla-La Mancha “como un espacio de seguridad” ante la incertidumbre",
-     "https://www.cuadernosmanchegos.com/castilla-la-mancha/toledo/garcia-page-apuesta-por-seguir-practicando-la-coherencia-para-mantener-a-castilla-la-mancha-como-un-espacio-de-seguridad-ante-la-incertidumbre/"
-    ],
-    [
-     "MiCiudadReal",
-     "García-Page apuesta por seguir practicando la coherencia para mantener a Castilla-La Mancha “como un espacio de seguridad” ante la incertidumbre",
-     "https://www.miciudadreal.es/2026/12/31/garcia-page-apuesta-por-seguir-practicando-la-coherencia-para-mantener-a-castilla-la-mancha-como-un-espacio-de-seguridad-ante-la-incertidumbre/"
-    ],
-    [
-     "Villarrobledo Noticias",
-     "García-Page apuesta por seguir practicando la coherencia para mantener a Castilla-La Mancha “como un espacio de seguridad” ante la incertidumbre.",
-     "https://villarrobledonoticias.com/noticias/2026-12-garcia-page-apuesta-por-seguir-practicando-la-coherencia-para-mantener-a-castilla-la-mancha-como-un-espacio-de-seguridad-ante-la-incertidumbre/"
-    ],
-    [
-     "InfoCLM",
-     "Page apuesta por seguir practicando la coherencia para mantener a Castilla-La Mancha “como un espacio de seguridad” ante la incertidumbre",
-     "https://www.infoclm.es/castilla-la-mancha/2026/12/31/page-apuesta-por-seguir-practicando-la-coherencia-para-mantener-a-castilla-la-mancha-como-un-espacio-de-seguridad-ante-la-incertidumbre/"
-    ],
-    [
-     "El Digital de Cuenca",
-     "Page apuesta por practicar la coherencia en 2027 para mantener a Castilla-La Mancha como «espacio de seguridad» ante la incertidumbre",
-     "https://eldigitaldecuenca.com/2026/12/31/page-apuesta-por-practicar-la-coherencia-en-2027-para-mantener-a-castilla-la-mancha-como-espacio-de-seguridad-ante-la-incertidumbre/"
-    ],
-    [
-     "Más que Alba",
-     "Page apuesta por seguir practicando la coherencia para mantener a Castilla-La Mancha “como un espacio de seguridad”",
-     "https://masquealba.com/page-ano-nuevo/"
-    ],
-    [
-     "Voces de Cuenca",
-     "García-Page defiende la «coherencia» como «espacio de seguridad ante incertidumbres»",
-     "https://www.vocesdecuenca.com/clm/garcia-page-defiende-la-coherencia-como-espacio-de-seguridad-ante-incertidumbres/"
-    ],
-    [
-     "Mancha Información",
-     "García-Page reivindica la moderación y la coherencia en su mensaje de Año Nuevo",
-     "https://manchainformacion.com/garcia-page-reivindica-la-moderacion-y-la-coherencia-en-su-mensaje-de-ano-nuevo/"
-    ],
-    [
-     "Lanza",
-     "Page reivindica en su mensaje de año nuevo “moderación y coherencia” para blindar a C-LM de la incertidumbre",
-     "https://www.lanzadigital.com/castilla-la-mancha/page-moderacion-coherencia/"
-    ],
-    [
-     "Vozpópuli",
-     "Page habla en su discurso de \"coherencia\" y defiende que Castilla-La Mancha tiene \"la conciencia tranquila\"",
-     "https://www.vozpopuli.com/espana/page-habla-en-su-discurso-de-coherencia-y-defiende-que-castilla-la-mancha-tiene-la-conciencia-tranquila.html"
-    ],
-    [
-     "ENCLM",
-     "Page presume de una Castilla-La Mancha que estuvo «a la altura» en Urda y reivindica la coherencia como seña de identidad",
-     "https://www.encastillalamancha.es/castilla-la-mancha-cat/page-presume-castilla-la-mancha-estuvo-a-la-altura-urda-reivindica-coherencia-sena-identidad/"
-    ],
-    [
-     "EFE",
-     "Page afirma que Castilla-La Mancha tiene la conciencia tranquila y cumple la Constitución",
-     "https://efe.com/espana/2026-12-31/page-castilla-la-mancha-mensaje-ano-nuevo/"
     ]
    ]
   },
@@ -380,6 +195,11 @@
      "https://aristeguinoticias.com/3012/mundo/cia-contradice-a-trump-drones-de-cuba-no-podrian-llegar-a-estados-unidos/"
     ],
     [
+     "El Plural",
+     "La CIA tumba el argumento de Trump sobre la amenaza de los drones cubanos y asegura que no pueden llegar a Estados Unidos",
+     "https://www.elplural.com/politica/internacional/cia-tumba-argumento-trump-drones-cubanos-no-pueden-llegar-estados-unidos_808670102"
+    ],
+    [
      "El Debate",
      "La CIA cuestiona la amenaza de los drones cubanos que Trump utilizó para justificar el ataque a la isla",
      "https://www.eldebate.com/internacional/20261231/cia-cuestiona-amenaza-drones-cubanos-trump-utilizo-justificar-ataque-isla_496841.html"
@@ -395,14 +215,174 @@
      "https://lagacetadecanarias.com/un-informe-de-la-cia-pone-en-duda-la-justificacion-de-trump-para-bombardear-cuba-los-drones-del-regimen-no-tenian-capacidad-para-alcanzar-eeuu/"
     ],
     [
-     "Diari de Tarragona",
-     "La CIA cuestiona los argumentos de Trump para justificar los bombardeos contra Cuba",
-     "https://www.diaridetarragona.com/internacional/279289/cia-cuestiona-argumentos-trump-justificar-bombardeos-cuba.html"
-    ],
-    [
      "Onda Cero",
      "Un informe de la CIA cuestiona la justificación de Trump para los bombardeos contra Cuba",
      "https://www.ondacero.es/noticias/mundo/informe-cia-cuestiona-justificacion-trump-bombardeos-cuba_202612316b364561182d56027dbe2db9.html"
+    ]
+   ]
+  },
+  {
+   "c": "Sociedad",
+   "n": 13,
+   "f": [
+    [
+     "https://imagenes.elpais.com/resizer/v2/UQUAFQD3SJJ3BJIMUCV4J5ZL6Q.jpg?auth=d7d74435dcbb6d9ee2a7240a4242f04e50eb04ccb37a4bc5ceb53ff8cb8c02d1",
+     "El País"
+    ],
+    [
+     "https://ecodeteruel.tv/wp-content/uploads/2026/12/IMG_20261231_114516.jpg",
+     "Eco de Teruel"
+    ],
+    [
+     "https://images.ecestaticos.com/xIBrG50ROyhvSH97uJ7JCiSlAkk=/0x0:1920x1110/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fafa%2F19f%2Ff5d%2Fafa19ff5de8f7686215ea890f2f9da9e.jpg",
+     "El Confidencial"
+    ]
+   ],
+   "h": [
+    [
+     "El País",
+     "Detenido un hombre por acoso continuado a 33 niñas en Zuera (Zaragoza)",
+     "https://elpais.com/sociedad/2026-12-31/detenido-un-hombre-por-acoso-continuado-a-33-ninas-en-zuera-zaragoza.html"
+    ],
+    [
+     "Rioja Actual",
+     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
+     "https://riojaactual.com/rioja/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
+    ],
+    [
+     "Berriozar Info",
+     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
+     "https://berriozar.info/berriozar-info/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
+    ],
+    [
+     "Estella Digital",
+     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
+     "https://estelladigital.com/estella/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
+    ],
+    [
+     "Sarriguren Web",
+     "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
+     "https://sarrigurenweb.com/sarriguren/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/"
+    ],
+    [
+     "Eco de Teruel",
+     "Detenido en Zuera por acosar y grabar a 33 menores y amenazar de muerte a sus padres (Video)",
+     "https://ecodeteruel.tv/detenido-en-zuera-por-acosar-y-grabar-a-33-menores-y-amenazar-de-muerte-a-sus-padres-video/"
+    ],
+    [
+     "El Confidencial",
+     "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera (Zaragoza)",
+     "https://www.elconfidencial.com/espana/aragon/2026-12-31/detenido-acoso-menores-zuera-1tna-1tps_4496768/"
+    ],
+    [
+     "El Debate",
+     "Detenido en Zuera (Zaragoza) un hombre por acosar y grabar en la calle a 33 niñas y amenazar de muerte a sus padres",
+     "https://www.eldebate.com/espana/20261231/detenido-zuera-hombre-acosar-grabar-calle-33-ninas-amenazar-muerte-padres_496921.html"
+    ],
+    [
+     "La Vanguardia",
+     "Detenido por grabar y acosar a 33 niñas y amenazar a sus padres en Zuera, Zaragoza",
+     "https://www.lavanguardia.com/sucesos/20261231/11720090/detenido-grabar-acosar-menores-zuera-zaragoza-padres.html"
+    ],
+    [
+     "21 Noticias",
+     "La Guardia Civil detiene en Zuera (Zaragoza), a un hombre por acosar y grabar a 33 niñas de entre 9 y 12 años",
+     "https://21noticias.com/2026/12/31/la-guardia-civil-detiene-en-zuera-zaragoza-a-un-hombre-por-acosar-y-grabar-a-33-ninas-de-entre-9-y-12-anos/"
+    ],
+    [
+     "La Voz de Galicia",
+     "La Guardia Civil detiene a un hombre en un pueblo de Zaragoza acusado de acosar a 33 niñas de entre 9 y 12 años",
+     "https://www.lavozdegalicia.es/noticia/espana/2026/12/31/guardia-civil-detiene-hombre-pueblo-zaragoza-acusado-acosar-33-ninas-9-12-anos/00031798714871787664271.htm"
+    ],
+    [
+     "20 Minutos",
+     "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
+     "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html"
+    ],
+    [
+     "El Cierre Digital",
+     "Detienen a un hombre en Zaragoza por acosar y grabar a más de 30 niñas menores de edad de entre 9 y 12 años",
+     "https://elcierredigital.com/sucesos/detienen-a-un-hombre-en-zaragoza-por-acosar-y-grabar-a-mas-de-30-ninas-menores-de-edad-de-entre-9-y-12-anos"
+    ]
+   ]
+  },
+  {
+   "c": "Internacional",
+   "n": 12,
+   "f": [
+    [
+     "https://cflvdg.avoz.es/sc/WrJHIWz_yKELNO0SrjDO87BFZCA=/768x/2026/12/31/00121798718403827931971/Foto/reu_20261231_100017672.jpg",
+     "La Voz de Galicia"
+    ],
+    [
+     "https://images.ecestaticos.com/p3XXs2TVlZbAko8ErCegKxTh5ks=/0x0:2272x1279/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe17%2F997%2Ffe8%2Fe17997fe8397822c14962e59e1f15deb.jpg",
+     "El Confidencial"
+    ],
+    [
+     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b3637419cfd32-26525976.jpeg",
+     "20 Minutos"
+    ]
+   ],
+   "h": [
+    [
+     "RTVE",
+     "Al menos 65 muertos por un alud en la Cachemira india",
+     "https://www.rtve.es/noticias/20261231/65-fallecidos-decenas-de-desaparecidos-alud-cachemira-india/17380153.shtml"
+    ],
+    [
+     "El Periódico",
+     "Al menos 40 muertos por un alud en la Cachemira india",
+     "https://www.elperiodico.com/es/videos/internacional/40-muertos-alud-cachemira-india/137958004.shtml"
+    ],
+    [
+     "La Voz de Galicia",
+     "Un alud de nieve sepulta una aldea de la Cachemira india y deja, al menos, 65 muertos",
+     "https://www.lavozdegalicia.es/noticia/internacional/2026/12/31/alud-nieve-sepulta-aldea-cachemira-india-deja-65-muertos/00031798716720850846573.htm"
+    ],
+    [
+     "El Confidencial",
+     "Más de 65 los muertos por las avalanchas provocadas por las grandes nevadas en la Cachemira india",
+     "https://www.elconfidencial.com/mundo/2026-12-31/alud-nieve-cachemira-muertos-1tps_4496816/"
+    ],
+    [
+     "20 Minutos",
+     "Alud mortal en la Cachemira india: al menos 60 muertos",
+     "https://www.20minutos.es/internacional/menos-40-muertos-por-un-alud-cachemira-administrada-por-india_7079454_0.html"
+    ],
+    [
+     "El Mundo",
+     "Decenas de muertos por un alud de nieve en la Cachemira india",
+     "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
+    ],
+    [
+     "ABC",
+     "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+     "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
+    ],
+    [
+     "Europa Press",
+     "Aumentan a 60 los muertos por las avalanchas provocadas por las grandes nevadas en la Cachemira india",
+     "https://www.europapress.es/internacional/noticia-aumentan-60-muertos-avalanchas-provocadas-grandes-nevadas-cachemira-india-20261231122504.html"
+    ],
+    [
+     "Onda Cero",
+     "Decenas de muertos por las avalanchas provocadas por las grandes nevadas en la Cachemira india",
+     "https://www.ondacero.es/noticias/mundo/decenas-muertos-avalanchas-provocadas-grandes-nevadas-cachemira-india_202612316b36447a182d56027dbe2cf6.html"
+    ],
+    [
+     "DW",
+     "Autoridades indias temen unos 60 muertos tras avalancha en Cachemira",
+     "https://www.dw.com/es/autoridades-indias-temen-unos-60-muertos-tras-avalancha-en-cachemira/a-80324350"
+    ],
+    [
+     "La Razón",
+     "Las autoridades indias temen unos 60 muertos en avalancha en Cachemira",
+     "https://www.larazon.es/internacional/autoridades-indias-temen-60-muertos-avalancha-cachemira_202612316b362583a7447d0a78cfc982.html"
+    ],
+    [
+     "La Vanguardia",
+     "Una avalancha en Cachemira entierra a 60 personas y se teme que hayan muerto",
+     "https://www.lavanguardia.com/internacional/20261231/11720081/avalancha-cachemira-entierra-personas-mueren.html"
     ]
    ]
   },
@@ -435,14 +415,14 @@
      "https://diariodealicante.net/agua-financiacion-infraestructuras-perez-llorca/"
     ],
     [
-     "Europa Press",
-     "Llorca seguirá demandando con \"la misma firmeza\" al nuevo Gobierno agua, financiación y las infraestructuras necesarias",
-     "https://www.europapress.es/comunitat-valenciana/noticia-llorca-seguira-demandando-misma-firmeza-nuevo-gobierno-agua-financiacion-infraestructuras-necesarias-20261231141631.html"
-    ],
-    [
      "La Vanguardia",
      "Pérez Llorca afirma que en 2027 insistirá en pedir agua, financiación e infraestructuras",
      "https://www.lavanguardia.com/local/valencia/20261231/11720242/perez-llorca-afirma-2027-insistira-pedir-agua-financiacion-e-infraestructuras.html"
+    ],
+    [
+     "Europa Press",
+     "Llorca seguirá demandando con \"la misma firmeza\" al nuevo Gobierno agua, financiación y las infraestructuras necesarias",
+     "https://www.europapress.es/comunitat-valenciana/noticia-llorca-seguira-demandando-misma-firmeza-nuevo-gobierno-agua-financiacion-infraestructuras-necesarias-20261231141631.html"
     ],
     [
      "elDiario.es",
@@ -483,82 +463,7 @@
   },
   {
    "c": "Internacional",
-   "n": 11,
-   "f": [
-    [
-     "https://images.ecestaticos.com/p3XXs2TVlZbAko8ErCegKxTh5ks=/0x0:2272x1279/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe17%2F997%2Ffe8%2Fe17997fe8397822c14962e59e1f15deb.jpg",
-     "El Confidencial"
-    ],
-    [
-     "https://image.ondacero.es/clipping/cmsimages02/2026/12/31/C0F600B2-E947-4722-AD82-81306B0C5E2A/vista-puente-acero-colapsado-rio-neelum-intensas-nevadas_96.jpg?crop=1920,1080,x0,y0&width=1200&height=675&optimize=low&format=webply",
-     "Onda Cero"
-    ],
-    [
-     "https://cflvdg.avoz.es/sc/WrJHIWz_yKELNO0SrjDO87BFZCA=/768x/2026/12/31/00121798718403827931971/Foto/reu_20261231_100017672.jpg",
-     "La Voz de Galicia"
-    ]
-   ],
-   "h": [
-    [
-     "El Confidencial",
-     "Más de 65 los muertos por las avalanchas provocadas por las grandes nevadas en la Cachemira india",
-     "https://www.elconfidencial.com/mundo/2026-12-31/alud-nieve-cachemira-muertos-1tps_4496816/"
-    ],
-    [
-     "Europa Press",
-     "Aumentan a 60 los muertos por las avalanchas provocadas por las grandes nevadas en la Cachemira india",
-     "https://www.europapress.es/internacional/noticia-aumentan-60-muertos-avalanchas-provocadas-grandes-nevadas-cachemira-india-20261231122504.html"
-    ],
-    [
-     "Onda Cero",
-     "Decenas de muertos por las avalanchas provocadas por las grandes nevadas en la Cachemira india",
-     "https://www.ondacero.es/noticias/mundo/decenas-muertos-avalanchas-provocadas-grandes-nevadas-cachemira-india_202612316b36447a182d56027dbe2cf6.html"
-    ],
-    [
-     "RTVE",
-     "Al menos 65 muertos por un alud en la Cachemira india",
-     "https://www.rtve.es/noticias/20261231/65-fallecidos-decenas-de-desaparecidos-alud-cachemira-india/17380153.shtml"
-    ],
-    [
-     "El Periódico",
-     "Una avalancha de nieve sepulta a 65 personas en un pueblo de los Himalayas",
-     "https://www.elperiodico.com/es/internacional/20261231/40-muertos-alud-cachemira-india-137956497"
-    ],
-    [
-     "La Voz de Galicia",
-     "Un alud de nieve sepulta una aldea de la Cachemira india y deja, al menos, 65 muertos",
-     "https://www.lavozdegalicia.es/noticia/internacional/2026/12/31/alud-nieve-sepulta-aldea-cachemira-india-deja-65-muertos/00031798716720850846573.htm"
-    ],
-    [
-     "El Mundo",
-     "Decenas de muertos por un alud de nieve en la Cachemira india",
-     "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
-    ],
-    [
-     "ABC",
-     "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
-     "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
-    ],
-    [
-     "DW",
-     "Autoridades indias temen unos 60 muertos tras avalancha en Cachemira",
-     "https://www.dw.com/es/autoridades-indias-temen-unos-60-muertos-tras-avalancha-en-cachemira/a-80324350"
-    ],
-    [
-     "La Razón",
-     "Las autoridades indias temen unos 60 muertos en avalancha en Cachemira",
-     "https://www.larazon.es/internacional/autoridades-indias-temen-60-muertos-avalancha-cachemira_202612316b362583a7447d0a78cfc982.html"
-    ],
-    [
-     "La Vanguardia",
-     "Una avalancha en Cachemira entierra a 60 personas y se teme que hayan muerto",
-     "https://www.lavanguardia.com/internacional/20261231/11720081/avalancha-cachemira-entierra-personas-mueren.html"
-    ]
-   ]
-  },
-  {
-   "c": "Internacional",
-   "n": 10,
+   "n": 9,
    "f": [
     [
      "https://www.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3619d98eec5.r_d.347-171-2.jpeg",
@@ -600,19 +505,14 @@
      "https://www.larazon.es/internacional/accidente-autobus-turquia-deja-menos-23-muertos-25-heridos_202612316b362407187d0d4959c529ce.html"
     ],
     [
-     "ABC",
-     "Al menos 23 muertos y 25 heridos al caer un autobús por un barranco en Turquía",
-     "https://www.abc.es/internacional/muertos-heridos-caer-autobus-barranco-turquia-20261231082619-nt.html"
-    ],
-    [
-     "Lanza",
-     "Al menos 23 muertos y 25 heridos al caer un autobús por un barranco en el este de Turquía",
-     "https://www.lanzadigital.com/internacional/al-menos-23-muertos-y-25-heridos-al-caer-un-autobus-por-un-barranco-en-el-este-de-turquia/"
-    ],
-    [
      "El Confidencial",
      "Al menos 23 muertos y 25 heridos al caer un autobús por un barranco en el este de Turquía",
      "https://www.elconfidencial.com/mundo/2026-12-31/accidente-autobus-turquia-erzurum-muertos-1tps_4496743/"
+    ],
+    [
+     "ABC",
+     "Al menos 23 muertos y 25 heridos al caer un autobús por un barranco en Turquía",
+     "https://www.abc.es/internacional/muertos-heridos-caer-autobus-barranco-turquia-20261231082619-nt.html"
     ],
     [
      "La Vanguardia",
@@ -628,19 +528,19 @@
   },
   {
    "c": "Internacional",
-   "n": 10,
+   "n": 9,
    "f": [
     [
      "https://www.eldebate.com/files/og_thumbnail/uploads/2026/08/16/6a818db9e09a3.jpeg",
      "El Debate"
     ],
     [
-     "https://static.dw.com/image/80323121_6.jpg",
-     "DW"
-    ],
-    [
      "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/31/Clipboard-kmZH-U4011301268330AC-1200x840@diario_abc.png",
      "ABC"
+    ],
+    [
+     "https://static.dw.com/image/80324937_6.jpg",
+     "DW"
     ]
    ],
    "h": [
@@ -660,19 +560,14 @@
      "https://www.elmundo.es/internacional/2026/12/31/6b366dfce85ececb738b4589.html"
     ],
     [
-     "DW",
-     "Comienza tregua entre Rusia y Ucrania marcada por ataques previos",
-     "https://www.dw.com/es/comienza-tregua-entre-rusia-y-ucrania-marcada-por-ataques-previos/a-80323505"
-    ],
-    [
-     "Fuentes Informadas",
-     "Rusia castiga Ucrania con misiles y drones horas antes de la tregua de Año Nuevo",
-     "https://fuentesinformadas.com/rusia-castiga-ucrania-con-misiles-y-drones-horas-antes-de-la-tregua-de-ano-nuevo"
-    ],
-    [
      "ABC",
      "Rusia acusa a Ucrania de violar la tregua con ataques de drones y artillería",
      "https://www.abc.es/internacional/rusia-acusa-ucrania-violar-tregua-ataques-drones-20261231112041-nt.html"
+    ],
+    [
+     "DW",
+     "Pese a violar la tregua: Rusia y Ucrania intercambian 350 prisioneros",
+     "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268"
     ],
     [
      "France 24",
@@ -680,14 +575,14 @@
      "https://www.france24.com/es/video/20261231-informe-desde-j%C3%A1rkiv-entra-en-vigor-la-tregua-entre-rusia-y-ucrania"
     ],
     [
-     "20 Minutos",
-     "Rusia y Ucrania intercambian otros 700 prisioneros y se acusan mutuamente de violar la tregua de Año Nuevo",
-     "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html"
-    ],
-    [
      "La Razón",
      "Rusia y Ucrania mantienen la tregua de Año Nuevo entre acusaciones mutuas de incumplimiento",
      "https://www.larazon.es/internacional/rusia-ucrania-mantienen-tregua-ano-nuevo-acusaciones-mutuas-incumplimiento_202612316b367c18a7447d0a78d01ce7.html"
+    ],
+    [
+     "20 Minutos",
+     "Rusia y Ucrania intercambian otros 700 prisioneros y se acusan mutuamente de violar la tregua de Año Nuevo",
+     "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html"
     ],
     [
      "La Vanguardia",
@@ -765,12 +660,12 @@
      "ABC"
     ],
     [
-     "https://img.europapress.es/fotoweb/fotonoticia_20261231110713_617_149_149_0_0.jpg",
-     "Europa Press"
-    ],
-    [
      "https://www.elfaroastorgano.net/wp-content/uploads/2026/12/IMG-20261231-WA0006.jpg",
      "El Faro Astorgano"
+    ],
+    [
+     "https://img.europapress.es/fotoweb/fotonoticia_20261231110713_617_149_149_0_0.jpg",
+     "Europa Press"
     ]
    ],
    "h": [
@@ -780,14 +675,14 @@
      "https://www.abc.es/espana/castilla-leon/once-investigados-imprudencia-incendios-declarados-verano-castropodame-20261231114922-nt.html"
     ],
     [
-     "Europa Press",
-     "Once investigados por imprudencia en los incendios forestales en Castropodame y Veguellina (León)",
-     "https://www.europapress.es/castilla-y-leon/noticia-once-investigados-imprudencia-incendios-forestales-castropodame-veguellina-leon-20261231110713.html"
-    ],
-    [
      "El Faro Astorgano",
      "Investigadas once personas por los incendios forestales declarados este verano en Castropodame y Veguellina en la provincia de León",
      "https://www.elfaroastorgano.net/investigadas-once-personas-por-los-incendios-forestales-declarados-este-verano-en-castropodame-y-veguellina-en-la-provincia-de-leon/"
+    ],
+    [
+     "Europa Press",
+     "Once investigados por imprudencia en los incendios forestales en Castropodame y Veguellina (León)",
+     "https://www.europapress.es/castilla-y-leon/noticia-once-investigados-imprudencia-incendios-forestales-castropodame-veguellina-leon-20261231110713.html"
     ],
     [
      "Ahora León",
@@ -812,57 +707,57 @@
    ]
   },
   {
-   "c": "Sociedad",
+   "c": "Política",
    "n": 7,
    "f": [
     [
-     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b35f72a5babc9-24254844.png",
+     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/08/22/6a8967bc47ea66-89861928.jpeg",
      "20 Minutos"
     ],
     [
-     "https://cdn.vozpopuli.com/cdn/posts/4246945/nueve-personas-atendidas-tras-explosion-posterior-incendio-vivienda-carabanchel-2911633-580-340.jpg",
-     "Vozpópuli"
+     "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/22/6b022bbe73f49.r_d.2491-1991-0.jpeg",
+     "La Vanguardia"
     ],
     [
-     "https://theobjective.com/wp-content/uploads/2026/12/incenido-caracanchel-112-madrid.jpg",
-     "The Objective"
+     "https://cflvdg.avoz.es/sc/1bHIOqzBj-d9jZHyTUZusqGNzA4=/768x/2026/12/31/00121798710884768140527/Foto/abusstock.jpg",
+     "La Voz de Galicia"
     ]
    ],
    "h": [
     [
      "20 Minutos",
-     "Nueve personas atendidas, cuatro de ellas policías, tras la explosión y posterior incendio en una vivienda de Carabanchel",
-     "https://www.20minutos.es/madrid/nueve-personas-atendidas-cuatro-ellas-policias-tras-explosion-posterior-incendio-una-vivienda-carabanchel_7079343_0.html"
+     "El Supremo aplica la cláusula 'Romeo y Julieta' y absuelve a un joven que con 18 años tuvo sexo con una menor de 12",
+     "https://www.20minutos.es/andalucia/cadiz/supremo-aplica-clausula-romeo-julieta-absuelve-un-joven-que-con-18-anos-tuvo-sexo-con-una-menor-12_7079495_0.html"
     ],
     [
-     "Vozpópuli",
-     "Nueve heridos en una explosión y posterior incendio en una vivienda de Carabanchel",
-     "https://www.vozpopuli.com/espana/nueve-heridos-en-una-explosion-y-posterior-incendio-en-una-vivienda-de-carabanchel.html"
+     "La Vanguardia",
+     "El Supremo aplica la cláusula Romeo y Julieta y absuelve a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez “desborda su edad”",
+     "https://www.lavanguardia.com/vida/20261231/11720058/supremo-aplica-clausula-romeo-julieta-absuelve-joven-18-anos-abuso-sexual-menor-12-madurez-desborda-edad.html"
     ],
     [
-     "The Objective",
-     "Nueve personas atendidas tras la explosión de una vivienda en Carabanchel (Madrid)",
-     "https://theobjective.com/sociedad/suceso/2026-12-30/nueve-personas-atendidas-carabanchel-explosion-vivienda/"
+     "La Voz de Galicia",
+     "El Supremo avala absolver a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez «desborda su edad»",
+     "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/31/supremo-avala-absolver-joven-18-anos-abuso-sexual-menor-12-madurez-desborda-edad/00031798710445271428940.htm"
+    ],
+    [
+     "ABC",
+     "El Supremo absuelve a un joven de 18 años por abuso a una menor porque su madurez «desborda su edad»",
+     "https://www.abc.es/espana/andalucia/cadiz/supremo-absuelve-cadiz-joven-anos-relacion-menor-20261231090316-nts.html"
+    ],
+    [
+     "El Confidencial",
+     "El Supremo avala absolver a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez \"desborda su edad\"",
+     "https://www.elconfidencial.com/espana/2026-12-31/tribunal-supremo-confirma-absolucion-1tps_4496725/"
     ],
     [
      "El Plural",
-     "Nueve personas heridas, una de ellas hospitalizada, por la explosión e incendio de una vivienda en Carabanchel (Madrid)",
-     "https://www.elplural.com/autonomias/madrid/nueve-personas-heridas-ellas-hospitalizada-explosion-incendio-vivienda-carabanchel-madrid_808616102"
+     "El Supremo usa la \"madurez\" de una menor de 12 años para exculpar por su abuso sexual a un hombre de 18",
+     "https://www.elplural.com/sociedad/tribunales/supremo-usa-madurez-menor-12-anos-exculpar-abuso-sexual-hombre-18_808638102"
     ],
     [
-     "Madrid 24 Horas",
-     "Una explosión y un incendio en Carabanchel dejan nueve personas atendidas y tres viviendas afectadas",
-     "https://www.madrid24horas.com/madrid/explosion-incendio-carabanchel-dejan-nueve-personas-atendidas-tres-viviendas-afectadas/20261231124944109384.html"
-    ],
-    [
-     "El Debate",
-     "Una explosión e incendio en Carabanchel deja nueve heridos, entre ellos cuatro policías y dos menores, y afecta a tres viviendas",
-     "https://www.eldebate.com/espana/madrid/20261230/explosion-e-incendio-carabanchel-deja-nueve-heridos-entre-ellos-cuatro-policias-dos-menores-afecta-tres-viviendas_496834.html"
-    ],
-    [
-     "elDiario.es",
-     "Los bomberos rescatan a cinco personas tras una explosión y un incendio en una vivienda de Carabanchel",
-     "https://www.eldiario.es/madrid/somos/bomberos-rescatan-cinco-personas-explosion-incendio-vivienda-carabanchel_1_13768038.html"
+     "OKDiario",
+     "El Supremo absuelve a un joven de 18 años de agresión sexual a una niña de 12 porque la víctima es \"muy madura\"",
+     "https://okdiario.com/sucesos/supremo-absuelve-joven-18-anos-agresion-sexual-nina-12-porque-victima-muy-madura-21497781"
     ]
    ]
   },
@@ -917,106 +812,6 @@
    ]
   },
   {
-   "c": "Política",
-   "n": 6,
-   "f": [
-    [
-     "https://cflvdg.avoz.es/sc/1bHIOqzBj-d9jZHyTUZusqGNzA4=/768x/2026/12/31/00121798710884768140527/Foto/abusstock.jpg",
-     "La Voz de Galicia"
-    ],
-    [
-     "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/22/6b022bbe73f49.r_d.2491-1991-0.jpeg",
-     "La Vanguardia"
-    ],
-    [
-     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/08/22/6a8967bc47ea66-89861928.jpeg",
-     "20 Minutos"
-    ]
-   ],
-   "h": [
-    [
-     "La Voz de Galicia",
-     "El Supremo avala absolver a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez «desborda su edad»",
-     "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/31/supremo-avala-absolver-joven-18-anos-abuso-sexual-menor-12-madurez-desborda-edad/00031798710445271428940.htm"
-    ],
-    [
-     "La Vanguardia",
-     "El Supremo aplica la cláusula Romeo y Julieta y absuelve a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez “desborda su edad”",
-     "https://www.lavanguardia.com/vida/20261231/11720058/supremo-aplica-clausula-romeo-julieta-absuelve-joven-18-anos-abuso-sexual-menor-12-madurez-desborda-edad.html"
-    ],
-    [
-     "20 Minutos",
-     "El Supremo aplica la cláusula 'Romeo y Julieta' y absuelve a un joven que con 18 años tuvo sexo con una menor de 12",
-     "https://www.20minutos.es/andalucia/cadiz/supremo-aplica-clausula-romeo-julieta-absuelve-un-joven-que-con-18-anos-tuvo-sexo-con-una-menor-12_7079495_0.html"
-    ],
-    [
-     "El Confidencial",
-     "El Supremo avala absolver a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez \"desborda su edad\"",
-     "https://www.elconfidencial.com/espana/2026-12-31/tribunal-supremo-confirma-absolucion-1tps_4496725/"
-    ],
-    [
-     "El Plural",
-     "El Supremo usa la \"madurez\" de una menor de 12 años para exculpar por su abuso sexual a un hombre de 18",
-     "https://www.elplural.com/sociedad/tribunales/supremo-usa-madurez-menor-12-anos-exculpar-abuso-sexual-hombre-18_808638102"
-    ],
-    [
-     "OKDiario",
-     "El Supremo absuelve a un joven de 18 años de agresión sexual a una niña de 12 porque la víctima es \"muy madura\"",
-     "https://okdiario.com/sucesos/supremo-absuelve-joven-18-anos-agresion-sexual-nina-12-porque-victima-muy-madura-21497781"
-    ]
-   ]
-  },
-  {
-   "c": "Deportes",
-   "n": 6,
-   "f": [
-    [
-     "https://i0.wp.com/efe.com/wp-content/uploads/2026/12/Alcaraz-gana-a-Zverev-en-49-minutos-y-acaba-tercero-en-el-Six-Kings-Slam.webp?fit=1024%2C683&ssl=1",
-     "EFE"
-    ],
-    [
-     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/30/6b3543b53c3e40-77755546.png",
-     "20 Minutos"
-    ],
-    [
-     "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b357b3594fd0.jpeg",
-     "La Vanguardia"
-    ]
-   ],
-   "h": [
-    [
-     "EFE",
-     "Alcaraz gana a Zverev en 49 minutos y acaba tercero en el Six Kings Slam",
-     "https://efe.com/deportes/2026-12-30/alcaraz-zverev-tercero-six-kings-slam/"
-    ],
-    [
-     "Fuentes Informadas",
-     "Alcaraz vence a Zverev y conquista el tercer puesto del Six Kings Slam",
-     "https://fuentesinformadas.com/alcaraz-vence-a-zverev-y-conquista-el-tercer-puesto-del-six-kings-slam"
-    ],
-    [
-     "Europa Press",
-     "Alcaraz derrota a Zverev y se lleva el 'bronce' del Six Kings Slam",
-     "https://www.europapress.es/deportes/tenis-00166/noticia-alcaraz-derrota-zverev-lleva-bronce-six-kings-slam-20261230190323.html"
-    ],
-    [
-     "20 Minutos",
-     "Alcaraz aplasta a Zverev en la final de consolación del Six Kings Slam para cerrar 2026 con un gran tenis",
-     "https://www.20minutos.es/deportes/tenis/carlos-alcaraz-alexander-zverev-six-kings-slam-directo-resultado-ultima-hora-partido-por-tercer-puesto_7079212_6.html"
-    ],
-    [
-     "La Vanguardia",
-     "Musetti aplaca la reacción de Djokovic y conquista el Six Kings Slam",
-     "https://www.lavanguardia.com/deportes/20261230/11719853/musetti-aplaca-reaccion-djokovic-conquista-six-kings-slam.html"
-    ],
-    [
-     "La Razón",
-     "Musetti se lleva el premio gordo del Six Kings Slam ante Djokovic",
-     "https://www.larazon.es/deportes/musetti-lleva-premio-gordo-six-kings-slam-djokovic_202612306b357ac5187d0d4959c4b09f.html"
-    ]
-   ]
-  },
-  {
    "c": "Sociedad",
    "n": 6,
    "f": [
@@ -1067,52 +862,80 @@
    ]
   },
   {
-   "c": "Política",
-   "n": 6,
+   "c": "Sociedad",
+   "n": 5,
    "f": [
     [
-     "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/09/17/68ca6859f09e5.r_d.1425-1121-0.jpeg",
-     "La Vanguardia"
+     "https://www.encastillalamancha.es/wp-content/uploads/2026/12/calle-toledo-1200x628.jpg",
+     "ENCLM"
     ],
     [
-     "https://imagenes.eldebate.com/files/image_414_235/files/fp/uploads/2026/07/16/6a59037801e71.r_d.5030-1277.jpeg",
-     "El Debate"
-    ],
-    [
-     "https://imagenes.elpais.com/resizer/v2/MACTT4KFLFC2TGHDOUFFIGT6LM.JPG?auth=4b397dbdaad8f0d93eacd4c867d99da635e7f1faa16baa530f30fe0367bb1fbf",
-     "El País"
+     "https://www.miciudadreal.es/wp-content/uploads/2026/06/HospitalManzanares.jpg",
+     "MiCiudadReal"
     ]
    ],
    "h": [
     [
-     "La Vanguardia",
-     "Movilización contra el cierre del centro del lobo ibérico de Castilla y León decretado por Vox",
-     "https://www.lavanguardia.com/vida/20261231/11720083/movilizacion-cierre-centro-lobo-iberico-castilla-leon-decretado-vox.html"
+     "elDiario.es",
+     "Seis menores intoxicados por la mala combustión de una caldera en una vivienda de Manzanares",
+     "https://www.eldiario.es/castilla-la-mancha/provincias/ciudad_real/seis-menores-intoxicados-mala-combustion-caldera-vivienda-manzanares_1_13768487.html"
     ],
     [
-     "Ahora León",
-     "Alantre denuncia el cierre al público del Centro del Lobo en Zamora",
-     "https://ahoraleon.com/alantre-centro-lobo-villaralbo/"
+     "ENCLM",
+     "Intoxicados seis menores por la mala combustión de una caldera en Manzanares (Ciudad Real)",
+     "https://www.encastillalamancha.es/ciudad-real/intoxicados-seis-menores-por-la-mala-combustion-de-una-caldera-en-manzanares-ciudad-real/"
     ],
     [
-     "Zamora 24 Horas",
-     "Zamora Decide exige \"respuestas públicas\" y garantías de continuidad del Centro del Lobo y el CRAS de Villaralbo",
-     "https://www.zamora24horas.com/provincia/zamora-decide-exige-respuestas-publicas-garantias-continuidad-centro-lobo-cras-villaralbo"
+     "HuffPost",
+     "Seis menores resultan intoxicados por la mala combustión de una caldera en una vivienda en Manzanares (Ciudad Real)",
+     "https://www.huffingtonpost.es/sociedad/seis-menores-resultan-intoxicados-mala-combustion-caldera-vivienda-manzanares-ciudad-real-f202612.html"
     ],
     [
-     "Zamora News",
-     "Desde León, el partido Alantre carga contra la Junta por «alejar recursos» de Zamora tras clausurar el Centro del Lobo y el CRAS",
-     "https://www.zamoranews.com/provincia/sanabria/leon-partido-alantre-carga-junta-alejar-recursos-zamora-clausurar-centro-lobo-cras/20261231090439429141.html"
+     "InfoCLM",
+     "Seis menores intoxicados por la mala combustión de una caldera en Manzanares: dos han sido trasladados al hospital",
+     "https://www.infoclm.es/ciudad-real/2026/12/31/seis-menores-intoxicados-por-la-mala-combustion-de-una-caldera-en-manzanares-dos-han-sido-trasladados-al-hospital/"
     ],
     [
-     "El Debate",
-     "Pino (Vox) defiende el futuro del Centro del Lobo de Zamora y prevé recuperar las visitas cuanto antes",
-     "https://www.eldebate.com/espana/castilla-y-leon/20261230/pino-vox-defiende-futuro-centro-lobo-zamora-preve-recuperar-visitas-cuanto-antes_496664.html"
+     "MiCiudadReal",
+     "Seis menores resultan afectados por intoxicación por humo en Manzanares por una caldera",
+     "https://www.miciudadreal.es/2026/12/31/seis-menores-resultan-afectados-por-intoxicacion-por-humo-en-manzanares-por-una-caldera/"
+    ]
+   ]
+  },
+  {
+   "c": "Sociedad",
+   "n": 5,
+   "f": [
+    [
+     "https://www.horacadiz.com/wp-content/uploads/2026/12/guardia-civil-fardos-hachis-sanlucar-video.jpg",
+     "Horacadiz"
+    ]
+   ],
+   "h": [
+    [
+     "El Periódico",
+     "VÍDEO La Guardia Civil interviene cuatro toneladas de hachís en barcos pesqueros de Sanlúcar de Barrameda",
+     "https://www.elperiodico.com/es/videos/sociedad/video-guardia-civil-cuatro-toneladas-hachis-sanlucar/137955151.shtml"
     ],
     [
-     "El País",
-     "La Junta de Castilla y León rectifica y anuncia que mantendrá abierto el centro del lobo y a sus trabajadores",
-     "https://elpais.com/clima-y-medio-ambiente/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-anuncia-que-mantendra-abierto-el-centro-del-lobo-y-a-sus-trabajadores.html"
+     "Horacadiz",
+     "Casi cinco toneladas de hachís en dos pesqueros de Sanlúcar",
+     "https://www.horacadiz.com/2026/12/31/casi-cinco-toneladas-de-hachis-en-dos-pesqueros-de-sanlucar/"
+    ],
+    [
+     "Cádiz Directo",
+     "Dos pesqueros ocultaban casi cinco toneladas de hachís, hay cuatro detenidos en Sanlúcar",
+     "https://www.cadizdirecto.com/cadiz/dos-pesqueros-ocultaban-casi-cinco-toneladas-de-hachis-hay-cuatro-detenidos-en-sanlucar/"
+    ],
+    [
+     "Diario Área",
+     "Incautadas casi cinco toneladas de hachís ocultas en dos pesqueros en Sanlúcar de Barrameda",
+     "https://www.diarioarea.com/cadiz/incautadas-casi-cinco-toneladas-de-hachis-ocultas-en-dos-pesqueros-en-sanlucar-de-barrameda/"
+    ],
+    [
+     "ABC",
+     "La Guardia Civil frustra un alijo de casi cinco toneladas de hachís ocultas en el casco de dos pesqueros en Sanlúcar de Barrameda",
+     "https://www.abc.es/espana/andalucia/cadiz/guardia-civil-frustra-alijo-cinco-toneladas-hachis-20261231102312-nts.html"
     ]
    ]
   },
@@ -1166,166 +989,43 @@
    "n": 5,
    "f": [
     [
-     "https://www.horacadiz.com/wp-content/uploads/2026/12/guardia-civil-fardos-hachis-sanlucar-video.jpg",
-     "Horacadiz"
-    ]
-   ],
-   "h": [
-    [
-     "El Periódico",
-     "VÍDEO La Guardia Civil interviene cuatro toneladas de hachís en barcos pesqueros de Sanlúcar de Barrameda",
-     "https://www.elperiodico.com/es/videos/sociedad/video-guardia-civil-cuatro-toneladas-hachis-sanlucar/137955151.shtml"
-    ],
-    [
-     "Horacadiz",
-     "Casi cinco toneladas de hachís en dos pesqueros de Sanlúcar",
-     "https://www.horacadiz.com/2026/12/31/casi-cinco-toneladas-de-hachis-en-dos-pesqueros-de-sanlucar/"
-    ],
-    [
-     "Cádiz Directo",
-     "Dos pesqueros ocultaban casi cinco toneladas de hachís, hay cuatro detenidos en Sanlúcar",
-     "https://www.cadizdirecto.com/cadiz/dos-pesqueros-ocultaban-casi-cinco-toneladas-de-hachis-hay-cuatro-detenidos-en-sanlucar/"
-    ],
-    [
-     "Diario Área",
-     "Incautadas casi cinco toneladas de hachís ocultas en dos pesqueros en Sanlúcar de Barrameda",
-     "https://www.diarioarea.com/cadiz/incautadas-casi-cinco-toneladas-de-hachis-ocultas-en-dos-pesqueros-en-sanlucar-de-barrameda/"
-    ],
-    [
-     "ABC",
-     "La Guardia Civil frustra un alijo de casi cinco toneladas de hachís ocultas en el casco de dos pesqueros en Sanlúcar de Barrameda",
-     "https://www.abc.es/espana/andalucia/cadiz/guardia-civil-frustra-alijo-cinco-toneladas-hachis-20261231102312-nts.html"
-    ]
-   ]
-  },
-  {
-   "c": "Sociedad",
-   "n": 5,
-   "f": [
-    [
-     "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b319fa3324a7.r_d.185-209-5370.jpeg",
-     "La Vanguardia"
-    ],
-    [
-     "https://okdiario.com/img/2026/12/31/composicion-3-copia-18.12.35.jpg",
-     "OKDiario"
-    ]
-   ],
-   "h": [
-    [
-     "La Vanguardia",
-     "Agreden en el centro de menores a uno de los implicados en el robo mortal a Rosa Capilla",
-     "https://www.lavanguardia.com/sucesos/20261231/11720108/agreden-centro-menores-implicados-robo-mortal-rosa-capilla.html"
-    ],
-    [
-     "La Bandera",
-     "Agreden en un centro de menores a uno de los detenidos por la muerte de Rosa Capilla tras presumir del crimen",
-     "https://labandera.es/agreden-en-un-centro-de-menores-a-uno-de-los-detenidos-por-la-muerte-de-rosa-capilla-tras-presumir-del-crimen/"
-    ],
-    [
-     "OKDiario",
-     "Apalean en el centro de menores a uno de los asesinos de la pianista Rosa Capilla por jactarse del crimen",
-     "https://okdiario.com/sucesos/apalean-centro-menores-uno-asesinos-pianista-rosa-capilla-jactarse-del-crimen-21497143"
-    ],
-    [
-     "El Debate",
-     "El laberinto catalánAgreden a un menor detenido por la muerte de Rosa Capilla tras jactarse de lo ocurrido",
-     "https://www.eldebate.com/espana/cataluna/barcelona/20261231/agreden-menor-detenido-muerte-rosa-capilla-jactarse-ocurrido_497005.html"
-    ],
-    [
-     "Hispanidad",
-     "La España segura de Marlaska. Detenidos dos menores de origen magrebí por la muerte de la pianista Rosa Capilla, de 93 años, tras un intento de robo",
-     "https://www.hispanidad.com/politica/espana/espana-segura-marlaska-detenidos-dos-menores-origen-magrebi-por-muerte_20002827_102.html"
-    ]
-   ]
-  },
-  {
-   "c": "Internacional",
-   "n": 5,
-   "f": [
-    [
-     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b36228d84f421-60043862.jpeg",
+     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b35f72a5babc9-24254844.png",
      "20 Minutos"
     ],
     [
-     "https://static.dw.com/image/80318352_6.jpg",
-     "DW"
+     "https://www.madrid24horas.com/media/madrid24horas/images/2026/12/31/2026123112490663034.jpg",
+     "Madrid 24 Horas"
     ],
     [
-     "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/31/1522180923-kr3-U401127147507vMC-1200x840@diario_abc.JPG",
-     "ABC"
+     "https://imagenes.eldebate.com/files/image_620_348/uploads/2026/12/30/6b357f9ac3cf3.jpeg",
+     "El Debate"
     ]
    ],
    "h": [
     [
      "20 Minutos",
-     "Trump sopesa lanzar una nueva oleada de ataques contra Irán tras los bombardeos en Cuba, según la prensa de EEUU",
-     "https://www.20minutos.es/internacional/trump-sopesa-lanzar-una-nueva-oleada-ataques-gran-escala-contra-iran-tras-los-bombardeos-cuba_7079364_0.html"
+     "Nueve personas atendidas, cuatro de ellas policías, tras la explosión y posterior incendio en una vivienda de Carabanchel",
+     "https://www.20minutos.es/madrid/nueve-personas-atendidas-cuatro-ellas-policias-tras-explosion-posterior-incendio-una-vivienda-carabanchel_7079343_0.html"
     ],
     [
-     "DW",
-     "Trump sopesa lanzar nuevos ataques contra Irán, según medios de EE.UU.",
-     "https://www.dw.com/es/trump-sopesa-lanzar-nuevos-ataques-contra-irán-según-medios-de-ee-uu/a-80323561"
+     "Madrid 24 Horas",
+     "Una explosión y un incendio en Carabanchel dejan nueve personas atendidas y tres viviendas afectadas",
+     "https://www.madrid24horas.com/madrid/explosion-incendio-carabanchel-dejan-nueve-personas-atendidas-tres-viviendas-afectadas/20261231124944109384.html"
     ],
     [
-     "ABC",
-     "Trump sopesa reavivar el pulso contra Irán con nuevos ataques, según 'The New York Times'",
-     "https://www.abc.es/internacional/trump-sopesa-reavivar-pulso-iran-nuevos-ataques-20261231024336-nt.html"
+     "El Debate",
+     "Una explosión e incendio en Carabanchel deja nueve heridos, entre ellos cuatro policías y dos menores, y afecta a tres viviendas",
+     "https://www.eldebate.com/espana/madrid/20261230/explosion-e-incendio-carabanchel-deja-nueve-heridos-entre-ellos-cuatro-policias-dos-menores-afecta-tres-viviendas_496834.html"
     ],
     [
-     "El País",
-     "Trump se reúne con su equipo de seguridad nacional mientras sopesa retomar la guerra contra Irán",
-     "https://elpais.com/internacional/2026-12-31/trump-se-reune-con-su-equipo-de-seguridad-nacional-mientras-sopesa-retomar-la-guerra-contra-iran.html"
+     "El Plural",
+     "Nueve personas heridas, una de ellas hospitalizada, por la explosión e incendio de una vivienda en Carabanchel (Madrid)",
+     "https://www.elplural.com/autonomias/madrid/nueve-personas-heridas-ellas-hospitalizada-explosion-incendio-vivienda-carabanchel-madrid_808616102"
     ],
     [
-     "La Vanguardia",
-     "Trump analiza una nueva ofensiva militar de EE.UU. sobre Irán",
-     "https://www.lavanguardia.com/internacional/20261231/11720236/trump-analiza-nueva-ofensiva-militar-ee-uu-sobre-iran.html"
-    ]
-   ]
-  },
-  {
-   "c": "Cultura",
-   "n": 5,
-   "f": [
-    [
-     "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/04/23/34E46B4D-3D4E-4C6E-9CED-6B008C3760CC/heredera-harry-potter-segun-propio-creador-aunque-mucho_49.jpg?crop%3D1088%2C720%2Cx96%2Cy0%26width%3D680%26height%3D450%26optimize%3Dhigh%26format%3Dwebply",
-     "La Razón"
-    ],
-    [
-     "https://www.24matins.es/wp-content/uploads/2026/12/La-serie-de-Harry-Potter-explorara-la-historia-de-Neville-1200x673.webp",
-     "El Portaluco"
-    ],
-    [
-     "https://okdiario.com/img/2026/12/31/harry-potter.jpg",
-     "OKDiario"
-    ]
-   ],
-   "h": [
-    [
-     "La Razón",
-     "Neox continúa su maratón de 'Harry Potter' del 1 al 3 de enero tras el récord de estreno de la serie en HBO Max",
-     "https://www.larazon.es/television/series/neox-maraton-harry-potter-enero_202612306b354c89a7447d0a78cf2800.html"
-    ],
-    [
-     "El Portaluco",
-     "La serie de Harry Potter explorará la historia de Neville",
-     "https://elportaluco.com/la-serie-de-harry-potter-explorara-la-historia-de-neville/"
-    ],
-    [
-     "OKDiario",
-     "La crítica de Harry Potter dan su veredicto sobre la nueva serie de televisión: «Simplemente no tiene la magia de las películas»",
-     "https://okdiario.com/cool/television/critica-harry-potter-dan-veredicto-sobre-nueva-serie-television-simplemente-no-tiene-magia-peliculas-21496653"
-    ],
-    [
-     "El País",
-     "25 regalos de Harry Potter para sorprender a los mayores fans del universo mágico estas Navidades",
-     "https://elpais.com/escaparate/2026-12-31/regalos-reyes-harry-potter.html"
-    ],
-    [
-     "La Vanguardia",
-     "Harry Potter mata dos pájaros de un golpe de varita: HBO y el postureo moral",
-     "https://www.lavanguardia.com/series/20261231/11720253/harry-potter-postureo-moral-jk-rowling-mata-marca-hbo.html"
+     "elDiario.es",
+     "Los bomberos rescatan a cinco personas tras una explosión y un incendio en una vivienda de Carabanchel",
+     "https://www.eldiario.es/madrid/somos/bomberos-rescatan-cinco-personas-explosion-incendio-vivienda-carabanchel_1_13768038.html"
     ]
    ]
   },
@@ -1378,12 +1078,12 @@
      "La Vanguardia"
     ],
     [
-     "https://www.cartagenaactualidad.com/media/cartagenaactualidad/images/2025/12/19/2025121908565199889.jpg",
-     "Cartagena Actualidad"
-    ],
-    [
      "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b3656308224e3-44310409.png",
      "20 Minutos"
+    ],
+    [
+     "https://images.ecestaticos.com/GYp2PrTPdSkD-U9qGBqK6pNs8mw=/0x0:1920x1281/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff1e%2F07a%2F946%2Ff1e07a946a9de9d20ddaf9f26a8071d3.jpg",
+     "El Confidencial"
     ]
    ],
    "h": [
@@ -1410,78 +1110,70 @@
    ]
   },
   {
-   "c": "Sociedad",
+   "c": "Internacional",
    "n": 4,
    "f": [
     [
-     "https://www.encastillalamancha.es/wp-content/uploads/2026/12/calle-toledo-1200x628.jpg",
-     "ENCLM"
-    ],
-    [
-     "https://www.miciudadreal.es/wp-content/uploads/2026/06/HospitalManzanares.jpg",
-     "MiCiudadReal"
+     "https://images.ecestaticos.com/JnFOL_MZOiGpr3bvZKdDHH4-sUo=/0x0:2272x1518/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff70%2F16e%2F46e%2Ff7016e46e06a306a8db36294976ea7d2.jpg",
+     "El Confidencial"
     ]
    ],
    "h": [
     [
-     "elDiario.es",
-     "Seis menores intoxicados por la mala combustión de una caldera en una vivienda de Manzanares",
-     "https://www.eldiario.es/castilla-la-mancha/provincias/ciudad_real/seis-menores-intoxicados-mala-combustion-caldera-vivienda-manzanares_1_13768487.html"
+     "El Periódico",
+     "Condenan al expresidente de Panamá Ricardo Martinelli a diez años de prisión por el caso Odebrecht",
+     "https://www.elperiodico.com/es/internacional/20261231/condenan-expresidente-panama-ricardo-martinelli-137957718"
     ],
     [
-     "HuffPost",
-     "Seis menores resultan intoxicados por la mala combustión de una caldera en una vivienda en Manzanares (Ciudad Real)",
-     "https://www.huffingtonpost.es/sociedad/seis-menores-resultan-intoxicados-mala-combustion-caldera-vivienda-manzanares-ciudad-real-f202612.html"
+     "El Confidencial",
+     "Condenan al expresidente de Panamá Ricardo Martinelli a diez años de prisión por el caso Odebrecht",
+     "https://www.elconfidencial.com/mundo/2026-12-31/martinelli-condenado-blanqueo-odebrecht-panama-1tps_4496726/"
     ],
     [
-     "ENCLM",
-     "Intoxicados seis menores por la mala combustión de una caldera en Manzanares (Ciudad Real)",
-     "https://www.encastillalamancha.es/ciudad-real/intoxicados-seis-menores-por-la-mala-combustion-de-una-caldera-en-manzanares-ciudad-real/"
+     "Público",
+     "Ricardo Martinelli, expresidente de Panamá, es declarado culpable por el caso Odebrecht",
+     "https://www.publico.es/internacional/expresidente-martinelli-declarado-culpable-caso-odebrecht-panama.html"
     ],
     [
-     "MiCiudadReal",
-     "Seis menores resultan afectados por intoxicación por humo en Manzanares por una caldera",
-     "https://www.miciudadreal.es/2026/12/31/seis-menores-resultan-afectados-por-intoxicacion-por-humo-en-manzanares-por-una-caldera/"
+     "El Debate",
+     "Declaran culpable por «blanqueo de capitales» en el caso Odebrecht al expresidente panameño Ricardo Martinelli",
+     "https://www.eldebate.com/internacional/20261231/expresidente-ricardo-martinelli-declarado-culpable-caso-odebrecht-panama_496958.html"
     ]
    ]
   },
   {
-   "c": "Política",
+   "c": "Sociedad",
    "n": 4,
    "f": [
     [
-     "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/07/20/6a5e3ef9d32061-70547263.r_d.1019-553-0.jpeg",
+     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b36699f131254-31081459.jpeg",
      "20 Minutos"
     ],
     [
-     "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/carlos-mazon-corts-U72140874560rqG-562x315@diario_abc.jpg",
+     "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/1522230909-Rn7Ts3UJBaTZ7r4UMZyK3JI-1200x840@diario_abc.jpg",
      "ABC"
-    ],
-    [
-     "https://img.europapress.es/fotoweb/fotonoticia_20261230144205_400_102_102_0_0.jpg",
-     "Europa Press"
     ]
    ],
    "h": [
     [
      "20 Minutos",
-     "El Supremo archiva una denuncia contra los jueces que rechazaron investigar a Carlos Mazón por la DANA",
-     "https://www.20minutos.es/comunidad-valenciana/supremo-archiva-una-denuncia-contra-los-jueces-que-rechazaron-investigar-carlos-mazon-por-dana_7079331_0.html"
+     "León XIV anima a acoger a peregrinos \"con fe o sin ella\" que tejerán en Santiago de Compostela \"un auténtico campo de estrellas\"",
+     "https://www.20minutos.es/galicia/leon-xiv-anima-acoger-peregrinos-con-fe-sin-ella-que-tejeran-santiago-compostela-un-autentico-campo-estrellas_7079539_0.html"
+    ],
+    [
+     "El Periódico",
+     "El Papa anima a acoger a peregrinos \"con fe o sin ella\" que tejerán en Santiago \"un auténtico campo de estrellas\"",
+     "https://www.elperiodico.com/es/sociedad/20261231/papa-anima-acoger-peregrinos-santiago-137961024"
+    ],
+    [
+     "The Objective",
+     "León XIV anima a acoger a los peregrinos del Año Santo 2027 en Santiago",
+     "https://theobjective.com/sociedad/2026-12-31/leon-peregrinos-ano-santo/"
     ],
     [
      "ABC",
-     "El Supremo rechaza investigar a los jueces que no imputaron a Mazón por la dana",
-     "https://www.abc.es/espana/comunidad-valenciana/supremo-rechaza-investigar-jueces-imputaron-mazon-dana-20261230135614-nt.html"
-    ],
-    [
-     "Europa Press",
-     "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
-     "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html"
-    ],
-    [
-     "La Bandera",
-     "El Supremo avala la decisión de no investigar a Mazón por la DANA y archiva la querella contra los magistrados y la Fiscalía",
-     "https://labandera.es/el-supremo-avala-la-decision-de-no-investigar-a-mazon-por-la-dana-y-archiva-la-querella-contra-los-magistrados-y-la-fiscalia/"
+     "León XIV anima a los fieles a peregrinar a Compostela y deja en el aire su propio viaje",
+     "https://www.abc.es/espana/galicia/puerta-santa-20261231125642-nt.html"
     ]
    ]
   },
@@ -1558,86 +1250,6 @@
    ]
   },
   {
-   "c": "Sociedad",
-   "n": 4,
-   "f": [
-    [
-     "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/1505751191-RCMXWvlkwYGCeFbhxEQfaOK-1200x840@diario_abc.jpg",
-     "ABC"
-    ],
-    [
-     "https://img.europapress.es/fotoweb/fotonoticia_20261231100000_600_55_55_0_0.jpg",
-     "Europa Press"
-    ],
-    [
-     "https://www.huelvahoy.com/media/huelvahoy/images/2026/12/31/2026123110462415051.jpg",
-     "Huelva Hoy"
-    ]
-   ],
-   "h": [
-    [
-     "ABC",
-     "ADIF pide autorización al juzgado para hacer labores de mantenimiento en las vías de Adamuz",
-     "https://www.abc.es/espana/andalucia/cordoba/adif-pide-autorizacion-juzgado-labores-mantenimiento-vias-20261231110537-nts.html"
-    ],
-    [
-     "Europa Press",
-     "ADIF-AV pide autorización al juzgado para hacer labores de mantenimiento en el tramo del accidente de Adamuz (Córdoba)",
-     "https://www.europapress.es/andalucia/noticia-adif-av-pide-autorizacion-juzgado-hacer-labores-mantenimiento-tramo-accidente-adamuz-cordoba-20261231100000.html"
-    ],
-    [
-     "Huelva Hoy",
-     "Adif pide autorización judicial para intervenir en las vías de Adamuz",
-     "https://www.huelvahoy.com/andalucia/adif-pide-autorizacion-judicial-intervenir-vias-adamuz/20261231111759410825.html"
-    ],
-    [
-     "ESdiario",
-     "Adif pide permiso para actuar en el tramo de Adamuz y deja en evidencia que persisten los defectos",
-     "https://www.esdiario.com/andalucia/261231/206958/adif-pide-permiso-actuar-tramo-adamuz-deja-evidencia-persisten-defectos.html"
-    ]
-   ]
-  },
-  {
-   "c": "Tecnología",
-   "n": 4,
-   "f": [
-    [
-     "https://img.europapress.es/fotoweb/fotonoticia_20261230102432_400_28_28_0_0.jpg",
-     "Europa Press"
-    ],
-    [
-     "https://www.aguaita.cat/jpg-media/articulos-820773-social.jpg",
-     "Aguaita"
-    ],
-    [
-     "https://imagenes.diaridetarragona.com/files/og_thumbnail/uploads/2026/12/30/6b35363d05de7.jpeg",
-     "Diari de Tarragona"
-    ]
-   ],
-   "h": [
-    [
-     "Europa Press",
-     "España presenta su candidatura para acoger la gigafactoría de IA de la UE en Móra la Nova (Tarragona)",
-     "https://www.europapress.es/catalunya/noticia-presentada-candidatura-mora-nova-tarragona-acoger-gigafactoria-ia-ue-20261230102432.html"
-    ],
-    [
-     "Aguaita",
-     "Móra la Nova competirà amb quatre candidatures més per una gigafactoria europea d’IA",
-     "https://www.aguaita.cat/economia/mora-la-nova-competira-amb-quatre-candidatures-mes-per-una-gigafactoria-europea-dia.html"
-    ],
-    [
-     "elDiario.es",
-     "España propone que Móra la Nova acoja la gigafactoría de IA europea y deja en el aire la sede compartida con Madrid",
-     "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html"
-    ],
-    [
-     "Diari de Tarragona",
-     "La gigafactoría de Móra la Nova prevé una inversión de 3.500 millones de euros",
-     "https://www.diaridetarragona.com/economia/279260/gigafactoria-mora-nova-preve-inversion-3-500-millones-euros.html"
-    ]
-   ]
-  },
-  {
    "c": "Cultura",
    "n": 4,
    "f": [
@@ -1678,6 +1290,42 @@
    ]
   },
   {
+   "c": "Tecnología",
+   "n": 4,
+   "f": [
+    [
+     "https://img.europapress.es/fotoweb/fotonoticia_20261230100311_655_66_66_0_0.jpg",
+     "Europa Press"
+    ],
+    [
+     "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/07/01/6a44ceb6b36bb.r_d.4827-3042-0.jpeg",
+     "La Vanguardia"
+    ]
+   ],
+   "h": [
+    [
+     "Europa Press",
+     "La DGT retoma la matriculación de vehículos tras el ciberataque",
+     "https://www.europapress.es/motor/sector-00644/noticia-dgt-retoma-matriculacion-vehiculos-ciberataque-20261230100311.html"
+    ],
+    [
+     "Zamora News",
+     "El ciberataque a la DGT deja unas 80 matriculaciones en el aire en Zamora en pleno cierre de año",
+     "https://www.zamoranews.com/zamora/ciberataque-dgt-deja-80-matriculaciones-aire-zamora-pleno-cierre-ano/20261231122056429259.html"
+    ],
+    [
+     "Gacetín Madrid",
+     "Dvuelta reclama ampliar el plazo para matricular coches con ayudas por el ciberataque a la DGT",
+     "https://gacetinmadrid.com/2026/12/31/dvuelta-ampliar-plazo-matricular-coches-ciberataque-dgt/"
+    ],
+    [
+     "La Vanguardia",
+     "Hasta 60.000 coches pendientes de matricular por el ciberataque a la DGT",
+     "https://www.lavanguardia.com/vida/20261231/11720128/dgt-ciberataque-hackeo-matricular-coches-concesionario.html"
+    ]
+   ]
+  },
+  {
    "c": "Economía",
    "n": 4,
    "f": [
@@ -1714,82 +1362,38 @@
    ]
   },
   {
-   "c": "Tecnología",
+   "c": "Sociedad",
    "n": 4,
    "f": [
     [
-     "https://img.europapress.es/fotoweb/fotonoticia_20261230100311_655_66_66_0_0.jpg",
-     "Europa Press"
-    ],
-    [
-     "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/07/01/6a44ceb6b36bb.r_d.4827-3042-0.jpeg",
+     "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b319fa3324a7.r_d.185-209-5370.jpeg",
      "La Vanguardia"
     ],
     [
-     "https://img.rtve.es/imagenes/ciberataque-dgt-compromete-trabajo-autoescuelas-concesionarios/01798646527952.jpg",
-     "RTVE"
+     "https://okdiario.com/img/2026/12/31/composicion-3-copia-18.12.35.jpg",
+     "OKDiario"
     ]
    ],
    "h": [
-    [
-     "Europa Press",
-     "La DGT retoma la matriculación de vehículos tras el ciberataque",
-     "https://www.europapress.es/motor/sector-00644/noticia-dgt-retoma-matriculacion-vehiculos-ciberataque-20261230100311.html"
-    ],
-    [
-     "Zamora News",
-     "El ciberataque a la DGT deja unas 80 matriculaciones en el aire en Zamora en pleno cierre de año",
-     "https://www.zamoranews.com/zamora/ciberataque-dgt-deja-80-matriculaciones-aire-zamora-pleno-cierre-ano/20261231122056429259.html"
-    ],
     [
      "La Vanguardia",
-     "Hasta 60.000 coches pendientes de matricular por el ciberataque a la DGT",
-     "https://www.lavanguardia.com/vida/20261231/11720128/dgt-ciberataque-hackeo-matricular-coches-concesionario.html"
+     "Agreden en el centro de menores a uno de los implicados en el robo mortal a Rosa Capilla",
+     "https://www.lavanguardia.com/sucesos/20261231/11720108/agreden-centro-menores-implicados-robo-mortal-rosa-capilla.html"
     ],
     [
-     "RTVE",
-     "El ciberataque a la DGT compromete el trabajo de autoescuelas y concesionarios",
-     "https://www.rtve.es/play/videos/noticias-de-castilla-y-leon/ciberataque-dgt-compromete-trabajo-autoescuelas-concesionarios/17379393/"
-    ]
-   ]
-  },
-  {
-   "c": "Internacional",
-   "n": 4,
-   "f": [
-    [
-     "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/30/6b357890721084-63238018.jpeg",
-     "20 Minutos"
+     "OKDiario",
+     "Apalean en el centro de menores a uno de los asesinos de la pianista Rosa Capilla por jactarse del crimen",
+     "https://okdiario.com/sucesos/apalean-centro-menores-uno-asesinos-pianista-rosa-capilla-jactarse-del-crimen-21497143"
     ],
     [
-     "https://s.france24.com/media/display/012c45fe-04b9-11f2-a31d-c96e65c7c051/w:1024/p:16x9/ES-20261230-190141-190341-CS.jpg",
-     "France 24"
+     "El Debate",
+     "El laberinto catalánAgreden a un menor detenido por la muerte de Rosa Capilla tras jactarse de lo ocurrido",
+     "https://www.eldebate.com/espana/cataluna/barcelona/20261231/agreden-menor-detenido-muerte-rosa-capilla-jactarse-ocurrido_497005.html"
     ],
     [
-     "https://lagacetadecanarias.com/wp-content/uploads/2026/12/diaz-canel.jpg",
-     "La Gaceta de Canarias"
-    ]
-   ],
-   "h": [
-    [
-     "20 Minutos",
-     "Miguel Díaz-Canel, tras el ataque de EEUU a Cuba: \"No estamos dispuestos a plegarnos, rendirnos o arrodillarnos ante el imperio\"",
-     "https://www.20minutos.es/internacional/miguel-diaz-canel-tras-ataque-eeuu-cuba-no-estamos-dispuestos-plegarnos-rendirnos-arrodillarnos-ante-imperio_7079328_0.html"
-    ],
-    [
-     "BBC Mundo",
-     "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
-     "https://www.bbc.com/mundo/articles/c6d99lxgevw9o"
-    ],
-    [
-     "France 24",
-     "Tensión entre Cuba y EE. UU.: Díaz-Canel advierte que no se rendirán ante Trump",
-     "https://www.france24.com/es/video/20261231-tensi%C3%B3n-entre-cuba-y-ee-uu-d%C3%ADaz-canel-advierte-que-no-se-rendir%C3%A1n-ante-trump"
-    ],
-    [
-     "La Gaceta de Canarias",
-     "Díaz-Canel felicita el Año Nuevo al pueblo cubano, «que no se rinde, que no se vende»",
-     "https://lagacetadecanarias.com/diaz-canel-felicita-el-ano-nuevo-al-pueblo-cubano-que-no-se-rinde-que-no-se-vende/"
+     "Hispanidad",
+     "La España segura de Marlaska. Detenidos dos menores de origen magrebí por la muerte de la pianista Rosa Capilla, de 93 años, tras un intento de robo",
+     "https://www.hispanidad.com/politica/espana/espana-segura-marlaska-detenidos-dos-menores-origen-magrebi-por-muerte_20002827_102.html"
     ]
    ]
   },
@@ -1798,38 +1402,30 @@
    "n": 4,
    "f": [
     [
-     "https://img.europapress.es/fotoweb/fotonoticia_20261229172927_617_31_31_0_0.jpg",
-     "Europa Press"
-    ],
-    [
-     "https://www.hispanidad.com/storage/uploads/s1/00/07/93/60/conversions/lJz5U0AmbdTLWjoLih6vU5VWFqVgPRqZbV9p0tXS-social.jpg",
-     "Hispanidad"
-    ],
-    [
-     "https://imagenes.eldebate.com/files/image_414_235/files/fp/uploads/2026/12/29/6b33f9dfaa6aa.r_d.1040-517.jpeg",
-     "El Debate"
+     "https://imagenes.elpais.com/resizer/v2/MACTT4KFLFC2TGHDOUFFIGT6LM.JPG?auth=4b397dbdaad8f0d93eacd4c867d99da635e7f1faa16baa530f30fe0367bb1fbf",
+     "El País"
     ]
    ],
    "h": [
     [
-     "Europa Press",
-     "López (Comuns) ve \"opacidad\" en la negociación PP-Vox y cree que Abascal marcará la agenda a Feijóo",
-     "https://www.europapress.es/catalunya/noticia-lopez-comuns-ve-opacidad-negociacion-pp-vox-cree-abascal-marcara-agenda-feijoo-20261229172927.html"
+     "La Vanguardia",
+     "Movilización contra el cierre del centro del lobo ibérico de Castilla y León decretado por Vox",
+     "https://www.lavanguardia.com/vida/20261231/11720083/movilizacion-cierre-centro-lobo-iberico-castilla-leon-decretado-vox.html"
     ],
     [
-     "Hispanidad",
-     "En su negociación con Feijóo, Abascal se olvida del derecho a la vida",
-     "https://www.hispanidad.com/sociedad/en-su-negociacion-con-feijoo-abascal-se-olvida-derecho-vida_20002842_102.html"
+     "Zamora News",
+     "El cierre del Centro del Lobo pone en peligro diez empleos y moviliza nuevas protestas en Zamora",
+     "https://www.zamoranews.com/provincia/sanabria/cierre-centro-lobo-pone-peligro-diez-empleos-moviliza-nuevas-protestas-sanabria/20261231084049429122.html"
     ],
     [
-     "El Debate",
-     "La negociación entre el PP y Vox entra en su fase decisiva con Abascal cauteloso",
-     "https://www.eldebate.com/espana/20261230/negociacion-entre-pp-vox-entra-fase-decisiva-abascal-cauteloso_496488.html"
+     "El País",
+     "La Junta de Castilla y León rectifica y anuncia que mantendrá abierto el centro del lobo y a sus trabajadores",
+     "https://elpais.com/clima-y-medio-ambiente/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-anuncia-que-mantendra-abierto-el-centro-del-lobo-y-a-sus-trabajadores.html"
     ],
     [
-     "Bilbao Hiria",
-     "Abascal ve viable sostener a Feijóo con Vox fuera del Gobierno",
-     "https://bilbaohiria.com/actualidad/vox-fuera-gobierno-feijoo-pacto-legislatura-abascal/"
+     "Zamora 24 Horas",
+     "Zamora Decide exige \"respuestas públicas\" y garantías de continuidad del Centro del Lobo y el CRAS de Villaralbo",
+     "https://www.zamora24horas.com/provincia/zamora-decide-exige-respuestas-publicas-garantias-continuidad-centro-lobo-cras-villaralbo"
     ]
    ]
   }
@@ -1885,78 +1481,38 @@
    "n": 4,
    "f": [
     [
-     "https://www.liberaldecastilla.com/wp-content/uploads/2026/12/lc-auto-1280x800-empleo-en-cuenca.jpg",
+     "https://static.merca2.es/wp-content/uploads/2026/12/personas-carretera-asfaltada-campos-1024x683-1200.webp",
+     "Merca2"
+    ],
+    [
+     "https://www.liberaldecastilla.com/wp-content/uploads/2026/12/La-Diputacion-de-Cuenca-rehabilita-la-carretera-CUV-3232-entre-Villalgordo-del-Marquesado-y-Alconchel-de-la-Estrella-con-cerca-de-15-millones.jpg",
      "Información Cuenca"
     ],
     [
-     "https://eldigitaldecuenca.com/wp-content/uploads/2026/12/Marian-Lopez.jpg",
+     "https://eldigitaldecuenca.com/wp-content/uploads/2026/12/CARRETERA-ALCONCHEL-VILLALGORDO.jpg",
      "El Digital de Cuenca"
-    ],
-    [
-     "https://www.vocesdecuenca.com/wp-content/uploads/2026/12/Marian-Lopez.jpg",
-     "Voces de Cuenca"
     ]
    ],
    "h": [
     [
+     "Merca2",
+     "La Diputación de Cuenca rehabilita la CUV-3232 entre Villalgordo del Marquesado y Alconchel de la Estrella",
+     "https://www.merca2.es/2026/12/31/la-diputacion-de-cuenca-rehabilita-la-cuv-3232-entre-villalgordo-del-marquesado-y-alconchel-de-la-estrella-2596544/"
+    ],
+    [
      "Información Cuenca",
-     "Marian López: “Cuenca tiene hoy más personas trabajando, más familias viviendo y más y mejores servicios públicos”",
-     "https://informacioncuenca.com/marian-lopez-cuenca-tiene-hoy-mas-personas-trabajando-mas-familias-viviendo-y-mas-y-mejores-servicios-publicos"
+     "La Diputación de Cuenca rehabilita la carretera CUV-3232 entre Villalgordo del Marquesado y Alconchel de la Estrella con cerca de 1,5 millones",
+     "https://informacioncuenca.com/la-diputacion-de-cuenca-rehabilita-la-carretera-cuv-3232-entre-villalgordo-del-marquesado-y-alconchel-de-la-estrella-con-cerca-de-15-millones"
     ],
     [
      "CLM Press",
-     "Marian López: “Cuenca tiene hoy más personas trabajando, más familias viviendo y más y mejores servicios públicos”",
-     "https://clmpress.com/n/2026/12/marian-lopez-cuenca-tiene-hoy-mas-personas-trabajando-mas-familias-viviendo-y-mas-y-mejores-servicios-publicos/"
+     "La Diputación rehabilita la carretera entre Villalgordo del Marquesado y Alconchel de la Estrella con una inversión de 1,5 millones de euros",
+     "https://clmpress.com/n/2026/12/la-diputacion-rehabilita-la-carretera-entre-villalgordo-del-marquesado-y-alconchel-de-la-estrella-con-una-inversion-de-15-millones-de-euros/"
     ],
     [
      "El Digital de Cuenca",
-     "Marian López repasa el año de Cuenca y mira a 2027: así resume la Junta su gestión",
-     "https://eldigitaldecuenca.com/2026/12/31/marian-lopez-repasa-el-ano-de-cuenca-y-mira-a-2027-asi-resume-la-junta-su-gestion/"
-    ],
-    [
-     "Voces de Cuenca",
-     "Marian López: «Revertimos recortes y creamos las condiciones para que elijan Cuenca como proyecto de vida»",
-     "https://www.vocesdecuenca.com/provincia/marian-lopez-revertimos-recortes-y-creamos-las-condiciones-para-que-elijan-cuenca-como-proyecto-de-vida/"
-    ]
-   ]
-  },
-  {
-   "c": "Sociedad",
-   "n": 4,
-   "f": [
-    [
-     "https://www.encastillalamancha.es/wp-content/uploads/2026/12/cibercomandancia-1200x628.jpg",
-     "ENCLM"
-    ],
-    [
-     "https://www.infoclm.es/wp-content/uploads/2026/12/20260617_130830-1.jpg",
-     "InfoCLM"
-    ],
-    [
-     "https://www.lacronica.net/wp-content/uploads/2026/12/cibercomandancia.jpg",
-     "La Crónica"
-    ]
-   ],
-   "h": [
-    [
-     "ENCLM",
-     "Esclarecida una estafa de inversiones por valor de 610.000 euros con 18 perjudicados en España, uno de ellos de Guadalajara",
-     "https://www.encastillalamancha.es/sucesos-cat/esclarecida-una-estafa-de-inversiones-por-valor-de-610-000-euros-con-18-perjudicados-en-espana-uno-de-ellos-de-guadalajara/"
-    ],
-    [
-     "InfoCLM",
-     "Esclarecida una estafa de falsas inversiones con 19 afectados y 610.000 euros en transferencias: Guadalajara, entre los lugares afectados",
-     "https://www.infoclm.es/guadalajara/2026/12/31/esclarecida-una-estafa-de-falsas-inversiones-con-19-afectados-y-610-000-euros-en-transferencias-guadalajara-entre-los-lugares-afectados/"
-    ],
-    [
-     "El Heraldo del Henares",
-     "Desarticulada una plataforma de inversiones falsa que suplantó a otra verdadera y consiguió estafar 610.000 euros a 18 personas de toda España, una de ellas de Guadalajara: el dinero que ingresaban las víctimas se transfería a una cuenta de Bulgaria",
-     "https://www.elheraldodelhenares.com/prov/desarticulada-una-plataforma-de-inversiones-falsa-que-suplanto-a-otra-verdadera-y-consiguio-estafar-610-000-euros-a-18-personas-de-toda-espana-una-de-ellas-de-guadalajara-el-dinero-que-ingresaban-la/"
-    ],
-    [
-     "La Crónica",
-     "Cambiaron unas letras de la web y movieron 610.000 euros a Bulgaria: cómo operaba la falsa inversión que salpica a Guadalajara",
-     "https://www.lacronica.net/estafa-inversiones-610000-euros-afectado-guadalajara/"
+     "La Diputación rehabilita esta carretera de la provincia de Cuenca con una inversión de 1,5 millones de euros",
+     "https://eldigitaldecuenca.com/2026/12/31/la-diputacion-rehabilita-esta-carretera-de-la-provincia-de-cuenca-con-una-inversion-de-15-millones-de-euros/"
     ]
    ]
   },
@@ -2050,6 +1606,37 @@
      "Información Cuenca",
      "La escuela infantil de Arcas mantendrá sus tarifas y asegura el curso 2027-2028",
      "https://informacioncuenca.com/la-escuela-infantil-de-arcas-mantendra-sus-tarifas-y-asegura-el-curso-2027-2028"
+    ]
+   ]
+  },
+  {
+   "c": "Sociedad",
+   "n": 3,
+   "f": [
+    [
+     "https://eldigitaldecuenca.com/wp-content/uploads/2026/12/Marian-Lopez.jpg",
+     "El Digital de Cuenca"
+    ],
+    [
+     "https://www.liberaldecastilla.com/wp-content/uploads/2026/12/lc-auto-1280x800-empleo-en-cuenca.jpg",
+     "Información Cuenca"
+    ]
+   ],
+   "h": [
+    [
+     "El Digital de Cuenca",
+     "Marian López repasa el año de Cuenca y mira a 2027: así resume la Junta su gestión",
+     "https://eldigitaldecuenca.com/2026/12/31/marian-lopez-repasa-el-ano-de-cuenca-y-mira-a-2027-asi-resume-la-junta-su-gestion/"
+    ],
+    [
+     "Información Cuenca",
+     "Marian López: “Cuenca tiene hoy más personas trabajando, más familias viviendo y más y mejores servicios públicos”",
+     "https://informacioncuenca.com/marian-lopez-cuenca-tiene-hoy-mas-personas-trabajando-mas-familias-viviendo-y-mas-y-mejores-servicios-publicos"
+    ],
+    [
+     "Voces de Cuenca",
+     "Marian López: «Revertimos recortes y creamos las condiciones para que elijan Cuenca como proyecto de vida»",
+     "https://www.vocesdecuenca.com/provincia/marian-lopez-revertimos-recortes-y-creamos-las-condiciones-para-que-elijan-cuenca-como-proyecto-de-vida/"
     ]
    ]
   }
