@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Registrado un incendio forestal en Capileira",
+      "link": "https://www.ahoragranada.com/noticias/registrado-un-incendio-forestal-en-capileira/",
+      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2025/06/Incendio-forestal-estabilizado-por-el-INFOCA-en-iznalloz-y-deifontes-AC-10.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Cielos nubosos y precipitaciones débiles para despedir la semana en Granada",
       "link": "https://www.ahoragranada.com/noticias/cielos-nubosos-y-precipitaciones-debiles-para-despedir-la-semana-en-granada/",
       "imagen": "https://www.ahoragranada.com/wp-content/uploads/2027/01/temporal-en-Granada-de-viento-y-lluvia-AC-1-2.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Actos del 535 aniversario de la Toma de Granada",
       "link": "https://www.ahoragranada.com/galerias/actos-del-535-aniversario-de-la-toma-de-granada/",
       "imagen": "https://www.ahoragranada.com/wp-content/uploads/2027/01/actos-dia-de-la-toma-granada-2027-CH-73.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El fuego quema 700 hectáreas en Vélez de Benaudalla mientras el viento impide el uso de medios aéreos",
-      "link": "https://www.ahoragranada.com/noticias/el-fuego-quema-700-hectareas-en-velez-de-benaudalla-mientras-el-viento-impide-el-uso-de-medios-aereos/",
-      "imagen": "https://www.ahoragranada.com/wp-content/uploads/2027/01/Incendio-Velez-03.jpg",
       "tipo": "imagen"
     }
   ]

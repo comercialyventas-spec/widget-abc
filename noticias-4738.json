@@ -1,10 +1,16 @@
 {
   "noticias": [
     {
+      "titulo": "Tragedia en la Ruta 34: dos muertos tras un violento choque entre tres vehículos en Santiago del Estero",
+      "link": "https://elprogresoweb.com.ar/2027/01/02/tragedia-en-la-ruta-34-dos-muertos-tras-un-violento-choque-entre-tres-vehiculos-en-santiago-del-estero/",
+      "imagen": "https://elprogresoweb.com.ar/wp-content/uploads/2027/01/choque-accidente-ruta34.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Tragedia en Año Nuevo: tres hombres de una misma familia murieron por la explosión de un artefacto pirotécnico",
       "link": "https://elprogresoweb.com.ar/2027/01/02/tragedia-en-ano-nuevo-tres-hombres-de-una-misma-familia-murieron-por-la-explosion-de-un-artefacto-pirotecnico/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://elprogresoweb.com.ar/wp-content/uploads/2027/01/explosion-brasil.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Un vehículo que trasladaba a una banda de cumbia en Bolivia cayó por un barranco: hay 10 muertos",
@@ -27,14 +33,8 @@
     {
       "titulo": "Tragedia: un motociclista murió tras estrellarse contra un poste de alumbrado público",
       "link": "https://elprogresoweb.com.ar/2027/01/02/tragedia-un-motociclista-murio-tras-estrellarse-contra-un-poste-de-alumbrado-publico/",
-      "imagen": "",
-      "tipo": ""
-    },
-    {
-      "titulo": "Fernández: Un conductor en aparente estado de ebriedad perdió el control de su auto y terminó incrustado en el monte",
-      "link": "https://elprogresoweb.com.ar/2027/01/01/fernandez-un-conductor-en-aparente-estado-de-ebriedad-perdio-el-control-de-su-auto-y-termino-incrustado-en-el-monte/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://elprogresoweb.com.ar/wp-content/uploads/2026/04/accidente-moto.jpg",
+      "tipo": "imagen"
     }
   ]
 }

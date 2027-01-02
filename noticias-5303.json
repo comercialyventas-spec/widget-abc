@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "U.S. restricts China’s access to AI chips following Nvidia scandal",
+      "link": "https://www.staradvertiser.com/2027/01/02/breaking-news/u-s-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/",
+      "imagen": "https://www.staradvertiser.com/wp-content/uploads/2027/01/web1_NVIDIA-CEO-LUTNICK.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Storm batters California, causing tornadoes, power outages, floods",
+      "link": "https://www.staradvertiser.com/2027/01/02/breaking-news/storm-batters-california-causing-tornadoes-power-outages-floods/",
+      "imagen": "https://www.staradvertiser.com/wp-content/uploads/2027/01/web1_20270102_WEB_Calif.-flooding.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "U.S. intelligence chiefs say Iran accelerating chemical weapons development",
       "link": "https://www.staradvertiser.com/2027/01/02/breaking-news/u-s-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development/",
       "imagen": "https://www.staradvertiser.com/wp-content/uploads/2027/01/web1_INTEL-AI-CZAR.jpg",
@@ -21,19 +33,7 @@
     {
       "titulo": "Fireworks enforcement: 5 injured, 107 citations from New Year’s revelry",
       "link": "https://www.staradvertiser.com/2027/01/02/hawaii-news/fireworks-enforcement-5-injured-107-citations-from-new-years-revelry/",
-      "imagen": "https://www.staradvertiser.com/wp-content/uploads/2027/01/web1_20270102-A1-CTY-2027-fireworks-presser-3.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Emergency declared over Hawaii business registration system",
-      "link": "https://www.staradvertiser.com/2027/01/02/hawaii-news/emergency-declared-over-hawaii-business-registration-system/",
-      "imagen": "https://www.staradvertiser.com/wp-content/uploads/2027/01/web1_CTY-green-kawakami-23.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Kohala Coast residents continue quest for wastewater sewer system",
-      "link": "https://www.staradvertiser.com/2027/01/02/hawaii-news/kohala-coast-residents-continue-quest-for-wastewater-sewer-system/",
-      "imagen": "https://www.staradvertiser.com/wp-content/uploads/2027/01/web1_puako-honu-1.jpg",
+      "imagen": "https://www.staradvertiser.com/wp-content/uploads/2027/01/web1_20270102-A1-CTY-2027-fireworks-presser-2.jpg",
       "tipo": "imagen"
     }
   ]

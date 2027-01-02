@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Um morte e três feridos ligeiros em acidente no IC5",
+      "link": "https://jornalnordeste.com/noticias/um-morte-e-tres-feridos-ligeiros-em-acidente-no-ic5",
+      "imagen": "https://jornalnordeste.com/api/cms/api/img/file/drupal-f952d8d9fdf9-1200x772.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Bragança vai ser palco da apresentação da XVIII edição dos Fins de Semana Gastronómicos",
+      "link": "https://jornalnordeste.com/noticias/braganca-vai-ser-palco-da-apresentacao-da-xviii-edicao-dos-fins-de-semana-gastronomicos",
+      "imagen": "https://jornalnordeste.com/api/cms/api/img/file/share-1200x630.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Trás-os-Montes vão beneficiar da estratégia de 66,9 milhões de euros da CCDR-NORTE",
+      "link": "https://jornalnordeste.com/noticias/tras-os-montes-vao-beneficiar-da-estrategia-de-669-milhoes-de-euros-da-ccdr-norte",
+      "imagen": "https://jornalnordeste.com/api/cms/api/img/file/Design%20sem%20nome-11-1200x675.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Três detidos pela PSP de Bragança durante a operação Ano Novo",
       "link": "https://jornalnordeste.com/noticias/tres-detidos-pela-psp-de-braganca-durante-a-operacao-ano-novo",
       "imagen": "https://jornalnordeste.com/api/cms/api/img/file/981277081_1803196100771465_4841226704319809005_n-1080x1350-1-1080x1350.webp",
@@ -16,24 +34,6 @@
       "titulo": "IMT abre Procedimento concursal para abertura de um Centro de Inspeção Técnica de Veículos",
       "link": "https://jornalnordeste.com/noticias/imt-abre-procedimento-concursal-para-abertura-de-um-centro-de-inspecao-tecnica-de-veiculos",
       "imagen": "https://jornalnordeste.com/api/cms/api/img/file/b329382f53739e80c730b5dc540ada41-860x471-1-860x471.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Cinema regressa a Alfândega da Fé após quase dez anos de ausência",
-      "link": "https://jornalnordeste.com/noticias/cinema-regressa-a-alfandega-da-fe-apos-quase-dez-anos-de-ausencia",
-      "imagen": "https://jornalnordeste.com/api/cms/api/img/file/man-eating-popcorn-cinema-1200x801.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Suspeito de matar lobos em Bragança fica proibido de sair do país",
-      "link": "https://jornalnordeste.com/noticias/suspeito-de-matar-lobos-em-braganca-fica-proibido-de-sair-do-pais",
-      "imagen": "https://jornalnordeste.com/api/cms/api/img/file/GNR%20Bragan%C3%A7a%20-%20Bragan%C3%A7a%20-%20Detido%20por%20suspeita%20de%20crimes%20contra%20a%20natureza-1200x900.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Notícias que marcaram o ano",
-      "link": "https://jornalnordeste.com/noticias/as-noticias-que-marcaram-o-ano",
-      "imagen": "https://jornalnordeste.com/api/cms/api/img/file/WhatsApp%20Image%202026-12-28%20at%2015.25.14-1200x900.webp",
       "tipo": "imagen"
     }
   ]
