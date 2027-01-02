@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+      "link": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+      "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20270102/1254775_091309_video_1800.mp4",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Irán responde a los ataques de EE UU e Israel con el lanzamiento de misiles en Oriente Próximo",
+      "link": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/JEJJ62YQRZETHISSXVBFBFMMYM.jpg?auth=781af044480df56fc6f7b9c46527fd93b5d6fc98b76d58b948b6b22f5bfa6588",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
       "link": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/3KHLE2OOIBFEDE7JT3MQWUJWRM.jpg?auth=9eec9967280d32dc3c12c5ce6e16d3dfc1e8d45dc9e2eb921ffdfecb073eb67f",
@@ -13,27 +25,15 @@
       "tipo": "imagen"
     },
     {
-      "titulo": "El año del desencanto: bitcoin se enfrenta a su mayor crisis de confianza",
-      "link": "https://cincodias.elpais.com/criptoactivos/2027-01-02/el-ano-del-desencanto-bitcoin-se-enfrenta-a-su-mayor-crisis-de-confianza.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/6Z4MRZ73FROSJIWHKB77LBOD7Q.jpg?auth=754ad34d88434e18a9f56109be0b4773ee99a9a0c9f1e81c660a84d20f8c46e3",
-      "tipo": "imagen"
-    },
-    {
       "titulo": "Se busca conductor: miles de puestos y pocos candidatos",
       "link": "https://elpais.com/economia/negocios/2027-01-02/se-busca-conductor-miles-de-puestos-y-pocos-candidatos.html",
       "imagen": "https://imagenes.elpais.com/resizer/v2/O6VBUS2225GJLBHY7U3DA3SMBY.jpg?auth=df49beb527394f9ca0fdf31408e6ef812f931768cc95b27c00c7d9021b2eee38",
       "tipo": "imagen"
     },
     {
-      "titulo": "Julio Segura, el “economista total”",
-      "link": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/WTQ3EN7LGY4Q45EKF33T5GXNIQ.jpg?auth=525c9d6fb0036b931d41c46d5354fbf424d1eff76900471ff3dbe5d30c0af3dd",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "María Jesús Lamas, de las páginas de la Espasa a lo más alto de la sanidad europea",
-      "link": "https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/CNVBAPQV3NB6JNYUYLEE4JX6H4.jpg?auth=dda15cafa8ccceaa80f4e8a9e833b6ae71fd54af6f2a17b55eea1523035b65da",
+      "titulo": "El año del desencanto: bitcoin se enfrenta a su mayor crisis de confianza",
+      "link": "https://cincodias.elpais.com/criptoactivos/2027-01-02/el-ano-del-desencanto-bitcoin-se-enfrenta-a-su-mayor-crisis-de-confianza.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/6Z4MRZ73FROSJIWHKB77LBOD7Q.jpg?auth=754ad34d88434e18a9f56109be0b4773ee99a9a0c9f1e81c660a84d20f8c46e3",
       "tipo": "imagen"
     }
   ]

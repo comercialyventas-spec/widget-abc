@@ -1,34 +1,40 @@
 {
   "noticias": [
     {
-      "titulo": "El Atlético, con Jonathan David y Julián Álvarez en punta",
-      "link": "https://www.abc.es/deportes/atletico-madrid/rayo-vallecano-atletico-madrid-directo-resultado-ganador-20270102135627-di.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2027/01/02/liga-j18-rayo-atletico_20261222141145-RWhgSLpvFxf9gwuZqxsDXbK-1200x840@diario_abc.jpg"
-    },
-    {
-      "titulo": "Feijóo pide «contención» para «evitar una nueva escalada regional»",
-      "link": "https://www.abc.es/espana/armengol-critica-ofensiva-eeuu-iran-podemos-aceptar-20270102113535-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2027/01/02/1522170216-RU4ZOuD0yQJGMxAhnHM0NRN-1200x840@diario_abc.jpg"
-    },
-    {
       "titulo": "Trump lanza una ofensiva masiva contra la cúpula del régimen iraní y sus arsenales",
       "link": "https://www.abc.es/internacional/israel-intenta-matar-lider-supremo-iran-nueva-20270102002134-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/02/1522262673-U206099366860hF-U401144992576ndF-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/02/1522262673-U206099366860hF-U401144992576ndF-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "La 'madre de todas las bombas': el artefacto que EE.UU. sólo había usado en Afganistán",
       "link": "https://www.abc.es/internacional/eeuu-utilizo-moab-mayor-bomba-convencional-nuevos-20270102051826-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/02/bomba-U01586573427kRC-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/02/bomba-U01586573427kRC-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Vandalizan en el MoMA uno de sus tesoros, 'La noche estrellada' de Van Gogh",
       "link": "https://www.abc.es/cultura/arte/vandalizan-moma-tesoros-noche-estrellada-van-gogh-20270102131609-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2027/01/02/noche-RYM9SSPZ2i3JBwWXTwILKNM-1200x840@diario_abc.jpg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2027/01/02/noche-RYM9SSPZ2i3JBwWXTwILKNM-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "El Atlético, con Jonathan David y Julián Álvarez en punta",
+      "link": "https://www.abc.es/deportes/atletico-madrid/rayo-vallecano-atletico-madrid-directo-resultado-ganador-20270102135627-di.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2027/01/02/liga-j18-rayo-atletico_20261222141145-RWhgSLpvFxf9gwuZqxsDXbK-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     },
     {
       "titulo": "Muere de un infarto Raúl Cimas, actor de 'Poquita fe', a los 50 años",
       "link": "https://www.abc.es/play/series/noticias/muere-raul-cimas-actor-poquita-anos-20270102120906-nt.html",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2027/01/02/raul-cimas-RYVRe2BrGUjkFSbKFl31B1I-1200x840@diario_abc.jpeg"
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/play/2027/01/02/raul-cimas-RYVRe2BrGUjkFSbKFl31B1I-1200x840@diario_abc.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Aerolíneas de todo el mundo cancelan vuelos con Oriente Próximo",
+      "link": "https://www.abc.es/economia/aerolineas-mundo-cancelan-vuelos-oriente-proximo-guerra-20270102121739-nt.html",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/economia/2027/01/02/aeropuerto-dubai-RWj4Inquuy5BlW4M1Mtfz7M-1200x840@diario_abc.jpg",
+      "tipo": "imagen"
     }
   ]
 }

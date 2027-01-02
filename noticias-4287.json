@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Encuesta de satisfacción del servicio Bizi en Zaragoza",
+      "link": "https://diarioaragones.com/encuesta-satisfaccion-bizi/",
+      "imagen": "https://diarioaragones.com/wp-content/uploads/encuesta-satisfaccion-bizi.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Zaragoza prevé 3.392 nuevas viviendas en 2026, un 39% protegidas",
+      "link": "https://diarioaragones.com/nuevas-viviendas-zaragoza-2026/",
+      "imagen": "https://diarioaragones.com/wp-content/uploads/nuevas-viviendas-zaragoza-2026.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Pablo, primer bebé del año en Aragón, nace en Zaragoza",
+      "link": "https://diarioaragones.com/pablo-primer-bebe-aragon/",
+      "imagen": "https://diarioaragones.com/wp-content/uploads/pablo-primer-bebe-aragon-1024x768.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Quema de cinco contenedores en San José provoca daños materiales",
       "link": "https://diarioaragones.com/incendio-contenedores-san-jose/",
       "imagen": "",
@@ -16,24 +34,6 @@
       "titulo": "Aragón destina 1,12 millones a formación para el empleo en Zaragoza",
       "link": "https://diarioaragones.com/formacion-empleo-zaragoza/",
       "imagen": "https://diarioaragones.com/wp-content/uploads/formacion-empleo-zaragoza-1024x683.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La DPZ aprueba un presupuesto histórico de 279,8 millones",
-      "link": "https://diarioaragones.com/dpz-presupuesto-historico-279-8-millones/",
-      "imagen": "https://diarioaragones.com/wp-content/uploads/dpz-presupuesto-2027.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Estimación de la reserva nival en el Pirineo y Cantábrico",
-      "link": "https://diarioaragones.com/reserva-nival-diciembre-2026/",
-      "imagen": "https://diarioaragones.com/wp-content/uploads/Aludes-en-el-Pirineo-aragones_-nueva-nevada-y-alerta-de-peligro_1.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La nueva generación zaragocista empieza a vivir un Real Zaragoza competitivo",
-      "link": "https://diarioaragones.com/nueva-generacion-zaragocista-equipo-ganador-gaa-4755e84d/",
-      "imagen": "https://diarioaragones.com/wp-content/uploads/dos-hombres-hablando-con-microfonos-en-estudio-d4be5dad0f.jpg",
       "tipo": "imagen"
     }
   ]

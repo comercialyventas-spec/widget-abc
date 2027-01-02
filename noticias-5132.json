@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Westerners in western Nepal",
+      "link": "https://nepalitimes.com/westerners-in-western-nepal",
+      "imagen": "https://media.nepalitimes.com/cover/western%20nepal%20and%20community%20health%20project%20NT.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Butterfly Effect",
       "link": "https://nepalitimes.com/butterfly-effect",
       "imagen": "https://media.nepalitimes.com/library/Pale%20Hedge%20Blue.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Kakarbhitta export up",
       "link": "https://nepalitimes.com/kakarbhitta-export-up",
       "imagen": "https://media.nepalitimes.com/cover/east%20border%20export.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Pokhara top destination",
-      "link": "https://nepalitimes.com/pokhara-top-destination",
-      "imagen": "https://media.nepalitimes.com/cover/Pokhara.jpeg",
       "tipo": "imagen"
     }
   ]
