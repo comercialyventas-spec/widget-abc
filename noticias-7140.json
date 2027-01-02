@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Diez nuevos acelerógrafos refuerzan el monitoreo de vibraciones sísmicas en el país",
+      "link": "https://laprensadelara.com/nacionales/acelerografos-refuerzan-monitoreo/",
+      "imagen": "https://laprensadelara.com/wp-content/uploads/2027/01/SLIDER-GUARO-4.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Papa León XIV exige frenar la escalada en Oriente Medio y rechaza la «guerra injusta»",
+      "link": "https://laprensadelara.com/mundo/papa-leon-xiv-rechaza-guerra-injusta/",
+      "imagen": "https://laprensadelara.com/wp-content/uploads/2026/12/Papa-Leon.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Inspeccionan el Guri y crean comisión de monitoreo para resguardar el sistema eléctrico por el fenómeno “El Niño”",
+      "link": "https://laprensadelara.com/nacionales/inspeccionan-el-guri-fenomeno-el-nino/",
+      "imagen": "https://laprensadelara.com/wp-content/uploads/2026/12/guri-1.webp",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Unidad Tributaria en Venezuela supera los 1.000 Bs. tras vincularse al euro del BCV",
+      "link": "https://laprensadelara.com/nacionales/unidad-tributaria-en-venezuela/",
+      "imagen": "https://laprensadelara.com/wp-content/uploads/2025/06/seniat-divisas-extranjeras.webp",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "María Corina Machado convoca a movilización el 23 de enero para exigir fecha electoral",
       "link": "https://laprensadelara.com/nacionales/machado-movilizacion-el-23-de-enero/",
       "imagen": "https://laprensadelara.com/wp-content/uploads/2027/01/X2Twitter.com__AT1kjR2TNauztI3.webp",
@@ -10,30 +34,6 @@
       "titulo": "Imprudencia vial colapsa emergencias en Barquisimeto; autoridades llaman a la conciencia ciudadana",
       "link": "https://laprensadelara.com/sucesos/imprudencia-emergencias-en-barquisimeto/",
       "imagen": "https://laprensadelara.com/wp-content/uploads/2026/12/Emergencia--1024x683.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Alexander Jesús es el primer larense nacido en 2027",
-      "link": "https://laprensadelara.com/locales/alexander-jesus-primer-larense-2027/",
-      "imagen": "https://laprensadelara.com/wp-content/uploads/2027/01/SLIDER-GUARO-3.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Elian Leandro Martínez Márquez es el primer bebé nacido en Venezuela en 2027",
-      "link": "https://laprensadelara.com/nacionales/elian-bebe-nacido-en-venezuela-2027/",
-      "imagen": "https://laprensadelara.com/wp-content/uploads/2027/01/image-png.webp",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La LVBP reveló el calendario del Round Robin",
-      "link": "https://laprensadelara.com/beisbol/lvbp-revelo-calendario-del-round-robin/",
-      "imagen": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f62e-200d-1f4a8.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Icaqué: la nueva cría de cóndor andino nacida en Mérida",
-      "link": "https://laprensadelara.com/nacionales/icaque-nueva-cria-de-condor-andino/",
-      "imagen": "https://laprensadelara.com/wp-content/uploads/2027/01/SLIDER-GUARO-1.webp",
       "tipo": "imagen"
     }
   ]

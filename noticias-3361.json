@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Radiodiari Migdia Balears - 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-02-01-2027/17381484/",
+      "imagen": "https://img2.rtve.es/a/17381484/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Notícies Matí Balears - 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-02-01-2027/17381458/",
+      "imagen": "https://img2.rtve.es/a/17381458/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Radiodiari Migdia Balears - 31/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-31-12-2026/17381338/",
       "imagen": "https://img2.rtve.es/a/17381338/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Radiodiari Migdia Balears - 30/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-30-12-2026/17379194/",
       "imagen": "https://img2.rtve.es/a/17379194/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Notícies 8.45 Balears - 30/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-845-balears-30-12-2026/17378759/",
-      "imagen": "https://img2.rtve.es/a/17378759/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Notícies Matí Balears - 30/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-30-12-2026/17378756/",
-      "imagen": "https://img2.rtve.es/a/17378756/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

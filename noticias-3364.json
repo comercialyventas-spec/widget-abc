@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Castilla y León 13:30 2/1/2027",
+      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-castilla-leon-13-30-2-1-2027/17381507/",
+      "imagen": "https://img2.rtve.es/a/17381507/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Castilla y León 9:05 2/1/2027",
+      "link": "https://www.rtve.es/play/audios/programa/informativo-castilla-leon-9-05-2-1-2027/17381400/",
+      "imagen": "https://img2.rtve.es/a/17381400/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo León 08:45 - 31/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-leon-08-45-31-12-2026/17380096/",
       "imagen": "https://img2.rtve.es/a/17380096/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo Segovia 8:45 - 31/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-segovia-8-45-31-12-26/17380019/",
       "imagen": "https://img2.rtve.es/a/17380019/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Zamora 8:45 - 31/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-zamora-8-45-31-12-26/17379994/",
-      "imagen": "https://img2.rtve.es/a/17379994/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Burgos 31/12/2026 8:45",
-      "link": "https://www.rtve.es/play/audios/castilla-y-leon-informativos/informativo-burgos-31-12-2026-8-45/17379989/",
-      "imagen": "https://img2.rtve.es/a/17379989/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

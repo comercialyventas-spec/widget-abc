@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Escapadas - Año del Turismo Sostenible y Resiliente - 02/01/27",
+      "link": "https://www.rtve.es/play/audios/escapadas/turismo-sostenible-resiliente/17381135/",
+      "imagen": "https://img2.rtve.es/a/17381135/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Escapadas - Ruta de la Geodiversidad - 31/12/26",
       "link": "https://www.rtve.es/play/audios/escapadas/escapadas-ruta-geodiversidad/17379446/",
       "imagen": "https://img2.rtve.es/a/17379446/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Escapadas - Museo de Pesos y Medidas Tradicionales - 22/12/26",
       "link": "https://www.rtve.es/play/audios/escapadas/museo-pesos-medidas-tradicionales/17370202/",
       "imagen": "https://img2.rtve.es/a/17370202/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Escapadas - Escapadas subterráneas - 19/12/26",
-      "link": "https://www.rtve.es/play/audios/escapadas/escapadas-subterraneas/17360195/",
-      "imagen": "https://img2.rtve.es/a/17360195/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

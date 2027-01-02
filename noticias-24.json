@@ -1,9 +1,21 @@
 {
   "noticias": [
     {
+      "titulo": "Cima del humor",
+      "link": "https://www.lavanguardia.com/cultura/20270102/11721025/cima-humor.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/09/26/68d5cad699f15.r_d.526-307-0.jpeg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Adiós a Raúl Cimas, nuestro gigante de la comedia",
+      "link": "https://www.lavanguardia.com/cultura/20270102/11720990/adios-raul-cimas-nuestro-gigante-comedia.html",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Un activista arroja pintura roja sobre 'La noche estrellada' de Van Gogh en el MoMA",
       "link": "https://www.lavanguardia.com/cultura/20270102/11720854/activista-arroja-pintura-roja-sobre-noche-estrellada-gogh-moma.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/10/21/6ad8686b59861.jpeg",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
       "tipo": "imagen"
     },
     {
@@ -22,18 +34,6 @@
       "titulo": "El ensayo de Purificació Mascarell a partir de la incertidumbre de transmitir un legado",
       "link": "https://www.lavanguardia.com/cultura/20270102/11720364/purificacio-mascarell-borumballes-literatura-lengua-incertidumbre-legado.html",
       "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b367b8c4f407.r_d.2069-1571-1086.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Thomas Mann (o cuando la cultura no es neutral)",
-      "link": "https://www.lavanguardia.com/cultura/culturas/20270102/11718827/thomas-mann-cultura-neutral.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2022/06/17/62ac58641ce59.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La leyenda artúrica según John Steinbeck",
-      "link": "https://www.lavanguardia.com/cultura/culturas/20270102/11718803/rey-arturo-steinbeck-edhasa.html",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b339cdf937c8.r_d.2962-1278-1196.jpeg",
       "tipo": "imagen"
     }
   ]

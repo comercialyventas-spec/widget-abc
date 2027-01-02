@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica Navarra 13:30 horas - 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-13-30-horas-02-01-2027/17381505/",
+      "imagen": "https://img2.rtve.es/a/17381505/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Navarra 09:05 horas - 02/01/2027",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/informativo-navarra-09-05-horas-02-01-2027/17381385/",
       "imagen": "https://img2.rtve.es/a/17381385/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "¿Hay conciencia en tu cerebro? filosofía por Enric F.Gel",
       "link": "https://www.rtve.es/play/audios/navarra-informativos/hay-conciencia-tu-cerebro-filosofia-enric-fgel/17380093/",
       "imagen": "https://img2.rtve.es/a/17380093/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica Navarra 14:10 horas 30/12/2026",
-      "link": "https://www.rtve.es/play/audios/navarra-informativos/cronica-navarra-14-10-horas-30-12-2026/17379042/",
-      "imagen": "https://img2.rtve.es/a/17379042/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

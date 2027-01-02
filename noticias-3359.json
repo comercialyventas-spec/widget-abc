@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Prueba de Sonido: Diego García y Ziro - 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/prueba-sonido-diego-garcia-ziro-02-01-2027/17381496/",
+      "imagen": "https://img2.rtve.es/a/17381496/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía Aragón 13:30 - 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-aragon-13-30-02-01-2027/17381494/",
+      "imagen": "https://img2.rtve.es/a/17381494/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo Aragón 9:05 - 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/informativo-aragon-9-05-02-01-2027/17381487/",
+      "imagen": "https://img2.rtve.es/a/17381487/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Reportajes: Navidad en la Residencia 01/01/2027",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/reportajes-navidad-residencia-01-01-2027/17381352/",
       "imagen": "https://img2.rtve.es/a/17381352/?imgProgApi=imgBackground&w=800",
@@ -16,24 +34,6 @@
       "titulo": "Con Gema Cortijo y Aurora Martinez - Informativo Huesca - 31/12/2026 - 08:45",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/gema-cortijo-aurora-martinez-informativo-huesca/17380003/",
       "imagen": "https://img2.rtve.es/a/17380003/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mujeres y colonas - Entrevista a María Lahoz - Zaragoza de Zerca 31/12/26",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/mujeres-colonas-entrevista-maria-lahoz-zaragoza-zerca-31-12-26/17378447/",
-      "imagen": "https://img2.rtve.es/a/17378447/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía Aragón 30/12/26",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-aragon-30-12-26/17379016/",
-      "imagen": "https://img2.rtve.es/a/17379016/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Con Gema Cortijo - Informativo Huesca - 30/12/2026 - 08:45",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/gema-cortijo-informativo-huesca/17378476/",
-      "imagen": "https://img2.rtve.es/a/17378476/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

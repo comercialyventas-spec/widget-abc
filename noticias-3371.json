@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de La Rioja - Mediodía 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/la-rioja-informativos/cronica-rioja-mediodia-02-01-2027/17381489/",
+      "imagen": "https://img2.rtve.es/a/17381489/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informativo La Rioja 9:05 - 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/la-rioja-informativos/informativo-rioja-9-05-02-01-2027/17381471/",
+      "imagen": "https://img2.rtve.es/a/17381471/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de La Rioja - 31/12/2026",
       "link": "https://www.rtve.es/play/audios/la-rioja-informativos/cronica-rioja-31-12-2026/17380463/",
       "imagen": "https://img2.rtve.es/a/17380463/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Informativo de La Rioja 7:45 - 30/12/2026",
       "link": "https://www.rtve.es/play/audios/la-rioja-informativos/informativo-rioja-7-45-30-12-2026/17379024/",
       "imagen": "https://img2.rtve.es/a/17379024/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Crónica de La Rioja - 29/12/2026",
-      "link": "https://www.rtve.es/play/audios/la-rioja-informativos/cronica-rioja-29-12-2026/17378351/",
-      "imagen": "https://img2.rtve.es/a/17378351/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo de La Rioja 7:45 - 29/12/2026",
-      "link": "https://www.rtve.es/play/audios/la-rioja-informativos/informativo-rioja-7-45-29-12-2026/17377252/",
-      "imagen": "https://img2.rtve.es/a/17377252/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

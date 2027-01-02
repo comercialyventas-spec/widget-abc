@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Galicia 13:30 - 02/01/27",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/cronica-galicia-13-30-02-01-27/17381497/",
+      "imagen": "https://img2.rtve.es/a/17381497/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Entrevista en Radio Nacional e Radio 5. Felipe Arias 02/01/2027",
+      "link": "https://www.rtve.es/play/audios/galicia-informativos/entrevista-radio-nacional-radio-5-felipe-arias-02-01-2027/17381483/",
+      "imagen": "https://img2.rtve.es/a/17381483/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía en Rne Crónica de Galicia 14:10 - 31/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-cronica-galicia-14-10-31-12-26/17380444/",
       "imagen": "https://img2.rtve.es/a/17380444/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Mediodía en Rne Crónica de Galicia 14:10 - 30/12/26",
       "link": "https://www.rtve.es/play/audios/galicia-informativos/mediodia-rne-cronica-galicia-14-10-30-12-26/17379007/",
       "imagen": "https://img2.rtve.es/a/17379007/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Galicia 8:45 - 30/12/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-8-45-30-12-26/17378611/",
-      "imagen": "https://img2.rtve.es/a/17378611/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Galicia 7:45 - 30/12/26",
-      "link": "https://www.rtve.es/play/audios/galicia-informativos/informativo-galicia-7-45-30-12-26/17378408/",
-      "imagen": "https://img2.rtve.es/a/17378408/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

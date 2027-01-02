@@ -1,10 +1,16 @@
 {
   "noticias": [
     {
+      "titulo": "Marlowe named Arts Citizen of the Year",
+      "link": "https://amnews.com/2027/01/02/marlowe-named-arts-citizen-of-the-year/",
+      "imagen": "https://amnews.com/wp-content/uploads/sites/41/2026/12/Beth20Marlowe.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Winter heating assistance available",
       "link": "https://amnews.com/2027/01/01/winter-heating-assistance-available/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://amnews.com/wp-content/uploads/sites/41/2020/04/facebook-messenger.png",
+      "tipo": "imagen"
     },
     {
       "titulo": "Robotic surgery: Medical breakthrough or just expensive hype?",
@@ -15,8 +21,8 @@
     {
       "titulo": "Boyle County deeds",
       "link": "https://amnews.com/2026/12/31/boyle-county-deeds-41/",
-      "imagen": "",
-      "tipo": ""
+      "imagen": "https://amnews.com/wp-content/uploads/sites/41/2020/04/facebook-messenger.png",
+      "tipo": "imagen"
     },
     {
       "titulo": "Historic portrait inspires Centre scholars",
@@ -28,12 +34,6 @@
       "titulo": "Ephraim McDowell earns maternal care award",
       "link": "https://amnews.com/2026/12/31/ephraim-mcdowell-earns-maternal-care-award/",
       "imagen": "https://amnews.com/wp-content/uploads/sites/41/2026/12/38837.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Centre reflects on a century of women",
-      "link": "https://amnews.com/2026/12/30/centre-reflects-on-a-century-of-women/",
-      "imagen": "https://amnews.com/wp-content/uploads/sites/41/2026/12/3589.jpg",
       "tipo": "imagen"
     }
   ]

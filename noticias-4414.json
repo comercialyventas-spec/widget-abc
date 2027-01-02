@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los bomberos atienden 42 incidencias por el viento en la provincia de Valencia",
+      "link": "https://elmeridiano.es/los-bomberos-atienden-42-incidencias-por-el-viento-en-la-provincia-de-valencia/",
+      "imagen": "https://elmeridiano.es/wp-content/uploads/2026/03/viento.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Aldaia recupera 386 libros y 1.481 cajas de documentación dañados por la dana",
       "link": "https://elmeridiano.es/aldaia-recupera-386-libros-y-1-481-cajas-de-documentacion-danados-por-la-dana/",
       "imagen": "https://elmeridiano.es/wp-content/uploads/2027/01/IMG_1601.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "Un incendio en Benetússer afecta a cinco personas por inhalación de humo",
       "link": "https://elmeridiano.es/un-incendio-en-benetusser-afecta-a-cinco-personas-por-inhalacion-de-humo/",
       "imagen": "https://elmeridiano.es/wp-content/uploads/2021/11/bomberos-catarroja1-e1676007787561.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La Generalitat contribuïx a recuperar 1.200.000 fotografies i altres objectes danyats per la dana amb el projecte Salvem les Fotos",
-      "link": "https://elmeridiano.es/generalitat-contribuye-recuperar-1-200-000-fotografias-otros-objetos/",
-      "imagen": "https://elmeridiano.es/wp-content/uploads/2026/12/salvem-les-fotos1.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "Noticias 24H",
+      "titulo": "Actualidad",
+      "link": "https://www.eldiario.es/vertele/",
+      "imagen": "https://www.eldiario.es/assets/img/logos/ver-tele.h-2b1c171730cc38c291625a4d9d8e983e.png",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Toda la programación diaria de los canales de televisión de España, TDT y canales autonómicos.",
       "link": "https://www.eldiario.es/",
-      "imagen": "https://static.eldiario.es/eldiario/public/file/2026/0129/12/logo-la-1-2026.png",
+      "imagen": "https://static.eldiario.es/eldiario/public/file/2025/0407/09/9371-4140f3e.gif",
       "tipo": "imagen"
     }
   ]

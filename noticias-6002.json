@@ -1,9 +1,27 @@
 {
   "noticias": [
     {
-      "titulo": "Multiple A55 crashes cause major disruption across North Wales - live updates",
+      "titulo": "Multiple A55 crashes cause major disruption across North Wales",
       "link": "https://www.dailypost.co.uk/news/north-wales-news/a55-shut-both-directions-following-35127828",
       "imagen": "https://i2-prod.dailypost.co.uk/incoming/article35127876.ece/ALTERNATES/s615/0_Crash.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "New measures in place to prevent drivers getting stuck at beach car park",
+      "link": "https://www.dailypost.co.uk/news/north-wales-news/new-measures-place-prevent-drivers-35128971",
+      "imagen": "https://i2-prod.dailypost.co.uk/incoming/article35128973.ece/ALTERNATES/s615/0_Measures.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Driver dies in crash with gritter lorry on A55",
+      "link": "https://www.dailypost.co.uk/news/north-wales-news/driver-dies-crash-gritter-lorry-35128669",
+      "imagen": "https://i2-prod.dailypost.co.uk/incoming/article35128657.ece/ALTERNATES/s615/0_OER_DPW_020126crash1.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Man fighting for life after being found with serious head injuries at Llandudno hotel",
+      "link": "https://www.dailypost.co.uk/news/north-wales-news/man-fighting-life-after-being-35128590",
+      "imagen": "https://i2-prod.dailypost.co.uk/incoming/article35128582.ece/ALTERNATES/s615/0_Customers-are-being-offered-the-chance-to-use-a-Husband-Creche-in-The-Manor-Hotel-in-Llandudno-if.jpg",
       "tipo": "imagen"
     },
     {
@@ -16,24 +34,6 @@
       "titulo": "At least 20 UK to Middle East flights cancelled after renewed US-Israeli strikes",
       "link": "https://www.dailypost.co.uk/news/uk-world-news/least-20-uk-middle-east-35128356",
       "imagen": "https://i2-prod.manchestereveningnews.co.uk/news/world-news/article35127804.ece/ALTERNATES/s615/0_A-British-Airways-Airbus-A321-takes-off-from-Barcelona-El-Prat-Airport.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Met Office issues new 8-hour weather warning for four parts of North Wales",
-      "link": "https://www.dailypost.co.uk/news/north-wales-news/met-office-issues-new-8-35128205",
-      "imagen": "https://i2-prod.dailypost.co.uk/incoming/article35128197.ece/ALTERNATES/s615/0_Weather.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Dog walker finds washed-up whale on Gwynedd beach",
-      "link": "https://www.dailypost.co.uk/news/north-wales-news/dog-walker-finds-washed-up-35128016",
-      "imagen": "https://i2-prod.dailypost.co.uk/news/north-wales-news/article35128014.ece/ALTERNATES/s615/1_LMR_010127_whale.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Drivers warned of 'dangerous' conditions on the roads across North Wales",
-      "link": "https://www.dailypost.co.uk/news/north-wales-news/multiple-crashes-across-north-wales-35127893",
-      "imagen": "https://i2-prod.dailypost.co.uk/incoming/article35127882.ece/ALTERNATES/s615/0_Crash.jpg",
       "tipo": "imagen"
     }
   ]

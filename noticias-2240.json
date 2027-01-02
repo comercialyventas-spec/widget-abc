@@ -1,9 +1,15 @@
 {
   "noticias": [
     {
-      "titulo": "La borrasca Eric deja inestabilidad y precipitaciones en la Península",
+      "titulo": "Casi 400 desalojados de forma preventiva por el incendio de Vélez de Benaudalla (Granada)",
+      "link": "https://efe.com/espana/2027-01-02/incendio-de-velez-de-benaudalla-granada/",
+      "imagen": "https://i0.wp.com/efe.com/wp-content/uploads/2027/01/GRAF3111-ESPANA-INCENDIOS-FORESTALES.webp?w=600&ssl=1",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La borrasca Eric trae fuerte viento en el este y cielos cubiertos con lluvia",
       "link": "https://efe.com/espana/2027-01-02/borrasca-eric-lluvias-viento/",
-      "imagen": "https://i0.wp.com/efe.com/wp-content/uploads/2027/01/borrasca-eric.webp?w=600&ssl=1",
+      "imagen": "https://i0.wp.com/efe.com/wp-content/uploads/2027/01/borrasca-eric-1.webp?w=600&ssl=1",
       "tipo": "imagen"
     },
     {
@@ -28,12 +34,6 @@
       "titulo": "La madrileña Vera y la valenciana Aitana, primeras bebés del 2027 en España",
       "link": "https://efe.com/portada-espana/2027-01-01/la-madrilena-vera-y-la-valenciana-aitana-primeras-bebes-del-2027-en-espana/",
       "imagen": "https://i0.wp.com/efe.com/wp-content/uploads/2027/01/GRAF2831-ESPANA-NACIMIENTOS-2027.webp?w=600&ssl=1",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La playa de Sant Sebastià de Barcelona acoge el tradicional Primer Baño del Año Solidario",
-      "link": "https://efe.com/espana/2027-01-01/playa-sant-sebastia-barcelona-tradicional-primer-bano-ano-solidario/",
-      "imagen": "https://i0.wp.com/efe.com/wp-content/uploads/2027/01/PLAYA.webp?w=600&ssl=1",
       "tipo": "imagen"
     }
   ]

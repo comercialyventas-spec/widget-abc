@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de Asturias 02/01/27",
+      "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-02-01-27/17381485/",
+      "imagen": "https://img2.rtve.es/a/17381485/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Crónica de Asturias 31/12/26",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/cronica-asturias-31-12-26/17380454/",
       "imagen": "https://img2.rtve.es/a/17380454/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "BanksyAstur POLA Salú Mental",
       "link": "https://www.rtve.es/play/audios/asturias-informativos/banksyastur-pola-salu-mental-calendario-solidario-toponimia-pueblos-asturias/17377111/",
       "imagen": "https://img2.rtve.es/a/17377111/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Andrómeda",
-      "link": "https://www.rtve.es/play/audios/asturias-informativos/andromeda-susanawild-martinaltes-novela-negra-oviedo-asturias/17377104/",
-      "imagen": "https://img2.rtve.es/a/17377104/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

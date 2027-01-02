@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Los consumidores aragoneses prevén gastar 220 euros en rebajas",
+      "link": "https://diarioaragones.com/rebajas-invierno-aragon/",
+      "imagen": "https://diarioaragones.com/wp-content/uploads/2024/01/REBAJAS.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Encuesta de satisfacción del servicio Bizi en Zaragoza",
       "link": "https://diarioaragones.com/encuesta-satisfaccion-bizi/",
       "imagen": "https://diarioaragones.com/wp-content/uploads/encuesta-satisfaccion-bizi.jpg",
@@ -28,12 +34,6 @@
       "titulo": "Zaragoza se prepara para una Nochevieja inolvidable en el Pilar",
       "link": "https://diarioaragones.com/nochevieja-2027-zaragoza/",
       "imagen": "https://diarioaragones.com/wp-content/uploads/nochevieja-2027-zaragoza-1024x683.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Aragón destina 1,12 millones a formación para el empleo en Zaragoza",
-      "link": "https://diarioaragones.com/formacion-empleo-zaragoza/",
-      "imagen": "https://diarioaragones.com/wp-content/uploads/formacion-empleo-zaragoza-1024x683.jpg",
       "tipo": "imagen"
     }
   ]

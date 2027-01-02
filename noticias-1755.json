@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El año que viene",
+      "link": "https://www.publico.es/opinion/vinetas/ano-viene.html",
+      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/31/6b3626013d485.jpeg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Vipera imperialis",
       "link": "https://www.publico.es/opinion/vinetas/vipera-imperialis.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/29/6b33cb576042a.jpeg",
@@ -28,12 +34,6 @@
       "titulo": "El ángel Marcelo",
       "link": "https://www.publico.es/opinion/vinetas/angel-marcelo.html",
       "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/17/6b240d2306082.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Palabras cruzadas",
-      "link": "https://www.publico.es/opinion/vinetas/palabras-cruzadas-1.html",
-      "imagen": "https://www.publico.es/files/listing_square/uploads/2026/12/15/6b21643a890c2.jpeg",
       "tipo": "imagen"
     }
   ]

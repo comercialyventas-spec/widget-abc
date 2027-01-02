@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Crónica de fin de semana de Castilla-La Mancha 02/01/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/cronica-fin-semana-castilla-mancha-02-01-26/17381515/",
+      "imagen": "https://img2.rtve.es/a/17381515/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Informativo Toledo Matinal 31/12/26",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-toledo-matinal-31-12-26/17381384/",
       "imagen": "https://img2.rtve.es/a/17381384/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Informativo matinal Castilla-La Mancha 31/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-matinal-castilla-mancha-31-12-2026/17380113/",
       "imagen": "https://img2.rtve.es/a/17380113/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Local Cuenca Matinal 31/12/2026",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-cuenca-matinal-31-12-2026/17380041/",
-      "imagen": "https://img2.rtve.es/a/17380041/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
