@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Reportajes Emisoras - Cáceres - Nuevos pobladores - 01/01/27",
+      "link": "https://www.rtve.es/play/audios/reportajes-emisoras/caceres-nuevos-pobladores/17380976/",
+      "imagen": "https://img2.rtve.es/a/17380976/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Reportajes Emisoras - Pontevedra - Cuidar al que cuida - 31/12/26",
       "link": "https://www.rtve.es/play/audios/reportajes-emisoras/reportajes-emisoras-pontevedra-cuidar-cuida/17379355/",
       "imagen": "https://img2.rtve.es/a/17379355/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Reportajes Emisoras - Granada - TimeLab, un intercambio que no entiende de dinero - 29/12/26",
       "link": "https://www.rtve.es/play/audios/reportajes-emisoras/reportajes-emisoras-granada-timelab-intercambio-no-entiende-dinero/17376585/",
       "imagen": "https://img2.rtve.es/a/17376585/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Reportajes Emisoras - Gijón - Rocas vivas - 28/12/26",
-      "link": "https://www.rtve.es/play/audios/reportajes-emisoras/reportajes-emisoras-gijon-rocas-vivas/17375982/",
-      "imagen": "https://img2.rtve.es/a/17375982/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "El temps a les Illes Balears - 31/12/26",
+      "link": "https://www.rtve.es/play/videos/informatiu-balear/temps-les-illes-balears-31-12-26/17380357/",
+      "imagen": "https://img.rtve.es/imagenes/temps-les-illes-balears-311226/1798723386178.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Informatiu Balear 1 - 31/12/26",
+      "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-1-31-12-26/17380349/",
+      "imagen": "https://img.rtve.es/imagenes/informatiu-balear-1-311226/1798723259226.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "1.266 morts a la ruta algeriana",
       "link": "https://www.rtve.es/play/videos/informatiu-balear/1266-morts-ruta-algeriana/17380142/",
       "imagen": "https://img.rtve.es/imagenes/1266-morts-ruta-algeriana/1798712563912.jpg",
@@ -22,18 +34,6 @@
       "titulo": "El temps a les Illes Balears - 30/12/26",
       "link": "https://www.rtve.es/play/videos/informatiu-balear/temps-les-illes-balears-30-12-26/17378927/",
       "imagen": "https://img.rtve.es/imagenes/temps-les-illes-balears-301226/1798636965789.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informatiu Balear 1 - 30/12/26",
-      "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-1-30-12-26/17378922/",
-      "imagen": "https://img.rtve.es/imagenes/informatiu-balear-1-301226/1798636860828.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informatiu Balear en 2' - 30/12/26",
-      "link": "https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-2-30-12-26/17378913/",
-      "imagen": "https://img.rtve.es/imagenes/informatiu-balear-2-301226/1798636667397.jpg",
       "tipo": "imagen"
     }
   ]

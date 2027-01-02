@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "nanana - Así que este es el año nuevo - 01/01/27",
+      "link": "https://www.rtve.es/play/audios/nanana/asi-este-ano-nuevo-01-01-27/17380900/",
+      "imagen": "https://img2.rtve.es/a/17380900/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "nanana - Una idea para despedir el año - 31/12/26",
       "link": "https://www.rtve.es/play/audios/nanana/idea-para-despedir-ano-31-12-26/17379980/",
       "imagen": "https://img2.rtve.es/a/17379980/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "nanana - Un regalo por Navidad - 25/12/26",
       "link": "https://www.rtve.es/play/audios/nanana/regalo-navidad-25-12-26/17374252/",
       "imagen": "https://img2.rtve.es/a/17374252/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "nanana - Una bonita estampa invernal - 24/12/26",
-      "link": "https://www.rtve.es/play/audios/nanana/nochebuena-2026/17373231/",
-      "imagen": "https://img2.rtve.es/a/17373231/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

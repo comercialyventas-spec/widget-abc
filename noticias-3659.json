@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Día del Señor - Misa de Año Nuevo",
+      "link": "https://www.rtve.es/play/videos/el-dia-del-senor/misa-ano-nuevo/17380959/",
+      "imagen": "https://img.rtve.es/imagenes/dia-del-senor-misa-ano-nuevo/01798803093879.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Día del Señor - Parroquia de El Salvador (Cuenca)",
       "link": "https://www.rtve.es/play/videos/el-dia-del-senor/parroquia-salvador-cuenca/17375228/",
       "imagen": "https://img.rtve.es/imagenes/dia-del-senor-parroquia-salvador-cuenca/1798367601142.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Día del Señor - Capilla de Ntra. Sra. y San Juan de Letrán, Madrid",
       "link": "https://www.rtve.es/play/videos/el-dia-del-senor/capilla-ntra-sra-san-juan-letran-madrid/17355456/",
       "imagen": "https://img.rtve.es/imagenes/dia-del-senor-capilla-ntra-sra-san-juan-letran-madrid/01797157988229.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Día del Señor - Iglesia del Monasterio de La Concepción, Tenerife",
-      "link": "https://www.rtve.es/play/videos/el-dia-del-senor/iglesia-del-monasterio-concepcion-tenerife/17348371/",
-      "imagen": "https://img.rtve.es/imagenes/dia-del-senor-iglesia-del-monasterio-concepcion-tenerife/01796726795212.jpg",
       "tipo": "imagen"
     }
   ]

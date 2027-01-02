@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Detenido un argelino en Sevilla por amenazar a los peatones con una espada al grito de «Alá es grande»",
+      "link": "https://www.mediterraneodigital.com/sucesos-espana/detenido-argelino-sevilla-espada-proclamas-yihadistas",
+      "imagen": "https://www.mediterraneodigital.com/images/2026/12/barco-sevilla.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Un rumano estrangula a su mujer en un hotel de Madrid",
       "link": "https://www.mediterraneodigital.com/sucesos-espana/hotel-di-carlo-madrid",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/hotel-dc.jpg",
@@ -22,12 +28,6 @@
       "titulo": "Caos en la alta velocidad: los viajeros de un Ouigo Barcelona-Madrid, atrapados en el tren",
       "link": "https://www.mediterraneodigital.com/sucesos-espana/ouigo-barcelona-madrid-incidente",
       "imagen": "https://www.mediterraneodigital.com/images/2026/12/ouigo.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Detenido un hombre de origen africano tras apuñalar a tres ancianos en un parque de Bilbao",
-      "link": "https://www.mediterraneodigital.com/sucesos-espana/detenido-africano-apunalar-tres-ancianos-bilbao",
-      "imagen": "https://www.mediterraneodigital.com/images/2026/12/bilbao.jpg",
       "tipo": "imagen"
     }
   ]

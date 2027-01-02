@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "Mediodía en RNE - 01/01/27",
+      "link": "https://www.rtve.es/play/audios/mediodia-en-rne/01-01-27/17381087/",
+      "imagen": "https://img2.rtve.es/a/17381087/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "Mediodía en RNE - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/mediodia-en-rne/31-12-26/17380655/",
+      "imagen": "https://img2.rtve.es/a/17380655/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía en RNE - 30/12/26",
       "link": "https://www.rtve.es/play/audios/mediodia-en-rne/30-12-26/17379051/",
       "imagen": "https://img2.rtve.es/a/17379051/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "Mediodía en RNE - 25/12/26",
       "link": "https://www.rtve.es/play/audios/mediodia-en-rne/25-12-26/17374392/",
       "imagen": "https://img2.rtve.es/a/17374392/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía en RNE - 24/12/26",
-      "link": "https://www.rtve.es/play/audios/mediodia-en-rne/24-12-26/17373797/",
-      "imagen": "https://img2.rtve.es/a/17373797/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Mediodía en RNE - 22/12/26",
-      "link": "https://www.rtve.es/play/audios/mediodia-en-rne/22-12-26/17370953/",
-      "imagen": "https://img2.rtve.es/a/17370953/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

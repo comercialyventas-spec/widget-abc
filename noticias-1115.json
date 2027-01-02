@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "AEMET prevé lluvia generalizada y fuertes rachas de viento en Zaragoza",
+      "link": "https://okdiario.com/aragon/aemet-preve-lluvia-generalizada-y-fuertes-rachas-de-viento-en-zaragoza-21502841",
+      "imagen": "https://okdiario.com/img/2027/01/02/lluvia-en-zaragoza.-europa-press.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "AEMET: viento fuerte, sol y lluvias en el norte de Zaragoza",
+      "link": "https://okdiario.com/aragon/aemet-viento-fuerte-sol-y-lluvias-en-el-norte-de-zaragoza-21500058",
+      "imagen": "https://okdiario.com/img/2027/01/01/lluvia-en-zaragoza.-europa-press.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "AEMET prevé cielos poco nubosos y viento fuerte en Zaragoza para Nochevieja",
       "link": "https://okdiario.com/aragon/aemet-preve-cielos-poco-nubosos-y-viento-fuerte-en-zaragoza-para-nochevieja-21496080",
       "imagen": "https://okdiario.com/img/2026/12/31/mujer-se-tapa-con-un-abanico-ante-la-mejora-de-temperatuas.-europa-press.jpg",
@@ -22,18 +34,6 @@
       "titulo": "AEMET prevé viento fuerte, nubes y temperaturas al alza en Zaragoza",
       "link": "https://okdiario.com/aragon/aemet-preve-viento-fuerte-nubes-y-temperaturas-al-alza-en-zaragoza-21476328",
       "imagen": "https://okdiario.com/img/2026/12/28/suben-las-temperaturas.-europa-press.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "AEMET prevé nubes, cierzo fuerte y heladas en Zaragoza",
-      "link": "https://okdiario.com/aragon/aemet-preve-nubes-cierzo-fuerte-y-heladas-en-zaragoza-21473335",
-      "imagen": "https://okdiario.com/img/2026/01/12/viento-zaragoza-interior.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "AEMET prevé cielos poco nubosos y viento del noroeste en Zaragoza",
-      "link": "https://okdiario.com/aragon/aemet-preve-cielos-poco-nubosos-y-viento-del-noroeste-en-zaragoza-21470456",
-      "imagen": "https://okdiario.com/img/2026/12/26/mujer-se-tapa-con-un-abanico-ante-la-mejora-de-temperatuas.-europa-press-2.jpg",
       "tipo": "imagen"
     }
   ]

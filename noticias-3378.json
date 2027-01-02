@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Especial informativo - 01/01/27",
+      "link": "https://www.rtve.es/play/audios/24-horas/01-01-27/17381257/",
+      "imagen": "https://img2.rtve.es/a/17381257/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "24 Horas - Informativo y Análisis información - 30/12/26",
       "link": "https://www.rtve.es/play/audios/24-horas/informativo-analisis-informacion-30-12-26/17379846/",
       "imagen": "https://img2.rtve.es/a/17379846/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "24 Horas - Informativo - 30/12/26",
       "link": "https://www.rtve.es/play/audios/24-horas/informativo-30-12-26/17379721/",
       "imagen": "https://img2.rtve.es/a/17379721/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "24 Horas - Informativo y Análisis información - 29/12/26",
-      "link": "https://www.rtve.es/play/audios/24-horas/informativo-analisis-informacion-29-12-26/17378296/",
-      "imagen": "https://img2.rtve.es/a/17378296/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

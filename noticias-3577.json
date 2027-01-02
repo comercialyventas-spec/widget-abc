@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "El Temps - Canvi d'any i canvi de temps: neu, vent i fred",
+      "link": "https://www.rtve.es/play/videos/el-temps/temps-canvi-dany-canvi-temps-neu-vent-fred/17380316/",
+      "imagen": "https://img.rtve.es/imagenes/temps-canvi-dany-canvi-temps-neu-vent-fred/01798722431529.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "El Temps - L'any s'acaba i l'anticicló, també",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-lany-sacaba-lanticiclo-tambe/17378930/",
       "imagen": "https://img.rtve.es/imagenes/temps-lany-sacaba-lanticiclo-tambe/01798637443816.jpg",
@@ -28,12 +34,6 @@
       "titulo": "El Temps - Torna l'anticicló amb menys vent i més sol. I per les festes?",
       "link": "https://www.rtve.es/play/videos/el-temps/temps-torna-lanticiclo-menys-vent-mes-sol-festes/17371776/",
       "imagen": "https://img.rtve.es/imagenes/temps-torna-lanticiclo-amb-menys-vent-mes-sol-per-les-festes/01798013585886.png",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "El Temps - L'hivern arrenca amb neu, vent i fred. Nadal i Sant Esteve, amb anticicló",
-      "link": "https://www.rtve.es/play/videos/el-temps/temps-lhivern-arrenca-amb-neu-vent-fred-nadal-sant-esteve-amb-anticiclo/17370792/",
-      "imagen": "https://img.rtve.es/imagenes/temps-lhivern-arrenca-amb-neu-vent-fred-nadal-sant-esteve-amb-anticiclo/01797945903430.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Butterfly Effect",
+      "link": "https://nepalitimes.com/butterfly-effect",
+      "imagen": "https://media.nepalitimes.com/library/Pale%20Hedge%20Blue.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "2027: The year of municipalities",
+      "link": "https://nepalitimes.com/2027-the-year-of-municipalities",
+      "imagen": "https://media.nepalitimes.com/cover/local%20elections%202027%20NT.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "New Year Resolutions",
+      "link": "https://nepalitimes.com/new-year-resolutions-1",
+      "imagen": "https://media.nepalitimes.com/cover/New%20Year%20Resolutions%20NT.jpg",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "HBL MOCO",
       "link": "https://nepalitimes.com/hbl-moco",
       "imagen": "https://media.nepalitimes.com/cover/HBL.jpg",
@@ -16,24 +34,6 @@
       "titulo": "Pokhara top destination",
       "link": "https://nepalitimes.com/pokhara-top-destination",
       "imagen": "https://media.nepalitimes.com/cover/Pokhara.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Lower Seti tunnel",
-      "link": "https://nepalitimes.com/lower-seti-tunnel",
-      "imagen": "https://media.nepalitimes.com/cover/lowersetihydro.jpeg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "More hydropower",
-      "link": "https://nepalitimes.com/more-hydropower",
-      "imagen": "https://media.nepalitimes.com/cover/energy.jpg",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Bagmati driving license",
-      "link": "https://nepalitimes.com/bagmati-driving-license",
-      "imagen": "https://media.nepalitimes.com/cover/bagmati%20driving-license.jpg",
       "tipo": "imagen"
     }
   ]

@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Reportajes: Navidad en la Residencia 01/01/2027",
+      "link": "https://www.rtve.es/play/audios/aragon-informativos/reportajes-navidad-residencia-01-01-2027/17381352/",
+      "imagen": "https://img2.rtve.es/a/17381352/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Mediodía Aragón 31/12/26",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/mediodia-aragon-31-12-26/17380466/",
       "imagen": "https://img2.rtve.es/a/17380466/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Con Gema Cortijo - Informativo Huesca - 30/12/2026 - 08:45",
       "link": "https://www.rtve.es/play/audios/aragon-informativos/gema-cortijo-informativo-huesca/17378476/",
       "imagen": "https://img2.rtve.es/a/17378476/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Zaragoza de Zerca 8:45 - 30/12/2026",
-      "link": "https://www.rtve.es/play/audios/aragon-informativos/zaragoza-zerca-8-45-30-12-2026/17378465/",
-      "imagen": "https://img2.rtve.es/a/17378465/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

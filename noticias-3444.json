@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "titulo": "La hora azul - El inca Garcilaso - 01/01/27",
+      "link": "https://www.rtve.es/play/audios/la-hora-azul/inca-garcilaso-01-01-27/17381080/",
+      "imagen": "https://img2.rtve.es/a/17381080/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
+      "titulo": "La hora azul - Hoja de cortesía: Gramática locura - 31/12/26",
+      "link": "https://www.rtve.es/play/audios/la-hora-azul/hoja-cortesia-gramatica-locura-31-12-26/17380520/",
+      "imagen": "https://img2.rtve.es/a/17380520/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "La hora azul - Historias de Navidad - 25/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/historias-navidad-25-12-26/17374393/",
       "imagen": "https://img2.rtve.es/a/17374393/?imgProgApi=imgBackground&w=800",
@@ -22,18 +34,6 @@
       "titulo": "La hora azul - Black is the colour... - 22/12/26",
       "link": "https://www.rtve.es/play/audios/la-hora-azul/black-is-colour-22-12-26/17370954/",
       "imagen": "https://img2.rtve.es/a/17370954/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La hora azul - Nací en 1913...perdón, 1914 - 21/12/26",
-      "link": "https://www.rtve.es/play/audios/la-hora-azul/naci-1913perdon-1914-21-12-26/17369292/",
-      "imagen": "https://img2.rtve.es/a/17369292/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "La hora azul - Lorca, Turina y fantasía, siempre...- 18/12/26",
-      "link": "https://www.rtve.es/play/audios/la-hora-azul/lorca-turina-fantasia-siempre-18-12-26/17366250/",
-      "imagen": "https://img2.rtve.es/a/17366250/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

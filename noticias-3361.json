@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Radiodiari Migdia Balears - 31/12/2026",
+      "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-31-12-2026/17381338/",
+      "imagen": "https://img2.rtve.es/a/17381338/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Notícies 8.45 Balears - 31/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-845-balears-31-12-2026/17380154/",
       "imagen": "https://img2.rtve.es/a/17380154/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Notícies Matí Balears - 30/12/2026",
       "link": "https://www.rtve.es/play/audios/baleares-informativos/noticies-mati-balears-30-12-2026/17378756/",
       "imagen": "https://img2.rtve.es/a/17378756/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Radiodiari Migdia Balears - 29/12/2026",
-      "link": "https://www.rtve.es/play/audios/baleares-informativos/radiodiari-migdia-balears-29-12-2026/17377990/",
-      "imagen": "https://img2.rtve.es/a/17377990/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]

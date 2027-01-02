@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Informativo Toledo Matinal 31/12/26",
+      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-toledo-matinal-31-12-26/17381384/",
+      "imagen": "https://img2.rtve.es/a/17381384/?imgProgApi=imgBackground&w=800",
+      "tipo": "imagen"
+    },
+    {
       "titulo": "Recuerdo para Urda y advertencia al futuro Gobierno nacional en el discurso de fin de año de Page",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/recuerdo-para-urda-advertencia-futuro-gobierno-nacional-discurso-fin-ano-page/17380482/",
       "imagen": "https://img2.rtve.es/a/17380482/?imgProgApi=imgBackground&w=800",
@@ -28,12 +34,6 @@
       "titulo": "Local Cuenca Matinal 31/12/2026",
       "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/local-cuenca-matinal-31-12-2026/17380041/",
       "imagen": "https://img2.rtve.es/a/17380041/?imgProgApi=imgBackground&w=800",
-      "tipo": "imagen"
-    },
-    {
-      "titulo": "Informativo Guadalajara Matinal - 31/12/26",
-      "link": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-guadalajara-matinal-31-12-26/17379991/",
-      "imagen": "https://img2.rtve.es/a/17379991/?imgProgApi=imgBackground&w=800",
       "tipo": "imagen"
     }
   ]
